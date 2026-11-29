@@ -1,0 +1,5 @@
+# UTC. Read by supercronic only when CRON_ENABLED=1 (railway/start.sh).
+# Weekly: every town, 120-day look-back.
+0 7 * * 1 /app/railway/run_job.sh weekly
+# Daily: the pilot towns in civic.json, every day but Monday.
+30 10 * * 0,2-6 /app/railway/run_job.sh daily

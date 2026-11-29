@@ -3,13 +3,9 @@ raw/
 *.db
 *.db-wal
 *.db-shm
-crawl.log
+*.log
 report.html
 __pycache__/
-ocr.log
-ocr*.log
-refresh.log
 !housing.db
-pull_raw.log
 inbox/
 *.db.gz

@@ -28,6 +28,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 - `housing.db` (a few MB) is committed; the weekly job and `import_inbox.py --publish` commit it with `docs/` and `hits.csv`.
 - `docs/` is the published site; GitHub Pages deploys it on push to `main` (`.github/workflows/deploy.yml`).
 - Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
+- Daily recrawl of the pilot towns in `civic.json`, 10:30 UTC every day but Monday (`.github/workflows/daily.yml`). It shares the `weekly-recrawl` concurrency group, so the two never overlap.
 
 ## Commands
 
@@ -49,7 +50,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 
 ## Mail
 
-- Sends nothing today. Email alerts (`alerts.py digest`, added in open PR 4 and not yet on `main`) wait on a sender decision (GD-22).
+- Sends nothing today. `python alerts.py digest --period weekly` prints a plain-text digest but does not send it. A weekly digest to Jeremy through SendGrid is planned in GD-28 phase 2; email to subscribers stays with GD-22.
 
 ## Workflow
 

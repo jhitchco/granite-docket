@@ -1,0 +1,4 @@
+# The image only needs the built site and the Caddy config.
+*
+!docs/
+!Caddyfile

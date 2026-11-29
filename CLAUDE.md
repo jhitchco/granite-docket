@@ -29,6 +29,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 - `docs/` is the published site. Railway (project `granite-docket`, service `web`) rebuilds the Caddy image in the `Dockerfile` and serves it on every push to `main`. The old GitHub Pages address now redirects there: `pages_redirect.py` turns each HTML page into a redirect and copies feeds and calendars unchanged (`.github/workflows/deploy.yml`, plus the last step of the weekly and daily jobs).
 - Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
 - Daily recrawl of the pilot towns in `civic.json`, 10:30 UTC every day but Monday (`.github/workflows/daily.yml`). It shares the `weekly-recrawl` concurrency group, so the two never overlap.
+- Both jobs are ported to Railway (`railway/run_job.sh`, see Railway below). They move there at cutover; until then the Actions schedules run and Railway keeps `CRON_ENABLED` off.
 
 ## Commands
 
@@ -48,9 +49,18 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 - StarCube outreach material built on this data stays out of the public site and this repo. Ask Jeremy before referencing it.
 - Public repo: no secrets, no private notes, no customer or outreach lists.
 
+## Railway
+
+- One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
+- `railway/start.sh` starts Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
+- `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`, SendGrid HTTPS API) and pushes `docs/`, `hits.csv` and `housing.db` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
+- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, and optionally `DIGEST_PERIODS=weekly,daily`.
+- The job's push redeploys the service. A deploy while a job runs kills that job, so don't merge to `main` during the Monday crawl (07:00 to about 12:00 UTC).
+- Manual run: `railway ssh --service web`, then `nohup /app/railway/run_job.sh daily >/dev/null 2>&1 &` and watch `/data/logs`.
+
 ## Mail
 
-- Sends nothing today. `python alerts.py digest --period weekly` prints a plain-text digest but does not send it. A weekly digest to Jeremy through SendGrid is planned in GD-28 phase 2; email to subscribers stays with GD-22.
+- The Railway weekly job emails `alerts.py digest` to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead. Email to subscribers stays with GD-22.
 
 ## Workflow
 

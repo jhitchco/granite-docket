@@ -1,4 +1,5 @@
-# The image only needs the built site and the Caddy config.
+# The image needs the Caddy config, the Railway scripts and a starter copy of the site.
 *
 !docs/
 !Caddyfile
+!railway/

@@ -1,10 +1,11 @@
 # Railway sets PORT and terminates HTTPS in front of the service.
+# /data/site/current is a symlink the jobs swap after each rebuild (railway/run_job.sh).
 {
 	admin off
 }
 
 :{$PORT:8080} {
-	root * /srv
+	root * {$SITE_ROOT:/data/site/current}
 	encode zstd gzip
 	file_server
 	header Cache-Control "public, max-age=300"

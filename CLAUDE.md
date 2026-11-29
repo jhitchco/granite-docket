@@ -1,0 +1,49 @@
+# Granite Docket
+
+Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities, scans them for topics (data centers, nuclear, housing, plus alert-only energy topics) and publishes a static site: https://jhitchco.github.io/granite-docket/
+
+## Read first
+
+- `README.md`: the pipeline, the database schema and how the crawler works.
+- Notion: Granite Docket Context & Reference Docs (under the StarCube domain) and the Granite Docket Queue (tickets GD-n): https://app.notion.com/p/424f42547ff2814abad3eba1bf198dea
+
+## Pipeline
+
+| Step | Script | Output |
+|---|---|---|
+| Town list and websites | `towns.py` | `towns_raw.json` |
+| Platform fingerprint, URL repair | `fingerprint.py`, `resolve_sites.py` | `towns.json` |
+| Crawl, download, text extraction (OCR for scans) | `nhmeet.py crawl`, `ocr.py` | `nh_meetings.db`, `raw/<Town>/` |
+| Keyword scan and report | `report.py` (`keywords.json`) | `hits` table, `hits.csv`, `report.html` |
+| Static site | `site.py`, `housing_site.py` | `docs/` |
+| Hand-added documents | `import_inbox.py --publish` | files from `inbox/<Town>/` |
+
+## Data
+
+- `nh_meetings.db` (SQLite, about 2.3 GB) is not in git. It lives as `nh_meetings.db.gz` on the repo's `data` release and every crawl run replaces it. Download it with `gh release download data -p nh_meetings.db.gz`. Never upload over it from a session.
+- `docs/` is the published site; GitHub Pages deploys it on push to `main` (`.github/workflows/deploy.yml`).
+- Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
+
+## Commands
+
+- `pip install requests beautifulsoup4 lxml pymupdf openpyxl psutil` (plus `tesseract-ocr` for OCR).
+- `python nhmeet.py crawl` (incremental), `python report.py`, `python site.py`.
+
+## Rules
+
+- Polite crawling: obey robots.txt, about 4 requests per second per town, never bypass bot challenges.
+- Mettison reads `hits.csv` and `mapdata/insights_nuclear.json` every 6 hours; don't rename or reshape them without updating Mettison.
+- "What they seem to be thinking" text is an AI read of records, not the town's words; keep it labeled that way.
+- Quotes on town-records pages link to their source. No generated answers presented as fact.
+- StarCube outreach material built on this data stays out of the public site and this repo. Ask Jeremy before referencing it.
+- Public repo: no secrets, no private notes, no customer or outreach lists.
+
+## Mail
+
+- Sends nothing today. Email alerts (`alerts.py digest`) wait on a sender decision (GD-22).
+
+## Workflow
+
+- One branch per ticket (`gd-<n>-<slug>`), commits start `GD-<n>:`, PR into `main` with the Notion ticket link, ticket gets the PR URL. Jeremy merges.
+- The repo does not auto-delete merged branches: merge stacked PRs with a merge commit and delete each branch after merging, or retarget the next PR to `main`.
+- Commits are authored as Jeremy Hitchcock <github@sleepzero.com>.

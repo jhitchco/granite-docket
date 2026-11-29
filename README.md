@@ -1,6 +1,6 @@
 # Granite Docket
 
-Live site: https://jhitchco.github.io/granite-docket/
+Live site: https://granite-docket.up.railway.app/ (the old jhitchco.github.io/granite-docket address redirects there)
 
 
 Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities and scans them for topics of interest. The first topics are nuclear/micro-nuclear and data centers.

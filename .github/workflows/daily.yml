@@ -94,9 +94,12 @@ jobs:
           git commit -m "Daily update $(date -u +%F)"
           git push
 
+      - name: Build the Pages redirect copy
+        run: python pages_redirect.py docs _pages
+
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: _pages
 
       - id: deploy
         uses: actions/deploy-pages@v4

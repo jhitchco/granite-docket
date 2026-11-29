@@ -1,6 +1,6 @@
 # Granite Docket
 
-Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities, scans them for topics (data centers, nuclear, housing, plus alert-only energy topics) and publishes a static site: https://jhitchco.github.io/granite-docket/
+Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities, scans them for topics (data centers, nuclear, housing, plus alert-only energy topics) and publishes a static site: https://granite-docket.up.railway.app/
 
 ## Read first
 
@@ -26,7 +26,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 
 - `nh_meetings.db` (SQLite, about 2.3 GB) is not in git. It lives as `nh_meetings.db.gz` on the repo's `data` release and every crawl run replaces it. Download it with `gh release download data -p nh_meetings.db.gz`. Never upload over it from a session.
 - `housing.db` (a few MB) is committed; the weekly job and `import_inbox.py --publish` commit it with `docs/` and `hits.csv`.
-- `docs/` is the published site; GitHub Pages deploys it on push to `main` (`.github/workflows/deploy.yml`).
+- `docs/` is the published site. Railway (project `granite-docket`, service `web`) rebuilds the Caddy image in the `Dockerfile` and serves it on every push to `main`. The old GitHub Pages address now redirects there: `pages_redirect.py` turns each HTML page into a redirect and copies feeds and calendars unchanged (`.github/workflows/deploy.yml`, plus the last step of the weekly and daily jobs).
 - Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
 - Daily recrawl of the pilot towns in `civic.json`, 10:30 UTC every day but Monday (`.github/workflows/daily.yml`). It shares the `weekly-recrawl` concurrency group, so the two never overlap.
 

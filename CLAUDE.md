@@ -15,19 +15,28 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 | Platform fingerprint, URL repair | `fingerprint.py`, `resolve_sites.py` | `towns.json` |
 | Crawl, download, text extraction (OCR for scans) | `nhmeet.py crawl`, `ocr.py` | `nh_meetings.db`, `raw/<Town>/` |
 | Keyword scan and report | `report.py` (`keywords.json`) | `hits` table, `hits.csv`, `report.html` |
-| Static site | `site.py`, `housing_site.py` | `docs/` |
+| Housing data | `housing.py fetch`, `housing.py projects`, `housing.py dra` | `housing.db` (committed) |
+| Static site | `site.py` (calls `housing_site.py`, `maps.py`, `willing.py`) | `docs/` |
 | Hand-added documents | `import_inbox.py --publish` | files from `inbox/<Town>/` |
+| Original files to the PC archive | `pull_raw.py` (Windows scheduled task, Mondays) | `raw/` on the PC |
+
+`housing.py dra` reads the NH DRA spreadsheets in `dra/`, which are downloaded by hand (revenue.nh.gov blocks scripts). Map inputs live in `mapdata/` (`insights_<topic>.json`, `big_builds.json`, `nh_towns.json`).
 
 ## Data
 
 - `nh_meetings.db` (SQLite, about 2.3 GB) is not in git. It lives as `nh_meetings.db.gz` on the repo's `data` release and every crawl run replaces it. Download it with `gh release download data -p nh_meetings.db.gz`. Never upload over it from a session.
+- `housing.db` (a few MB) is committed; the weekly job and `import_inbox.py --publish` commit it with `docs/` and `hits.csv`.
 - `docs/` is the published site; GitHub Pages deploys it on push to `main` (`.github/workflows/deploy.yml`).
 - Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
 
 ## Commands
 
 - `pip install requests beautifulsoup4 lxml pymupdf openpyxl psutil` (plus `tesseract-ocr` for OCR).
-- `python nhmeet.py crawl` (incremental), `python report.py`, `python site.py`.
+- `python nhmeet.py crawl` (incremental), `python ocr.py`, `python report.py`, `python housing.py projects`, `python site.py`. The weekly job runs this sequence plus `housing.py fetch` and `housing.py dra`.
+
+## Tests
+
+- There is no test suite, linter or CI check. Verify a change by running the affected steps against a downloaded copy of the database and looking at the regenerated pages in `docs/`. Say in every PR what was not tested.
 
 ## Rules
 
@@ -40,7 +49,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 
 ## Mail
 
-- Sends nothing today. Email alerts (`alerts.py digest`) wait on a sender decision (GD-22).
+- Sends nothing today. Email alerts (`alerts.py digest`, added in open PR 4 and not yet on `main`) wait on a sender decision (GD-22).
 
 ## Workflow
 

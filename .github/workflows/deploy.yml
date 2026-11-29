@@ -1,10 +1,11 @@
 name: Deploy site
 
-# Publishes docs/ to GitHub Pages when it changes on main (manual rebuilds pushed from a laptop).
+# Publishes the GitHub Pages copy when docs/ changes on main. Since GD-28 the site lives on Railway, so HTML pages
+# become redirects there (pages_redirect.py); feeds and calendars are copied unchanged.
 on:
   push:
     branches: [main]
-    paths: ["docs/**"]
+    paths: ["docs/**", "pages_redirect.py"]
   workflow_dispatch:
 
 permissions:
@@ -24,8 +25,9 @@ jobs:
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - run: python3 pages_redirect.py docs _pages
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: docs
+          path: _pages
       - id: deploy
         uses: actions/deploy-pages@v4

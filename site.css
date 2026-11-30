@@ -253,3 +253,4 @@ ol.docs a{display:block}
 .wtab td{white-space:normal;overflow-wrap:anywhere}.wtab .q{font:14px/1.45 var(--f-sans)}
 .tag.up{background:var(--accent-soft);color:var(--accent);border-color:transparent;margin-left:auto}
 .tag.up + .date{margin-left:0}
+.wins{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}

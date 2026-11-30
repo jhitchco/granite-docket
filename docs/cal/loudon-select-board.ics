@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ce09790f5ca42dddf8cb@granite-docket
-DTSTAMP:20261103T125646Z
+DTSTAMP:20261130T024312Z
 DTSTART;TZID=America/New_York:20261006T180000
 DURATION:PT2H
 SUMMARY:Loudon Select board / council
@@ -35,12 +35,31 @@ LOCATION:Loudon\, NH
 URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10062026-210
 DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 6\, 2026 Board of Selectm
  en Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
- /_10062026-210\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ /_10062026-210\n\nMinutes: Board of Selectmen Minutes Oct 6\, 2026 Board o
+ f Selectmen Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
+ le/Minutes/_10062026-210\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7791f2126b81e0c263f7@granite-docket
+DTSTAMP:20261130T024512Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10142026-224
+DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 14\, 2026 Board of Select
+ men Budget Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/
+ _10142026-224\n\nAgenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/Vie
+ wFile/Agenda/_10142026-224?packet=true\n\nMinutes: Board of Selectmen Minu
+ tes Oct 14\, 2026 Board of Selectmen Budget Meeting\nhttps://www.loudonnh.
+ org/AgendaCenter/ViewFile/Minutes/_10142026-224\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1f21e5dc18b586e8ce61@granite-docket
-DTSTAMP:20261103T125646Z
+DTSTAMP:20261130T024243Z
 DTSTART;TZID=America/New_York:20261020T180000
 DURATION:PT2H
 SUMMARY:Loudon Select board / council
@@ -48,7 +67,22 @@ LOCATION:Loudon\, NH
 URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10202026-217
 DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 20\, 2026 Board of Select
  men Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agend
- a/_10202026-217\n\nFrom the town's posted records via Granite Docket. Chec
+ a/_10202026-217\n\nMinutes: Board of Selectmen Minutes Oct 20\, 2026 Board
+  of Selectmen Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/View
+ File/Minutes/_10202026-217\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bb2f28c74c00a29c3902@granite-docket
+DTSTAMP:20261130T024232Z
+DTSTART;TZID=America/New_York:20261117T180000
+DURATION:PT2H
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11172026-222
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 17\, 2026 Board of Select
+ men Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agend
+ a/_11172026-222\n\nFrom the town's posted records via Granite Docket. Chec
  k the town's site for changes.
 END:VEVENT
 END:VCALENDAR

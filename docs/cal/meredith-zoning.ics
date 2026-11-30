@@ -86,16 +86,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:ed9028c5886806fc59ab@granite-docket
-DTSTAMP:20261103T102113Z
-DTSTART;VALUE=DATE:20261210
-DTEND;VALUE=DATE:20261211
-TRANSP:TRANSPARENT
-SUMMARY:Meredith Zoning / ZBA
+DTSTAMP:20261130T024333Z
+DTSTART;TZID=America/New_York:20261210T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Meredith Zoning / ZBA
 LOCATION:Meredith\, NH
 URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1434
 DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 10\, 2026 Zoning 
  Board of Adjustment\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agen
- da/_12102026-1434\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
+ da/_12102026-1434\n\nAgenda: Zoning Board of Adjustment Agenda Dec 10\, 20
+ 26 ZBA Agenda\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12
+ 102026-1445\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

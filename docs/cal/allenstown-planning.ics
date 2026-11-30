@@ -42,7 +42,7 @@ DESCRIPTION:Agenda: Planning Board Agenda Oct 7\, 2026 Planning Board Meeti
 END:VEVENT
 BEGIN:VEVENT
 UID:d5547454eb46c289bb10@granite-docket
-DTSTAMP:20261103T104644Z
+DTSTAMP:20261130T032849Z
 DTSTART;TZID=America/New_York:20261104T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Allenstown Planning board
@@ -50,8 +50,23 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-377
 DESCRIPTION:Agenda: Planning Board Agenda Nov 4\, 2026 Planning Board Meeti
  ng Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_1104
- 2026-377\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
+ 2026-377\n\nMinutes: Planning Board Minutes Nov 4\, 2026 Planning Board Me
+ eting Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Minutes/_
+ 11042026-377\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9c0ff8907cd6d3e453d7@granite-docket
+DTSTAMP:20261130T032839Z
+DTSTART;TZID=America/New_York:20261118T183000
+DURATION:PT2H
+SUMMARY:Allenstown Planning board
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-383
+DESCRIPTION:Agenda: Planning Board Agenda Nov 18\, 2026 Planning Board Meet
+ ing Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_111
+ 82026-383\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 END:VCALENDAR

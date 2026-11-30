@@ -196,7 +196,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c3e9daf667e36df49125@granite-docket
-DTSTAMP:20261103T102833Z
+DTSTAMP:20261130T024243Z
 DTSTART;TZID=America/New_York:20261102T183000
 DURATION:PT2H
 SUMMARY:Newport Select board / council
@@ -204,8 +204,10 @@ LOCATION:Newport\, NH
 URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-239
 DESCRIPTION:Agenda: Town of Newport Board of Selectmen Meeting Agenda - 11/
  02/2026\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-239\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nMinutes: Nov 2\, 2026 Town of Newport Board of Selectmen Meeting Agenda
+  - 11/02/2026\nhttps://newportnh.gov/AgendaCenter/ViewFile/Minutes/_110220
+ 26-239\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:386a51b0ca8f041aa1aa@granite-docket
@@ -322,6 +324,21 @@ DESCRIPTION:Agenda: CANCELED — Conservation Commission Meeting — Novemb
  e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:9e12fc3a3f5eec66c954@granite-docket
+DTSTAMP:20261130T025033Z
+DTSTART;TZID=America/New_York:20261113T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Newport Planning board
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/DocumentCenter/View/2981/111326-Planning-Board-Pu
+ blic-Notice
+DESCRIPTION:Notice: 11.13.26 Planning Board Public Notice\nhttps://newportn
+ h.gov/DocumentCenter/View/2981/111326-Planning-Board-Public-Notice\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:3aff1acc3c3e81553686@granite-docket
 DTSTAMP:20261116T084352Z
 DTSTART;TZID=America/New_York:20261116T150000
@@ -359,5 +376,44 @@ URL:https://newportnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11172026-53
 DESCRIPTION:Agenda: Conservation Committee Meeting\nhttps://newportnh.gov/A
  gendaCenter/ViewFile/ArchivedAgenda/_11172026-53\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:20af7e79029509ba32f9@granite-docket
+DTSTAMP:20261130T024253Z
+DTSTART;TZID=America/New_York:20261124T183000
+DURATION:PT2H
+SUMMARY:Newport Planning board
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-244
+DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://newportn
+ h.gov/AgendaCenter/ViewFile/Agenda/_11242026-244\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:497fbb3c164356fd613a@granite-docket
+DTSTAMP:20261130T024303Z
+DTSTART;TZID=America/New_York:20261130T093000
+DURATION:PT2H
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-245
+DESCRIPTION:Agenda: Supervisor of the Checklist Session\nhttps://newportnh.
+ gov/AgendaCenter/ViewFile/Agenda/_11302026-245\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5609f341dadb864db39@granite-docket
+DTSTAMP:20261130T025023Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/DocumentCenter/View/2995/20261207-Weight-Limit-Pu
+ blic-Hearing
+DESCRIPTION:Notice: 2026.12.07 Weight Limit Public Hearing\nhttps://newport
+ nh.gov/DocumentCenter/View/2995/20261207-Weight-Limit-Public-Hearing\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

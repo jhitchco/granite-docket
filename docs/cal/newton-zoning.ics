@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8f2760ee47f3bab806f3@granite-docket
-DTSTAMP:20261109T085954Z
+DTSTAMP:20261130T033245Z
 DTSTART;TZID=America/New_York:20261007T183000
 DURATION:PT2H
 SUMMARY:Newton Zoning / ZBA
@@ -38,8 +38,10 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 7\, 2026 ZBA Publ
  26-245\n\nMinutes: Zoning Board of Adjustment Minutes Oct 7\, 2026 ZBA Pub
  lic Meeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Minutes/_1007
  2026-245\n\nMinutes: Oct 7\, 2026 ZBA Public Meeting\nhttps://www.newton-n
- h.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-145\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ h.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-145\n\nMinutes: Oct 
+ 7\, 2026 ZBA Public Meeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFi
+ le/ArchivedMinutes/_10072026-152\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:30b8510a21abc2a4ad38@granite-docket
@@ -70,18 +72,21 @@ DESCRIPTION:Other: 12-4-9 +12-4-9-1- 11 Merrimac Rd\, Lot Line Adjustment w
 END:VEVENT
 BEGIN:VEVENT
 UID:9179dc5cccca6cf252c1@granite-docket
-DTSTAMP:20261103T105107Z
+DTSTAMP:20261130T032255Z
 DTSTART;TZID=America/New_York:20261104T183000
 DURATION:PT2H
-SUMMARY:Newton Zoning / ZBA
+SUMMARY:Public hearing: Newton Zoning / ZBA
 LOCATION:Newton\, NH
 URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_11042026-252
 DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Nov 4\, 2026 — Amen
  ded Nov 2\, 2026 11:02 AM Public ZBA meeting Nove\nhttps://www.newton-nh.g
  ov/AgendaCenter/ViewFile/Agenda/_11042026-252\n\nAgenda: Public ZBA meetin
  g November\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda
- /_11042026-142\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ /_11042026-142\n\nMinutes: Zoning Board of Adjustment Minutes Nov 4\, 2026
+  — Amended Nov 2\, 2026 11:02 AM Public ZBA meeting Nov\nhttps://www.new
+ ton-nh.gov/AgendaCenter/ViewFile/Minutes/_11042026-252\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:1051ef623e2ac79db79d@granite-docket
@@ -110,6 +115,19 @@ URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1110202
 DESCRIPTION:Agenda: meeting at fire station 3pm\nhttps://www.newton-nh.gov/
  AgendaCenter/ViewFile/ArchivedAgenda/_11102026-140\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7db6e4aa3f12902f9fd5@granite-docket
+DTSTAMP:20261130T032245Z
+DTSTART;TZID=America/New_York:20261202T170000
+DURATION:PT2H
+SUMMARY:Newton Zoning / ZBA
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-264
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 2\, 2026 Public m
+ eeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2
+ 64\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b075be90ab1fc97a2bea@granite-docket

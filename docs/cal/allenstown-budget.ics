@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:8d389a14da5b89370b9d@granite-docket
-DTSTAMP:20261109T085445Z
+DTSTAMP:20261130T032829Z
 DTSTART;TZID=America/New_York:20261107T090000
 DURATION:PT2H
 SUMMARY:Allenstown Budget / CIP
@@ -35,7 +35,36 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11072026-379
 DESCRIPTION:Agenda: Budget Committee Agenda Nov 7\, 2026 Municipal Budget C
  ommittee Agenda 11.7.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFil
- e/Agenda/_11072026-379\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
+ e/Agenda/_11072026-379\n\nMinutes: Budget Committee Minutes Nov 7\, 2026 M
+ unicipal Budget Committee Agenda 11.7.26\nhttps://www.allenstownnh.gov/Age
+ ndaCenter/ViewFile/Minutes/_11072026-379\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c35019781f62a405592f@granite-docket
+DTSTAMP:20261130T032819Z
+DTSTART;TZID=America/New_York:20261114T090000
+DURATION:PT2H
+SUMMARY:Public hearing: Allenstown Budget / CIP
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11142026-385
+DESCRIPTION:Agenda: Budget Committee Agenda Nov 14\, 2026 Municipal Budget 
+ Committee Agenda 11.14.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewF
+ ile/Agenda/_11142026-385\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:431262073e7843b1bb27@granite-docket
+DTSTAMP:20261130T032809Z
+DTSTART;TZID=America/New_York:20261121T090000
+DURATION:PT2H
+SUMMARY:Allenstown Budget / CIP
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11212026-384
+DESCRIPTION:Agenda: Budget Committee Agenda Nov 21\, 2026 Municipal Budget 
+ Committee Agenda 11.21.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewF
+ ile/Agenda/_11212026-384\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

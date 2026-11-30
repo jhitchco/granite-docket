@@ -11,6 +11,7 @@ the record changed (DTSTAMP is the document's fetch time, not the build time), s
 Called from site.py.
 """
 import datetime as dt, hashlib, os, re
+import dates
 from collections import defaultdict
 
 BASE = "https://granitedocket.starcube.tech"
@@ -83,6 +84,7 @@ def events(conn, today, BOARD, clean_title):
     for town, board, typ, date, title, url, sha, fetched, head in conn.execute("""SELECT d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,
             d.sha256,d.fetched_at,substr(x.text,1,3000) FROM documents d LEFT JOIN doc_text x ON x.id=d.id
             WHERE d.meeting_date BETWEEN ? AND ? AND d.error IS NULL ORDER BY length(d.url)""", (lo, hi)):
+        if not dates.meeting(date, typ, today): continue  # minutes dated ahead are misread file names
         key = (town, board, date) if board != "other" else (town, board, date, clean_title(title).lower()[:60])
         groups[key].append((typ, title, url, sha, fetched or "", head or ""))
     out = []

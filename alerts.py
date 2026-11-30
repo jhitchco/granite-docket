@@ -14,12 +14,14 @@ unchanged.
 
   python alerts.py digest --period weekly [--town Bow] [--topic solar]   # text digest, ready for an email sender
 
-Feeds are deterministic: entry ids and dates come from the documents, never from the build time.
+Feeds are deterministic: entry ids and dates come from the documents, never from the build time. An entry's <updated>
+is the day the crawler found the record (never in the future); its title carries the meeting date.
 Called from site.py.
 """
 import argparse, datetime as dt, hashlib, json, os, re, sqlite3
 from collections import defaultdict
 from report import compile_cfg, snippets, CTX, NEAR
+import dates
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://granitedocket.starcube.tech"
@@ -58,9 +60,10 @@ def items(conn, today, clean_title):
     zrx = re.compile("|".join(f"(?:{w})" for w in zctx), re.I)
     lo, hi = (today - dt.timedelta(PAST)).isoformat(), (today + dt.timedelta(AHEAD)).isoformat()
     out, seen = [], set()
-    for doc_id, town, board, typ, date, title, url, sha, text in conn.execute("""SELECT d.id,d.town,d.board,d.doc_type,d.meeting_date,
-            d.title,d.url,d.sha256,x.text FROM documents d JOIN doc_text x ON x.id=d.id WHERE d.meeting_date BETWEEN ? AND ?
+    for doc_id, town, board, typ, date, title, url, sha, fetched, text in conn.execute("""SELECT d.id,d.town,d.board,d.doc_type,d.meeting_date,
+            d.title,d.url,d.sha256,d.fetched_at,x.text FROM documents d JOIN doc_text x ON x.id=d.id WHERE d.meeting_date BETWEEN ? AND ?
             AND d.error IS NULL AND length(x.text)>200 ORDER BY length(d.url), d.id""", (lo, hi)):
+        if not dates.meeting(date, typ, today): continue
         key = hashlib.sha1(re.sub(r"\W+", "", text[:3000]).lower().encode()).hexdigest()
         for t, tp in topics.items():
             if (sha, t) in seen or (key, t) in seen: continue
@@ -71,7 +74,7 @@ def items(conn, today, clean_title):
             if ek in seen: continue  # same passage in an agenda and its packet, or two postings of one notice
             seen.update({(sha, t), (key, t), ek})
             out.append(dict(id=f"{doc_id}-{t}", topic=t, label=tp["label"], town=town, board=board, type=typ, date=date,
-                            title=clean_title(title)[:140], url=url, score=r[0], terms=r[3], moratorium=r[4],
+                            found=(fetched or date)[:10], title=clean_title(title)[:140], url=url, score=r[0], terms=r[3], moratorium=r[4],
                             excerpt=(sn["pre"][-200:], sn["hit"], sn["post"][:200])))
     out.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
     return out, {k: v["label"] for k, v in topics.items()}
@@ -83,7 +86,7 @@ def x(s):
 
 def atom(fid, title, subtitle, link, entries, BOARD):
     entries = entries[:MAX_ENTRIES]
-    updated = (entries[0]["date"] if entries else "2024-01-01") + "T12:00:00Z"
+    updated = max((it["found"] for it in entries), default="2024-01-01") + "T12:00:00Z"
     parts = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
              f"<id>tag:granite-docket,2026:{x(fid)}</id>", f"<title>{x(title)}</title>", f"<subtitle>{x(subtitle)}</subtitle>",
              f'<link rel="alternate" href="{x(link)}"/>', f'<link rel="self" href="{x(BASE + "/alerts/feeds/" + fid + ".xml")}"/>',
@@ -93,8 +96,8 @@ def atom(fid, title, subtitle, link, entries, BOARD):
         flag = "Moratorium mentioned. " if it["moratorium"] else ""
         summary = f"{flag}...{pre}[{hit}]{post}..."
         parts += ["<entry>", f"<id>tag:granite-docket,2026:{x(it['id'])}</id>",
-                  f"<title>{x(it['town'])} {x(BOARD.get(it['board'], it['board']))}: {x(it['label'])} ({x(it['date'])})</title>",
-                  f'<link href="{x(it["url"])}"/>', f"<updated>{it['date']}T12:00:00Z</updated>",
+                  f"<title>{x(it['town'])} {x(BOARD.get(it['board'], it['board']))}: {x(it['label'])} (meeting {x(it['date'])})</title>",
+                  f'<link href="{x(it["url"])}"/>', f"<updated>{it['found']}T12:00:00Z</updated>",
                   f'<category term="{x(it["topic"])}" label="{x(it["label"])}"/>',
                   f"<summary>{x(summary)}</summary>", "</entry>"]
     parts.append("</feed>")
@@ -137,7 +140,7 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
         return f'<a href="feeds/{fid}.xml">Feed</a> · <a class="copy" data-url="{e(url)}" href="#">Copy link</a>'
     trows = "".join(f'<tr><td>{e(labels[t])}</td><td class="n">{len(by_topic.get(t, []))}</td><td class="n">{len({i["town"] for i in by_topic.get(t, [])})}</td><td>{feed_links("topic-" + slug(t))}</td></tr>'
                     for t in sorted(labels, key=lambda k: -len(by_topic.get(k, []))))
-    recent = "".join([f"""<article class="ev"><div class="top"><span class="date">{e(i["date"])}</span><span class="chip">{e(i["label"])}</span>{'<span class="tag draft">Moratorium</span>' if i["moratorium"] else ""}</div>
+    recent = "".join([f"""<article class="ev"><div class="top"><span class="date">Meeting {e(i["date"])}</span><span class="chip">{e(i["label"])}</span>{'<span class="tag draft">Moratorium</span>' if i["moratorium"] else ""}</div>
 <div class="meta">{e(i["town"])} · {e(BOARD.get(i["board"], i["board"]))} · {e(i["type"])}</div>
 <p class="snip">…{e(i["excerpt"][0])}<mark>{e(i["excerpt"][1])}</mark>{e(i["excerpt"][2])}…</p><a class="doc" href="{e(i["url"])}" target="_blank" rel="noopener">Source: {e(i["title"])}</a></article>"""
                      for i in its if i["date"] <= today.isoformat()][:20])
@@ -159,17 +162,19 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 
 
 def digest(period, town=None, topic=None, data_path=None):
-    """Plain-text digest of matches dated in the last day or week plus the next two weeks."""
+    """Plain-text digest: matches for meetings in the last day or week and the next two weeks, plus any record found
+    in that day or week (a notice for a meeting next month, minutes for one last month)."""
     data = json.load(open(data_path or os.path.join(ROOT, "docs", "alerts", "data.json"), encoding="utf8"))
     today = dt.date.today()
     lo = (today - dt.timedelta(1 if period == "daily" else 7)).isoformat()
     hi = (today + dt.timedelta(14)).isoformat()
-    sel = [i for i in data["items"] if lo <= i["date"] <= hi and (not town or i["town"] == town)
+    sel = [i for i in data["items"] if (lo <= i["date"] <= hi or i.get("found", "") >= lo) and (not town or i["town"] == town)
            and (not topic or i["topic"] == topic or (topic == "energy" and i["topic"] in ENERGY))]
     head = f"Granite Docket {period} alert: {town or 'every town'}, {data['labels'].get(topic, 'energy siting' if topic == 'energy' else 'every topic')}"
-    lines = [head, f"{len(sel)} matches, meetings {lo} to {hi}", ""]
+    lines = [head, f"{len(sel)} matches: meetings {lo} to {hi}, plus records found since {lo}", ""]
     for i in sorted(sel, key=lambda i: i["date"]):
-        lines += [f"{i['date']}  {i['town']} {i['board']} ({i['type']}): {i['label']}{'  [moratorium]' if i['moratorium'] else ''}",
+        ahead = "upcoming meeting" if i["date"] > today.isoformat() else "meeting"
+        lines += [f"{ahead} {i['date']}{' (found ' + i['found'] + ')' if i.get('found', i['date']) != i['date'] else ''}  {i['town']} {i['board']} ({i['type']}): {i['label']}{'  [moratorium]' if i['moratorium'] else ''}",
                   f"  ...{i['excerpt'][0][-120:]}[{i['excerpt'][1]}]{i['excerpt'][2][:120]}...", f"  {i['url']}", ""]
     return "\n".join(lines)
 

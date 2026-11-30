@@ -151,8 +151,7 @@ def archive(out, day=None):
 def pages(out_dirs):
     """Write /digest/index.html and /digest/<date>/index.html into each site directory."""
     from layout import page
-    if not os.path.isdir(ARCHIVE): return 0
-    days = sorted((f[:-5] for f in os.listdir(ARCHIVE) if f.endswith(".json")), reverse=True)
+    days = sorted((f[:-5] for f in os.listdir(ARCHIVE) if f.endswith(".json")), reverse=True) if os.path.isdir(ARCHIVE) else []
     for out in out_dirs:
         for d in days:
             a = json.load(open(os.path.join(ARCHIVE, f"{d}.json"), encoding="utf8"))
@@ -165,7 +164,7 @@ def pages(out_dirs):
         body = ('<header class="hd"><div class="eyebrow">Weekly digest</div><h1>Weekly digests</h1>'
                 '<p class="lede">Each Monday: new records on housing, energy and data centers, with a one-line summary of each. '
                 '<a href="../alerts/index.html#signup">Get it by email</a>.</p></header>'
-                f'<ul class="dlist">{rows or "<li>None yet.</li>"}</ul>')
+                f'<ul class="dlist">{rows or "<li>None yet. The first one comes out after the Monday crawl.</li>"}</ul>')
         p = os.path.join(out, "digest", "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
         open(p, "w", encoding="utf8").write(page("Weekly digests · Granite Docket", 1, body, "Granite Docket weekly digests"))
     return len(days)

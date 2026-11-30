@@ -15,7 +15,9 @@ import fitz  # pymupdf
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, "nh_meetings.db")
 RAW = os.path.join(ROOT, "raw")
-UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36 nh-meetings-research"
+# An honest crawler name with a link to what it is. Tested 2026-11-30 on all 203 crawlable towns: every site that answered
+# the old browser-style name answers this one, and four more (Wilmot, Springfield, Lancaster, Sutton) that blocked the old one.
+UA = "GraniteDocketBot/1.0 (+https://granitedocket.starcube.tech/coverage/)"
 MAX_PAGES = 450          # HTML pages per town
 MAX_DOCS = 4000          # documents per town
 MAX_BYTES = 60 << 20     # skip files over 60 MB
@@ -26,6 +28,10 @@ DOC_PATH = re.compile(r"/AgendaCenter/ViewFile/|/DocumentCenter/View/|/ArchiveCe
 MEET = re.compile(r"agenda|minute|meeting|hearing|notice|warrant|deliberative|session|packet|mtg|\bmins?\b|\bpb\b|\bzba\b|\bbos\b|\bsb\b", re.I)
 NAV = re.compile(r"agenda|minute|meeting|planning|zoning|zba|adjustment|select|council|aldermen|board|commission|committee|hearing|town[-_ ]?meeting|warrant|deliberative|government|departments?|archive|document|calendar|20(2[3-6])", re.I)
 SKIP = re.compile(r"\.(jpe?g|png|gif|svg|webp|mp4|mp3|zip|xlsx?|pptx?|css|js|ico)(\?|$)|mailto:|tel:|javascript:|/Calendar\.aspx\?|/calendar/|[?&](month|date|day|week|year)=|/print/|/rss|/login|/user/|/search|/Faq|/Directory|/Jobs|/Bids|/Alert|/feed/?$|/tag/|/author/|share=|replytocom|/wp-json|/comment", re.I)
+# Known agenda and minutes pages per town (seeds.json): the crawl visits them first, so boards the general walk misses
+# within MAX_PAGES (Manchester's planning board and ZBA, for example) are still collected. A seed on another host
+# (Raymond's eCode360 library) lets the crawl follow links under that seed's first path folder on that host, nothing wider.
+SEEDS = json.load(open(os.path.join(ROOT, "seeds.json"), encoding="utf8")) if os.path.exists(os.path.join(ROOT, "seeds.json")) else {}
 DOC_HOSTS = re.compile(r"towncloud\.io|wsimg\.com|municodemeetings|boarddocs|civicclerk|granicus|civicplus|amazonaws|squarespace|wixstatic|weebly", re.I)
 
 BOARDS = [
@@ -139,6 +145,12 @@ class Town:
         self.t, self.name, self.since, self.conn = t, t["name"], since, conn
         self.base = t["final_url"]
         self.host = urlparse(self.base).netloc.lower().removeprefix("www.")
+        self.seeds = [u for u in SEEDS.get(self.name, []) if u.startswith("http")]
+        self.extra = set()  # (host, path prefix) a seed on another host opens
+        for u in self.seeds:
+            p = urlparse(u); h = p.netloc.lower().removeprefix("www.")
+            if h != self.host and not h.endswith("." + self.host):
+                self.extra.add((h, "/" + p.path.strip("/").split("/")[0] + "/"))
         self.s = requests.Session(); self.s.headers["User-Agent"] = UA
         self.seen, self.docs_seen, self.pages, self.ndocs = set(), set(), 0, 0
         self.last = 0.0
@@ -159,8 +171,8 @@ class Town:
         return self.s.get(url, timeout=kw.pop("timeout", 45), **kw)
 
     def same_site(self, u):
-        h = urlparse(u).netloc.lower().removeprefix("www.")
-        return h == self.host or h.endswith("." + self.host)
+        p = urlparse(u); h = p.netloc.lower().removeprefix("www.")
+        return h == self.host or h.endswith("." + self.host) or any(h == eh and (p.path + "/").startswith(pre) for eh, pre in self.extra)
 
     def allowed(self, u):
         try: return self.robots.can_fetch(UA, u)
@@ -312,7 +324,7 @@ class Town:
 
     # ---------- generic crawl ----------
     def crawl(self):
-        frontier = [(0, 0, self.base, "home")]
+        frontier = [(-1, 0, u, "seed") for u in self.seeds] + [(0, 0, self.base, "home")]
         blobs = []
         while frontier and self.pages < MAX_PAGES and time.time() < DEADLINE:
             frontier.sort(key=lambda x: (x[0], x[1]))

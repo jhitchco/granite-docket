@@ -1,0 +1,11 @@
+{
+  "_comment": "Agenda and minutes pages each town's crawl visits first (nhmeet.py SEEDS). Add a town when its planning board or ZBA records go missing. Not Manchester: its robots.txt disallows /Portals/, where every agenda and minutes PDF lives, for all crawlers but Google's appliance; we obey robots.txt, so those need the city's permission or a hand import. Tried and dropped 2026-11-30: Milford and Epsom load their agenda lists by script (nothing to follow), Conway's document library holds forms not agendas, Charlestown's TownCloud agendas were already collected.",
+  "Raymond": [
+    "https://ecode360.com/RA1135/documents/Planning_Board",
+    "https://ecode360.com/RA1135/documents/Zoning_Board_of_Adjustments"
+  ],
+  "Plymouth": [
+    "https://www.plymouthnh.gov/government/planning_board/index.php",
+    "https://www.plymouthnh.gov/government/zoning_board_of_adjustment.php"
+  ]
+}

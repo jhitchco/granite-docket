@@ -12,14 +12,16 @@ import argparse, datetime as dt, html, json, os, sys
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = "https://granitedocket.starcube.tech"
 # The four alert groups. Nuclear is part of Energy; it is its own group too, for people who only want nuclear.
+# Order is Jeremy's (2026-11-30): nuclear, energy, data centers, housing. Energy includes nuclear for subscriptions and
+# feeds, but the email shows Nuclear as its own first section and Energy without it.
 GROUPS = {
-    "housing": ("Housing", ["housing"]),
+    "nuclear": ("Nuclear", ["nuclear"]),
     "energy": ("Energy", ["nuclear", "solar", "battery_storage", "wind", "transmission", "community_power", "gas", "hydro",
                           "ev_charging", "efficiency"]),
-    "nuclear": ("Nuclear", ["nuclear"]),
     "data_center": ("Data centers", ["data_center"]),
+    "housing": ("Housing", ["housing"]),
 }
-SECTIONS = ["housing", "energy", "data_center"]  # how the email is laid out; nuclear shows inside Energy
+SECTIONS = ["nuclear", "energy", "data_center", "housing"]  # how the email is laid out
 ICON = {"for": "🟢", "neutral": "⚪", "against": "🔴", None: "•"}
 DOT = {"for": "#1f9d55", "neutral": "#9aa5a0", "against": "#c0392b", None: "#5b6862"}
 BOARD = {"select_board": "Select board", "town_meeting": "Town meeting", "economic_dev": "Economic development",
@@ -49,16 +51,18 @@ def select(period, town=None, groups=None, data_path=None, today=None):
 
 def sections(sel, groups=None):
     """[(group label, [(subheading or None, items)])] in email order."""
-    want = groups or SECTIONS
-    order = [g for g in SECTIONS if g in want or (g == "energy" and "nuclear" in want)]
+    want = set(groups or SECTIONS)
     out = []
-    for g in order:
-        topics = GROUPS[g][1] if g in want else ["nuclear"]
+    for g in SECTIONS:
+        if g == "nuclear": on, topics = bool(want & {"nuclear", "energy"}), ["nuclear"]
+        elif g == "energy": on, topics = "energy" in want, [t for t in GROUPS["energy"][1] if t != "nuclear"]
+        else: on, topics = g in want, GROUPS[g][1]
+        if not on: continue
         subs = []
         for t in topics:
             its = sorted((i for i in sel if i["topic"] == t), key=lambda i: (i["date"], i["town"]))
             if its: subs.append((its[0]["label"] if len(topics) > 1 else None, its))
-        if subs: out.append((GROUPS[g][0] if g in want else "Nuclear", subs))
+        if subs or g == "nuclear": out.append((GROUPS[g][0], subs))  # nuclear leads, so say when there's nothing new
     return out
 
 
@@ -94,6 +98,9 @@ def render(sel, lo, hi, today, period, town=None, groups=None):
         cnt = sum(len(x) for _, x in subs)
         t += [f"{label.upper()} ({cnt})", ""]
         h.append(f'<h3 style="margin:22px 0 6px;border-bottom:2px solid #18201d;padding-bottom:3px">{e(label)} <span style="color:#5b6862;font-weight:400">({cnt})</span></h3>')
+        if not subs:
+            t += ["   No new records this period.", ""]
+            h.append('<p style="margin:0 0 12px;color:#5b6862">No new records this period.</p>')
         for sub, its in subs:
             if sub:
                 t += [f"  {sub} ({len(its)})", ""]

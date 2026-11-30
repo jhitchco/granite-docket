@@ -14,11 +14,11 @@ OUT = os.path.join(ROOT, "docs")
 NAME = "Granite Docket"
 MIN_SCORE = 8          # weaker single passing mentions stay in hits.csv but off the site
 WINDOW = 90            # days for "recent movement"
-TOPIC_INFO = {
-    "data_center": ("Data centers", "data-centers",
-                    "Proposals, moratoria and zoning for data centers, hyperscale and colocation facilities, and crypto-mining operations."),
+TOPIC_INFO = {  # order: nuclear, (energy, inserted below), data centers
     "nuclear": ("Nuclear & micro-nuclear", "nuclear",
                 "Mentions of nuclear energy, microreactors, small modular and advanced reactors in local meetings, ordinances and warrants."),
+    "data_center": ("Data centers", "data-centers",
+                    "Proposals, moratoria and zoning for data centers, hyperscale and colocation facilities, and crypto-mining operations."),
 }
 BOARD = {"planning": "Planning board", "zoning": "Zoning / ZBA", "select_board": "Select board / council", "town_meeting": "Town meeting / warrant",
          "conservation": "Conservation commission", "energy": "Energy committee", "economic_dev": "Economic development", "budget": "Budget / CIP",
@@ -151,7 +151,7 @@ def main():
     import energy  # every energy subtopic on one map (nuclear's stance page above stays)
     body, nt, ne, nr, top = energy.page(conn, e, slug, BOARD)
     write("topics/energy/index.html", page(f"Energy in New Hampshire · {NAME}", 2, body, energy.DESC))
-    topic_cards.insert(0, ("energy", "Energy", "energy", energy.DESC, nt, ne, nr, [(0, 0, t) for t in top]))
+    topic_cards.insert(1, ("energy", "Energy", "energy", energy.DESC, nt, ne, nr, [(0, 0, t) for t in top]))
 
     # ---- town pages
     for t in towns.values():

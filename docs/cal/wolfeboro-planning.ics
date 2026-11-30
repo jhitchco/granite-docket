@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:77c90e87e2d74fbb4a62@granite-docket
-DTSTAMP:20261116T091720Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Wolfeboro Planning board
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/DocumentCenter/View/1745/Library--Municipal-
- Electric--Planning
-DESCRIPTION:Other: Library - Municipal Electric- Planning\nhttps://www.wolf
- eboronh.us/DocumentCenter/View/1745/Library--Municipal-Electric--Planning\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:03539c9385508f86787d@granite-docket
 DTSTAMP:20261103T103016Z
 DTSTART;TZID=America/New_York:20261006T190000

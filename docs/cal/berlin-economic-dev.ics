@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a095af023fe8dee85c63@granite-docket
-DTSTAMP:20261103T095549Z
-DTSTART;TZID=America/New_York:20260928T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Berlin Economic development
-LOCATION:Berlin\, NH
-URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-193
-DESCRIPTION:Agenda: Case 08-26 Leo King-Variance\nhttps://www.berlinnh.gov/
- AgendaCenter/ViewFile/Agenda/_09282026-193\n\nMinutes: Sep 28\, 2026 Case 
- 08-26 Leo King-Variance\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_09282026-193\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:535b9ef581032b7de0fa@granite-docket
 DTSTAMP:20261123T071825Z
 DTSTART;TZID=America/New_York:20261001T073000

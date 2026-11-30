@@ -26,35 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cea27b21c8df2e409218@granite-docket
-DTSTAMP:20261103T102908Z
-DTSTART;TZID=America/New_York:20260928T090000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_09282026-402
-DESCRIPTION:Agenda: CIP Committee Agenda\nhttps://www.wolfeboronh.us/Agenda
- Center/ViewFile/Agenda/_09282026-402\n\nMinutes: Sep 28\, 2026 CIP Committ
- ee Agenda\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_09282
- 026-402\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:71a63770d9d57c381f5b@granite-docket
-DTSTAMP:20261103T105002Z
-DTSTART;TZID=America/New_York:20260930T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_09302026-403
-DESCRIPTION:Agenda: Work Session\nhttps://www.wolfeboronh.us/AgendaCenter/V
- iewFile/Agenda/_09302026-403\n\nAgenda: Work Session\nhttps://www.wolfebor
- onh.us/AgendaCenter/ViewFile/ArchivedAgenda/_09302026-461\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:870d80b7095b5585d59c@granite-docket
 DTSTAMP:20261103T103104Z
 DTSTART;TZID=America/New_York:20261005T180000

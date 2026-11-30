@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:00864f47b60636228824@granite-docket
-DTSTAMP:20261103T092548Z
-DTSTART;TZID=America/New_York:20260930T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Merrimack Zoning / ZBA
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_09302026-352
-DESCRIPTION:Agenda: Zoning Board Regular Meeting Agenda\nhttps://www.merrim
- acknh.gov/AgendaCenter/ViewFile/Agenda/_09302026-352\n\nMinutes: Sep 30\, 
- 2026 Zoning Board Regular Meeting Agenda\nhttps://www.merrimacknh.gov/Agen
- daCenter/ViewFile/Minutes/_09302026-352\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:10c3cd4b6ec7da39534c@granite-docket
 DTSTAMP:20261123T070635Z
 DTSTART;TZID=America/New_York:20261028T183000

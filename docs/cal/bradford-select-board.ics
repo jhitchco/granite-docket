@@ -26,36 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c15ae57dfe003f307a72@granite-docket
-DTSTAMP:20261103T120706Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Bradford Select board / council
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/409/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/409/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b2a5723de352fd2b56bb@granite-docket
-DTSTAMP:20261103T120705Z
-DTSTART;TZID=America/New_York:20260930T190000
-DURATION:PT2H
-SUMMARY:Bradford Select board / council
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/410/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /410/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/bradford-nh/agendas/410/pdf_packet/get_agenda_document_link\n\nMinu
- tes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agendas/410/minutes/
- get_agenda_document_link\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:935ea4c0c896a8b22439@granite-docket
 DTSTAMP:20261103T120701Z
 DTSTART;TZID=America/New_York:20261010T180000

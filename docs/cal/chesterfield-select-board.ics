@@ -26,36 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad5c28321f06540ca1c9@granite-docket
-DTSTAMP:20261103T113646Z
-DTSTART;TZID=America/New_York:20260928T193000
-DURATION:PT2H
-SUMMARY:Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_09282026-651
-DESCRIPTION:Agenda: Conservation Commission Meeting Agenda (PDF)\nhttps://c
- hesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_09282026-651\n\nMinutes: 
- Sep 28\, 2026 Conservation Commission Meeting Agenda (PDF)\nhttps://cheste
- rfield.nh.gov/AgendaCenter/ViewFile/Minutes/_09282026-651\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:6a7c93a67e5dbdc91951@granite-docket
-DTSTAMP:20261103T113533Z
-DTSTART;TZID=America/New_York:20260930T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_09302026-653
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
- //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_09302026-653\n\nMinute
- s: Sep 30\, 2026 Board of Selectmen Regular Meeting Agenda (PDF)\nhttps://
- chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/_09302026-653\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4c8988ec23bb64d597bb@granite-docket
 DTSTAMP:20261103T113713Z
 DTSTART;VALUE=DATE:20261005

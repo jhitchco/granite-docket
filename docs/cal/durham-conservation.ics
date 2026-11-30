@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a2eeb51624540ed80799@granite-docket
-DTSTAMP:20261103T092256Z
-DTSTART;TZID=America/New_York:20260929T190000
-DURATION:PT2H
-SUMMARY:Durham Conservation commission
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-414
-DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_09292026-414\n\nMinutes: Sep 29\, 2026 Co
- nservation Commission Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewF
- ile/Minutes/_09292026-414\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:14227ba99999f9c7b114@granite-docket
 DTSTAMP:20261123T070519Z
 DTSTART;VALUE=DATE:20261026

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1e2710a9eaaf5086ddf3@granite-docket
-DTSTAMP:20261103T093125Z
-DTSTART;TZID=America/New_York:20260929T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-366
-DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
- ter/ViewFile/Agenda/_09292026-366\n\nMinutes: Sep 29\, 2026 BOS Agenda & P
- acket\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_09292026-36
- 6\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d6c4e04cda3fa5b8a55c@granite-docket
 DTSTAMP:20261103T093413Z
 DTSTART;VALUE=DATE:20261007

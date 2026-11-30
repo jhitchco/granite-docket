@@ -26,40 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:580aa0d3fedcc591d846@granite-docket
-DTSTAMP:20261109T101438Z
-DTSTART;TZID=America/New_York:20260928T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_09282026-405
-DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_09282026-405\n\nAgenda: Library Trustees Monthly M
- eeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_09282026
- -406\n\nMinutes: Sep 28\, 2026 Selectmen's Meeting\nhttps://www.montvernon
- nh.us/AgendaCenter/ViewFile/Minutes/_09282026-405\n\nMinutes: Sep 28\, 202
- 6 Library Trustees Monthly Meeting\nhttps://www.montvernonnh.us/AgendaCent
- er/ViewFile/Minutes/_09282026-406\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:db5c3ec26be1b895f139@granite-docket
-DTSTAMP:20261103T113309Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_09302026-422
-DESCRIPTION:Agenda: PDF\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/
- Agenda/_09302026-422\n\nAgenda: Packet\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_09302026-422?packet=true\n\nMinutes: Sep 30\, 2026
-  Selectmen's Advisory Committee\nhttps://www.montvernonnh.us/AgendaCenter/
- ViewFile/Minutes/_09302026-422\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3589a24edc02bae20bfe@granite-docket
 DTSTAMP:20261103T113308Z
 DTSTART;TZID=America/New_York:20261005T190000

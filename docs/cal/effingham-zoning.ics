@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:59d1e4761522ce6dd766@granite-docket
-DTSTAMP:20261103T120545Z
-DTSTART;TZID=America/New_York:20260928T160000
-DURATION:PT2H
-SUMMARY:Public hearing: Effingham Zoning / ZBA
-LOCATION:Effingham\, NH
-URL:https://towncloud.io/go/effingham-nh/agendas/671/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
- s/671/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/effingham-nh/agendas/671/pdf_packet/get_agenda_document_link\n\nAg
- enda: Packet PDF\nhttps://towncloud.io/go/effingham-nh/agendas/670/pdf_pac
- ket/get_agenda_document_link\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:9216f90f854e48044e25@granite-docket
 DTSTAMP:20261103T120544Z
 DTSTART;TZID=America/New_York:20261005T180000

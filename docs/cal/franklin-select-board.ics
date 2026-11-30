@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:22e5681cbde76ac5c4e6@granite-docket
-DTSTAMP:20261116T084435Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Franklin Select board / council
-LOCATION:Franklin\, NH
-URL:https://franklinnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-198
-DESCRIPTION:Agenda: City Council Meeting: Agenda & Packet\nhttps://franklin
- nh.gov/AgendaCenter/ViewFile/Agenda/_09282026-198\n\nAgenda: City Council 
- Meeting: Agenda & Packet\nhttps://franklinnh.gov/AgendaCenter/ViewFile/Arc
- hivedAgenda/_09282026-227\n\nNotice: 09/28/2026 City Council Meeting Notic
- e Click to Open\nhttps://www.franklinnh.gov/DocumentCenter/View/3081\n\nNo
- tice: 09/28/2026 City Council Public Hearing on Resolution 05-27 Click to 
- Open\nhttps://www.franklinnh.gov/DocumentCenter/View/3054\n\nMinutes: Sep 
- 28\, 2026 City Council Meeting: Agenda & Packet\nhttps://franklinnh.gov/Ag
- endaCenter/ViewFile/Minutes/_09282026-198\n\nMinutes: City Council Minutes
-  2026-09-28 2026-09-28_CC_Minutes-Approved\nhttps://franklinnh.api.civiccl
- erk.com/v1/Meetings/GetMeetingFileStream(fileId=410\,plainText=false)\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6fe1a8370a227f5ba50a@granite-docket
 DTSTAMP:20261103T095814Z
 DTSTART;VALUE=DATE:20261005

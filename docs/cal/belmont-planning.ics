@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9f581c75643140400424@granite-docket
-DTSTAMP:20261103T102130Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Belmont Planning board
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/05/260928PBAgend
- a-revised.pdf
-DESCRIPTION:Agenda: 260928PBAgenda revised Download the Agenda\nhttps://bel
- montnh.gov/wp-content/uploads/sites/38/2026/05/260928PBAgenda-revised.pdf\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:27ffa574b61372f304b9@granite-docket
 DTSTAMP:20261103T102130Z
 DTSTART;VALUE=DATE:20261005

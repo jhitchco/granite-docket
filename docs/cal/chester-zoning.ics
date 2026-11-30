@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4d1ce9982b66da31e8a8@granite-docket
-DTSTAMP:20261103T104006Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Chester Zoning / ZBA
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_09292026-373
-DESCRIPTION:Agenda: Chester Public Library Board of Trustees Agenda Sep 29\
- , 2026 Chester Public Library Board of Trustee\nhttps://www.chesternh.org/
- AgendaCenter/ViewFile/Agenda/_09292026-373\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:068a0d22da63e5ae9f20@granite-docket
 DTSTAMP:20261116T085003Z
 DTSTART;TZID=America/New_York:20261201T180000

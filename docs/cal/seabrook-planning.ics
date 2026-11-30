@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a5a678ae087b715c1e9b@granite-docket
-DTSTAMP:20261103T132912Z
-DTSTART;TZID=America/New_York:20260928T183000
-DURATION:PT2H
-SUMMARY:Seabrook Planning board
-LOCATION:Seabrook\, NH
-URL:https://seabrooknh.info/wp-content/uploads/2026/09/September-28th.pdf
-DESCRIPTION:Agenda: 11-02-2026 Planning Board Agenda 10-19-2026 Planning Bo
- ard Agenda 10-05-2026 Planning Board Agenda 0\nhttps://seabrooknh.info/wp-
- content/uploads/2026/09/September-28th.pdf\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c8bedcae7e54a4ecb219@granite-docket
 DTSTAMP:20261103T132912Z
 DTSTART;TZID=America/New_York:20261005T183000

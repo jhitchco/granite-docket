@@ -27,59 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9eb80de73676d506ba20@granite-docket
-DTSTAMP:20261103T135701Z
-DTSTART;TZID=America/New_York:20260928T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Windham Select board / council
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-3050
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://windhamnh.gov/AgendaCente
- r/ViewFile/Agenda/_09282026-3050\n\nAgenda: Select Board Non-Public Meetin
- g\nhttps://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-3051\n\nAg
- enda: Select Board Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_09282026-2696\n\nMinutes: Sep 28\, 2026 Select Board Meeting
- \nhttps://windhamnh.gov/AgendaCenter/ViewFile/Minutes/_09282026-3050\n\nMi
- nutes: Sep 28\, 2026 Select Board Non-Public Meeting\nhttps://windhamnh.go
- v/AgendaCenter/ViewFile/Minutes/_09282026-3051\n\nMinutes: Sep 28\, 2026 S
- elect Board Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/ArchivedM
- inutes/_09282026-2706\n\nMinutes: Sep 28\, 2026 Select Board Non-Public Me
- eting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_092820
- 26-2705\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:9232c91b5181251f5b2a@granite-docket
-DTSTAMP:20261103T135947Z
-DTSTART;TZID=America/New_York:20260929T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Windham Zoning / ZBA
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-3052
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://windhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_09292026-3052\n\nAgenda: Zoning Board of 
- Adjustment Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/ArchivedAg
- enda/_09292026-2697\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:0805daf275de77ccc1ef@granite-docket
-DTSTAMP:20261103T140224Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Windham Town meeting / warrant
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/DocumentCenter/View/21649/2027-Windham-Budget-Wor
- kshop-Summary-
-DESCRIPTION:Other: 2027 Windham Budget Workshop Summary\nhttps://windhamnh.
- gov/DocumentCenter/View/21649/2027-Windham-Budget-Workshop-Summary-\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:622dbf548a6d403e8f01@granite-docket
 DTSTAMP:20261103T135045Z
 DTSTART;TZID=America/New_York:20261001T194500

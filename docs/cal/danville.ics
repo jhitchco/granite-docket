@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c7f89ecdfe8e2a2a3845@granite-docket
-DTSTAMP:20261103T104953Z
-DTSTART;TZID=America/New_York:20260928T190000
-DURATION:PT2H
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_09282026-1
- 97
-DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
- org/AgendaCenter/ViewFile/Agenda/_09282026-197\n\nMinutes: Sep 28\, 2026 B
- oard of Selectmen Meeting\nhttps://www.townofdanville.org/AgendaCenter/Vie
- wFile/Minutes/_09282026-197\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:79a78c9e29337897676d@granite-docket
-DTSTAMP:20261103T105023Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_09292026-1
- 89
-DESCRIPTION:Agenda: Cable TV Committee\nhttps://www.townofdanville.org/Agen
- daCenter/ViewFile/Agenda/_09292026-189\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:93d77c29dfb9c0f07aec@granite-docket
 DTSTAMP:20261103T105135Z
 DTSTART;TZID=America/New_York:20261005T190000

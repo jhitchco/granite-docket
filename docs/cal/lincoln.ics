@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd1bb5696902049f20c8@granite-docket
-DTSTAMP:20261103T120914Z
-DTSTART;TZID=America/New_York:20260928T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-230
-DESCRIPTION:Agenda: Select Board Meeting & Public Hearing(s)\nhttps://linco
- lnnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-230\n\nMinutes: Sep 28\, 2
- 026 Select Board Meeting & Public Hearing(s)\nhttps://lincolnnh.gov/Agenda
- Center/ViewFile/Minutes/_09282026-230\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:ea4a36148cbc82e49a52@granite-docket
-DTSTAMP:20261103T121745Z
-DTSTART;TZID=America/New_York:20260928T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Lincoln Select board / council
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-19
- 5
-DESCRIPTION:Agenda: Select Board Meeting & Public Hearing(s)\nhttps://linco
- lnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-195\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:21afda3901e175d1ffa0@granite-docket
 DTSTAMP:20261103T120913Z
 DTSTART;TZID=America/New_York:20261005T173000

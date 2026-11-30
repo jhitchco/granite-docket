@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6acc6dd5a4e39011194e@granite-docket
-DTSTAMP:20261103T092421Z
-DTSTART;TZID=America/New_York:20260929T190000
-DURATION:PT2H
-SUMMARY:Goffstown Budget / CIP
-LOCATION:Goffstown\, NH
-URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-1574
-DESCRIPTION:Agenda: Budget Committee Agenda Sep 29\, 2026 Budget Committee 
- Meeting Agenda 09/29/26 (PDF)\nhttps://goffstownnh.gov/AgendaCenter/ViewFi
- le/Agenda/_09292026-1574\n\nMinutes: Budget Committee Minutes Sep 29\, 202
- 6 Budget Committee Meeting Agenda 09/29/26 (PDF)\nhttps://goffstownnh.gov/
- AgendaCenter/ViewFile/Minutes/_09292026-1574\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e09464a4dc0a9cce2f4d@granite-docket
 DTSTAMP:20261103T132922Z
 DTSTART;TZID=America/New_York:20261005T180000

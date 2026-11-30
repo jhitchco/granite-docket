@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1c2086ea95b5f8b9a530@granite-docket
-DTSTAMP:20261123T100415Z
-DTSTART;TZID=America/New_York:20260929T180300
-DURATION:PT2H
-SUMMARY:Grafton Budget / CIP
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/ArchivedAgenda/_0
- 9292026-20
-DESCRIPTION:Agenda: 9/29/26 Meeting - DRAFT\nhttps://www.townofgraftonnh.co
- m/AgendaCenter/ViewFile/ArchivedAgenda/_09292026-20\n\nMinutes: Sep 29\, 2
- 026 9/29/26 Meeting - DRAFT\nhttps://www.townofgraftonnh.com/AgendaCenter/
- ViewFile/ArchivedMinutes/_09292026-20\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:035aff33eeed625fd4a7@granite-docket
 DTSTAMP:20261123T100305Z
 DTSTART;TZID=America/New_York:20261027T080400

@@ -27,77 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:545fc4bb0f422a2c9b7b@granite-docket
-DTSTAMP:20261116T071046Z
-DTSTART;TZID=America/New_York:20260928T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-412
-DESCRIPTION:Agenda: Human Rights Commission Meeting\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_09282026-412\n\nAgenda: PDF\nhttps://www.
- durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-409\n\nAgenda: Town Co
- uncil Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgen
- da/_09282026-195\n\nAgenda: Town Council Meeting\nhttps://www.durhamnh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_09282026-190\n\nAgenda: Packet\nhtt
- ps://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-409?packet=tr
- ue\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Archi
- vedAgenda/_09282026-195?packet=true\n\nAgenda: Packet\nhttps://www.durhamn
- h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-190?packet=true\n\nNo
- tice: Town Council Public Hearing Notice for September 28\, 2026\nhttps://
- www.durhamnh.gov/DocumentCenter/View/20531/Town-Council-Public-Hearing-Not
- ice-for-September-28-2026\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:a2eeb51624540ed80799@granite-docket
-DTSTAMP:20261103T092256Z
-DTSTART;TZID=America/New_York:20260929T190000
-DURATION:PT2H
-SUMMARY:Durham Conservation commission
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-414
-DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_09292026-414\n\nMinutes: Sep 29\, 2026 Co
- nservation Commission Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewF
- ile/Minutes/_09292026-414\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:de8915b7cae751b6207f@granite-docket
-DTSTAMP:20261103T092447Z
-DTSTART;TZID=America/New_York:20260930T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Planning board
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_09302026-413
-DESCRIPTION:Agenda: Planning Board Meeting\nhttps://www.durhamnh.gov/Agenda
- Center/ViewFile/Agenda/_09302026-413\n\nMinutes: Sep 30\, 2026 Planning Bo
- ard Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_09302
- 026-413\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e0ef061e5e782983bec9@granite-docket
-DTSTAMP:20261123T073739Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20559/Proposal-for-Septemb
- er-30-2026-Discussion
-DESCRIPTION:Other: Proposal for September 30 2026 Discussion\nhttps://www.d
- urhamnh.gov/DocumentCenter/View/20559/Proposal-for-September-30-2026-Discu
- ssion\n\nOther: Zoning Amendment Miscellaneous - Proposal for September 30
- \, 2026\, Discussion\nhttps://www.durhamnh.gov/DocumentCenter/View/20930/Z
- oning-Amendment-Miscellaneous---Proposal-for-September-30-2026-Discussion\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e03f697805e7842b3384@granite-docket
 DTSTAMP:20261116T072047Z
 DTSTART;TZID=America/New_York:20261001T190000
@@ -714,7 +643,7 @@ DESCRIPTION:Agenda: Town Council Meeting - Budget Work Session\nhttps://www
 END:VEVENT
 BEGIN:VEVENT
 UID:0e815309b7239f481b40@granite-docket
-DTSTAMP:20261103T093350Z
+DTSTAMP:20261130T012956Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Zoning / ZBA
@@ -779,7 +708,7 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
 END:VEVENT
 BEGIN:VEVENT
 UID:8d5948dad597785ab945@granite-docket
-DTSTAMP:20261116T071407Z
+DTSTAMP:20261130T012916Z
 DTSTART;TZID=America/New_York:20261116T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Select board / council
@@ -789,13 +718,15 @@ URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-437?pac
 DESCRIPTION:Agenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/
  Agenda/_11162026-437?packet=true\n\nNotice: Town Council Budget Public Hea
  ring\, November 16\nhttps://www.durhamnh.gov/DocumentCenter/View/20841/Tow
- n-Council-Budget-Public-Hearing-November-16\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ n-Council-Budget-Public-Hearing-November-16\n\nMinutes: Nov 16\, 2026 Town
+  Council Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_
+ 11162026-437\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:78bc986e061a8eb31e28@granite-docket
-DTSTAMP:20261116T071527Z
+DTSTAMP:20261130T012937Z
 DTSTART;TZID=America/New_York:20261117T190000
 DURATION:PT2H
 SUMMARY:Durham Select board / council
@@ -804,8 +735,10 @@ URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-439
 DESCRIPTION:Agenda: Parks & Rec Committee Meeting\nhttps://www.durhamnh.gov
  /AgendaCenter/ViewFile/Agenda/_11172026-439\n\nAgenda: Trustees of the Tru
  st Fund Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_11
- 172026-436\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
+ 172026-436\n\nMinutes: Nov 17\, 2026 Trustees of the Trust Fund Meeting\nh
+ ttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_11172026-436\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6a20a2118b3dbf02239d@granite-docket
@@ -938,6 +871,22 @@ DESCRIPTION:Agenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/
  Center/View/20918/Town-Council-Legal-Notice-for-Resolution-2026-19---Decem
  ber-7-2026\n\nFrom the town's posted records via Granite Docket. Check the
   town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4c6d69f0ff4bde6ab4@granite-docket
+DTSTAMP:20261130T014546Z
+DTSTART;TZID=America/New_York:20261209T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Zoning / ZBA
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/DocumentCenter/View/21024/Public-Hearing-Notic
+ e---Miscellaneous-Zoning-Items---December-9-2026
+DESCRIPTION:Notice: Public Hearing Notice - Miscellaneous Zoning Items - De
+ cember 9\, 2026\nhttps://www.durhamnh.gov/DocumentCenter/View/21024/Public
+ -Hearing-Notice---Miscellaneous-Zoning-Items---December-9-2026\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

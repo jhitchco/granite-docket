@@ -26,33 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bdf44e16e3634145a11b@granite-docket
-DTSTAMP:20261103T133151Z
-DTSTART;TZID=America/New_York:20260929T183000
-DURATION:PT2H
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Sept 29 2026 Agenda.pdf?t=202609211402070
-DESCRIPTION:Agenda: Agenda 9/29/2026 document _recordid 5531\nhttps://www.h
- ooksett.gov/Sept 29 2026 Agenda.pdf?t=202609211402070\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5bfe69c242244f103d53@granite-docket
-DTSTAMP:20261103T092252Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Documents/Departments/Finance/PP Quarterly Fin
- ancial Report  for September 30, 2026.pdf
-DESCRIPTION:Minutes: Quarterly Financial Report for September 2026\nhttps:/
- /www.hooksett.gov/Documents/Departments/Finance/PP Quarterly Financial Rep
- ort  for September 30\, 2026.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f3780c9c8102f011d23d@granite-docket
 DTSTAMP:20261103T092247Z
 DTSTART;VALUE=DATE:20261001
@@ -265,5 +238,17 @@ URL:https://www.hooksett.gov/July2026Agenda.docx?t=202611180902050
 DESCRIPTION:Agenda: Agenda 11/24/2026 document _recordid 5693\nhttps://www.
  hooksett.gov/July2026Agenda.docx?t=202611180902050\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:123758422f5081aa6e59@granite-docket
+DTSTAMP:20261130T012817Z
+DTSTART;TZID=America/New_York:20261202T160000
+DURATION:PT2H
+SUMMARY:Hooksett Select board / council
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/12.02.26 TIF Agenda.pdf?t=202611251511350
+DESCRIPTION:Agenda: TIF Agenda document date 11-25-2026 12/02/2026\nhttps:/
+ /www.hooksett.gov/12.02.26 TIF Agenda.pdf?t=202611251511350\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

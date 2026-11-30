@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:60b1dcea8ccc75267934@granite-docket
-DTSTAMP:20261103T095431Z
-DTSTART;TZID=America/New_York:20260928T173000
-DURATION:PT2H
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_09282026-506
-DESCRIPTION:Agenda: 09/28/2026 BOS Agenda (PDF)\nhttps://www.hampsteadnh.us
- /AgendaCenter/ViewFile/Agenda/_09282026-506\n\nMinutes: Sep 28\, 2026 09/2
- 8/2026 BOS Agenda (PDF)\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/
- Minutes/_09282026-506\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2631ee509ac7e17fa300@granite-docket
 DTSTAMP:20261103T095459Z
 DTSTART;TZID=America/New_York:20261005T190000

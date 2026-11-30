@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bf0e44b3bca9da0582b3@granite-docket
-DTSTAMP:20261103T120849Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Lisbon Select board / council
-LOCATION:Lisbon\, NH
-URL:https://www.lisbon.nh.gov/AgendaCenter/ViewFile/Agenda/_09282026-89
-DESCRIPTION:Agenda: Board of Selectman Meeting September 28\, 2026\nhttps:/
- /www.lisbon.nh.gov/AgendaCenter/ViewFile/Agenda/_09282026-89\n\nMinutes: S
- ep 28\, 2026 Board of Selectman Meeting September 28\, 2026\nhttps://www.l
- isbon.nh.gov/AgendaCenter/ViewFile/Minutes/_09282026-89\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:32853e306ba39c98c76d@granite-docket
 DTSTAMP:20261103T120914Z
 DTSTART;TZID=America/New_York:20261008T180000

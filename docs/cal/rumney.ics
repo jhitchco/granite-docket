@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c0d548c588d7d39d05b3@granite-docket
-DTSTAMP:20261103T121813Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Rumney Select board / council
-LOCATION:Rumney\, NH
-URL:https://www.rumneynh.org/AgendaCenter/ViewFile/Agenda/_09292026-102
-DESCRIPTION:Agenda: PDF\nhttps://www.rumneynh.org/AgendaCenter/ViewFile/Age
- nda/_09292026-102\n\nAgenda: Packet\nhttps://www.rumneynh.org/AgendaCenter
- /ViewFile/Agenda/_09292026-102?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9d8641788706f0f40377@granite-docket
-DTSTAMP:20261103T121824Z
-DTSTART;TZID=America/New_York:20260930T173000
-DURATION:PT2H
-SUMMARY:Rumney Select board / council
-LOCATION:Rumney\, NH
-URL:https://www.rumneynh.org/AgendaCenter/ViewFile/Agenda/_09302026-97
-DESCRIPTION:Agenda: RUMNEY and WENTWORTH JOINT SUBCOMMITTEE\nhttps://www.ru
- mneynh.org/AgendaCenter/ViewFile/Agenda/_09302026-97\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ff1c995d0469ff95b793@granite-docket
 DTSTAMP:20261103T121719Z
 DTSTART;VALUE=DATE:20261005

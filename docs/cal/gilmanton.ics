@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2e79e0ed54a56ba3c00c@granite-docket
-DTSTAMP:20261103T114455Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Gilmanton RMI Building Healthy Soils Public Notice 
- - 2026 Biosolids Land Applica
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/DocumentCenter/View/3685/Gilmanton-Town-Fal
- l-Notification-2026
-DESCRIPTION:Notice: RMI Building Healthy Soils Public Notice - 2026 Biosoli
- ds Land Application Additional Info... Home P\nhttps://www.gilmantonnh.gov
- /DocumentCenter/View/3685/Gilmanton-Town-Fall-Notification-2026\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:214f12a1e6c87e7ebc36@granite-docket
 DTSTAMP:20261116T095616Z
 DTSTART;TZID=America/New_York:20261005T180000

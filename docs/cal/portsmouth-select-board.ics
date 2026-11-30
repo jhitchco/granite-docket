@@ -26,31 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6f4210a2b950c12e35fa@granite-docket
-DTSTAMP:20261103T092932Z
-DTSTART;TZID=America/New_York:20260928T103400
-DURATION:PT2H
-SUMMARY:Public hearing: Portsmouth Select board / council
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Email Appendix 9.28.26.pdf
-DESCRIPTION:Agenda: Email Appendix 9.28.26\nhttps://files.portsmouthnh.gov/
- agendas/2026/Email Appendix 9.28.26.pdf\n\nAgenda: Housing Action Plan Pre
- sentation\nhttps://files.portsmouthnh.gov/agendas/2026/City Council/9.28.2
- 026 Housing Action Plan.pdf\n\nAgenda: 09-28-2026 - MEETING PACKET - City 
- Council\nhttps://files.portsmouthnh.gov/agendas/2026/City Council/City Cou
- ncil Packet - Sep 28 2026.3.pdf\n\nAgenda: Sherburne - Portsmouth Housing 
- Authority Presentation\nhttps://files.portsmouthnh.gov/agendas/2026/City C
- ouncil/City Council 9.28.26 Updated Presentation.pdf\n\nAgenda: 09-28-2026
-  - AGENDA - City Council\nhttps://files.portsmouthnh.gov/agendas/2026/City
-  Council/City Council Meeting - Sep 28 2026 - Agenda.pdf\n\nAgenda: Portsm
- outh Stormwater Utility Presentation\nhttps://files.portsmouthnh.gov/agend
- as/2026/City Council/Portsmouth_Stormwater_Utility_Council_20260928.pdf\n\
- nMinutes: 09-28-2026 - MINUTES - City Council\nhttps://files.portsmouthnh.
- gov/minutes/2026/citycouncil/Minutes September 28. 2026.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f89f27802422cbe1d513@granite-docket
 DTSTAMP:20261103T141257Z
 DTSTART;TZID=America/New_York:20261001T160000
@@ -200,7 +175,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:13f6cb2d6191176d7494@granite-docket
-DTSTAMP:20261116T071044Z
+DTSTAMP:20261130T012807Z
 DTSTART;TZID=America/New_York:20261116T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Portsmouth Select board / council
@@ -217,8 +192,23 @@ DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
  s.portsmouthnh.gov/agendas/2026/City Council/City Council Regular Meeting 
  Agenda 11.16.26.pdf\n\nAgenda: 11-16-2026 - MEETING PACKET - City Council\
  nhttps://files.portsmouthnh.gov/agendas/2026/City Council/City Council Reg
- ular Meeting Packet 11.16.26.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ ular Meeting Packet 11.16.26.pdf\n\nMinutes: 11-16-2026 - DRAFT MINUTES - 
+ City Council\nhttps://files.portsmouthnh.gov/minutes/2026/citycouncil/DRAF
+ T City Council Minutes and Actions of November 16 2026.pdf\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:27ffd545b3c3741b2cd2@granite-docket
+DTSTAMP:20261130T012828Z
+DTSTART;TZID=America/New_York:20261202T183000
+DURATION:PT2H
+SUMMARY:Portsmouth Select board / council
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-
+ 02-26_HDC_ln.pdf
+DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/HDC/December+02%2C+2026/12-02-26_HDC_ln.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

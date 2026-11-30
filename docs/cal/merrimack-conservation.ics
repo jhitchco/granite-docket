@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3a264d6de150c56d09fb@granite-docket
-DTSTAMP:20261103T092847Z
-DTSTART;TZID=America/New_York:20260928T183000
-DURATION:PT2H
-SUMMARY:Merrimack Conservation commission
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282
- 026-233
-DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-233\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:81962153d0c747c435a2@granite-docket
 DTSTAMP:20261103T092844Z
 DTSTART;TZID=America/New_York:20261005T180000
@@ -81,5 +67,19 @@ DESCRIPTION:Agenda: Conservation Commission Annual LCIP Site Walk\nhttps://
  www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10242026-237\n\n
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:486cc857680a991bd21e@granite-docket
+DTSTAMP:20261130T013709Z
+DTSTART;TZID=America/New_York:20261109T183000
+DURATION:PT2H
+SUMMARY:Merrimack Conservation commission
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092
+ 026-279
+DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
+ /www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-279\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ea4a36148cbc82e49a52@granite-docket
-DTSTAMP:20261103T121745Z
-DTSTART;TZID=America/New_York:20260928T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Lincoln Select board / council
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-19
- 5
-DESCRIPTION:Agenda: Select Board Meeting & Public Hearing(s)\nhttps://linco
- lnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09282026-195\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:71835e0ce7d669e2e3de@granite-docket
 DTSTAMP:20261103T121741Z
 DTSTART;TZID=America/New_York:20261005T173000

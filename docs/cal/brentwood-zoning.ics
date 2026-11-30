@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5c0b8e9c75c571e96947@granite-docket
-DTSTAMP:20261103T105310Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Brentwood Zoning / ZBA
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14871
-DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
- ype=minuteDoc&docid=14871\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:99779fe0287039529ec7@granite-docket
 DTSTAMP:20261109T092105Z
 DTSTART;TZID=America/New_York:20261026T190000

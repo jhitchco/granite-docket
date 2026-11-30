@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3292bda285c9013361d9@granite-docket
-DTSTAMP:20261103T122629Z
-DTSTART;TZID=America/New_York:20260930T193000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Zoning / ZBA
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/08/2026-02-Black-Mtn
- -Appeal-Public-Notice.pdf
-DESCRIPTION:Notice: Public Hearing Notice (9.30.2026)\nhttps://www.jackson-
- nh.gov/wp-content/uploads/2026/08/2026-02-Black-Mtn-Appeal-Public-Notice.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:54bed369ccfaae0c6277@granite-docket
 DTSTAMP:20261103T122630Z
 DTSTART;TZID=America/New_York:20261030T193000

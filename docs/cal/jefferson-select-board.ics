@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f9196aec608da0e76550@granite-docket
-DTSTAMP:20261103T122151Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Jefferson Select board / council
-LOCATION:Jefferson\, NH
-URL:https://jeffersonnh.org/wp-content/uploads/2026/10/Approved-MM-09.28.26
- .pdf
-DESCRIPTION:Minutes: \nhttps://jeffersonnh.org/wp-content/uploads/2026/10/A
- pproved-MM-09.28.26.pdf\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f72052905309e49e8d85@granite-docket
 DTSTAMP:20261123T095700Z
 DTSTART;VALUE=DATE:20261013

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2f180cf9d0cce0598749@granite-docket
-DTSTAMP:20261109T084103Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=237&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=237&Type=Recent\n\nMinutes: Most Recent Minutes\nhttps://www.concor
- dnh.gov/Archive.aspx?AMID=82&Type=Recent\n\nMinutes: Most Recent Minutes\n
- https://www.concordnh.gov/Archive.aspx?AMID=187&Type=Recent\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a8b3537a1b8de9e0e1da@granite-docket
 DTSTAMP:20261103T094645Z
 DTSTART;VALUE=DATE:20261001

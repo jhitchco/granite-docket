@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fe2557ed720658250ddd@granite-docket
-DTSTAMP:20261103T131418Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_09282026-347
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://stod
- dardnh.org/AgendaCenter/ViewFile/Agenda/_09282026-347\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d34ce72f5ae363108c8c@granite-docket
 DTSTAMP:20261103T131544Z
 DTSTART;VALUE=DATE:20261001

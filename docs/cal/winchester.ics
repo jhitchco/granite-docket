@@ -27,64 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:597c86e5b9a96d10b562@granite-docket
-DTSTAMP:20261103T110435Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Winchester CEM 092926 AGENDA
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_092
- 92026-80
-DESCRIPTION:Agenda: CEM 092926 AGENDA\nhttps://www.winchester-nh.gov/Agenda
- Center/ViewFile/ArchivedAgenda/_09292026-80\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9e73c17488844506c9c1@granite-docket
-DTSTAMP:20261103T105839Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Winchester Cemetery Agenda Sep 29\, 2026 — Amended Sep 28\, 2026 
- 11:26 AM CEM 09292
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_09292026-25
- 0
-DESCRIPTION:Agenda: Cemetery Agenda Sep 29\, 2026 — Amended Sep 28\, 2026
-  11:26 AM CEM 092926 AGENDA-CANCELED\nhttps://www.winchester-nh.gov/Agenda
- Center/ViewFile/Agenda/_09292026-250\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c2049e5392bb5dc37234@granite-docket
-DTSTAMP:20261103T105821Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Winchester Budget / CIP
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_09292026-36
- 9
-DESCRIPTION:Agenda: Budget Committee Agenda Sep 29\, 2026 BUD 092926 AGENDA
- \nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_09292026-369
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:84aee406445263955f99@granite-docket
-DTSTAMP:20261103T110124Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Winchester Select board / council
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_09302026-36
- 4
-DESCRIPTION:Agenda: Board of Selectmen Agenda Sep 30\, 2026 NO BOS MTG\nhtt
- ps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_09302026-364\n\nA
- genda: Packet\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/
- _09302026-364?packet=true\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b0001f907eb13920e87b@granite-docket
 DTSTAMP:20261103T110003Z
 DTSTART;TZID=America/New_York:20261005T190000

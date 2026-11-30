@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:38a0cda7476fdf707e3f@granite-docket
-DTSTAMP:20261103T092810Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Hooksett Planning board
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/9-28-26 PB Agenda_Workshop.pdf?t=2026092413541
- 20
-DESCRIPTION:Agenda: Planning Board Workshop 9/28/2026 document date 09-24-2
- 026 9/28/2026\nhttps://www.hooksett.gov/9-28-26 PB Agenda_Workshop.pdf?t=2
- 02609241354120\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:03b26372efa4878af161@granite-docket
 DTSTAMP:20261103T092810Z
 DTSTART;TZID=America/New_York:20261005T180000
@@ -122,5 +108,20 @@ DESCRIPTION:Agenda: Planning Board Agenda 11/16/2026 document date 11-16-20
  26 11/16/2026\nhttps://www.hooksett.gov/PB Agenda 11-16-26 UPDATED.pdf?t=2
  02611120930360\n\nFrom the town's posted records via Granite Docket. Check
   the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:093de0e989c4b03c4cf9@granite-docket
+DTSTAMP:20261130T012828Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Hooksett Planning board
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/PUBLIC NOTICE for 12-7-26.pdf?t=20261124134233
+ 0
+DESCRIPTION:Notice: Public Notice 12/7/2026 document _recordid 5702 12/7/20
+ 26\nhttps://www.hooksett.gov/PUBLIC NOTICE for 12-7-26.pdf?t=2026112413423
+ 30\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

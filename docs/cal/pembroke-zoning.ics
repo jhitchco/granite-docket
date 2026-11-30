@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:01dab42a7ee2b354e0be@granite-docket
-DTSTAMP:20261103T100517Z
-DTSTART;TZID=America/New_York:20260928T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Pembroke Zoning / ZBA
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_09282026-402
-DESCRIPTION:Agenda: Zoning Board of Adjustment Regular Meeting Agenda\nhttp
- s://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_09282026-402\n\nMinu
- tes: Sep 28\, 2026 Zoning Board of Adjustment Regular Meeting Agenda\nhttp
- s://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_09282026-402\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:a9763a50f1640f599cc1@granite-docket
 DTSTAMP:20261103T100516Z
 DTSTART;TZID=America/New_York:20261026T190000

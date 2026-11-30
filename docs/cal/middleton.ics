@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dc8cb03305f1cc915c84@granite-docket
-DTSTAMP:20261103T120541Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Middleton Select board / council
-LOCATION:Middleton\, NH
-URL:https://middletonnh.gov/uploads/2026.09.28-board-of-selectmen-meeting-m
- inutes.pdf
-DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.09.28-b
- oard-of-selectmen-meeting-minutes.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:25f87023eba4e7e7a7b5@granite-docket
-DTSTAMP:20261103T115855Z
-DTSTART;TZID=America/New_York:20260929T183000
-DURATION:PT2H
-SUMMARY:Middleton Select board / council
-LOCATION:Middleton\, NH
-URL:https://towncloud.io/go/middleton-nh/agendas/454/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
- s/454/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/middleton-nh/agendas/454/pdf_packet/get_agenda_document_link\n\nMi
- nutes: Minutes PDF\nhttps://towncloud.io/go/middleton-nh/agendas/454/minut
- es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b53fa6274bfac7abc6ee@granite-docket
 DTSTAMP:20261116T105318Z
 DTSTART;VALUE=DATE:20261008

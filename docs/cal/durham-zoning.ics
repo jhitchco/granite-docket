@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e0ef061e5e782983bec9@granite-docket
-DTSTAMP:20261123T073739Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20559/Proposal-for-Septemb
- er-30-2026-Discussion
-DESCRIPTION:Other: Proposal for September 30 2026 Discussion\nhttps://www.d
- urhamnh.gov/DocumentCenter/View/20559/Proposal-for-September-30-2026-Discu
- ssion\n\nOther: Zoning Amendment Miscellaneous - Proposal for September 30
- \, 2026\, Discussion\nhttps://www.durhamnh.gov/DocumentCenter/View/20930/Z
- oning-Amendment-Miscellaneous---Proposal-for-September-30-2026-Discussion\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3f6c3ccee6f905a7e9e3@granite-docket
 DTSTAMP:20261116T074432Z
 DTSTART;VALUE=DATE:20261005
@@ -224,7 +206,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0e815309b7239f481b40@granite-docket
-DTSTAMP:20261103T093350Z
+DTSTAMP:20261130T012956Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Zoning / ZBA
@@ -266,6 +248,22 @@ DESCRIPTION:Notice: Public Hearing Notice - PUD - November 18\, 2026\nhttps
  cumentCenter/View/20834/Public-Hearing-Notice---Zoning-Amendments-Miscella
  neous-Items---November-18-2026\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:cb4c6d69f0ff4bde6ab4@granite-docket
+DTSTAMP:20261130T014546Z
+DTSTART;TZID=America/New_York:20261209T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Zoning / ZBA
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/DocumentCenter/View/21024/Public-Hearing-Notic
+ e---Miscellaneous-Zoning-Items---December-9-2026
+DESCRIPTION:Notice: Public Hearing Notice - Miscellaneous Zoning Items - De
+ cember 9\, 2026\nhttps://www.durhamnh.gov/DocumentCenter/View/21024/Public
+ -Hearing-Notice---Miscellaneous-Zoning-Items---December-9-2026\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

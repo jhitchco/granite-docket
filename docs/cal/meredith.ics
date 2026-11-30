@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9c978842829429cce4df@granite-docket
-DTSTAMP:20261103T101857Z
-DTSTART;TZID=America/New_York:20260928T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Meredith Select board / council
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-1415
-DESCRIPTION:Agenda: Select Board Agenda Sep 28\, 2026 Select Board Agenda a
- nd Packet\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_092820
- 26-1415\n\nAgenda: Prescott Park Committee Agenda Sep 28\, 2026 Prescott P
- ark Committee Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Ag
- enda/_09282026-1416\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:0aedce1fed66d2e96e0f@granite-docket
-DTSTAMP:20261103T101425Z
-DTSTART;TZID=America/New_York:20260930T160000
-DURATION:PT2H
-SUMMARY:Meredith Budget / CIP
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_09302026-1417
-DESCRIPTION:Agenda: CIP Advisory Committee Agenda Sep 30\, 2026 CIP Meeting
-  to begin the fall deliberations for upcoming \nhttps://www.meredithnh.gov
- /AgendaCenter/ViewFile/Agenda/_09302026-1417\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5173ee7a5b1a97c4e7c6@granite-docket
 DTSTAMP:20261116T084042Z
 DTSTART;TZID=America/New_York:20261001T190000

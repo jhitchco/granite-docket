@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bee4acfeb27223f96794@granite-docket
-DTSTAMP:20261103T094644Z
-DTSTART;TZID=America/New_York:20260930T083000
-DURATION:PT2H
-SUMMARY:Hanover School
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_09302026-1341
-DESCRIPTION:Agenda: Trustees of the Trust Funds Regular Meeting\nhttps://ha
- novernh.org/AgendaCenter/ViewFile/Agenda/_09302026-1341\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fc403d8a4c68cac27c64@granite-docket
-DTSTAMP:20261123T072908Z
-DTSTART;VALUE=DATE:20260930
-DTEND;VALUE=DATE:20261001
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Select board / council
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_09302026-1341
-DESCRIPTION:Minutes: Sep 30\, 2026 Trustees of the Trust Funds Regular Meet
- ing\nhttps://hanovernh.org/AgendaCenter/ViewFile/Minutes/_09302026-1341\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:737dc9199a46569b8df2@granite-docket
 DTSTAMP:20261123T070429Z
 DTSTART;VALUE=DATE:20261001

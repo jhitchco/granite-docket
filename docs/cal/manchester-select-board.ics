@@ -127,7 +127,7 @@ DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-11-16 11-16-26
 END:VEVENT
 BEGIN:VEVENT
 UID:0a2e6d5c1a61c38b8853@granite-docket
-DTSTAMP:20261123T072750Z
+DTSTAMP:20261130T014659Z
 DTSTART;TZID=America/New_York:20261117T190000
 DURATION:PT2H
 SUMMARY:Manchester Select board / council
@@ -148,7 +148,40 @@ DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-11-17 11-17-26
  com/v1/Meetings/GetMeetingFileStream(fileId=5397\,plainText=false)\n\nMinu
  tes: Board of Mayor and Aldermen Minutes 2026-11-17 11-17-26 Admin MIN\nht
  tps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fil
- eId=5422\,plainText=false)\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
+ eId=5422\,plainText=false)\n\nMinutes: Board of Mayor and Aldermen Minutes
+  2026-11-17 11-17-26 HR MIN\nhttps://manchesternh.api.civicclerk.com/v1/Me
+ etings/GetMeetingFileStream(fileId=5441\,plainText=false)\n\nMinutes: Boar
+ d of Mayor and Aldermen Minutes 2026-11-17 11-17-26 CIP MIN\nhttps://manch
+ esternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5432\,p
+ lainText=false)\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5937452f5613ec86c62c@granite-docket
+DTSTAMP:20261130T014653Z
+DTSTART;TZID=America/New_York:20261201T190000
+DURATION:PT2H
+SUMMARY:Manchester Select board / council
+LOCATION:Manchester\, NH
+URL:https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=5448,plainText=false)
+DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-12-01 12-01-26 
+ BMA\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
+ eam(fileId=5448\,plainText=false)\n\nAgenda: Board of Mayor and Aldermen A
+ genda 2026-12-01 12-01-26 FIN\nhttps://manchesternh.api.civicclerk.com/v1/
+ Meetings/GetMeetingFileStream(fileId=5413\,plainText=false)\n\nAgenda: Boa
+ rd of Mayor and Aldermen Agenda 2026-12-01 12-01-26 B2R\nhttps://mancheste
+ rnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5424\,plain
+ Text=false)\n\nAgenda: Board of Mayor and Aldermen Agenda 2026-12-01 12-01
+ -26 HR\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=5430\,plainText=false)\n\nAgenda: Board of Mayor and Alderme
+ n Agenda 2026-12-01 12-01-26 PSHT\nhttps://manchesternh.api.civicclerk.com
+ /v1/Meetings/GetMeetingFileStream(fileId=5436\,plainText=false)\n\nAgenda:
+  Board of Mayor and Aldermen Agenda 2026-12-01 12-01-26 CIP\nhttps://manch
+ esternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5427\,p
+ lainText=false)\n\nAgenda: Board of Mayor and Aldermen Agenda 2026-12-01 1
+ 2-01-26 Energy\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMee
+ tingFileStream(fileId=5439\,plainText=false)\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2656fec7859d6330d49e@granite-docket
-DTSTAMP:20261103T095936Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Hollis Select board / council
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-352
-DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
- Center/ViewFile/Agenda/_09282026-352\n\nMinutes: Sep 28\, 2026 Select Boar
- d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_09282
- 026-352\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2f58daf4dc5dfb67b28d@granite-docket
 DTSTAMP:20261103T095935Z
 DTSTART;TZID=America/New_York:20261012T180000

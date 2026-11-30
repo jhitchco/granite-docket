@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4c3d51428ff2b71fa53b@granite-docket
-DTSTAMP:20261103T122226Z
-DTSTART;TZID=America/New_York:20260930T090000
-DURATION:PT2H
-SUMMARY:Center Harbor Budget / CIP
-LOCATION:Center Harbor\, NH
-URL:https://towncloud.io/go/center-harbor-nh/agendas/309/PDF/get_agenda_doc
- ument_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
- endas/309/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://town
- cloud.io/go/center-harbor-nh/agendas/309/pdf_packet/get_agenda_document_li
- nk\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8cad617456923cdcf34d@granite-docket
 DTSTAMP:20261123T095656Z
 DTSTART;TZID=America/New_York:20261104T183000

@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dea60afa41fc797c8db2@granite-docket
-DTSTAMP:20261103T125738Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Loudon Planning board
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_09292026-219
-DESCRIPTION:Agenda: Planning Board Agenda Sep 29\, 2026 Planning Board Work
-  Session\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_09292026-
- 219\n\nMinutes: Planning Board Minutes Sep 29\, 2026 Planning Board Work S
- ession\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Minutes/_09292026-2
- 19\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:20f36d558e10f9a39edb@granite-docket
 DTSTAMP:20261103T125737Z
 DTSTART;TZID=America/New_York:20261015T190000

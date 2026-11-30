@@ -26,27 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:91b43bf32cee376a91d1@granite-docket
-DTSTAMP:20261103T133421Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Londonderry Budget / CIP
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_09292026-13
- 03
-DESCRIPTION:Agenda: Capital Improvements Program (CIP) Committee Agenda Sep
-  29\, 2026 Capital Improvements Program (CIP) \nhttps://www.londonderrynh.
- gov/AgendaCenter/ViewFile/Agenda/_09292026-1303\n\nAgenda: Capital Improve
- ments Program (CIP) Committee Regular Meeting Agenda\nhttps://www.londonde
- rrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_09292026-1167\n\nAgenda: P
- acket\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/
- _09292026-1167?packet=true\n\nMinutes: Capital Improvements Program (CIP) 
- Committee Minutes Sep 29\, 2026 Capital Improvements Program (CIP)\nhttps:
- //www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_09292026-1303\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2615c635467bf4ca95b9@granite-docket
 DTSTAMP:20261103T093552Z
 DTSTART;TZID=America/New_York:20261019T193000
@@ -159,7 +138,7 @@ DESCRIPTION:Other: 2026-11-16 FY28 Library Budget Presentation\nhttps://www
 END:VEVENT
 BEGIN:VEVENT
 UID:5876394b301118181537@granite-docket
-DTSTAMP:20261123T072036Z
+DTSTAMP:20261130T012835Z
 DTSTART;TZID=America/New_York:20261117T183000
 DURATION:PT2H
 SUMMARY:Londonderry Budget / CIP
@@ -171,7 +150,55 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 17\, 2026 Budget Committee
  File/Agenda/_11172026-1341\n\nAgenda: Budget Committee Meeting - Budget Wo
  rkshop\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda
  /_11172026-1216\n\nAgenda: Packet\nhttps://www.londonderrynh.gov/AgendaCen
- ter/ViewFile/ArchivedAgenda/_11172026-1216?packet=true\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ ter/ViewFile/ArchivedAgenda/_11172026-1216?packet=true\n\nMinutes: Budget 
+ Committee Minutes Nov 17\, 2026 Budget Committee Meeting - Budget Workshop
+ \nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11172026-13
+ 41\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cc9a4b09a4b1f234121b@granite-docket
+DTSTAMP:20261130T015819Z
+DTSTART;TZID=America/New_York:20261123T193000
+DURATION:PT2H
+SUMMARY:Londonderry Budget / CIP
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11232026-13
+ 49
+DESCRIPTION:Agenda: Recreation Commission Agenda Nov 23\, 2026 Recreation C
+ ommission Regular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/Agen
+ daCenter/ViewFile/Agenda/_11232026-1349\n\nAgenda: Recreation Commission R
+ egular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/Vi
+ ewFile/ArchivedAgenda/_11232026-1219\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6816afc3729f8b3d897f@granite-docket
+DTSTAMP:20261130T021749Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Budget / CIP
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/DocumentCenter/View/3383/2026-11-25-FY28-
+ Fire-Budget-Presentation-PDF
+DESCRIPTION:Other: 2026-11-25 FY28 Fire Budget Presentation (PDF)\nhttps://
+ www.londonderrynh.gov/DocumentCenter/View/3383/2026-11-25-FY28-Fire-Budget
+ -Presentation-PDF\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9b25ab2458d444ade4b7@granite-docket
+DTSTAMP:20261130T012826Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Londonderry Budget / CIP
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12012026-13
+ 43
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 1\, 2026 Budget Committee M
+ eeting - Budget Workshop\nhttps://www.londonderrynh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12012026-1343\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,51 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:69b6b071217fa4fe7fb5@granite-docket
-DTSTAMP:20261116T101920Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Zoning / ZBA
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_09282026-278
- ?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
- ile/Agenda/_09282026-278?packet=true\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8f41f35965ba5285ce2d@granite-docket
-DTSTAMP:20261116T101750Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Budget / CIP
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_09282026-278
-DESCRIPTION:Agenda: Budget Advisory Committee Agenda Sep 28\, 2026 Budget A
- dvisory Committee Meeting\nhttps://www.chichesternh.org/AgendaCenter/ViewF
- ile/Agenda/_09282026-278\n\nMinutes: Budget Advisory Committee Minutes Sep
-  28\, 2026 Budget Advisory Committee Meeting\nhttps://www.chichesternh.org
- /AgendaCenter/ViewFile/Minutes/_09282026-278\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:0a6aa228a5f1ec8a15e6@granite-docket
-DTSTAMP:20261103T112919Z
-DTSTART;TZID=America/New_York:20260929T180000
-DURATION:PT2H
-SUMMARY:Chichester Select board / council
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_09292026-260
-DESCRIPTION:Agenda: Selectmen's Office Agenda Sep 29\, 2026 Selectmen's Off
- ice Regular Meeting Agenda\nhttps://www.chichesternh.org/AgendaCenter/View
- File/Agenda/_09292026-260\n\nMinutes: Selectmen's Office Minutes Sep 29\, 
- 2026 Selectmen's Office Regular Meeting Agenda\nhttps://www.chichesternh.o
- rg/AgendaCenter/ViewFile/Minutes/_09292026-260\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ba7229451673c4482c9c@granite-docket
 DTSTAMP:20261103T113430Z
 DTSTART;TZID=America/New_York:20261001T183000

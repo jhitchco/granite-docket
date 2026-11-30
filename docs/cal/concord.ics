@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2f180cf9d0cce0598749@granite-docket
-DTSTAMP:20261109T084103Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=237&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=237&Type=Recent\n\nMinutes: Most Recent Minutes\nhttps://www.concor
- dnh.gov/Archive.aspx?AMID=82&Type=Recent\n\nMinutes: Most Recent Minutes\n
- https://www.concordnh.gov/Archive.aspx?AMID=187&Type=Recent\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:14dbc08aa43972b0467f@granite-docket
 DTSTAMP:20261103T094639Z
 DTSTART;TZID=America/New_York:20261001T163000
@@ -387,7 +372,7 @@ DESCRIPTION:Minutes: 2026 Tax Rate The New Hampshire Department of Revenue
 END:VEVENT
 BEGIN:VEVENT
 UID:8eef9f3220ba3e325116@granite-docket
-DTSTAMP:20261123T075948Z
+DTSTAMP:20261130T022249Z
 DTSTART;TZID=America/New_York:20270107T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Concord Zoning / ZBA
@@ -395,7 +380,24 @@ LOCATION:Concord\, NH
 URL:https://concordnh.gov/DocumentCenter/View/26971/2027-calendar-ZBA
 DESCRIPTION:Notice: 2027 Zoning Board of Adjustment Meeting Dates and Appli
  cation Deadlines\nhttps://concordnh.gov/DocumentCenter/View/26971/2027-cal
- endar-ZBA\n\nFrom the town's posted records via Granite Docket. Check the 
+ endar-ZBA\n\nNotice: 2027 Zoning Board of Adjustment Meeting Dates and App
+ lication Deadlines\nhttps://concordnh.gov/DocumentCenter/View/27017/2027-c
+ alendar-ZBA\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:242f4dfc2598a39e91e3@granite-docket
+DTSTAMP:20261130T022059Z
+DTSTART;TZID=America/New_York:20270113T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Conservation commission
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/DocumentCenter/View/26993/Conservation-Commis
+ sion-2027-Meeting-Dates
+DESCRIPTION:Notice: 2027 Conservation Commission Meeting Dates\nhttps://www
+ .concordnh.gov/DocumentCenter/View/26993/Conservation-Commission-2027-Meet
+ ing-Dates\n\nFrom the town's posted records via Granite Docket. Check the 
  town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT

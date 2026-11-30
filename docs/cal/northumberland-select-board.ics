@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1215c70718ecdd129c1b@granite-docket
-DTSTAMP:20261103T120358Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Northumberland Select board / council
-LOCATION:Northumberland\, NH
-URL:https://northumberlandnh.gov/wp-content/uploads/sites/28/2026/09/BOS-Mi
- nutes-09.28.26-Draft.pdf
-DESCRIPTION:Minutes: Download the minutes\nhttps://northumberlandnh.gov/wp-
- content/uploads/sites/28/2026/09/BOS-Minutes-09.28.26-Draft.pdf\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:ce446dbfaa7adfff0095@granite-docket
 DTSTAMP:20261103T120350Z
 DTSTART;TZID=America/New_York:20261010T180000

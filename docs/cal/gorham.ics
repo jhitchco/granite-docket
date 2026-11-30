@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d8b2fb5d4c7cd5a89ec1@granite-docket
-DTSTAMP:20261103T112828Z
-DTSTART;TZID=America/New_York:20260930T180000
-DURATION:PT2H
-SUMMARY:Gorham Select board / council
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/244/PDF/get_agenda_document_l
- ink
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
- 44/PDF/get_agenda_document_link\n\nAgenda: 'PN' Agenda Show Home Agenda Re
- ad the full agenda Agenda PDF Packet Public Notice Wednesday\, Septemb\nht
- tps://towncloud.io/go/gorham-nh/agendas/242/PDF/get_agenda_document_link\n
- \nAgenda: Packet PDF\nhttps://towncloud.io/go/gorham-nh/agendas/244/pdf_pa
- cket/get_agenda_document_link\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c87b187748624d708e72@granite-docket
 DTSTAMP:20261103T112522Z
 DTSTART;TZID=America/New_York:20261006T100000

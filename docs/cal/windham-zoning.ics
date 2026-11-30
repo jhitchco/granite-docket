@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9232c91b5181251f5b2a@granite-docket
-DTSTAMP:20261103T135947Z
-DTSTART;TZID=America/New_York:20260929T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Windham Zoning / ZBA
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-3052
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://windhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_09292026-3052\n\nAgenda: Zoning Board of 
- Adjustment Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/ArchivedAg
- enda/_09292026-2697\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4232b0db3818b332052e@granite-docket
 DTSTAMP:20261103T135221Z
 DTSTART;TZID=America/New_York:20261013T190000

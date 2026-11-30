@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4508515cfd73f325efcd@granite-docket
-DTSTAMP:20261103T131720Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Canterbury Conservation commission
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/10/2026-9-29_Conse
- rvation_Commission_Notice_Site-Walk.pdf
-DESCRIPTION:Notice: 2026-9-29_Conservation_Commission_Notice_Site-Walk.pdf\
- nhttps://www.canterburynh.gov/wp-content/uploads/2026/10/2026-9-29_Conserv
- ation_Commission_Notice_Site-Walk.pdf\n\nMinutes: 2026-9-29_Conservation_C
- ommission_Site_Walk_Minutes_FINAL.pdf\nhttps://www.canterburynh.gov/wp-con
- tent/uploads/2026/10/2026-9-29_Conservation_Commission_Site_Walk_Minutes_F
- INAL.pdf\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:726dde9a476c0f51e5d8@granite-docket
 DTSTAMP:20261103T131718Z
 DTSTART;TZID=America/New_York:20261008T190000

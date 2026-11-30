@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd11d248125af2b48c10@granite-docket
-DTSTAMP:20261103T105727Z
-DTSTART;VALUE=DATE:20260929
-DTEND;VALUE=DATE:20260930
-TRANSP:TRANSPARENT
-SUMMARY:Strafford Town meeting / warrant
-LOCATION:Strafford\, NH
-URL:https://strafford.nh.gov/wp-content/uploads/2026/10/SB20260929.pdf
-DESCRIPTION:Warrant: September 29\, 2026 · January 6\, 2026 January 20\, 2
- 026 February 3\, 2026 February 10\, 2026 Budget Hear\nhttps://strafford.nh
- .gov/wp-content/uploads/2026/10/SB20260929.pdf\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:29fa679bce3c62805a08@granite-docket
 DTSTAMP:20261116T092512Z
 DTSTART;TZID=America/New_York:20261001T183000

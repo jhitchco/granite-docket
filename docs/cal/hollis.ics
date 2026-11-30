@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2656fec7859d6330d49e@granite-docket
-DTSTAMP:20261103T095936Z
-DTSTART;TZID=America/New_York:20260928T180000
-DURATION:PT2H
-SUMMARY:Hollis Select board / council
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_09282026-352
-DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
- Center/ViewFile/Agenda/_09282026-352\n\nMinutes: Sep 28\, 2026 Select Boar
- d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_09282
- 026-352\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7de962d2b6ed59b5ff2f@granite-docket
-DTSTAMP:20261116T082655Z
-DTSTART;TZID=America/New_York:20260929T183000
-DURATION:PT2H
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-351
-DESCRIPTION:Agenda: Capital Expenditure Advisory Committee Meeting (PDF)\nh
- ttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_09292026-351\n\nMinutes:
-  Sep 29\, 2026 Capital Expenditure Advisory Committee Meeting (PDF)\nhttps
- ://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_09292026-351\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3d55d3b5258da81f8178@granite-docket
 DTSTAMP:20261116T083515Z
 DTSTART;TZID=America/New_York:20261001T190000

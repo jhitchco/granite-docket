@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:668a4b87ca7ebbe0a0c9@granite-docket
-DTSTAMP:20261116T070928Z
-DTSTART;VALUE=DATE:20260928
-DTEND;VALUE=DATE:20260929
-TRANSP:TRANSPARENT
-SUMMARY:Keene Planning board
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/Board-Actions_2026_09-28
- .pdf
-DESCRIPTION:Minutes: Planning Board Actions for September 28\, 2026\nhttps:
- //keenenh.gov/wp-content/uploads/2026/10/Board-Actions_2026_09-28.pdf\n\nM
- inutes: Planning Board Minutes for September 28\, 2026\nhttps://keenenh.go
- v/wp-content/uploads/2026/11/2026_09_28_PB_Minutes_Adopted.pdf\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
 UID:2187c0683a9f9bf8a1fb@granite-docket
 DTSTAMP:20261103T092250Z
 DTSTART;TZID=America/New_York:20261001T100000

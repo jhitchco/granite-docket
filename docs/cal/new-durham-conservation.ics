@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c1da4ce3aa1fcce04e23@granite-docket
-DTSTAMP:20261103T112828Z
-DTSTART;TZID=America/New_York:20260929T190000
-DURATION:PT2H
-SUMMARY:New Durham Conservation commission
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/700/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/700/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/700/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:12294f10475cf1dca5d0@granite-docket
 DTSTAMP:20261103T112750Z
 DTSTART;TZID=America/New_York:20261027T190000

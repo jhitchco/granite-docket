@@ -3,8 +3,10 @@
 Drop files into  inbox/<Town>/  (any subfolders, any file names), e.g.
     inbox/Rochester/Planning Board/PB Minutes 2026-08-17.pdf
 then run
-    python import_inbox.py            # add to the local database
-    python import_inbox.py --publish  # also OCR the new scans, rebuild the site and hand the database to the weekly job
+    python import_inbox.py            # add to the database next to this script
+The live database is on Railway, so run it there (CLAUDE.md, "Hand imports"): copy inbox/ to /data/repo/inbox, run
+this under the job lock, then a short job rebuilds and publishes. --publish (hand the database to the data release)
+is retired: Railway never reads the release back, so it would lose the import (GD-29).
 Each file is hashed, stored in raw/<Town>/, text-extracted (scans are flagged for ocr.py), classified by
 board / type / date from its folder and file name plus its text, and moved to inbox/_done/.
 Files already in the database (same contents) are skipped. Folder names must match a town name.
@@ -77,25 +79,8 @@ def main():
                                         (f"Site blocks automated access; {n} documents added by hand", town)), conn.commit()))
     print(f"added {added}, already had {skipped}.")
     conn.close()
-    if "--publish" in sys.argv and added: publish()
-
-
-def publish():
-    """OCR new scans, rebuild the site, and replace the weekly job's database with this one. Avoid Monday mornings (job running)."""
-    import gzip, subprocess
-    run = lambda *a: subprocess.run([sys.executable, "-W", "ignore", *a], cwd=ROOT, check=True)
-    run("ocr.py", "--workers", "8"); run("report.py"); run("housing.py", "projects"); run("site.py")
-    c = sqlite3.connect(DB, timeout=300); c.execute("PRAGMA wal_checkpoint(TRUNCATE)"); c.close()
-    gz = DB + ".gz"
-    with open(DB, "rb") as f, gzip.open(gz, "wb", compresslevel=6) as g: shutil.copyfileobj(f, g, 1 << 20)
-    gh = lambda *a: subprocess.run(["gh", *a, "--repo", "jhitchco/granite-docket"], cwd=ROOT, check=True)
-    if subprocess.run(["gh", "release", "view", "data", "--repo", "jhitchco/granite-docket"], capture_output=True).returncode:
-        gh("release", "create", "data", "--title", "Database snapshot", "--notes", "SQLite database used by the weekly crawl. Replaced every run.")
-    gh("release", "upload", "data", gz, "--clobber")
-    subprocess.run(["git", "add", "docs", "hits.csv", "housing.db"], cwd=ROOT, check=True)
-    subprocess.run(["git", "commit", "-q", "-m", "Add hand-downloaded records"], cwd=ROOT)
-    subprocess.run(["git", "push", "-q"], cwd=ROOT, check=True)
-    print("published: site rebuilt and database handed to the weekly job")
+    if "--publish" in sys.argv:
+        print("--publish is retired: run this on Railway instead (CLAUDE.md, Hand imports).")
 
 
 if __name__ == "__main__":

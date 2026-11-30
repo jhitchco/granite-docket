@@ -45,6 +45,8 @@ def topic_page(key, label, tslug, desc, conn, ctx):
     ins = {x["town"]: x for x in (load(f"insights_{key}.json", {}) or {}).get("towns", [])}
     evs = topic_events(conn, key)
     cut = (dt.date.today() - dt.timedelta(window)).isoformat()
+    since = lambda days: (dt.date.today() - dt.timedelta(days)).isoformat()
+    WINS = (30, 90)  # the map's time filter: records with a meeting date in the last N days, upcoming meetings included
     cards, quiet, mapd = [], [], {}
     for town, tev in evs.items():
         i = ins.get(town)
@@ -57,7 +59,7 @@ def topic_page(key, label, tslug, desc, conn, ctx):
         recent = sum(1 for x in tev if (x.get("date") or "") >= cut)
         last = next((x["date"] for x in tev if x.get("date")), None)
         cards.append(dict(town=town, st=st, conf=conf, reviewed=reviewed, i=i or {}, evs=tev, recent=recent, last=(i or {}).get("last_date") or last))
-        mapd[town] = dict(st=st, n=len(tev), r=recent, last=last)
+        mapd[town] = dict(st=st, n=len(tev), r=recent, last=last, **{f"d{w}": sum(1 for x in tev if (x.get("date") or "") >= since(w)) for w in WINS})
     cards.sort(key=lambda c: (-c["recent"], c["last"] or "" ) , reverse=False)
     cards.sort(key=lambda c: (c["recent"], c["last"] or ""), reverse=True)
     tally = {s: sum(1 for c in cards if c["st"] == s) for s in STANCE_ORDER}
@@ -91,7 +93,10 @@ def topic_page(key, label, tslug, desc, conn, ctx):
 <section class="mapsplit">
  <div class="mappanel"><div class="mctl" id="mctl"></div><svg class="nhmap" id="map" role="img" aria-label="Map of New Hampshire towns colored by stance on {e(label)}"></svg>
   <p class="mhint">Scroll or pinch to zoom, drag to move. Click a town to jump to it.</p></div>
- <div class="mapside"><h2>Where towns stand</h2><div class="fchips" id="fchips">{chips}</div>
+ <div class="mapside"><h2>Where towns stand</h2>
+  <div class="wins" id="wins" role="group" aria-label="Time window">{"".join(f'<button type="button" class="mchip" data-w="d{w}" aria-pressed="false">Last {w} days</button>' for w in WINS)}<button type="button" class="mchip" data-w="" aria-pressed="true">All time</button></div>
+  <p class="note" id="wnote"></p>
+  <div class="fchips" id="fchips">{chips}</div>
   <p class="note">Click a stance to filter the map and list. "What they seem to be thinking" is our read of the records, not the town's words. Stances: against = moratorium or ban proposed or adopted; regulating = writing rules for where and how; leaning = language one way, no formal action.</p>
   <div class="lctl"><input type="search" id="q" placeholder="Find a town" aria-label="Find a town"><select id="sort" aria-label="Sort towns"><option value="recent">Most recent activity</option><option value="n">Most records</option><option value="az">A–Z</option></select></div></div>
 </section>
@@ -102,8 +107,9 @@ def topic_page(key, label, tslug, desc, conn, ctx):
 (function(){{
 const T={json.dumps(mapd, ensure_ascii=False, separators=(",", ":"))};
 const geo=window.NH_GEO, svg=document.getElementById("map"), list=document.getElementById("tlist");
-const on=new Set(); let sel=null;
-const show=t=>!on.size||on.has(T[t].st);
+const on=new Set(); let sel=null, win="";
+const inWin=t=>!win||T[t][win]>0;
+const show=t=>inWin(t)&&(!on.size||on.has(T[t].st));
 let m; m=NHMap(svg,geo,{{views:{{"Southern tier":geo.views.south,"Seacoast":geo.views.sea,"Lakes & Concord":geo.views.lakes,"Upper Valley":geo.views.uv}},controls:document.getElementById("mctl"),
   labelTowns:()=>new Set(Object.keys(T).filter(show)),
   onDraw(){{for(const [t,d] of Object.entries(T)){{const p=m&&m.townEl(t);if(!p)continue;p.setAttribute("class","t s-"+d.st+(show(t)?"":" dim")+(sel===t?" on":""));}}}}}});
@@ -114,6 +120,13 @@ list.querySelectorAll(".tcardx").forEach(c=>c.addEventListener("click",ev=>{{if(
 function filter(){{const q=document.getElementById("q").value.trim().toLowerCase();list.querySelectorAll(".tcardx").forEach(c=>{{c.hidden=!(show(c.dataset.town)&&(!q||c.dataset.town.toLowerCase().includes(q)));}});m.redraw();}}
 document.querySelectorAll("#fchips .fchip").forEach(b=>b.addEventListener("click",()=>{{const f=b.dataset.f;on.has(f)?on.delete(f):on.add(f);b.setAttribute("aria-pressed",on.has(f));filter();}}));
 document.getElementById("q").addEventListener("input",filter);
+function setWin(w){{win=w;document.querySelectorAll("#wins .mchip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.w===w));
+ const ts=Object.keys(T).filter(inWin), recs=ts.reduce((s,t)=>s+(w?T[t][w]:T[t].n),0);
+ document.querySelectorAll("#fchips .fchip").forEach(b=>{{b.querySelector("b").textContent=ts.filter(t=>T[t].st===b.dataset.f).length;}});
+ document.getElementById("wnote").textContent=w?`${{ts.length}} town${{ts.length===1?"":"s"}} with ${{recs}} record${{recs===1?"":"s"}} for meetings in the last ${{w.slice(1)}} days or coming up. Other towns are dimmed.`:`${{ts.length}} towns, ${{recs}} records, all time.`;
+ filter();}}
+document.querySelectorAll("#wins .mchip").forEach(b=>b.addEventListener("click",()=>setWin(b.dataset.w)));
+setWin("");
 document.getElementById("sort").addEventListener("change",ev=>{{const k=ev.target.value,cs=[...list.querySelectorAll(".tcardx")];
  cs.sort((a,b)=>k==="az"?a.dataset.town.localeCompare(b.dataset.town):k==="n"?b.dataset.n-a.dataset.n:(b.dataset.recent-a.dataset.recent)||b.dataset.last.localeCompare(a.dataset.last));cs.forEach(c=>list.appendChild(c));}});
 const h=decodeURIComponent(location.hash.slice(1));if(h){{const c=document.getElementById(h);if(c)pick(c.dataset.town,true);}}

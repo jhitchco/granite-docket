@@ -4,7 +4,7 @@
 Pages: docs/index.html, docs/topics/<topic>/index.html, docs/towns/<town>/index.html, docs/coverage/index.html
 """
 import datetime as dt, html, json, os, re, shutil, sqlite3
-import maps
+import dates, maps
 from collections import defaultdict
 from urllib.parse import quote
 
@@ -58,13 +58,23 @@ def snip(s):
     return f'<p class="snip">…{e(s["pre"])}<mark>{e(s["hit"])}</mark>{e(s["post"])}…</p>'
 
 
+def when(ev):
+    """Meeting date, flagged when the meeting is still ahead, plus the day we found the record when that is news."""
+    d, today = ev.get("date"), dt.date.today().isoformat()
+    if not d: return '<span class="date">date unknown</span>'
+    up = '<span class="tag up">upcoming</span>' if d > today else ""
+    fd = f' · found {e(dates.nice(ev["found"]))}' if ev.get("found") and ev["found"] != d else ""
+    tip = "Meeting date, read from the record" + ("; found on a later crawl" if fd else "")
+    return f'{up}<span class="date" title="{tip}">Meeting {e(dates.nice(d))}{fd}</span>'
+
+
 def event_html(ev, depth, show_town=True):
     up = "../" * depth
     town = f'<a class="town" href="{up}towns/{slug(ev["town"])}/index.html">{e(ev["town"])}</a>' if show_town else ""
     chip = f'<span class="chip {ev["topic"]}">{e(TOPIC_INFO[ev["topic"]][0])}</span>'
     src = '<span class="tag">web search</span>' if ev.get("fallback") else ""
     body = "".join(snip(s) for s in ev.get("snippets", [])[:2]) if ev.get("snippets") else f'<p class="snip">{e(ev.get("summary"))}</p>'
-    return f"""<article class="ev"><div class="top">{town}{chip}{src}<span class="date">{e(ev.get("date") or "date unknown")}</span></div>
+    return f"""<article class="ev"><div class="top">{town}{chip}{src}{when(ev)}</div>
 <div class="meta">{e(BOARD.get(ev.get("board"), ev.get("board") or ""))} · {e(ev.get("type") or "")}{" · terms: " + e(ev["terms"]) if ev.get("terms") else ""}</div>
 <a class="doc" href="{e(ev["url"])}" target="_blank" rel="noopener">{e((ev.get("title") or ev["url"]).replace(" | ", " · ")[:170])}</a>{body}</article>"""
 
@@ -75,12 +85,14 @@ def main():
     cut, cut2 = (today - dt.timedelta(WINDOW)).isoformat(), (today - dt.timedelta(2 * WINDOW)).isoformat()
     events = []
     seen_sha = set()  # towns often post one file at several URLs (www/non-www, archive copies)
-    for r in conn.execute("""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.terms,h.score,h.snippets,d.sha256
+    first = dates.first_crawl(conn)
+    for r in conn.execute("""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.terms,h.score,h.snippets,d.sha256,d.fetched_at
                              FROM hits h JOIN documents d ON d.id=h.doc_id WHERE h.score>=? AND h.zoning_context>0
                              ORDER BY length(d.url)""", (MIN_SCORE,)):
         if (r[0], r[10]) in seen_sha: continue
         seen_sha.add((r[0], r[10]))
-        events.append(dict(topic=r[0], town=r[1], board=r[2], type=r[3], date=r[4], title=r[5], url=r[6], terms=r[7], score=r[8], snippets=json.loads(r[9])))
+        events.append(dict(topic=r[0], town=r[1], board=r[2], type=r[3], date=dates.meeting(r[4], r[3], today),
+                           found=dates.found(r[11], r[1], first), title=r[5], url=r[6], terms=r[7], score=r[8], snippets=json.loads(r[9])))
     fbp = os.path.join(ROOT, "search_fallback.json")
     if os.path.exists(fbp):
         for f in json.load(open(fbp, encoding="utf8"))["findings"]:
@@ -195,12 +207,15 @@ def main():
         cls = "tc hot" if evs else "tc"
         town_rows.append(f"""<a class="{cls}" href="towns/{slug(t["name"])}/index.html"><b>{e(t["name"])}</b><span class="cs">{chips}</span>
 <small>{f"{a} in last {WINDOW} days" if a else ("on the record" if evs else ("not crawled" if t["status"] != "done" else f"{t['docs']:,} docs, no mentions"))}</small></a>""")
+    upcoming = sorted((x for x in events if (x.get("date") or "") > today.isoformat()), key=lambda x: x["date"])
+    held = sorted((x for x in events if x.get("date") and x["date"] <= today.isoformat()), key=lambda x: (x["date"], x.get("found") or ""), reverse=True)
     body = f"""<header class="hd hero"><div class="eyebrow">New Hampshire · municipal public record</div><h1>{NAME}</h1>
 <p class="lede">What New Hampshire's planning boards, zoning boards, select boards and town meetings have put on the record about data centers and nuclear energy. Read from the towns' own agendas, minutes and warrants.</p></header>
 {progress}<div class="stats"><div><b>{total_docs:,}</b><span>meeting documents read</span></div><div><b>{sum(1 for t in towns.values() if t["status"] == "done")} / {len(towns)}</b><span>municipalities crawled</span></div>
 <div><b>{len({ev["town"] for ev in events})}</b><span>towns on the record</span></div><div><b>{e(span[0] or "?")} → {e(span[1] or "?")}</b><span>meeting dates</span></div></div>
 <section><h2>Topics</h2><div class="tcards">{tcards}</div></section>
-<section><h2>Latest on the record</h2><div class="evs">{"".join(event_html(x, 0) for x in sorted(events, key=lambda x: x.get("date") or "", reverse=True)[:12])}</div></section>
+{f'<section><h2>Coming up</h2><p class="note">Agendas and hearing notices for meetings that have not happened yet, soonest first.</p><div class="evs">{"".join(event_html(x, 0) for x in upcoming[:8])}</div></section>' if upcoming else ""}
+<section><h2>Latest on the record</h2><p class="note">Meetings already held, newest first. Dates are meeting dates; "found" marks a record posted since our first crawl of that town.</p><div class="evs">{"".join(event_html(x, 0) for x in held[:12])}</div></section>
 <section><h2>All {len(towns)} municipalities</h2><p class="note">Highlighted towns have at least one matching record. Updated {today.isoformat()}.</p><div class="grid">{"".join(town_rows)}</div></section>"""
     write("index.html", page(NAME, 0, body, "New Hampshire municipal meetings on data centers and nuclear energy, from the towns' own records."))
     if os.path.exists(os.path.join(ROOT, "housing.db")):

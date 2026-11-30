@@ -251,3 +251,5 @@ ol.docs a{display:block}
 .chip.pet{background:var(--warn);color:var(--panel)}.ryes{color:var(--accent)}.rno{color:var(--nuc)}.muted{color:var(--muted);font-size:13px}
 .wtab{table-layout:fixed;width:100%}.wtab th:nth-child(1){width:44px}.wtab th:nth-child(3){width:130px}.wtab th:nth-child(4){width:230px}.wtab th:nth-child(5){width:110px}
 .wtab td{white-space:normal;overflow-wrap:anywhere}.wtab .q{font:14px/1.45 var(--f-sans)}
+.tag.up{background:var(--accent-soft);color:var(--accent);border-color:transparent;margin-left:auto}
+.tag.up + .date{margin-left:0}

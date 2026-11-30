@@ -44,8 +44,6 @@ python site.py      # regenerate docs/, then commit and push
 
 ## Adding documents by hand (towns that block crawlers)
 
-1. Download agendas/minutes in your browser and drop them into `inbox/<Town>/` (subfolders and any file names are fine; folder name must match the town).
-2. Run `python import_inbox.py --publish`. It files each document, OCRs scans, rebuilds the site, and hands the database to the weekly job.
-3. Don't run it on Monday mornings while the weekly job is running.
-
-Since the crawls moved to Railway, the live database is on Railway's volume and the "data" release is only its Monday backup, so `--publish` no longer reaches the live database. Hold hand imports until that is fixed.
+1. Download agendas/minutes in your browser and drop them into `inbox/<Town>/` (subfolders and any file names are fine; folder name must match a town name).
+2. The live database is on Railway, so the import runs there: copy `inbox/` to `/data/repo/inbox` on the Railway volume, run `python import_inbox.py` under the job lock, then run a short job to OCR, rescan, rebuild and publish. CLAUDE.md ("Hand imports") has the exact commands.
+3. Don't run it while a crawl is running (Mondays 07:00 to about 14:00 UTC, daily 10:30 to about 12:30 UTC).

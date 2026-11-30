@@ -342,6 +342,10 @@ class Town:
             html = r.text
             if len(blobs) < 400: blobs.append(html[:300000])
             soup = BeautifulSoup(html, "lxml")
+            # relative links resolve against <base href> when the page sets one (Revize sites such as Plymouth do);
+            # ignoring it stacked paths like /planning_board/government/departments/... and logged a thousand 404s
+            b = soup.find("base", href=True)
+            link_base = urljoin(r.url, b["href"]) if b else r.url
             heading = " ".join(h.get_text(" ", strip=True) for h in soup.select("h1,h2")[:3])[:200]
             page_ctx = f"{heading} {urlparse(r.url).path}"
             # govAccess/Drupal & similar: an agenda/minutes item rendered as an HTML page
@@ -350,7 +354,7 @@ class Town:
             for a in soup.select("a[href]"):
                 href = a["href"].strip()
                 if not href or href.startswith("#"): continue
-                try: u = urldefrag(urljoin(r.url, href))[0]; urlparse(u).netloc
+                try: u = urldefrag(urljoin(link_base, href))[0]; urlparse(u).netloc
                 except ValueError: continue  # malformed hrefs (e.g. stray brackets read as IPv6)
                 if not u.startswith("http") or SKIP.search(u): continue
                 txt = a.get_text(" ", strip=True)[:200]

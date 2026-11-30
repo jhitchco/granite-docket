@@ -1,6 +1,6 @@
 # Granite Docket
 
-Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities, scans them for topics (data centers, nuclear, housing, plus alert-only energy topics) and publishes a static site: https://granite-docket.up.railway.app/
+Collects public meeting records (agendas, minutes, packets, warrants, notices) from all 234 New Hampshire municipalities, scans them for topics (data centers, nuclear, housing, plus alert-only energy topics) and publishes a static site: https://granitedocket.starcube.tech/ (also served at https://granite-docket.up.railway.app/)
 
 ## Read first
 
@@ -51,7 +51,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 
 ## Railway
 
-- One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
+- One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. Custom domain `granitedocket.starcube.tech` (CNAME and `_railway-verify` TXT in the `starcube.tech` zone, Google nameservers); `alerts.py`, `cal.py`, `alerts.js`, `pages_redirect.py` and `railway/send_digest.py` use it as the site address. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
 - `railway/start.sh` starts Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
 - `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`, SendGrid HTTPS API) and pushes `docs/`, `hits.csv` and `housing.db` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
 - Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, and optionally `DIGEST_PERIODS=weekly,daily`.

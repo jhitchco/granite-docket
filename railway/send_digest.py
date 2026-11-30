@@ -10,14 +10,15 @@ import datetime as dt, os, subprocess, sys
 
 import requests
 
-SITE = "https://granite-docket.up.railway.app/alerts/"
+SITE = "https://granitedocket.starcube.tech/alerts/"
 
 
 def main(period):
     text = subprocess.run([sys.executable, "alerts.py", "digest", "--period", period],
                           capture_output=True, text=True, check=True, encoding="utf8").stdout
     body = f"{text.rstrip()}\n\nAlerts page and feeds: {SITE}\n"
-    subject = f"Granite Docket {period} digest, {dt.date.today():%b %-d, %Y}"
+    today = dt.date.today()
+    subject = f"Granite Docket {period} digest, {today:%b} {today.day}, {today:%Y}"
     key, sender = os.environ.get("SENDGRID_API_KEY"), os.environ.get("DIGEST_FROM")
     to = [a.strip() for a in os.environ.get("DIGEST_TO", "").split(",") if a.strip()]
     if os.environ.get("DIGEST_DRY_RUN") == "1" or not (key and sender and to):

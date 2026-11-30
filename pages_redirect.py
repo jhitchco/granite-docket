@@ -8,7 +8,7 @@ copied unchanged, so feed readers and calendar subscriptions on the old address 
 """
 import html, os, shutil, sys
 
-NEW_BASE = "https://granite-docket.up.railway.app/"
+NEW_BASE = "https://granitedocket.starcube.tech/"
 
 STUB = """<!doctype html>
 <html lang="en"><head><meta charset="utf-8">

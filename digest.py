@@ -133,3 +133,39 @@ if __name__ == "__main__":
     a = ap.parse_args()
     out = build(a.period, a.town, a.groups.split(",") if a.groups else None, a.data, not a.no_summaries)
     print(json.dumps(out, ensure_ascii=False) if a.json else out["text"])
+
+
+# ---- archive: each weekly digest (the full, every-group version) is kept in digests/<date>.json, committed by the
+# weekly job, and shown at /digest/ so Slack and the site can link to it. site.py rebuilds the pages on every run.
+ARCHIVE = os.path.join(ROOT, "digests")
+
+
+def archive(out, day=None):
+    os.makedirs(ARCHIVE, exist_ok=True)
+    day = day or dt.date.today().isoformat()
+    json.dump(dict(date=day, count=out["count"], html=out["html"], text=out["text"]),
+              open(os.path.join(ARCHIVE, f"{day}.json"), "w", encoding="utf8"), ensure_ascii=False)
+    return f"{SITE}/digest/{day}/"
+
+
+def pages(out_dirs):
+    """Write /digest/index.html and /digest/<date>/index.html into each site directory."""
+    from layout import page
+    if not os.path.isdir(ARCHIVE): return 0
+    days = sorted((f[:-5] for f in os.listdir(ARCHIVE) if f.endswith(".json")), reverse=True)
+    for out in out_dirs:
+        for d in days:
+            a = json.load(open(os.path.join(ARCHIVE, f"{d}.json"), encoding="utf8"))
+            body = (f'<header class="hd"><div class="eyebrow">Weekly digest</div><h1>{e(nice(d))}</h1>'
+                    f'<p class="lede">{a["count"]} records. <a href="../../alerts/index.html#signup">Get this by email</a> · <a href="../index.html">All digests</a></p></header>'
+                    f'<div style="background:#fff;padding:18px 20px;border-radius:6px">{a["html"]}</div>')
+            p = os.path.join(out, "digest", d, "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
+            open(p, "w", encoding="utf8").write(page(f"Weekly digest, {nice(d)} · Granite Docket", 2, body, f"Granite Docket weekly digest for {nice(d)}"))
+        rows = "".join(f'<li><a href="{d}/index.html">{e(nice(d))}</a></li>' for d in days)
+        body = ('<header class="hd"><div class="eyebrow">Weekly digest</div><h1>Weekly digests</h1>'
+                '<p class="lede">Each Monday: new records on housing, energy and data centers, with a one-line summary of each. '
+                '<a href="../alerts/index.html#signup">Get it by email</a>.</p></header>'
+                f'<ul class="dlist">{rows or "<li>None yet.</li>"}</ul>')
+        p = os.path.join(out, "digest", "index.html"); os.makedirs(os.path.dirname(p), exist_ok=True)
+        open(p, "w", encoding="utf8").write(page("Weekly digests · Granite Docket", 1, body, "Granite Docket weekly digests"))
+    return len(days)

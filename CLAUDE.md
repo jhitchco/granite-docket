@@ -56,17 +56,24 @@ Topics live in `keywords.json`, each with a `group` (energy, data_center; housin
 ## Railway
 
 - One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. Custom domain `granitedocket.starcube.tech` (CNAME and `_railway-verify` TXT in the `starcube.tech` zone, Google nameservers); `alerts.py`, `cal.py`, `alerts.js`, `pages_redirect.py` and `railway/send_digest.py` use it as the site address. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
-- `railway/start.sh` starts Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
-- `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`, SendGrid HTTPS API) and pushes `docs/`, `hits.csv` and `housing.db` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
-- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, `ANTHROPIC_API_KEY` (digest summaries), and optionally `DIGEST_PERIODS=weekly,daily`.
+- `railway/start.sh` starts the sign-up service (`railway/subscribe.py`, which Caddy reaches at `/api/*`) and Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
+- `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`), posts to Slack (`railway/notify.py`) and pushes `docs/`, `hits.csv`, `housing.db` and `digests/` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
+- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_STARCUBE_API_KEY` (StarCube's SendGrid key; all mail goes from `MAIL_FROM`, default jeremy@starcube.tech), `DIGEST_TO`, `ANTHROPIC_API_KEY` (digest summaries), `SLACK_WEBHOOK_URL` (#granitedocket incoming webhook), and optionally `DIGEST_PERIODS=weekly,daily`, `SLACK_DAILY_MAX` (default 3). `SENDGRID_API_KEY` with `DIGEST_FROM` is the older owner-only fallback.
 - Railway's network reaches about 40 town sites that refused connections from GitHub Actions. Sites behind a Cloudflare challenge (`blocked_bot_challenge`) stay skipped.
 - The job's push redeploys the service. A deploy while a job runs kills that job, so don't merge to `main` during the Monday crawl (07:00 to about 12:00 UTC).
 - Manual run: `railway ssh --service web`, then `nohup /app/railway/run_job.sh daily >/dev/null 2>&1 &` and watch `/data/logs`. For other towns or a longer look-back: `TOWNS="A,B,C" /app/railway/run_job.sh daily 120`. The container has no `ps`/`pgrep`; `flock -n /data/job.lock true` succeeds only when no job is running.
 
 ## Mail
 
-- The Railway weekly job emails the digest (`digest.py`, text plus HTML) to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead. Email to subscribers stays with GD-22.
+- The Railway weekly job emails the digest (`digest.py`, text plus HTML) to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead.
 - The digest groups records into Housing, Energy (every energy subtopic, nuclear included) and Data centers (`GROUPS` in `digest.py`; Nuclear is also its own group for alerts). Each item gets a one-line summary and a for / neutral / against signal from Claude Opus 5.5 (`summarize.py`, needs `ANTHROPIC_API_KEY`), cached per document and topic in the `summaries` table of `nh_meetings.db`, so each record is summarized once. Without the key or when a call fails, the item keeps its excerpt. The email labels summaries and signals as an AI read of the record; keep that label.
+- Subscribers (GD-22): the form on the alerts page posts to `railway/subscribe.py`, which emails a confirmation link (double opt-in); only confirmed addresses get the weekly digest for their groups and town, one message each, with an unsubscribe link and List-Unsubscribe headers. Unsubscribing keeps only the address and date. The postal address in the footer is StarCube's (`railway/mail.py`).
+- Subscriber addresses live only in `/data/subscribers.db` on the Railway volume. Never copy them into git, `nh_meetings.db` (its backup is public), logs, Slack or tickets; counts are fine. The service logs a short hash, never the address.
+- Each weekly digest (full version) is saved to `digests/<date>.json` and shown at `/digest/` (`digest.archive`, `digest.pages`).
+
+## Slack
+
+- `railway/notify.py` posts to #granitedocket in the StarCube workspace: one notice per job (done or failed, with counts, new matches by group, subscriber counts, and the weekly digest link), at most `SLACK_DAILY_MAX` system notices a day, plus every new nuclear record (one message per run, with its summary and signal). State is in `/data/slack_state.json`. A Slack failure never fails a crawl.
 
 ## Workflow
 

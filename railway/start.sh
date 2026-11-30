@@ -17,5 +17,8 @@ else
   echo "start: crawl schedule off (set CRON_ENABLED=1 to turn it on)"
 fi
 
+# the sign-up service behind /api/* (railway/subscribe.py); restarted if it ever stops
+( while true; do python /app/railway/subscribe.py; echo "subscribe: stopped; restarting in 5 s"; sleep 5; done ) &
+
 # Caddy in the foreground: if it stops, the container exits and Railway restarts it
 exec caddy run --config /app/Caddyfile --adapter caddyfile

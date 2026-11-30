@@ -25,11 +25,11 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 ## Data
 
 - `nh_meetings.db` (SQLite, about 2.3 GB) is not in git. It lives as `nh_meetings.db.gz` on the repo's `data` release and every crawl run replaces it. Download it with `gh release download data -p nh_meetings.db.gz`. Never upload over it from a session.
+- `import_inbox.py --publish` still hands its database to the `data` release, which Railway does not read back, so hand imports don't reach the live database since the Railway cutover. Don't use it until that is fixed.
 - `housing.db` (a few MB) is committed; the weekly job and `import_inbox.py --publish` commit it with `docs/` and `hits.csv`.
 - `docs/` is the published site. Railway (project `granite-docket`, service `web`) rebuilds the Caddy image in the `Dockerfile` and serves it on every push to `main`. The old GitHub Pages address now redirects there: `pages_redirect.py` turns each HTML page into a redirect and copies feeds and calendars unchanged (`.github/workflows/deploy.yml`, plus the last step of the weekly and daily jobs).
-- Weekly recrawl of every town Mondays 07:00 UTC (`.github/workflows/weekly.yml`, 120-day look-back). Don't run imports or rebuilds while it runs.
-- Daily recrawl of the pilot towns in `civic.json`, 10:30 UTC every day but Monday (`.github/workflows/daily.yml`). It shares the `weekly-recrawl` concurrency group, so the two never overlap.
-- Both jobs are ported to Railway (`railway/run_job.sh`, see Railway below). They move there at cutover; until then the Actions schedules run and Railway keeps `CRON_ENABLED` off.
+- The crawls run on Railway (see Railway below): every town Mondays 07:00 UTC (120-day look-back), and the pilot towns in `civic.json` at 10:30 UTC every day but Monday (30-day look-back). Don't run imports or rebuilds while a crawl runs.
+- Railway's database on the volume is the live copy; the `data` release is its Monday backup. `.github/workflows/weekly.yml` and `daily.yml` no longer run on a schedule and are a by-hand fallback only: set `CRON_ENABLED=0` on Railway before running one, because they start from the release and would push a site missing the week's Railway crawls.
 
 ## Commands
 
@@ -54,9 +54,10 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 - One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
 - `railway/start.sh` starts Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
 - `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`, SendGrid HTTPS API) and pushes `docs/`, `hits.csv` and `housing.db` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
-- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, and optionally `DIGEST_PERIODS=weekly,daily`.
+- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, and optionally `DIGEST_PERIODS=weekly,daily`.
+- Railway's network reaches about 40 town sites that refused connections from GitHub Actions. Sites behind a Cloudflare challenge (`blocked_bot_challenge`) stay skipped.
 - The job's push redeploys the service. A deploy while a job runs kills that job, so don't merge to `main` during the Monday crawl (07:00 to about 12:00 UTC).
-- Manual run: `railway ssh --service web`, then `nohup /app/railway/run_job.sh daily >/dev/null 2>&1 &` and watch `/data/logs`.
+- Manual run: `railway ssh --service web`, then `nohup /app/railway/run_job.sh daily >/dev/null 2>&1 &` and watch `/data/logs`. For other towns or a longer look-back: `TOWNS="A,B,C" /app/railway/run_job.sh daily 120`. The container has no `ps`/`pgrep`; `flock -n /data/job.lock true` succeeds only when no job is running.
 
 ## Mail
 

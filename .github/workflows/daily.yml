@@ -3,9 +3,8 @@ name: Daily recrawl (pilot towns)
 # Fresh agendas and hearing notices for the town records pilot, so calendars and town pages stay within a day.
 # Crawls only the towns listed in civic.json ("towns"), with a short look-back. The Monday weekly job covers
 # every town; this job skips Monday and shares its concurrency group, so the two never touch the database at once.
+# Since the Railway cutover (GD-28) this runs only by hand, as a fallback; set CRON_ENABLED=0 on Railway first.
 on:
-  schedule:
-    - cron: "30 10 * * 0,2-6"   # 10:30 UTC (05:30/06:30 Eastern), every day but Monday
   workflow_dispatch:
     inputs:
       since_days:

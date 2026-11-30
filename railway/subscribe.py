@@ -9,7 +9,7 @@ Addresses live only in SUBSCRIBERS_DB (default /data/subscribers.db on the Railw
 nh_meetings.db (whose backup is public). Standard library only, so it runs from the image without the repo clone.
 Answers are redirects to static pages under /alerts/ that alerts.py writes. Logs never print addresses.
 """
-import datetime as dt, hashlib, ipaddress, json, os, re, secrets, sqlite3, sys, threading, time
+import datetime as dt, hashlib, ipaddress, json, os, re, secrets, sqlite3, sys, threading, time, urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from urllib.parse import parse_qs, urlparse
 
@@ -18,7 +18,7 @@ import mail
 
 DB = os.environ.get("SUBSCRIBERS_DB", "/data/subscribers.db")
 PORT = int(os.environ.get("SUBSCRIBE_PORT", "8081"))
-GROUPS = {"housing": "Housing", "energy": "Energy", "nuclear": "Nuclear", "data_center": "Data centers"}  # digest.GROUPS
+GROUPS = {"nuclear": "Nuclear", "energy": "Energy", "data_center": "Data centers", "housing": "Housing"}  # digest.GROUPS order
 EMAIL = re.compile(r"^[^@\s<>\"',;]{1,64}@[A-Za-z0-9.-]{1,190}\.[A-Za-z]{2,24}$")
 _lock = threading.Lock()
 _hits = {}  # rate limits, in memory: key -> [timestamps]
@@ -53,6 +53,20 @@ def limited(key, n, per):
         if len(q) >= n: _hits[key] = q; return True
         q.append(t); _hits[key] = q
         return False
+
+
+def slack(text):
+    """One line to #granitedocket (SLACK_WEBHOOK_URL), in the background so a slow Slack never delays the page.
+    Never includes the address: only choices and counts."""
+    url = os.environ.get("SLACK_WEBHOOK_URL")
+    if not url: return
+    def go():
+        try:
+            req = urllib.request.Request(url, data=json.dumps({"text": text}).encode(), headers={"Content-Type": "application/json"})
+            urllib.request.urlopen(req, timeout=10).read()
+        except Exception as e:
+            print(f"slack: {type(e).__name__}", flush=True)
+    threading.Thread(target=go, daemon=True).start()
 
 
 def confirm_mail(email, groups, town, token):
@@ -104,6 +118,9 @@ def confirm(token):
                  confirmed_at=?, unsubscribed_at=NULL, utoken=COALESCE(utoken, ?) WHERE email=?""", (now(), secrets.token_urlsafe(24), row[0]))
     c.commit()
     print(f"confirm {tag(row[0])}", flush=True)
+    g, town, n = c.execute("SELECT groups, town, (SELECT count(*) FROM subscribers WHERE status='confirmed') FROM subscribers WHERE email=?", (row[0],)).fetchone()
+    what = ", ".join(GROUPS[x] for x in GROUPS if x in (g or "").split(","))
+    slack(f":envelope_with_arrow: New weekly email subscriber: {what}, {town or 'every town'}. {n} confirmed in all.")
     return "confirmed"
 
 

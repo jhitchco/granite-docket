@@ -185,7 +185,8 @@ def main():
 <td><span class="st {"ok" if t["status"] == "done" else "gap"}">{e(STATUS.get(t["status"], t["status"]))}</span></td><td class="n">{t["docs"]:,}</td><td>{e(t["notes"] or "")}</td></tr>""" for t in order)
     body = progress + f"""<header class="hd"><div class="eyebrow">Method</div><h1>Coverage</h1>
 <p class="lede">All 234 New Hampshire municipalities, with the status of each crawl. {len(gaps)} could not be read automatically: their sites sit behind a bot challenge, ask crawlers to stay out, render only with JavaScript, or do not exist. Those towns were checked through search engines and news instead, and findings from that sweep are marked "web search".</p>
-<p class="note">Collected: agendas, minutes, agenda packets, warrants and notices from meetings on or after 2024-01-01. Scanned PDFs without a text layer are not searched yet.</p></header>
+<p class="note">Collected: agendas, minutes, agenda packets, warrants and notices from meetings on or after 2024-01-01. Scanned PDFs without a text layer are not searched yet.</p>
+<p class="note">Our crawler identifies itself as <code>GraniteDocketBot</code>, obeys each site's robots.txt, makes about four requests a second, and never tries to get past a bot challenge. Where a town's robots.txt keeps crawlers away from its agendas (Manchester's planning board and ZBA files, for example), those records are missing here.</p></header>
 <div class="tablebox"><table><thead><tr><th>Town</th><th>County</th><th>Pop. 2020</th><th>Status</th><th>Documents</th><th>Note</th></tr></thead><tbody>{rows}</tbody></table></div>"""
     write("coverage/index.html", page(f"Coverage · {NAME}", 1, body))
 

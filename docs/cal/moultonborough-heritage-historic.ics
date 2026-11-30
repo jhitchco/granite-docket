@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moultonborough Historic district
+X-WR-CALDESC:Historic district meetings in Moultonborough\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:8525d38dc047070bc17d@granite-docket
+DTSTAMP:20261130T200254Z
+DTSTART;TZID=America/New_York:20261026T170000
+DURATION:PT2H
+SUMMARY:Moultonborough Historic district
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
+ 10262026-882
+DESCRIPTION:Agenda: Heritage Commission Meeting Notice 10-28-2026 (PDF)\nht
+ tps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262
+ 026-882\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fc872cd124d52a68f75d@granite-docket
+DTSTAMP:20261130T200234Z
+DTSTART;TZID=America/New_York:20261119T170000
+DURATION:PT2H
+SUMMARY:Moultonborough Historic district
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
+ 11192026-911
+DESCRIPTION:Agenda: Heritage Commission Meeting Notice 11-19-2026 (PDF)\nht
+ tps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192
+ 026-911\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+END:VCALENDAR

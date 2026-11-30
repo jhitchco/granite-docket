@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Springfield Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Springfield\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ec1a619e7e39ae276bb6@granite-docket
+DTSTAMP:20261130T191901Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Springfield Zoning / ZBA
+LOCATION:Springfield\, NH
+URL:https://springfieldnh.org/wp-content/uploads/2026/10/Zoning-Ordinance-I
+ nvestigation-Policy_DRAFT.pdf
+DESCRIPTION:Notice: DRAFT_Zoning Violation Investigation Policy\nhttps://sp
+ ringfieldnh.org/wp-content/uploads/2026/10/Zoning-Ordinance-Investigation-
+ Policy_DRAFT.pdf\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

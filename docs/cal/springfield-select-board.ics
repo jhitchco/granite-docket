@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Springfield Select board / council
+X-WR-CALDESC:Select board / council meetings in Springfield\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9dff966adcf0e9bcf6b9@granite-docket
+DTSTAMP:20261130T191901Z
+DTSTART;TZID=America/New_York:20261109T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Springfield Select board / council
+LOCATION:Springfield\, NH
+URL:https://springfieldnh.org/wp-content/uploads/2026/11/Agenda-11.9.2026.p
+ df
+DESCRIPTION:Agenda: Agenda 11.9.2026\nhttps://springfieldnh.org/wp-content/
+ uploads/2026/11/Agenda-11.9.2026.pdf\n\nNotice: Download\nhttps://springfi
+ eldnh.org/wp-content/uploads/2026/09/91-A-Request-Policy.pdf\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

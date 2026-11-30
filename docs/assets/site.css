@@ -251,3 +251,38 @@ ol.docs a{display:block}
 .chip.pet{background:var(--warn);color:var(--panel)}.ryes{color:var(--accent)}.rno{color:var(--nuc)}.muted{color:var(--muted);font-size:13px}
 .wtab{table-layout:fixed;width:100%}.wtab th:nth-child(1){width:44px}.wtab th:nth-child(3){width:130px}.wtab th:nth-child(4){width:230px}.wtab th:nth-child(5){width:110px}
 .wtab td{white-space:normal;overflow-wrap:anywhere}.wtab .q{font:14px/1.45 var(--f-sans)}
+.tag.up{background:var(--accent-soft);color:var(--accent);border-color:transparent;margin-left:auto}
+.tag.up + .date{margin-left:0}
+.wins{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px}
+.groups{border:1px solid var(--rule);border-radius:4px;padding:8px 12px;margin:10px 0;display:flex;flex-direction:column;gap:6px}
+.groups legend{font:600 13px var(--f-sans);padding:0 4px}
+.groups label{font:14px var(--f-sans);display:flex;gap:8px;align-items:baseline}
+.groups small{color:var(--muted)}
+/* energy page (energy.py): five green shades by record count */
+:root{--e1:#d6ede0;--e2:#a6d6b6;--e3:#69b787;--e4:#348e5c;--e5:#17633c}
+@media (prefers-color-scheme:dark){:root{--e1:#1b3326;--e2:#245236;--e3:#2f7449;--e4:#4c9e6d;--e5:#8dd3a6}}
+.chip.energy{background:color-mix(in srgb,var(--e3) 22%,var(--panel));color:var(--e5)}
+.nhmap .t.e1{fill:var(--e1)} .nhmap .t.e2{fill:var(--e2)} .nhmap .t.e3{fill:var(--e3)} .nhmap .t.e4{fill:var(--e4)} .nhmap .t.e5{fill:var(--e5)}
+.nhmap .t.e:hover{stroke:var(--ink);stroke-width:1.4}
+.elegend{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;font:12px var(--f-mono);color:var(--muted);margin-top:6px}
+.elegend span{display:inline-flex;align-items:center;gap:4px}.elegend i{width:14px;height:10px;border-radius:2px;display:inline-block}
+.elegend i.e1{background:var(--e1)}.elegend i.e2{background:var(--e2)}.elegend i.e3{background:var(--e3)}.elegend i.e4{background:var(--e4)}.elegend i.e5{background:var(--e5)}
+.echips{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
+.echip{font:11px var(--f-mono);border:1px solid var(--rule);border-radius:999px;padding:1px 7px;color:var(--ink)}
+.fchip.echip{padding:3px 9px;font-size:12px}.echip b{font-weight:700}
+.etag{font:11px var(--f-mono);color:var(--e5);background:color-mix(in srgb,var(--e3) 18%,transparent);border-radius:3px;padding:0 5px}
+/* weekly email sign-up (alerts page) */
+.signup form{display:flex;flex-direction:column;gap:10px;max-width:520px}
+.signup label{font:14px var(--f-sans);display:flex;flex-direction:column;gap:4px}
+.signup .groups label{flex-direction:row;gap:8px;align-items:baseline}
+.signup input[type=email],.signup select{font:15px var(--f-sans);padding:8px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+.signup button,#uf button{align-self:flex-start;font:600 15px var(--f-sans);padding:9px 18px;border:0;border-radius:4px;background:var(--accent);color:var(--panel);cursor:pointer}
+.signup .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.prose{max-width:720px}.prose h2{margin-top:22px}
+.dlist{font:16px var(--f-sans);line-height:1.9}
+.signup{scroll-margin-top:90px}
+/* Energy page: State House context (energy.py STATEHOUSE) */
+.callout.statehouse{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:6px;padding:14px 18px;margin:18px 0}
+.statehouse h2{margin:0 0 4px}.statehouse p{margin:8px 0}.statehouse ul{margin:6px 0 0;padding-left:20px}.statehouse li{margin:3px 0}
+.statehouse .shgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px 16px;margin:10px 0}
+.statehouse .src{font-size:12px;color:var(--muted)}.statehouse summary{cursor:pointer;font-weight:600}

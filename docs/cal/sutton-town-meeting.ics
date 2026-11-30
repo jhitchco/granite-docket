@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sutton Town meeting / warrant
+X-WR-CALDESC:Town meeting / warrant meetings in Sutton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:89bdcd97965498f94513@granite-docket
+DTSTAMP:20261130T191851Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sutton Town meeting / warrant
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/26-grist-mill-street-co
+ mmittee-public-hearing-minutes-nov-21-2019.pdf
+DESCRIPTION:Minutes: 26 Grist Mill Street Committee Public Hearing Minutes 
+ – Nov 21\, 2019 (PDF\, 49 KB)\nhttps://suttonnh.gov/wp-content/uploads/2
+ 026/10/26-grist-mill-street-committee-public-hearing-minutes-nov-21-2019.p
+ df\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

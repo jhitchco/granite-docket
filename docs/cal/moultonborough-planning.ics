@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moultonborough Planning board
+X-WR-CALDESC:Planning board meetings in Moultonborough\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2665bba7327410ef0145@granite-docket
+DTSTAMP:20261130T193244Z
+DTSTART;TZID=America/New_York:20261014T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Planning board
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10142026
+ -1101
+DESCRIPTION:Agenda: CANCELED: Planning Board Agenda October 14\, 2026\nhttp
+ s://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1101\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:af2ba78e046b60125630@granite-docket
+DTSTAMP:20261130T200414Z
+DTSTART;TZID=America/New_York:20261028T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Moultonborough Planning board
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10282026
+ -1102
+DESCRIPTION:Agenda: Planning Board Agenda October 28\, 2026\nhttps://www.mo
+ ultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-1102\n\nAgenda: 
+ Planning Board Agenda October 28\, 2026\nhttps://www.moultonboroughnh.gov/
+ AgendaCenter/ViewFile/ArchivedAgenda/_10282026-874\n\nMinutes: Oct 28\, 20
+ 26 Planning Board Agenda October 28\, 2026\nhttps://www.moultonboroughnh.g
+ ov/AgendaCenter/ViewFile/Minutes/_10282026-1102\n\nMinutes: Oct 28\, 2026 
+ Planning Board Agenda October 28\, 2026\nhttps://www.moultonboroughnh.gov/
+ AgendaCenter/ViewFile/ArchivedMinutes/_10282026-915\n\nMinutes: Oct 28\, 2
+ 026 Planning Board Agenda October 28\, 2026\nhttps://www.moultonboroughnh.
+ gov/AgendaCenter/ViewFile/ArchivedMinutes/_10282026-903\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3edf6046f9d089f432e0@granite-docket
+DTSTAMP:20261130T193214Z
+DTSTART;TZID=America/New_York:20261111T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Planning board
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11112026
+ -1121
+DESCRIPTION:Agenda: Planning Board Agenda November 11\, 2026\nhttps://www.m
+ oultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11112026-1121\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
+UID:a99b61784eddac14189d@granite-docket
+DTSTAMP:20261130T193204Z
+DTSTART;TZID=America/New_York:20261209T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Planning board
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12092026
+ -1136
+DESCRIPTION:Agenda: Planning Board Agenda December 09\, 2026\nhttps://www.m
+ oultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-1136\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+END:VCALENDAR

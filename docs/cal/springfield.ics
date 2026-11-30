@@ -26,4 +26,36 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:9dff966adcf0e9bcf6b9@granite-docket
+DTSTAMP:20261130T191901Z
+DTSTART;TZID=America/New_York:20261109T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Springfield Select board / council
+LOCATION:Springfield\, NH
+URL:https://springfieldnh.org/wp-content/uploads/2026/11/Agenda-11.9.2026.p
+ df
+DESCRIPTION:Agenda: Agenda 11.9.2026\nhttps://springfieldnh.org/wp-content/
+ uploads/2026/11/Agenda-11.9.2026.pdf\n\nNotice: Download\nhttps://springfi
+ eldnh.org/wp-content/uploads/2026/09/91-A-Request-Policy.pdf\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ec1a619e7e39ae276bb6@granite-docket
+DTSTAMP:20261130T191901Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Springfield Zoning / ZBA
+LOCATION:Springfield\, NH
+URL:https://springfieldnh.org/wp-content/uploads/2026/10/Zoning-Ordinance-I
+ nvestigation-Policy_DRAFT.pdf
+DESCRIPTION:Notice: DRAFT_Zoning Violation Investigation Policy\nhttps://sp
+ ringfieldnh.org/wp-content/uploads/2026/10/Zoning-Ordinance-Investigation-
+ Policy_DRAFT.pdf\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

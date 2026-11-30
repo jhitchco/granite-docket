@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sutton Select board / council
+X-WR-CALDESC:Select board / council meetings in Sutton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:21976a91a941a841abeb@granite-docket
+DTSTAMP:20261130T191740Z
+DTSTART;TZID=America/New_York:20261012T180000
+DURATION:PT2H
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/select-board-meeting-ag
+ enda-oct-12-2026.pdf
+DESCRIPTION:Agenda: Select Board Meeting Agenda – Oct 12\, 2026 (PDF\, 10
+ 9 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/10/select-board-meetin
+ g-agenda-oct-12-2026.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd1e72f43c0ef6877f2@granite-docket
+DTSTAMP:20261130T191750Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/Joint-MBC-and-Select-Bo
+ ard-Meeting-Minutes-10-22-2026.pdf
+DESCRIPTION:Minutes: Joint MBC and Select Board Meeting Minutes 10/22/2026 
+ (PDF\, 467 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/Joint-MBC-
+ and-Select-Board-Meeting-Minutes-10-22-2026.pdf\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:55eff28f26a88f19c075@granite-docket
+DTSTAMP:20261130T191751Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/10-26-26_select_board_a
+ genda.pdf
+DESCRIPTION:Agenda: Select Board Meeting Agenda – Oct 26\, 2026 (PDF\, 30
+ 4 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/10-26-26_select_boa
+ rd_agenda.pdf\n\nMinutes: Select Board Meeting Minutes – Oct 12\, 2026 (
+ PDF\, 183 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/10-12-2026_
+ select_board_minutes.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:06912976560a18552959@granite-docket
+DTSTAMP:20261130T191743Z
+DTSTART;TZID=America/New_York:20261111T180000
+DURATION:PT2H
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/11_9_2026_select_board_
+ agenda-11361.pdf
+DESCRIPTION:Agenda: Select Board Meeting Agenda – Nov 9\, 2026 (PDF\, 65 
+ KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/11_9_2026_select_boar
+ d_agenda-11361.pdf\n\nAgenda: Select Board Work Session Agenda – Nov 12\
+ , 2026 (PDF\, 56 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/11_1
+ 2_2026_select_board_work_session.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:34c2259c096a13693a76@granite-docket
+DTSTAMP:20261130T191739Z
+DTSTART;TZID=America/New_York:20261112T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/notice_of_public_meetin
+ gs.docx
+DESCRIPTION:Notice: Joint Municipal Budget Committee and Select Board Meeti
+ ng Notice – Nov 12\, 2026 (DOCX\, 42 KB)\nhttps://suttonnh.gov/wp-conten
+ t/uploads/2026/11/notice_of_public_meetings.docx\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b20af555466493a29f0a@granite-docket
+DTSTAMP:20261130T191739Z
+DTSTART;TZID=America/New_York:20261123T180000
+DURATION:PT2H
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/Agenda-11-23-2026-PDF-A
+ .pdf
+DESCRIPTION:Agenda: 11/23/2026 Select Board Meeting Agenda (PDF\, 333 KB)\n
+ https://suttonnh.gov/wp-content/uploads/2026/11/Agenda-11-23-2026-PDF-A.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:343f72132f049f6a19bf@granite-docket
+DTSTAMP:20261130T191754Z
+DTSTART;TZID=America/New_York:20261205T090000
+DURATION:PT2H
+SUMMARY:Public hearing: Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/Public-Hearing-Notice-D
+ ec.-5-2026-1.pdf
+DESCRIPTION:Notice: Public Hearing: HB1374-Petition to Close Sutton Central
+  School (PDF\, 612 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/Pu
+ blic-Hearing-Notice-Dec.-5-2026-1.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

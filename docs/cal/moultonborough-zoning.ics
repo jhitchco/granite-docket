@@ -1,0 +1,112 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Moultonborough Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Moultonborough\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a24f487b560322e31c1b@granite-docket
+DTSTAMP:20261130T203504Z
+DTSTART;TZID=America/New_York:20261007T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Moultonborough Zoning / ZBA
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10072026
+ -1096
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 10/7/2026 (PDF)\nhttp
+ s://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1096\n
+ \nAgenda: Zoning Board of Adjustment Agenda 10/7/2026 (PDF)\nhttps://www.m
+ oultonboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-866\n\n
+ Notice: ZBA Decisions 20261007.pdf\nhttps://www.moultonboroughnh.gov/Docum
+ entCenter/View/4703/ZBA-Decisions-20261007pdf\n\nMinutes: Oct 7\, 2026 Zon
+ ing Board of Adjustment Agenda 10/7/2026 (PDF)\nhttps://www.moultonborough
+ nh.gov/AgendaCenter/ViewFile/Minutes/_10072026-1096\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7f5951f5c877bcee5ff1@granite-docket
+DTSTAMP:20261130T193624Z
+DTSTART;TZID=America/New_York:20261021T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Zoning / ZBA
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026
+ -1103
+DESCRIPTION:Agenda: CANCELED: Zoning Board of Adjustment Agenda 10/21/2026 
+ (PDF)\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_1021
+ 2026-1103\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a79f10c3177d246446bf@granite-docket
+DTSTAMP:20261130T203544Z
+DTSTART;TZID=America/New_York:20261104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Moultonborough Zoning / ZBA
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11042026
+ -1117
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 11.04.26 (PDF)\nhttps
+ ://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-1117\n\
+ nNotice: ZBA Decisions 20261104.pdf\nhttps://www.moultonboroughnh.gov/Docu
+ mentCenter/View/4777/ZBA-Decisions-20261104pdf\n\nNotice: ZBA Decisions 20
+ 261104.pdf\nhttps://www.moultonboroughnh.gov/DocumentCenter/View/4776/ZBA-
+ Decisions-20261104pdf\n\nMinutes: Nov 4\, 2026 Zoning Board of Adjustment 
+ Agenda 11.04.26 (PDF)\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewF
+ ile/Minutes/_11042026-1117\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c9ca09af0e593b1e7a1d@granite-docket
+DTSTAMP:20261130T193554Z
+DTSTART;TZID=America/New_York:20261118T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Zoning / ZBA
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11182026
+ -1128
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 11.18.26 (PDF)\nhttps
+ ://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-1128\n\
+ nMinutes: Nov 18\, 2026 Zoning Board of Adjustment Agenda 11.18.26 (PDF)\n
+ https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_11182026-1
+ 128\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:241dc0c3cd494b21ebbe@granite-docket
+DTSTAMP:20261130T193534Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Moultonborough Zoning / ZBA
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12022026
+ -1132
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 12.02.26 (PDF)\nhttps
+ ://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1132\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+END:VCALENDAR

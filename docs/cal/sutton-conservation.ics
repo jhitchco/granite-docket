@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sutton Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Sutton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:cdb6324c91624195fc89@granite-docket
+DTSTAMP:20261130T191813Z
+DTSTART;TZID=America/New_York:20261014T183000
+DURATION:PT2H
+SUMMARY:Sutton Conservation commission
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/conservation-commission
+ -meeting-agenda-oct-14-2026.pdf
+DESCRIPTION:Agenda: Conservation Commission Meeting Agenda – Oct 14\, 202
+ 6 (PDF\, 58 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/10/conservat
+ ion-commission-meeting-agenda-oct-14-2026.pdf\n\nMinutes: Conservation Com
+ mission Meeting Minutes (Draft) – Oct 14\, 2026 (PDF\, 104 KB)\nhttps://
+ suttonnh.gov/wp-content/uploads/2026/11/scc_draft_minutes_10-14-26.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+END:VCALENDAR

@@ -464,18 +464,4 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  62/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
 END:VEVENT
-BEGIN:VEVENT
-UID:fa2920af18e78f46e43e@granite-docket
-DTSTAMP:20261123T090110Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
-SUMMARY:Gorham Minutes PDF
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/262/minutes/get_agenda_docume
- nt_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
- /262/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Wilmot Planning board
+X-WR-CALDESC:Planning board meetings in Wilmot\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:85b8b6261d988642f5ac@granite-docket
+DTSTAMP:20261130T191727Z
+DTSTART;TZID=America/New_York:20261015T183000
+DURATION:PT2H
+SUMMARY:Wilmot Planning board
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/10/PLAN_agenda_10-15-2
+ 026-DRAFT.pdf
+DESCRIPTION:Agenda: PLAN_agenda_10-15-2026 DRAFT\nhttps://www.wilmotnh.org/
+ wp-content/uploads/2026/10/PLAN_agenda_10-15-2026-DRAFT.pdf\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c9c4a8941e019d3bdecc@granite-docket
+DTSTAMP:20261130T191728Z
+DTSTART;TZID=America/New_York:20261119T183000
+DURATION:PT2H
+SUMMARY:Wilmot Planning board
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/11/PLAN_agenda_11-19-2
+ 026-DRAFT-REVISED.pdf
+DESCRIPTION:Agenda: PLAN_agenda_11-19-2026 DRAFT REVISED\nhttps://www.wilmo
+ tnh.org/wp-content/uploads/2026/11/PLAN_agenda_11-19-2026-DRAFT-REVISED.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+END:VEVENT
+END:VCALENDAR

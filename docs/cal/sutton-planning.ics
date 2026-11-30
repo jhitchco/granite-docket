@@ -1,0 +1,119 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sutton Planning board
+X-WR-CALDESC:Planning board meetings in Sutton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9490ccfdc53c103d79d9@granite-docket
+DTSTAMP:20261130T191734Z
+DTSTART;VALUE=DATE:20261011
+DTEND;VALUE=DATE:20261012
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/11__subdivision_and_sit
+ e_plan_review_regulations_2026.pdf
+DESCRIPTION:Other: Subdivision and Site Plan Review Regulations 2026 (PDF\,
+  897 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/10/11__subdivision_
+ and_site_plan_review_regulations_2026.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e2ec6d0cfe01fd5186ee@granite-docket
+DTSTAMP:20261130T191733Z
+DTSTART;TZID=America/New_York:20261013T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/planning-board-meeting-
+ agenda-oct-13-2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda – Oct 13\, 2026 (PDF\, 
+ 214 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/10/planning-board-me
+ eting-agenda-oct-13-2026.pdf\n\nMinutes: Planning Board Meeting Minutes 
+ – October 13\, 2026 (PDF\, 169 KB)\nhttps://suttonnh.gov/wp-content/uplo
+ ads/2026/11/Approved-PB-Mtg-Min-10-13-2026.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f17c8aafb15800f5a02a@granite-docket
+DTSTAMP:20261130T191737Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/16__master_plan_2005_.p
+ df
+DESCRIPTION:Other: Master Plan (2005) (PDF\, 12 MB)\nhttps://suttonnh.gov/w
+ p-content/uploads/2026/10/16__master_plan_2005_.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a936068f45679ba02014@granite-docket
+DTSTAMP:20261130T191736Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/21__sutton_master_plan_
+ update_2021.pdf
+DESCRIPTION:Other: Sutton Master Plan Update 2021 (PDF\, 7 MB)\nhttps://sut
+ tonnh.gov/wp-content/uploads/2026/10/21__sutton_master_plan_update_2021.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ca3e5be4f4bc507996ad@granite-docket
+DTSTAMP:20261130T191736Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/10/26__sutton_master_plan_
+ update_2021_appendix_october_2022.pdf
+DESCRIPTION:Other: Sutton Master Plan Update 2021 Appendix (October 2022) (
+ PDF\, 23 MB)\nhttps://suttonnh.gov/wp-content/uploads/2026/10/26__sutton_m
+ aster_plan_update_2021_appendix_october_2022.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f55664bfc564e4803b4b@granite-docket
+DTSTAMP:20261130T191727Z
+DTSTART;TZID=America/New_York:20261111T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Sutton Planning board
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/11/11-10-26_pb_mtg_agenda.
+ pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda – Nov 10\, 2026 (PDF\, 
+ 216 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11/11-10-26_pb_mtg_a
+ genda.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

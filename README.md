@@ -47,3 +47,5 @@ python site.py      # regenerate docs/, then commit and push
 1. Download agendas/minutes in your browser and drop them into `inbox/<Town>/` (subfolders and any file names are fine; folder name must match the town).
 2. Run `python import_inbox.py --publish`. It files each document, OCRs scans, rebuilds the site, and hands the database to the weekly job.
 3. Don't run it on Monday mornings while the weekly job is running.
+
+Since the crawls moved to Railway, the live database is on Railway's volume and the "data" release is only its Monday backup, so `--publish` no longer reaches the live database. Hold hand imports until that is fixed.

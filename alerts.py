@@ -186,7 +186,7 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 <label>Town <select name="town"><option value="">Every town</option>{"".join(f'<option>{e(t)}</option>' for t in sorted(towns))}</select></label>
 <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 <button type="submit">Sign up</button>
-<p class="note">We'll email you a link to confirm; nothing is sent until you do. We keep only your address and choices, never share them, and every email has a one-click unsubscribe. <a href="../privacy/index.html">Privacy</a>.</p>
+<p class="note">We'll email you a link to confirm; nothing is sent until you do. We keep only your address and choices, never sell them or share them outside StarCube, and every email has a one-click unsubscribe. <a href="../privacy/index.html">Privacy</a>.</p>
 </form></section>
 <section class="calbox"><h2>Or follow a feed</h2>
 <div class="pick"><label>Town <select id="at"><option value="">Every town</option></select></label>
@@ -245,7 +245,7 @@ def signup_pages(page, write, e):
           '<script>document.getElementById("ut").value=new URLSearchParams(location.search).get("t")||"";</script>'))
     write("privacy/index.html", page("Privacy · Granite Docket", 1, """<header class="hd"><div class="eyebrow">Granite Docket</div><h1>Privacy</h1></header>
 <section class="prose"><p>Granite Docket is run by StarCube, UNH Olson Center, Durham, NH 03824.</p>
-<h2>The weekly email</h2><p>When you sign up we keep your email address, the topics and town you picked, and when you signed up, confirmed or left. That's all. We use it only to send the weekly email you asked for. We never sell or share it, and it is not part of the public data this project publishes.</p>
+<h2>The weekly email</h2><p>When you sign up we keep your email address, the topics and town you picked, and when you signed up, confirmed or left. That's all. We use it only to send the weekly email you asked for and to run the service. StarCube team members and contractors who are under a confidentiality agreement can see subscriber addresses in our internal tools, including our team chat. We never sell your address or share it outside StarCube, and it is not part of the public data this project publishes.</p>
 <p>Nothing is sent until you confirm by clicking the link we email you. Every email has a one-click unsubscribe link; after you unsubscribe we keep only your address and the date, so we don't email you again. To have it deleted entirely, email jeremy@starcube.tech.</p>
 <p>Emails are sent through SendGrid. We don't track opens or clicks.</p>
 <h2>The site</h2><p>The site sets no cookies and runs no analytics. Our web server keeps standard access logs (address, page, time) for a short time to keep the service running. Fonts load from Google Fonts, which sees your address when your browser fetches them.</p>

@@ -72,7 +72,8 @@ def job(kind, status, log):
         items = json.load(open(os.path.join("docs", "alerts", "data.json"), encoding="utf8"))["items"]
         today = dt.date.today().isoformat()
         new = [i for i in items if i.get("found") == today]
-        by = {lab: sum(1 for i in new if i["topic"] in ts) for g, (lab, ts) in digest.GROUPS.items() if g != "nuclear"}
+        by = {lab: sum(1 for i in new if i["topic"] in ts and (g != "energy" or i["topic"] != "nuclear"))
+              for g, (lab, ts) in digest.GROUPS.items()}  # nuclear, energy (without nuclear), data centers, housing
         if new: lines.append("New matches: " + ", ".join(f"{k} {v}" for k, v in by.items() if v) + ".")
     except Exception as e:
         print(f"notify: no match counts ({type(e).__name__})")

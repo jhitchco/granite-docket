@@ -143,7 +143,7 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
     mixes = [k for k in ([h, en, d] for h in ("", "housing") for en in ("", "nuclear", "energy") for d in ("", "data_center"))]
     mixes = [sorted(x for x in m if x) for m in mixes if any(m)]
     gtopics = lambda m: {t for k in m for t in GROUPS[k][1]}
-    glabel = lambda m: ", ".join(GROUPS[k][0] for k in ("housing", "energy", "nuclear", "data_center") if k in m)
+    glabel = lambda m: ", ".join(GROUPS[k][0] for k in GROUPS if k in m)
     gid = lambda m: "g-" + "-".join(slug(k) for k in m)
     gcombos = defaultdict(list)
     for m in mixes:
@@ -179,10 +179,10 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 <form method="post" action="/api/subscribe">
 <label class="em">Email <input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
 <fieldset class="groups"><legend>Topics</legend>
-<label><input type="checkbox" name="groups" value="housing" checked> Housing</label>
-<label><input type="checkbox" name="groups" value="energy" checked> Energy <small>(includes nuclear)</small></label>
-<label><input type="checkbox" name="groups" value="nuclear"> Nuclear only <small>(skip if you ticked Energy)</small></label>
-<label><input type="checkbox" name="groups" value="data_center" checked> Data centers</label></fieldset>
+<label><input type="checkbox" name="groups" value="nuclear" checked> Nuclear</label>
+<label><input type="checkbox" name="groups" value="energy" checked> Energy <small>(solar, storage, wind, transmission, community power and more; includes nuclear)</small></label>
+<label><input type="checkbox" name="groups" value="data_center" checked> Data centers</label>
+<label><input type="checkbox" name="groups" value="housing" checked> Housing</label></fieldset>
 <label>Town <select name="town"><option value="">Every town</option>{"".join(f'<option>{e(t)}</option>' for t in sorted(towns))}</select></label>
 <label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
 <button type="submit">Sign up</button>
@@ -192,10 +192,10 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 <div class="pick"><label>Town <select id="at"><option value="">Every town</option></select></label>
 </div>
 <fieldset class="groups" id="ag"><legend>Topics</legend>
-<label><input type="checkbox" value="housing" checked> Housing</label>
-<label><input type="checkbox" value="energy" checked> Energy <small>(solar, storage, wind, transmission, community power, gas, hydro, nuclear, EV charging, efficiency)</small></label>
 <label><input type="checkbox" value="nuclear" checked> Nuclear <small>(part of Energy; tick only this for nuclear alone)</small></label>
-<label><input type="checkbox" value="data_center" checked> Data centers</label></fieldset>
+<label><input type="checkbox" value="energy" checked> Energy <small>(solar, storage, wind, transmission, community power, gas, hydro, nuclear, EV charging, efficiency)</small></label>
+<label><input type="checkbox" value="data_center" checked> Data centers</label>
+<label><input type="checkbox" value="housing" checked> Housing</label></fieldset>
 <p id="aout" class="note"></p></section>
 <section><h2>Statewide topics</h2><div class="tablebox"><table><thead><tr><th>Topic</th><th>Records</th><th>Towns</th><th>Subscribe</th></tr></thead>
 <tbody><tr><td><b>Energy siting</b> (nuclear, data centers, solar, storage, wind, transmission)</td><td class="n">{len(energy)}</td><td class="n">{len({i["town"] for i in energy})}</td><td>{feed_links("energy-siting")}</td></tr>{trows}</tbody></table></div></section>

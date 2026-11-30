@@ -35,7 +35,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 
 ## Commands
 
-- `pip install requests beautifulsoup4 lxml pymupdf openpyxl psutil` (plus `tesseract-ocr` for OCR).
+- `pip install requests beautifulsoup4 lxml pymupdf openpyxl psutil anthropic` (plus `tesseract-ocr` for OCR).
 - `python nhmeet.py crawl` (incremental), `python ocr.py`, `python report.py`, `python housing.py projects`, `python site.py`. The weekly job runs this sequence plus `housing.py fetch` and `housing.py dra`.
 
 ## Tests
@@ -56,14 +56,15 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 - One service, `web`, in Railway project `granite-docket`, with a volume at `/data`. Custom domain `granitedocket.starcube.tech` (CNAME and `_railway-verify` TXT in the `starcube.tech` zone, Google nameservers); `alerts.py`, `cal.py`, `alerts.js`, `pages_redirect.py` and `railway/send_digest.py` use it as the site address. It builds the root `Dockerfile` on every push to `main`. A volume mounts on one service only, so Caddy and the crawls share the container.
 - `railway/start.sh` starts Caddy, which serves `/data/site/current`, and runs `railway/crontab` with supercronic only when `CRON_ENABLED=1`.
 - `railway/run_job.sh weekly|daily [since_days]` runs the steps of `weekly.yml` / `daily.yml` against a clone of `main` at `/data/repo`. Each run builds the site, swaps it in, checkpoints the database and backs it up weekly to the `data` release, bundles `raw/` to `raw-archive` and then deletes it, emails the digest (`railway/send_digest.py`, SendGrid HTTPS API) and pushes `docs/`, `hits.csv` and `housing.db` to `main` last. A lock file keeps runs from overlapping. Logs are in `/data/logs`.
-- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, and optionally `DIGEST_PERIODS=weekly,daily`.
+- Variables: `GITHUB_TOKEN` (fine-grained, contents read/write on this repo), `CRON_ENABLED=1`, `SENDGRID_API_KEY`, `DIGEST_FROM`, `DIGEST_TO`, `ANTHROPIC_API_KEY` (digest summaries), and optionally `DIGEST_PERIODS=weekly,daily`.
 - Railway's network reaches about 40 town sites that refused connections from GitHub Actions. Sites behind a Cloudflare challenge (`blocked_bot_challenge`) stay skipped.
 - The job's push redeploys the service. A deploy while a job runs kills that job, so don't merge to `main` during the Monday crawl (07:00 to about 12:00 UTC).
 - Manual run: `railway ssh --service web`, then `nohup /app/railway/run_job.sh daily >/dev/null 2>&1 &` and watch `/data/logs`. For other towns or a longer look-back: `TOWNS="A,B,C" /app/railway/run_job.sh daily 120`. The container has no `ps`/`pgrep`; `flock -n /data/job.lock true` succeeds only when no job is running.
 
 ## Mail
 
-- The Railway weekly job emails `alerts.py digest` to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead. Email to subscribers stays with GD-22.
+- The Railway weekly job emails the digest (`digest.py`, text plus HTML) to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead. Email to subscribers stays with GD-22.
+- The digest groups records into Housing, Energy (nuclear, solar, battery storage, wind, transmission) and Data centers (`GROUPS` in `digest.py`; Nuclear is also its own group for alerts). Each item gets a one-line summary and a for / neutral / against signal from Claude Opus 5.5 (`summarize.py`, needs `ANTHROPIC_API_KEY`), cached per document and topic in the `summaries` table of `nh_meetings.db`, so each record is summarized once. Without the key or when a call fails, the item keeps its excerpt. The email labels summaries and signals as an AI read of the record; keep that label.
 
 ## Workflow
 

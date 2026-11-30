@@ -18,7 +18,7 @@ RUN curl -fsSL "https://github.com/cli/cli/releases/download/v${GH_VERSION}/gh_$
       | tar -xz -C /tmp \
  && mv /tmp/gh_${GH_VERSION}_linux_amd64/bin/gh /usr/local/bin/gh && rm -rf /tmp/gh_*
 COPY --from=caddy /usr/bin/caddy /usr/local/bin/caddy
-RUN pip install --no-cache-dir requests beautifulsoup4 lxml pymupdf openpyxl psutil
+RUN pip install --no-cache-dir requests beautifulsoup4 lxml pymupdf openpyxl psutil anthropic
 
 WORKDIR /app
 # The jobs run from a clone of main on the volume (/data/repo); the image carries only the runtime scripts and a

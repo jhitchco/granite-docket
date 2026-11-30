@@ -22,7 +22,7 @@ from collections import defaultdict
 from report import compile_cfg, snippets, CTX, NEAR
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-BASE = "https://granite-docket.up.railway.app"
+BASE = "https://granitedocket.starcube.tech"
 PAST, AHEAD = 60, 60       # meeting dates the alerts cover
 MIN_SCORE = 8              # same bar as the site's topic pages
 MAX_ENTRIES = 100

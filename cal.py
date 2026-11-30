@@ -13,7 +13,7 @@ Called from site.py.
 import datetime as dt, hashlib, os, re
 from collections import defaultdict
 
-BASE = "https://granite-docket.up.railway.app"
+BASE = "https://granitedocket.starcube.tech"
 PAST, AHEAD = 60, 120                      # days of meetings each feed carries
 BOARDS = ["planning", "zoning", "select_board", "town_meeting", "budget", "conservation", "energy", "economic_dev", "heritage_historic"]
 TIME = re.compile(r"(?<![\d:])(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.?\s?m\.?(?![a-z])", re.I)

@@ -10,13 +10,14 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 DB = os.path.join(ROOT, "nh_meetings.db")
 CTX = 220  # chars of context each side of a match
 NEAR = 400  # how close land-use words must be to a match to count as context
+CSV_TOPICS = ("nuclear", "data_center")  # hits.csv and report.html carry only these: Mettison reads hits.csv (nuclear rows)
 
 
 def compile_cfg(cfg, only):
     out = {}
     for key, t in cfg["topics"].items():
         if only and key not in only: continue
-        out[key] = dict(label=t["label"],
+        out[key] = dict(label=t["label"], group=t.get("group"), prefilter=t.get("prefilter"),
                         strong=re.compile("|".join(f"(?:{x})" for x in t["strong"]), re.I),
                         weak=re.compile("|".join(f"(?:{x})" for x in t["weak"]), re.I) if t["weak"] else None,
                         exclude=re.compile("|".join(f"(?:{x})" for x in t["exclude"]), re.I) if t["exclude"] else None)
@@ -38,12 +39,16 @@ def scan(conn, topics, zctx):
     conn.executescript("""DROP TABLE IF EXISTS hits;
       CREATE TABLE hits(doc_id INTEGER, topic TEXT, n_strong INTEGER, n_weak INTEGER, terms TEXT, zoning_context INTEGER, score REAL, snippets TEXT);""")
     zrx = re.compile("|".join(f"(?:{w})" for w in zctx), re.I)
+    # topics with an FTS prefilter only look at documents the index says can match, so new topics stay cheap
+    allow = {k: {r[0] for r in conn.execute("SELECT rowid FROM doc_fts WHERE doc_fts MATCH ?", (tp["prefilter"],))}
+             for k, tp in topics.items() if tp.get("prefilter")}
     rows = conn.execute("""SELECT d.id, t.text FROM documents d JOIN doc_text t ON t.id=d.id""").fetchall()
     conn.commit()
     n = 0
     for doc_id, text in rows:
         if not text: continue
         for key, tp in topics.items():
+            if key in allow and doc_id not in allow[key]: continue
             body = tp["exclude"].sub(" ", text) if tp["exclude"] else text
             strong = list(tp["strong"].finditer(body))
             if not strong: continue
@@ -68,8 +73,8 @@ def export(conn, topics):
     q = """SELECT h.topic, d.town, tw.county, d.board, d.doc_type, d.meeting_date, d.title, d.url, d.local_path,
                   h.n_strong, h.terms, h.zoning_context, h.score, h.snippets, d.id
            FROM hits h JOIN documents d ON d.id=h.doc_id LEFT JOIN towns tw ON tw.name=d.town
-           ORDER BY h.score DESC"""
-    rows = conn.execute(q).fetchall()
+           WHERE h.topic IN (%s) ORDER BY h.score DESC""" % ",".join("?" * len(CSV_TOPICS))
+    rows = conn.execute(q, CSV_TOPICS).fetchall()
     with open(os.path.join(ROOT, "hits.csv"), "w", newline="", encoding="utf8") as f:
         w = csv.writer(f)
         w.writerow(["topic", "town", "county", "board", "doc_type", "meeting_date", "title", "url", "local_file", "matches", "terms", "zoning_context_terms", "score", "first_snippet"])
@@ -80,7 +85,7 @@ def export(conn, topics):
     totals = conn.execute("SELECT count(*), count(DISTINCT town), min(meeting_date), max(meeting_date), sum(needs_ocr) FROM documents WHERE error IS NULL").fetchone()
     data = {
         "generated": dt.datetime.now().strftime("%Y-%m-%d %H:%M"),
-        "topics": {k: v["label"] for k, v in topics.items()},
+        "topics": {k: v["label"] for k, v in topics.items() if k in CSV_TOPICS},
         "totals": dict(zip(["docs", "towns_with_docs", "min_date", "max_date", "needs_ocr"], totals)),
         "hits": [dict(topic=r[0], town=r[1], county=r[2], board=r[3], type=r[4], date=r[5], title=r[6], url=r[7],
                       n=r[9], terms=r[10], z=r[11], score=r[12], snippets=json.loads(r[13])) for r in rows],
@@ -103,8 +108,8 @@ def main():
     n = scan(conn, topics, cfg["zoning_context"])
     m = export(conn, topics)
     print(f"{n} topic hits across documents; report.html + hits.csv written ({m} rows)")
-    for r in conn.execute("SELECT h.topic, d.town, count(*), max(h.score) FROM hits h JOIN documents d ON d.id=h.doc_id GROUP BY 1,2 ORDER BY 1, 4 DESC"):
-        print(r)
+    for r in conn.execute("SELECT topic, count(*), sum(score>=8 AND zoning_context>0) FROM hits GROUP BY 1 ORDER BY 2 DESC"):
+        print(f"{r[0]}: {r[1]} hits, {r[2]} on the site")
 
 
 if __name__ == "__main__":

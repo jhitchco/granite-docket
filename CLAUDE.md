@@ -16,9 +16,11 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 | Crawl, download, text extraction (OCR for scans) | `nhmeet.py crawl`, `ocr.py` | `nh_meetings.db`, `raw/<Town>/` |
 | Keyword scan and report | `report.py` (`keywords.json`) | `hits` table, `hits.csv`, `report.html` |
 | Housing data | `housing.py fetch`, `housing.py projects`, `housing.py dra` | `housing.db` (committed) |
-| Static site | `site.py` (calls `housing_site.py`, `maps.py`, `willing.py`) | `docs/` |
+| Static site | `site.py` (calls `housing_site.py`, `maps.py`, `energy.py`, `willing.py`) | `docs/` |
 | Hand-added documents | `import_inbox.py --publish` | files from `inbox/<Town>/` |
 | Original files to the PC archive | `pull_raw.py` (Windows scheduled task, Mondays) | `raw/` on the PC |
+
+Topics live in `keywords.json`, each with a `group` (energy, data_center; housing is alert-only in `alerts_keywords.json`). Energy subtopics: solar, battery storage, wind, transmission, community power, natural gas, hydropower, nuclear, EV charging, efficiency. `report.py` scores every topic into the `hits` table (topics with a `prefilter` FTS query skip documents that can't match), but `hits.csv` and `report.html` carry only nuclear and data centers. The Energy page (`energy.py`, `energy.js`) shades towns by record count; nuclear and data centers keep their own stance pages. A new energy subtopic needs a hand read of about 20 matching records before it ships.
 
 `housing.py dra` reads the NH DRA spreadsheets in `dra/`, which are downloaded by hand (revenue.nh.gov blocks scripts). Map inputs live in `mapdata/` (`insights_<topic>.json`, `big_builds.json`, `nh_towns.json`).
 
@@ -45,7 +47,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 ## Rules
 
 - Polite crawling: obey robots.txt, about 4 requests per second per town, never bypass bot challenges.
-- Mettison reads `hits.csv` and `mapdata/insights_nuclear.json` every 6 hours; don't rename or reshape them without updating Mettison.
+- Mettison reads `hits.csv` (nuclear rows only) and `mapdata/insights_nuclear.json` every 6 hours; don't rename or reshape them without updating Mettison.
 - "What they seem to be thinking" text is an AI read of records, not the town's words; keep it labeled that way.
 - Quotes on town-records pages link to their source. No generated answers presented as fact.
 - StarCube outreach material built on this data stays out of the public site and this repo. Ask Jeremy before referencing it.
@@ -64,7 +66,7 @@ Collects public meeting records (agendas, minutes, packets, warrants, notices) f
 ## Mail
 
 - The Railway weekly job emails the digest (`digest.py`, text plus HTML) to `DIGEST_TO` through the SendGrid HTTPS API (Railway Hobby blocks SMTP). Without the SendGrid variables it prints the digest instead. Email to subscribers stays with GD-22.
-- The digest groups records into Housing, Energy (nuclear, solar, battery storage, wind, transmission) and Data centers (`GROUPS` in `digest.py`; Nuclear is also its own group for alerts). Each item gets a one-line summary and a for / neutral / against signal from Claude Opus 5.5 (`summarize.py`, needs `ANTHROPIC_API_KEY`), cached per document and topic in the `summaries` table of `nh_meetings.db`, so each record is summarized once. Without the key or when a call fails, the item keeps its excerpt. The email labels summaries and signals as an AI read of the record; keep that label.
+- The digest groups records into Housing, Energy (every energy subtopic, nuclear included) and Data centers (`GROUPS` in `digest.py`; Nuclear is also its own group for alerts). Each item gets a one-line summary and a for / neutral / against signal from Claude Opus 5.5 (`summarize.py`, needs `ANTHROPIC_API_KEY`), cached per document and topic in the `summaries` table of `nh_meetings.db`, so each record is summarized once. Without the key or when a call fails, the item keeps its excerpt. The email labels summaries and signals as an AI read of the record; keep that label.
 
 ## Workflow
 

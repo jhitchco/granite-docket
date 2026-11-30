@@ -1,5 +1,5 @@
 {
-  "_comment": "Topics for report.py. Each term is a case-insensitive regex. 'weak' terms only count when a strong term of the same topic appears in the same document. 'exclude' regexes are blanked out before matching.",
+  "_comment": "Topics for report.py. Each term is a case-insensitive regex. 'weak' terms only count when a strong term of the same topic appears in the same document. 'exclude' regexes are blanked out before matching. Each topic has a group (energy, data_center, housing) that the Energy page, digest and alerts use. prefilter is an FTS query report.py uses to skip documents that cannot match; topics without one scan every document.",
   "topics": {
     "nuclear": {
       "label": "Nuclear / micro-nuclear",
@@ -37,7 +37,8 @@
         "Audubon Society of New Hampshire appeal",
         "polynuclear",
         "nuclear[- ](war|weapons?|arsenals?|missiles?|disarmament|non-?proliferation|freeze)\\w*"
-      ]
+      ],
+      "group": "energy"
     },
     "data_center": {
       "label": "Data centers",
@@ -62,7 +63,180 @@
         "(town|city|county|school|district)('s)? (own )?data cent(er|re)",
         "data cent(er|re) (switch|equipment|hardware|backup|migration)",
         "server room"
-      ]
+      ],
+      "group": "data_center"
+    },
+    "solar": {
+      "label": "Solar",
+      "strong": [
+        "solar (farm|array|facilit\\w*|project|installation|energy (system|facilit\\w*|project)|garden|field|ordinance|overlay)s?",
+        "photovoltaic",
+        "community solar",
+        "utility[- ]scale solar",
+        "ground[- ]mounted solar",
+        "commercial solar"
+      ],
+      "weak": [
+        "\\bsolar\\b",
+        "\\bPV\\b"
+      ],
+      "exclude": [
+        "passive solar",
+        "solar eclipse",
+        "solar system of",
+        "solar (powered|lights?) (sign|speed|crosswalk|flash)\\w*"
+      ],
+      "group": "energy",
+      "prefilter": "solar OR photovoltaic"
+    },
+    "battery_storage": {
+      "label": "Battery storage",
+      "strong": [
+        "battery (energy )?storage",
+        "\\bBESS\\b",
+        "energy storage (system|facilit\\w*|project|ordinance)s?",
+        "lithium[- ]ion batter(y|ies) (storage|facilit\\w*|system)s?"
+      ],
+      "weak": [
+        "energy storage",
+        "\\bbatter(y|ies)\\b"
+      ],
+      "exclude": [
+        "battery (backup|operated|powered) (radio|clock|sign)\\w*"
+      ],
+      "group": "energy",
+      "prefilter": "battery OR batteries OR BESS OR storage"
+    },
+    "wind": {
+      "label": "Wind",
+      "strong": [
+        "wind (turbine|farm|energy (system|facilit\\w*|project)|tower|power (project|facilit\\w*)|project|ordinance)s?",
+        "meteorological (tower|test tower)s?",
+        "small wind energy"
+      ],
+      "weak": [
+        "\\bturbines?\\b"
+      ],
+      "exclude": [
+        "wind chill",
+        "wind(storm| damage| event)",
+        "high winds?",
+        "wind energy systems?[\\s.…]*\\.{4,}[\\s.\\d]*"
+      ],
+      "group": "energy",
+      "prefilter": "wind OR meteorological"
+    },
+    "transmission": {
+      "label": "Transmission & substations",
+      "strong": [
+        "transmission (line|corridor|project|facilit\\w*)s?",
+        "(electric(al)?|utility|power) substations?",
+        "\\d{2,3}\\s?kV",
+        "high[- ]voltage (line|transmission)s?",
+        "Site Evaluation Committee",
+        "\\bSEC\\b (docket|application|certificate)"
+      ],
+      "weak": [
+        "\\bsubstations?\\b",
+        "right[- ]of[- ]way",
+        "\\bEversource\\b",
+        "\\bISO[- ]New England\\b"
+      ],
+      "exclude": [
+        "police substation",
+        "fire substation",
+        "transmission (of|repair|fluid|shop)",
+        "automatic transmission",
+        "(radio|television|microwave|telecommunications?|wireless|cellular|broadcast) transmission",
+        "electrical transmission towers",
+        "\\d+[- ]inch (water )?transmission( line| main)?",
+        "water transmission (line|main)s?",
+        "(pipelines|power\\s?lines),?\\s+(and\\s+)?(other\\s+)?transmission\\s+lines"
+      ],
+      "group": "energy",
+      "prefilter": "transmission OR substation OR substations OR kV OR \"site evaluation\" OR SEC"
+    },
+    "community_power": {
+      "label": "Community power",
+      "group": "energy",
+      "prefilter": "aggregation OR \"community power\"",
+      "strong": [
+        "community power (aggregation|program|plan|committee|coalition)s?",
+        "(electric|electricity|energy|municipal) aggregation",
+        "aggregation plan",
+        "Community Power Coalition"
+      ],
+      "weak": [
+        "net metering",
+        "\\bCPCNH\\b",
+        "default (electric|energy) (service|supply)"
+      ],
+      "exclude": []
+    },
+    "gas": {
+      "label": "Natural gas & pipelines",
+      "group": "energy",
+      "prefilter": "gas OR LNG OR compressor",
+      "strong": [
+        "natural gas (pipeline|line|expansion|main|service extension|compressor|facilit\\w*|plant)s?",
+        "gas (transmission )?pipelines?",
+        "compressor stations?",
+        "liquefied natural gas",
+        "(?-i:\\bLNG\\b)"
+      ],
+      "weak": [
+        "natural gas",
+        "Liberty Utilities"
+      ],
+      "exclude": []
+    },
+    "hydro": {
+      "label": "Hydropower",
+      "group": "energy",
+      "prefilter": "hydro OR hydroelectric OR hydropower OR FERC",
+      "strong": [
+        "hydro[- ]?(electric|power)\\w*",
+        "hydro (project|facilit\\w*|station|plant)s?",
+        "FERC licen[cs]e\\w*"
+      ],
+      "weak": [
+        "\\bdam\\b"
+      ],
+      "exclude": []
+    },
+    "ev_charging": {
+      "label": "EV charging",
+      "group": "energy",
+      "prefilter": "EV OR \"electric vehicle\" OR charging OR chargers",
+      "strong": [
+        "\\bEV charg\\w+",
+        "electric vehicle charg\\w+",
+        "(level 2|level 3|DC fast) charg\\w+"
+      ],
+      "weak": [
+        "charging stations?"
+      ],
+      "exclude": []
+    },
+    "efficiency": {
+      "label": "Efficiency & heat pumps",
+      "group": "energy",
+      "prefilter": "audit OR audits OR \"heat pump\" OR \"heat pumps\" OR geothermal OR efficiency OR LED OR PACE OR \"energy committee\" OR \"energy commission\"",
+      "strong": [
+        "energy audits?",
+        "heat pumps?",
+        "geothermal",
+        "energy efficiency (project|upgrade|improvement|grant)s?",
+        "LED street ?light\\w*",
+        "\\bC-?PACE\\b",
+        "energy (committee|commission) (report|recommend\\w*)"
+      ],
+      "weak": [
+        "energy committee",
+        "energy commission",
+        "weatheriz\\w+"
+      ],
+      "exclude": []
     }
   },
   "zoning_context": [

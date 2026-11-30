@@ -85,6 +85,15 @@ def job(kind, status, log):
                              + (f", {r['failed']} failed" if r.get("failed") else "") + ".")
         except (OSError, ValueError):
             lines.append("Weekly digest: not generated this run.")
+    try:  # weekly coverage: every crawlable town should have been visited in the last 7 days
+        c = sqlite3.connect("nh_meetings.db", timeout=30)
+        cut = (dt.datetime.now() - dt.timedelta(days=7)).isoformat(timespec="seconds")
+        stale, total = c.execute("""SELECT sum(crawled_at IS NULL OR crawled_at < ?), count(*) FROM towns
+                                    WHERE crawl_status NOT IN ('blocked_bot_challenge','no_website','robots_disallowed')""", (cut,)).fetchone()
+        lines.append(f"Coverage: {total - (stale or 0)} of {total} crawlable towns visited in the last 7 days"
+                     + (f"; {stale} waiting." if stale else ". All covered."))
+    except sqlite3.Error:
+        pass
     try:
         db = os.environ.get("SUBSCRIBERS_DB", os.path.join(DATA, "subscribers.db"))
         if os.path.exists(db):

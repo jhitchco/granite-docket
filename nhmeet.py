@@ -425,6 +425,7 @@ def main():
     ap.add_argument("--workers", type=int, default=16); ap.add_argument("--skip-done", action="store_true")
     ap.add_argument("--since-days", type=int, help="rolling window: only fetch documents dated within N days (unknown dates still fetched)")
     ap.add_argument("--max-minutes", type=float, help="stop starting new work after this many minutes")
+    ap.add_argument("--keep-order", action="store_true", help="crawl --towns in the order given (crawl_plan.py ranks them)")
     a = ap.parse_args()
     conn = db(); conn.executescript(SCHEMA); conn.commit()
     if a.cmd == "stats":
@@ -443,7 +444,11 @@ def main():
     # least recently crawled first: a run that hits --max-minutes skips the towns it reached last, and those then lead
     # the next run instead of being skipped every week (towns.json is in population order, ties keep it)
     last = dict(conn.execute("SELECT name,crawled_at FROM towns").fetchall())
-    T.sort(key=lambda t: last.get(t["name"]) or "")
+    if a.keep_order and a.towns:
+        rank = {x.strip(): i for i, x in enumerate(a.towns.split(","))}
+        T.sort(key=lambda t: rank.get(t["name"], len(rank)))
+    else:
+        T.sort(key=lambda t: last.get(t["name"]) or "")
     print(f"crawling {len(T)} towns since {a.since}", flush=True)
     with cf.ThreadPoolExecutor(a.workers) as ex:
         for name, res in ex.map(lambda t: crawl_town(t, a.since), T):

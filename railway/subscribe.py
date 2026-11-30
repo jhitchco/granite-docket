@@ -56,8 +56,7 @@ def limited(key, n, per):
 
 
 def slack(text):
-    """One line to #granitedocket (SLACK_WEBHOOK_URL), in the background so a slow Slack never delays the page.
-    Never includes the address: only choices and counts."""
+    """One line to #granitedocket (SLACK_WEBHOOK_URL), in the background so a slow Slack never delays the page."""
     url = os.environ.get("SLACK_WEBHOOK_URL")
     if not url: return
     def go():
@@ -120,7 +119,8 @@ def confirm(token):
     print(f"confirm {tag(row[0])}", flush=True)
     g, town, n = c.execute("SELECT groups, town, (SELECT count(*) FROM subscribers WHERE status='confirmed') FROM subscribers WHERE email=?", (row[0],)).fetchone()
     what = ", ".join(GROUPS[x] for x in GROUPS if x in (g or "").split(","))
-    slack(f":envelope_with_arrow: New weekly email subscriber: {what}, {town or 'every town'}. {n} confirmed in all.")
+    # #granitedocket is private to StarCube people under NDA, as the privacy page says (Jeremy, 2026-11-30)
+    slack(f":envelope_with_arrow: New weekly email subscriber: {row[0]} ({what}, {town or 'every town'}). {n} confirmed in all.")
     return "confirmed"
 
 

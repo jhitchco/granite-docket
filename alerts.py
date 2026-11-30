@@ -12,7 +12,7 @@ unchanged.
   docs/alerts/feeds/<town>--<topic>.xml  one town, one topic
   docs/alerts/data.json                  every alert item in the window (for digests and email delivery)
 
-  python alerts.py digest --period weekly [--town Bow] [--topic solar]   # text digest, ready for an email sender
+  python alerts.py digest --period weekly [--town Bow] [--topic energy]   # text digest (see digest.py)
 
 Feeds are deterministic: entry ids and dates come from the documents, never from the build time. An entry's <updated>
 is the day the crawler found the record (never in the future); its title carries the meeting date.
@@ -162,21 +162,9 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 
 
 def digest(period, town=None, topic=None, data_path=None):
-    """Plain-text digest: matches for meetings in the last day or week and the next two weeks, plus any record found
-    in that day or week (a notice for a meeting next month, minutes for one last month)."""
-    data = json.load(open(data_path or os.path.join(ROOT, "docs", "alerts", "data.json"), encoding="utf8"))
-    today = dt.date.today()
-    lo = (today - dt.timedelta(1 if period == "daily" else 7)).isoformat()
-    hi = (today + dt.timedelta(14)).isoformat()
-    sel = [i for i in data["items"] if (lo <= i["date"] <= hi or i.get("found", "") >= lo) and (not town or i["town"] == town)
-           and (not topic or i["topic"] == topic or (topic == "energy" and i["topic"] in ENERGY))]
-    head = f"Granite Docket {period} alert: {town or 'every town'}, {data['labels'].get(topic, 'energy siting' if topic == 'energy' else 'every topic')}"
-    lines = [head, f"{len(sel)} matches: meetings {lo} to {hi}, plus records found since {lo}", ""]
-    for i in sorted(sel, key=lambda i: i["date"]):
-        ahead = "upcoming meeting" if i["date"] > today.isoformat() else "meeting"
-        lines += [f"{ahead} {i['date']}{' (found ' + i['found'] + ')' if i.get('found', i['date']) != i['date'] else ''}  {i['town']} {i['board']} ({i['type']}): {i['label']}{'  [moratorium]' if i['moratorium'] else ''}",
-                  f"  ...{i['excerpt'][0][-120:]}[{i['excerpt'][1]}]{i['excerpt'][2][:120]}...", f"  {i['url']}", ""]
-    return "\n".join(lines)
+    """Plain-text digest (digest.py does the work; topic here is a group: housing, energy, nuclear, data_center)."""
+    import digest as d
+    return d.build(period, town, [topic] if topic else None, data_path, summaries=False)["text"]
 
 
 if __name__ == "__main__":

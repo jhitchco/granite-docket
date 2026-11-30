@@ -1,22 +1,23 @@
-"""Email the alerts digest through the Twilio SendGrid HTTPS API (Railway Hobby blocks SMTP).
+"""Email the alerts digest (digest.py: grouped, with Claude summaries) through the SendGrid HTTPS API (Railway Hobby blocks SMTP).
 
   python /app/railway/send_digest.py weekly|daily        run from the repo clone, after site.py
 
 Reads SENDGRID_API_KEY, DIGEST_FROM (a SendGrid-verified sender) and DIGEST_TO (comma-separated) from the
-environment, all set as Railway variables. Each recipient gets their own message, so nobody sees the others.
-With any of them missing it prints the digest and sends nothing. DIGEST_DRY_RUN=1 prints without sending.
+environment, all set as Railway variables; ANTHROPIC_API_KEY turns on the summaries (summarize.py). Each recipient
+gets their own message, so nobody sees the others. With any SendGrid variable missing it prints the digest and sends
+nothing. DIGEST_DRY_RUN=1 prints without sending (summaries are still written and cached).
 """
-import datetime as dt, os, subprocess, sys
+import datetime as dt, json, os, subprocess, sys
 
 import requests
 
-SITE = "https://granitedocket.starcube.tech/alerts/"
-
 
 def main(period):
-    text = subprocess.run([sys.executable, "alerts.py", "digest", "--period", period],
-                          capture_output=True, text=True, check=True, encoding="utf8").stdout
-    body = f"{text.rstrip()}\n\nAlerts page and feeds: {SITE}\n"
+    r = subprocess.run([sys.executable, "digest.py", period, "--json"], capture_output=True, text=True, encoding="utf8")
+    sys.stderr.write(r.stderr)
+    r.check_returncode()
+    out = json.loads(r.stdout)
+    body = out["text"]
     today = dt.date.today()
     subject = f"Granite Docket {period} digest, {today:%b} {today.day}, {today:%Y}"
     key, sender = os.environ.get("SENDGRID_API_KEY"), os.environ.get("DIGEST_FROM")
@@ -30,7 +31,7 @@ def main(period):
         "personalizations": [{"to": [{"email": a}]} for a in to],
         "from": {"email": sender, "name": "Granite Docket"},
         "subject": subject,
-        "content": [{"type": "text/plain", "value": body}],
+        "content": [{"type": "text/plain", "value": body}, {"type": "text/html", "value": out["html"]}],
         "tracking_settings": {"click_tracking": {"enable": False}, "open_tracking": {"enable": False}},
     }
     r = requests.post("https://api.sendgrid.com/v3/mail/send", json=payload, timeout=30,

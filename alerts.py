@@ -1,27 +1,17 @@
-"""Alerts: Atom feeds and digests for a town, a topic, or a town and topic.
+"""Alerts: the weekly email sign-up page and the alert items the digest is built from.
 
-Topics are the site topics in keywords.json (nuclear, data centers) plus the alert-only topics in
-alerts_keywords.json (solar, battery storage, wind, transmission, housing). Alert hits are computed here over a
-recent window and never written to the hits table or hits.csv, so the site's topic pages and Mettison's feed are
-unchanged.
+Topics are every keywords.json topic (nuclear, energy subtopics, data centers) plus housing from alerts_keywords.json.
+Alert items are computed here over a recent window and never written to the hits table or hits.csv.
 
-  docs/alerts/index.html                 sign-up page (feed links per topic, town, town + topic)
-  docs/alerts/feeds/topic-<topic>.xml    statewide, one topic
-  docs/alerts/feeds/energy-siting.xml    statewide, every energy and siting topic
-  docs/alerts/feeds/town-<town>.xml      one town, every topic
-  docs/alerts/feeds/<town>--<topic>.xml  one town, one topic
-  docs/alerts/feeds/g-<groups>.xml       statewide, any mix of the four alert groups (digest.GROUPS: housing, energy,
-  docs/alerts/feeds/<town>--g-<groups>.xml   nuclear, data centers), which the sign-up page builds from checkboxes
-  docs/alerts/data.json                  every alert item in the window (for digests and email delivery)
+  docs/alerts/index.html                 the weekly email sign-up form and the latest matches
+  docs/alerts/data.json                  every alert item in the window (digest.py builds the weekly email from it)
+  The RSS/Atom feeds were removed on 2026-11-30 (Jeremy: not needed; the weekly email and Slack cover alerts).
 
   python alerts.py digest --period weekly [--town Bow] [--topic energy]   # text digest (see digest.py)
 
-Feeds are deterministic: entry ids and dates come from the documents, never from the build time. An entry's <updated>
-is the day the crawler found the record (never in the future); its title carries the meeting date.
-Called from site.py.
+Each item's found date is the day the crawler found the record; date is the meeting date. Called from site.py.
 """
 import argparse, datetime as dt, hashlib, json, os, re, sqlite3
-from collections import defaultdict
 from report import compile_cfg, snippets, CTX, NEAR
 import dates
 
@@ -29,9 +19,6 @@ ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://granitedocket.starcube.tech"
 PAST, AHEAD = 60, 60       # meeting dates the alerts cover
 MIN_SCORE = 8              # same bar as the site's topic pages
-MAX_ENTRIES = 100
-ENERGY = ["nuclear", "data_center", "solar", "battery_storage", "wind", "transmission"]
-TOWN_TOPIC_FEEDS = ("nuclear", "data_center", "solar", "battery_storage", "wind", "transmission", "housing")
 MORATORIUM = re.compile(r"\bmoratori(um|a)\b", re.I)
 
 
@@ -83,99 +70,21 @@ def items(conn, today, clean_title):
     return out, {k: v["label"] for k, v in topics.items()}
 
 
-def x(s):
-    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
-
-
-def atom(fid, title, subtitle, link, entries, BOARD):
-    entries = entries[:MAX_ENTRIES]
-    updated = max((it["found"] for it in entries), default="2024-01-01") + "T12:00:00Z"
-    parts = ['<?xml version="1.0" encoding="utf-8"?>', '<feed xmlns="http://www.w3.org/2005/Atom">',
-             f"<id>tag:granite-docket,2026:{x(fid)}</id>", f"<title>{x(title)}</title>", f"<subtitle>{x(subtitle)}</subtitle>",
-             f'<link rel="alternate" href="{x(link)}"/>', f'<link rel="self" href="{x(BASE + "/alerts/feeds/" + fid + ".xml")}"/>',
-             f"<updated>{updated}</updated>", "<author><name>Granite Docket</name></author>"]
-    for it in entries:
-        pre, hit, post = it["excerpt"]
-        flag = "Moratorium mentioned. " if it["moratorium"] else ""
-        summary = f"{flag}...{pre}[{hit}]{post}..."
-        parts += ["<entry>", f"<id>tag:granite-docket,2026:{x(it['id'])}</id>",
-                  f"<title>{x(it['town'])} {x(BOARD.get(it['board'], it['board']))}: {x(it['label'])} (meeting {x(it['date'])})</title>",
-                  f'<link href="{x(it["url"])}"/>', f"<updated>{it['found']}T12:00:00Z</updated>",
-                  f'<category term="{x(it["topic"])}" label="{x(it["label"])}"/>',
-                  f"<summary>{x(summary)}</summary>", "</entry>"]
-    parts.append("</feed>")
-    return "\n".join(parts) + "\n"
-
-
 def build(conn, page, write, slug, e, BOARD, clean_title, towns):
+    """The alerts page (weekly email sign-up and the latest matches) and docs/alerts/data.json for the digest."""
     today = dt.date.today()
     its, labels = items(conn, today, clean_title)
-    by_topic, by_town, by_tt = defaultdict(list), defaultdict(list), defaultdict(list)
-    for it in its:
-        by_topic[it["topic"]].append(it); by_town[it["town"]].append(it); by_tt[(it["town"], it["topic"])].append(it)
-    for t, lab in labels.items():
-        write(f"alerts/feeds/topic-{slug(t)}.xml", atom(f"topic-{slug(t)}", f"{lab}: New Hampshire town meetings",
-              f"Town meeting records that mention {lab.lower()} with land-use context.", f"{BASE}/alerts/", by_topic.get(t, []), BOARD))
-    energy = [it for it in its if it["topic"] in ENERGY]
-    write("alerts/feeds/energy-siting.xml", atom("energy-siting", "Energy siting: New Hampshire town meetings",
-          "Every town record on nuclear, data centers, solar, battery storage, wind and transmission with land-use context.",
-          f"{BASE}/alerts/", energy, BOARD))
-    combos = defaultdict(list)
-    for town in towns:
-        s = slug(town)
-        write(f"alerts/feeds/town-{s}.xml", atom(f"town-{s}", f"{town} NH: tracked topics", f"Town meeting records in {town} on the tracked topics.",
-              f"{BASE}/civic/calendars/", by_town.get(town, []), BOARD))
-    # every town and topic pair gets a feed, empty or not, so people can subscribe before the first match. Topics added
-    # with the Energy page (GD-35) get per-town feeds only through the group feeds below, to keep the file count down.
-    for town in towns:
-        for t in [t for t in labels if t in TOWN_TOPIC_FEEDS]:
-            lst = by_tt.get((town, t), [])
-            write(f"alerts/feeds/{slug(town)}--{slug(t)}.xml", atom(f"{slug(town)}--{slug(t)}", f"{town} NH: {labels[t]}",
-                  f"Town meeting records in {town} on {labels[t].lower()}.", f"{BASE}/alerts/", lst, BOARD))
-            if lst: combos[town].append(t)
-        write(f"alerts/feeds/{slug(town)}--energy-siting.xml", atom(f"{slug(town)}--energy-siting", f"{town} NH: energy siting",
-              f"Town meeting records in {town} on energy and siting topics.", f"{BASE}/alerts/",
-              [i for i in by_town.get(town, []) if i["topic"] in ENERGY], BOARD))
-    # the four alert groups as checkboxes: one feed per distinct mix, statewide and per town. Energy includes nuclear,
-    # so a mix with energy never also names nuclear: 2 (housing) x 3 (no energy, nuclear only, energy) x 2 (data
-    # centers) - 1 empty = 11 mixes.
-    from digest import GROUPS
-    mixes = [k for k in ([h, en, d] for h in ("", "housing") for en in ("", "nuclear", "energy") for d in ("", "data_center"))]
-    mixes = [sorted(x for x in m if x) for m in mixes if any(m)]
-    gtopics = lambda m: {t for k in m for t in GROUPS[k][1]}
-    glabel = lambda m: ", ".join(GROUPS[k][0] for k in GROUPS if k in m)
-    gid = lambda m: "g-" + "-".join(slug(k) for k in m)
-    gcombos = defaultdict(list)
-    for m in mixes:
-        ts = gtopics(m)
-        write(f"alerts/feeds/{gid(m)}.xml", atom(gid(m), f"{glabel(m)}: New Hampshire town meetings",
-              f"Town meeting records on {glabel(m).lower()}.", f"{BASE}/alerts/", [i for i in its if i["topic"] in ts], BOARD))
-        for town in towns:
-            lst = [i for i in by_town.get(town, []) if i["topic"] in ts]
-            write(f"alerts/feeds/{slug(town)}--{gid(m)}.xml", atom(f"{slug(town)}--{gid(m)}", f"{town} NH: {glabel(m)}",
-                  f"Town meeting records in {town} on {glabel(m).lower()}.", f"{BASE}/alerts/", lst, BOARD))
-    for town in towns:
-        gcombos[town] = sorted(k for k in GROUPS if any(i["topic"] in GROUPS[k][1] for i in by_town.get(town, [])))
     write("alerts/data.json", json.dumps({"from": (today - dt.timedelta(PAST)).isoformat(), "labels": labels, "items": its},
                                          ensure_ascii=False, separators=(",", ":")))
-
-    def feed_links(fid):
-        url = f"{BASE}/alerts/feeds/{fid}.xml"
-        return f'<a href="feeds/{fid}.xml">Feed</a> · <a class="copy" data-url="{e(url)}" href="#">Copy link</a>'
-    trows = "".join(f'<tr><td>{e(labels[t])}</td><td class="n">{len(by_topic.get(t, []))}</td><td class="n">{len({i["town"] for i in by_topic.get(t, [])})}</td><td>{feed_links("topic-" + slug(t))}</td></tr>'
-                    for t in sorted(labels, key=lambda k: -len(by_topic.get(k, []))))
     recent = "".join([f"""<article class="ev"><div class="top"><span class="date">Meeting {e(i["date"])}</span><span class="chip">{e(i["label"])}</span>{'<span class="tag draft">Moratorium</span>' if i["moratorium"] else ""}</div>
 <div class="meta">{e(i["town"])} · {e(BOARD.get(i["board"], i["board"]))} · {e(i["type"])}</div>
 <p class="snip">…{e(i["excerpt"][0])}<mark>{e(i["excerpt"][1])}</mark>{e(i["excerpt"][2])}…</p><a class="doc" href="{e(i["url"])}" target="_blank" rel="noopener">Source: {e(i["title"])}</a></article>"""
                      for i in its if i["date"] <= today.isoformat()][:20])
-    picker = json.dumps({"towns": sorted(towns), "labels": labels, "combos": {t: sorted(v) for t, v in combos.items()},
-                         "groups": {k: v[0] for k, v in GROUPS.items()}, "gcombos": {t: v for t, v in gcombos.items() if v},
-                         "slugs": {t: slug(t) for t in list(towns) + list(labels)}})
-    body = f"""<header class="hd"><div class="eyebrow">Alerts</div><h1>Get alerts for a town and a topic</h1>
-<p class="lede">Follow what New Hampshire boards say about energy projects, data centers and housing. Pick a town (or every town), tick the topics you want, and add the feed to a feed reader. New matches show up as towns post agendas and minutes.</p>
-<p class="note">Get the weekly email below, or follow a feed in any feed reader. A match means a record names the topic near land-use words like ordinance, application or moratorium. Covers meetings {PAST} days back and {AHEAD} days ahead.</p></header>
-<section class="calbox signup" id="signup"><h2>Get the weekly email</h2>
-<p class="note">Every Monday: new records on the topics you pick, each with a one-line summary. <a href="../digest/index.html">See past digests</a>.</p>
+    body = f"""<header class="hd"><div class="eyebrow">Alerts</div><h1>Get the weekly email</h1>
+<p class="lede">Follow what New Hampshire boards say about nuclear, energy projects, data centers and housing. Pick the topics and a town (or every town), and every Monday you get the new records, each with a one-line summary.</p>
+<p class="note">A match means a record names the topic near land-use words like ordinance, application or moratorium. Covers meetings {PAST} days back and {AHEAD} days ahead. Meeting calendars are on <a href="../civic/calendars/index.html">Town records</a>.</p></header>
+<section class="calbox signup" id="signup"><h2>Sign up</h2>
+<p class="note"><a href="../digest/index.html">See past digests</a>.</p>
 <form method="post" action="/api/subscribe">
 <label class="em">Email <input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
 <fieldset class="groups"><legend>Topics</legend>
@@ -188,20 +97,8 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 <button type="submit">Sign up</button>
 <p class="note">We'll email you a link to confirm; nothing is sent until you do. We keep only your address and choices, never sell them or share them outside StarCube, and every email has a one-click unsubscribe. <a href="../privacy/index.html">Privacy</a>.</p>
 </form></section>
-<section class="calbox"><h2>Or follow a feed</h2>
-<div class="pick"><label>Town <select id="at"><option value="">Every town</option></select></label>
-</div>
-<fieldset class="groups" id="ag"><legend>Topics</legend>
-<label><input type="checkbox" value="nuclear" checked> Nuclear <small>(part of Energy; tick only this for nuclear alone)</small></label>
-<label><input type="checkbox" value="energy" checked> Energy <small>(solar, storage, wind, transmission, community power, gas, hydro, nuclear, EV charging, efficiency)</small></label>
-<label><input type="checkbox" value="data_center" checked> Data centers</label>
-<label><input type="checkbox" value="housing" checked> Housing</label></fieldset>
-<p id="aout" class="note"></p></section>
-<section><h2>Statewide topics</h2><div class="tablebox"><table><thead><tr><th>Topic</th><th>Records</th><th>Towns</th><th>Subscribe</th></tr></thead>
-<tbody><tr><td><b>Energy siting</b> (nuclear, data centers, solar, storage, wind, transmission)</td><td class="n">{len(energy)}</td><td class="n">{len({i["town"] for i in energy})}</td><td>{feed_links("energy-siting")}</td></tr>{trows}</tbody></table></div></section>
-<section><h2>Latest matches</h2><div class="ares">{recent or '<p class="empty">No matches in the window.</p>'}</div></section>
-<script>window.ALERTS={picker};</script><script src="../assets/alerts.js?v={today:%Y%m%d}"></script>"""
-    write("alerts/index.html", page("Alerts · Granite Docket", 1, body, "Alerts for New Hampshire town meetings by town and topic"))
+<section><h2>Latest matches</h2><div class="ares">{recent or '<p class="empty">No matches in the window.</p>'}</div></section>"""
+    write("alerts/index.html", page("Alerts · Granite Docket", 1, body, "Weekly email alerts for New Hampshire town meetings by topic and town"))
     signup_pages(page, write, e)
     return its
 

@@ -126,7 +126,6 @@ def main():
     os.makedirs(os.path.join(OUT, "assets"))
     shutil.copy(os.path.join(ROOT, "site.css"), os.path.join(OUT, "assets", "site.css"))
     shutil.copy(os.path.join(ROOT, "civic.js"), os.path.join(OUT, "assets", "civic.js"))
-    shutil.copy(os.path.join(ROOT, "alerts.js"), os.path.join(OUT, "assets", "alerts.js"))
     shutil.copy(os.path.join(ROOT, "energy.js"), os.path.join(OUT, "assets", "energy.js"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     maps.assets(OUT)
@@ -227,7 +226,7 @@ def main():
     import cal  # .ics meeting calendars per town and board, plus statewide hearings
     feeds, cal_links = cal.build(conn, page, write, slug, e, BOARD, civic.clean_title, towns)
     civic.build(conn, OUT, page, write, slug, e, BOARD, report_url, feeds, cal_links)
-    import alerts  # Atom alert feeds by town and topic, plus the sign-up page
+    import alerts  # the weekly email sign-up page and docs/alerts/data.json for the digest
     alerts.build(conn, page, write, slug, e, BOARD, civic.clean_title, towns)
     import warrants  # town meeting warrant guide, article by article
     warrants.build(conn, page, write, slug, e)

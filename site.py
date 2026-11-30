@@ -43,7 +43,7 @@ def page(title, depth, body, desc=""):
 <title>{e(title)}</title><meta name="description" content="{e(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;800&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="{up}assets/site.css?v={dt.date.today():%Y%m%d}"></head><body>
-<nav class="bar"><div class="in"><a class="brand" href="{up}index.html">{NAME}</a><span class="links"><a href="{up}topics/data-centers/index.html">Data centers</a><a href="{up}topics/nuclear/index.html">Nuclear</a><a href="{up}housing/index.html">Housing</a><a href="{up}civic/index.html">Town records</a><a href="{up}alerts/index.html">Alerts</a><a href="{up}coverage/index.html">Coverage</a></span></div></nav>
+<nav class="bar"><div class="in"><a class="brand" href="{up}index.html">{NAME}</a><span class="links"><a href="{up}topics/energy/index.html">Energy</a><a href="{up}topics/data-centers/index.html">Data centers</a><a href="{up}housing/index.html">Housing</a><a href="{up}civic/index.html">Town records</a><a href="{up}alerts/index.html">Alerts</a><a href="{up}coverage/index.html">Coverage</a></span></div></nav>
 <main class="wrap">{body}</main>
 <footer class="wrap foot">Built from agendas, minutes, packets and warrants posted by New Hampshire municipalities. Excerpts are quoted from public records; open the linked document before relying on one. Topic definitions and scoring are ours.</footer>
 </body></html>"""
@@ -88,7 +88,7 @@ def main():
     first = dates.first_crawl(conn)
     for r in conn.execute("""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.terms,h.score,h.snippets,d.sha256,d.fetched_at
                              FROM hits h JOIN documents d ON d.id=h.doc_id WHERE h.score>=? AND h.zoning_context>0
-                             ORDER BY length(d.url)""", (MIN_SCORE,)):
+                             AND h.topic IN ('nuclear','data_center') ORDER BY length(d.url)""", (MIN_SCORE,)):  # energy subtopics: energy.py
         if (r[0], r[10]) in seen_sha: continue
         seen_sha.add((r[0], r[10]))
         events.append(dict(topic=r[0], town=r[1], board=r[2], type=r[3], date=dates.meeting(r[4], r[3], today),
@@ -138,6 +138,7 @@ def main():
     shutil.copy(os.path.join(ROOT, "site.css"), os.path.join(OUT, "assets", "site.css"))
     shutil.copy(os.path.join(ROOT, "civic.js"), os.path.join(OUT, "assets", "civic.js"))
     shutil.copy(os.path.join(ROOT, "alerts.js"), os.path.join(OUT, "assets", "alerts.js"))
+    shutil.copy(os.path.join(ROOT, "energy.js"), os.path.join(OUT, "assets", "energy.js"))
     open(os.path.join(OUT, ".nojekyll"), "w").close()
     maps.assets(OUT)
 
@@ -158,6 +159,10 @@ def main():
             auto_stance=lambda k, town, evs: stance_of(k, town, [dict(x, snippets=x["snippets"]) for x in evs])[0]))
         topic_cards.append((key, label, tslug, desc, nt, ne, nr, [(0, 0, t) for t in top]))
         write(f"topics/{tslug}/index.html", page(f"{label} in New Hampshire · {NAME}", 2, body, desc))
+    import energy  # every energy subtopic on one map (nuclear's stance page above stays)
+    body, nt, ne, nr, top = energy.page(conn, e, slug, BOARD)
+    write("topics/energy/index.html", page(f"Energy in New Hampshire · {NAME}", 2, body, energy.DESC))
+    topic_cards.insert(0, ("energy", "Energy", "energy", energy.DESC, nt, ne, nr, [(0, 0, t) for t in top]))
 
     # ---- town pages
     for t in towns.values():
@@ -210,7 +215,7 @@ def main():
     upcoming = sorted((x for x in events if (x.get("date") or "") > today.isoformat()), key=lambda x: x["date"])
     held = sorted((x for x in events if x.get("date") and x["date"] <= today.isoformat()), key=lambda x: (x["date"], x.get("found") or ""), reverse=True)
     body = f"""<header class="hd hero"><div class="eyebrow">New Hampshire · municipal public record</div><h1>{NAME}</h1>
-<p class="lede">What New Hampshire's planning boards, zoning boards, select boards and town meetings have put on the record about data centers and nuclear energy. Read from the towns' own agendas, minutes and warrants.</p></header>
+<p class="lede">What New Hampshire's planning boards, zoning boards, select boards and town meetings have put on the record about energy (solar, storage, wind, transmission, community power, nuclear and more) and data centers. Read from the towns' own agendas, minutes and warrants.</p></header>
 {progress}<div class="stats"><div><b>{total_docs:,}</b><span>meeting documents read</span></div><div><b>{sum(1 for t in towns.values() if t["status"] == "done")} / {len(towns)}</b><span>municipalities crawled</span></div>
 <div><b>{len({ev["town"] for ev in events})}</b><span>towns on the record</span></div><div><b>{e(span[0] or "?")} → {e(span[1] or "?")}</b><span>meeting dates</span></div></div>
 <section><h2>Topics</h2><div class="tcards">{tcards}</div></section>

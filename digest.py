@@ -14,7 +14,8 @@ SITE = "https://granitedocket.starcube.tech"
 # The four alert groups. Nuclear is part of Energy; it is its own group too, for people who only want nuclear.
 GROUPS = {
     "housing": ("Housing", ["housing"]),
-    "energy": ("Energy", ["nuclear", "solar", "battery_storage", "wind", "transmission"]),
+    "energy": ("Energy", ["nuclear", "solar", "battery_storage", "wind", "transmission", "community_power", "gas", "hydro",
+                          "ev_charging", "efficiency"]),
     "nuclear": ("Nuclear", ["nuclear"]),
     "data_center": ("Data centers", ["data_center"]),
 }

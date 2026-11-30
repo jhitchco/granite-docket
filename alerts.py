@@ -31,6 +31,7 @@ PAST, AHEAD = 60, 60       # meeting dates the alerts cover
 MIN_SCORE = 8              # same bar as the site's topic pages
 MAX_ENTRIES = 100
 ENERGY = ["nuclear", "data_center", "solar", "battery_storage", "wind", "transmission"]
+TOWN_TOPIC_FEEDS = ("nuclear", "data_center", "solar", "battery_storage", "wind", "transmission", "housing")
 MORATORIUM = re.compile(r"\bmoratori(um|a)\b", re.I)
 
 
@@ -124,9 +125,10 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
         s = slug(town)
         write(f"alerts/feeds/town-{s}.xml", atom(f"town-{s}", f"{town} NH: tracked topics", f"Town meeting records in {town} on the tracked topics.",
               f"{BASE}/civic/calendars/", by_town.get(town, []), BOARD))
-    # every town and topic pair gets a feed, empty or not, so people can subscribe before the first match
+    # every town and topic pair gets a feed, empty or not, so people can subscribe before the first match. Topics added
+    # with the Energy page (GD-35) get per-town feeds only through the group feeds below, to keep the file count down.
     for town in towns:
-        for t in labels:
+        for t in [t for t in labels if t in TOWN_TOPIC_FEEDS]:
             lst = by_tt.get((town, t), [])
             write(f"alerts/feeds/{slug(town)}--{slug(t)}.xml", atom(f"{slug(town)}--{slug(t)}", f"{town} NH: {labels[t]}",
                   f"Town meeting records in {town} on {labels[t].lower()}.", f"{BASE}/alerts/", lst, BOARD))
@@ -177,7 +179,7 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 </div>
 <fieldset class="groups" id="ag"><legend>Topics</legend>
 <label><input type="checkbox" value="housing" checked> Housing</label>
-<label><input type="checkbox" value="energy" checked> Energy <small>(nuclear, solar, battery storage, wind, transmission)</small></label>
+<label><input type="checkbox" value="energy" checked> Energy <small>(solar, storage, wind, transmission, community power, gas, hydro, nuclear, EV charging, efficiency)</small></label>
 <label><input type="checkbox" value="nuclear" checked> Nuclear <small>(part of Energy; tick only this for nuclear alone)</small></label>
 <label><input type="checkbox" value="data_center" checked> Data centers</label></fieldset>
 <p id="aout" class="note"></p></section>

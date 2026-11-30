@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1b37e354ed88951ba691@granite-docket
+DTSTAMP:20261130T071925Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+TRANSP:TRANSPARENT
+SUMMARY:Merrimack Budget / CIP
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1016
+ 2026-287
+DESCRIPTION:Minutes: Oct 16\, 2026 Trustees of Trust Funds Regular Meeting 
+ Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedMinutes/
+ _10162026-287\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:8e08b822406306595fba@granite-docket
 DTSTAMP:20261103T092958Z
 DTSTART;TZID=America/New_York:20261021T190000

@@ -208,6 +208,21 @@ DESCRIPTION:Agenda: November 10\, 2026 Agenda · January 6\, 2026 January 2
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:29a9e7562f0025250794@granite-docket
+DTSTAMP:20261130T091635Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Strafford Town meeting / warrant
+LOCATION:Strafford\, NH
+URL:https://strafford.nh.gov/wp-content/uploads/2026/11/SB20261110.pdf
+DESCRIPTION:Warrant: November 10\, 2026 · January 6\, 2026 January 20\, 20
+ 26 February 3\, 2026 February 10\, 2026 Budget Heari\nhttps://strafford.nh
+ .gov/wp-content/uploads/2026/11/SB20261110.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:6cc0a7757500fb06beea@granite-docket
 DTSTAMP:20261123T084353Z
 DTSTART;TZID=America/New_York:20261119T183000
@@ -219,5 +234,20 @@ URL:https://strafford.nh.gov/wp-content/uploads/2026/11/ZBA20261119Agenda.p
 DESCRIPTION:Agenda: November 19\, 2026 Agenda\nhttps://strafford.nh.gov/wp-
  content/uploads/2026/11/ZBA20261119Agenda.pdf\n\nFrom the town's posted re
  cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:78e4bbfbf3ec92c49ecd@granite-docket
+DTSTAMP:20261130T091635Z
+DTSTART;TZID=America/New_York:20261124T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Strafford Town meeting / warrant
+LOCATION:Strafford\, NH
+URL:https://strafford.nh.gov/wp-content/uploads/2026/11/SB20261124Agenda.pd
+ f
+DESCRIPTION:Agenda: November 24\, 2026 Agenda · January 6\, 2026 January 2
+ 0\, 2026 February 3\, 2026 February 10\, 2026 Budge\nhttps://strafford.nh.
+ gov/wp-content/uploads/2026/11/SB20261124Agenda.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

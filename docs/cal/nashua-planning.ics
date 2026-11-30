@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nashua Planning board
+X-WR-CALDESC:Planning board meetings in Nashua\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4b8de8e21e09bb21e3ec@granite-docket
+DTSTAMP:20261130T091047Z
+DTSTART;TZID=America/New_York:20261001T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14718,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2026-10-01 20261001 NCPB Agenda A
+ mended\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStre
+ am(fileId=14718\,plainText=false)\n\nNotice: Planning Board Notice 2026-10
+ -01 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingF
+ ileStream(fileId=14593\,plainText=false)\n\nMinutes: Planning Board Minute
+ s 2026-10-01 20261001 NCPB Minutes\nhttps://nashuanh.api.civicclerk.com/v1
+ /Meetings/GetMeetingFileStream(fileId=14767\,plainText=false)\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d68999db477984e6110a@granite-docket
+DTSTAMP:20261130T091017Z
+DTSTART;TZID=America/New_York:20261002T083000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14621,plainText=false)
+DESCRIPTION:Agenda: Local Emergency Planning Committee Agenda 2026-10-02 Fa
+ ll 2026 LEPC Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=14621\,plainText=false)\n\nNotice: Local Emergency 
+ Planning Committee Notice 2026-10-02 Fall 2026 LEPC Notice\nhttps://nashua
+ nh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14655\,plain
+ Text=false)\n\nMinutes: Local Emergency Planning Committee Minutes 2026-10
+ -02 Fall 2026 LEPC Meeting Minutes\nhttps://nashuanh.api.civicclerk.com/v1
+ /Meetings/GetMeetingFileStream(fileId=14748\,plainText=false)\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3ef0c25eaa77a0765a08@granite-docket
+DTSTAMP:20261130T090046Z
+DTSTART;TZID=America/New_York:20261014T170000
+DURATION:PT2H
+SUMMARY:Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14799,plainText=false)
+DESCRIPTION:Agenda: Greeley Park Advisory Committee Agenda 2026-10-14 Greel
+ ey Park Advisory Committee Meeting Agenda\nhttps://nashuanh.api.civicclerk
+ .com/v1/Meetings/GetMeetingFileStream(fileId=14799\,plainText=false)\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:baafe77897f2a58bd79e@granite-docket
+DTSTAMP:20261130T085906Z
+DTSTART;TZID=America/New_York:20261015T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14742,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2026-10-15 20261015 NCPB Agenda -
+  Amended\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=14742\,plainText=false)\n\nNotice: Planning Board Notice 2026-
+ 10-15 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
+ gFileStream(fileId=14723\,plainText=false)\n\nMinutes: Planning Board Minu
+ tes 2026-10-15 20261015 NCPB Minutes\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=15046\,plainText=false)\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2261e6ce9b3006df98a1@granite-docket
+DTSTAMP:20261130T085656Z
+DTSTART;TZID=America/New_York:20261020T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14811,plainText=false)
+DESCRIPTION:Agenda: Planning & Economic Development Committee Agenda 2026-1
+ 0-20 Planning and Economic Development Commit\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14811\,plainText=false)\n
+ \nNotice: Planning & Economic Development Committee Notice 2026-10-20 Plan
+ ning and Economic Development Commit\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=14824\,plainText=false)\n\nMinutes
+ : Planning & Economic Development Committee Minutes 2026-10-20 Planning an
+ d Economic Development - 10/\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
+ ngs/GetMeetingFileStream(fileId=14841\,plainText=false)\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c274f71b48fc4a666552@granite-docket
+DTSTAMP:20261130T084506Z
+DTSTART;TZID=America/New_York:20261105T190000
+DURATION:PT2H
+SUMMARY:Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14892,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2026-11-05 20261105 NCPB Agenda -
+  cancelled\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=14892\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:19c5cef78539207e4a17@granite-docket
+DTSTAMP:20261130T083806Z
+DTSTART;TZID=America/New_York:20261117T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15035,plainText=false)
+DESCRIPTION:Agenda: Planning & Economic Development Committee Agenda 2026-1
+ 1-17 Planning and Economic Development Commit\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15035\,plainText=false)\n
+ \nNotice: Planning & Economic Development Committee Notice 2026-11-17 Plan
+ ning and Economic Development Commit\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=15032\,plainText=false)\n\nMinutes
+ : Planning & Economic Development Committee Minutes 2026-11-17 Planning an
+ d Economic Development Commi\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
+ ngs/GetMeetingFileStream(fileId=15086\,plainText=false)\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0cb333090c9a1210c8@granite-docket
+DTSTAMP:20261130T083355Z
+DTSTART;TZID=America/New_York:20261119T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14998,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2026-11-19 20261119 NCPB Agenda -
+  Amended\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=14998\,plainText=false)\n\nNotice: Planning Board Notice 2026-
+ 11-19 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
+ gFileStream(fileId=14963\,plainText=false)\n\nMinutes: Planning Board Minu
+ tes 2026-11-19 20261119 NCPB Minutes\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=15152\,plainText=false)\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:42d65d80501708545b39@granite-docket
+DTSTAMP:20261130T082605Z
+DTSTART;TZID=America/New_York:20261203T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15091,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2026-12-03 20261203 NCPB Agenda\n
+ https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
+ d=15091\,plainText=false)\n\nNotice: Planning Board Notice 2026-12-03 Affi
+ davit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=15092\,plainText=false)\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

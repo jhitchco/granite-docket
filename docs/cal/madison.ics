@@ -27,6 +27,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2be5d870ab26e376b6ca@granite-docket
+DTSTAMP:20261130T101015Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+TRANSP:TRANSPARENT
+SUMMARY:Madison Conservation commission
+LOCATION:Madison\, NH
+URL:https://www.madison-nh.org/wp-content/uploads/2026/11/Conservation-10-0
+ 1-26-FINAL.pdf
+DESCRIPTION:Minutes: October 1\, 2026 · Contact the Town Clerk’s Office 
+ at 603-367-9931 (x305 or x310) or clerk@madison-nh\nhttps://www.madison-nh
+ .org/wp-content/uploads/2026/11/Conservation-10-01-26-FINAL.pdf\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
 UID:101364fd49261f95d8e7@granite-docket
 DTSTAMP:20261103T113614Z
 DTSTART;VALUE=DATE:20261006
@@ -42,8 +58,24 @@ DESCRIPTION:Minutes: October 6\, 2026 · 2025-2026 Advisory Budget Committe
  osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:8f459ced6b208a285353@granite-docket
+DTSTAMP:20261130T101006Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Madison Planning board
+LOCATION:Madison\, NH
+URL:https://www.madison-nh.org/wp-content/uploads/2026/11/PB-10-7-26-FINAL.
+ pdf
+DESCRIPTION:Minutes: January 7\, 2026 February 4\, 2026 March 4\, 2026 Apri
+ l 1\, 2026 May 6\, 2026 June 3\, 2026 July 1\, 2026 A\nhttps://www.madison
+ -nh.org/wp-content/uploads/2026/11/PB-10-7-26-FINAL.pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:0eebf66c8e3ada1f9a13@granite-docket
-DTSTAMP:20261103T113259Z
+DTSTAMP:20261130T101005Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 TRANSP:TRANSPARENT
@@ -52,13 +84,16 @@ LOCATION:Madison\, NH
 URL:https://www.madison-nh.org/wp-content/uploads/2026/10/2026-10-13-Agenda
  .pdf
 DESCRIPTION:Agenda: October 13\, 2026\nhttps://www.madison-nh.org/wp-conten
- t/uploads/2026/10/2026-10-13-Agenda.pdf\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+ t/uploads/2026/10/2026-10-13-Agenda.pdf\n\nMinutes: November 3\, 2026 Octo
+ ber 27\, 2026 October 13\, 2026 September 29\, 2026 September 17\, 2026 Se
+ ptember 1\nhttps://www.madison-nh.org/wp-content/uploads/2026/11/BOS-10-13
+ -26.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:2a58b63c1c041290404f@granite-docket
-DTSTAMP:20261103T113259Z
+DTSTAMP:20261130T101005Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 TRANSP:TRANSPARENT
@@ -67,8 +102,25 @@ LOCATION:Madison\, NH
 URL:https://www.madison-nh.org/wp-content/uploads/2026/10/2026-10-27-Agenda
  .pdf
 DESCRIPTION:Agenda: October 27\, 2026\nhttps://www.madison-nh.org/wp-conten
- t/uploads/2026/10/2026-10-27-Agenda.pdf\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+ t/uploads/2026/10/2026-10-27-Agenda.pdf\n\nMinutes: November 3\, 2026 Octo
+ ber 27\, 2026 October 13\, 2026 September 29\, 2026 September 17\, 2026 Se
+ ptember 1\nhttps://www.madison-nh.org/wp-content/uploads/2026/11/BOS-10-27
+ -26.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2f89601f22c25b9c3c4f@granite-docket
+DTSTAMP:20261130T101004Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Madison Select board / council
+LOCATION:Madison\, NH
+URL:https://www.madison-nh.org/wp-content/uploads/2026/11/BOS-11-3-26.pdf
+DESCRIPTION:Minutes: November 3\, 2026 October 27\, 2026 October 13\, 2026 
+ September 29\, 2026 September 17\, 2026 September 1\nhttps://www.madison-n
+ h.org/wp-content/uploads/2026/11/BOS-11-3-26.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:73e30298aed42a1c1fe1@granite-docket
@@ -84,6 +136,20 @@ DESCRIPTION:Agenda: November 10\, 2026\nhttps://www.madison-nh.org/wp-conte
  nt/uploads/2026/11/2026-11-10-Agenda.pdf\n\nFrom the town's posted records
   via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:abbaf6e6a6ed86c838e9@granite-docket
+DTSTAMP:20261130T101002Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Madison Select board / council
+LOCATION:Madison\, NH
+URL:https://www.madison-nh.org/wp-content/uploads/2026/11/2026-11-24-Agenda
+ .pdf
+DESCRIPTION:Agenda: November 24\, 2026\nhttps://www.madison-nh.org/wp-conte
+ nt/uploads/2026/11/2026-11-24-Agenda.pdf\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a41351cdbdc0a9d69fae@granite-docket

@@ -278,6 +278,19 @@ DESCRIPTION:Agenda: Most Recent Agenda\nhttps://www.concordnh.gov/Archive.a
  ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:f1d885204a5741689735@granite-docket
+DTSTAMP:20261130T080726Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://concordnh.gov/Archive.aspx?AMID=217&Type=Recent
+DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
+ x?AMID=217&Type=Recent\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c0719b86d9381e680469@granite-docket
 DTSTAMP:20261109T084142Z
 DTSTART;TZID=America/New_York:20261028T170000
@@ -357,6 +370,18 @@ DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
  Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:6e94e406087d09b00e99@granite-docket
+DTSTAMP:20261130T080658Z
+DTSTART;TZID=America/New_York:20261124T170000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://concordnh.gov/Archive.aspx?AMID=216&Type=Recent
+DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
+ AMID=216&Type=Recent\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ae45ef1635247f76e121@granite-docket
 DTSTAMP:20261123T071518Z
 DTSTART;VALUE=DATE:20270104
@@ -388,17 +413,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:242f4dfc2598a39e91e3@granite-docket
-DTSTAMP:20261130T022059Z
+DTSTAMP:20261130T083121Z
 DTSTART;TZID=America/New_York:20270113T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Concord Conservation commission
 LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/DocumentCenter/View/26993/Conservation-Commis
- sion-2027-Meeting-Dates
-DESCRIPTION:Notice: 2027 Conservation Commission Meeting Dates\nhttps://www
- .concordnh.gov/DocumentCenter/View/26993/Conservation-Commission-2027-Meet
- ing-Dates\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+URL:https://concordnh.gov/DocumentCenter/View/26993/Conservation-Commission
+ -2027-Meeting-Dates
+DESCRIPTION:Notice: 2027 Conservation Commission Meeting Dates\nhttps://con
+ cordnh.gov/DocumentCenter/View/26993/Conservation-Commission-2027-Meeting-
+ Dates\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

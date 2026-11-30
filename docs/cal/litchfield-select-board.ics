@@ -230,7 +230,7 @@ DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:e31ef61377186ce888e8@granite-docket
-DTSTAMP:20261123T072315Z
+DTSTAMP:20261130T071828Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
@@ -238,8 +238,10 @@ SUMMARY:Litchfield Select board / council
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-984
 DESCRIPTION:Agenda: Heritage Commission Regular Meeting (PDF)\nhttps://litc
- hfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-984\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
+ hfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-984\n\nMinutes: Nov 19
+ \, 2026 Heritage Commission Regular Meeting (PDF)\nhttps://litchfieldnh.go
+ v/AgendaCenter/ViewFile/Minutes/_11192026-984\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d6fcd7e54c2dc3687be@granite-docket
@@ -252,5 +254,17 @@ URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-985
 DESCRIPTION:Agenda: Board of Selectmen Regular Meeting (PDF)\nhttps://litch
  fieldnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-985\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:baf1ac0e76cfa962ab13@granite-docket
+DTSTAMP:20261130T071858Z
+DTSTART;TZID=America/New_York:20261124T193000
+DURATION:PT2H
+SUMMARY:Litchfield Select board / council
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-986
+DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
+ /AgendaCenter/ViewFile/Agenda/_11242026-986\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

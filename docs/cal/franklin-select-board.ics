@@ -168,6 +168,21 @@ DESCRIPTION:Agenda: City Council Agenda 2026-11-17 2026-11-17 CC Agenda\nht
  s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:43909c2ffe4244723acf@granite-docket
+DTSTAMP:20261130T083806Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Franklin Select board / council
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=429,plainText=false)
+DESCRIPTION:Minutes: Legislative Committee Minutes 2026-11-19 2026-11-19 Le
+ gislative minutes draft\nhttps://franklinnh.api.civicclerk.com/v1/Meetings
+ /GetMeetingFileStream(fileId=429\,plainText=false)\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:43bc607501d1dbf74f8a@granite-docket
 DTSTAMP:20261123T081824Z
 DTSTART;TZID=America/New_York:20261207T180000

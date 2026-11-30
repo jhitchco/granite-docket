@@ -1,0 +1,346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nashua Select board / council
+X-WR-CALDESC:Select board / council meetings in Nashua\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:7af2a4f0b5c3502accca@granite-docket
+DTSTAMP:20261130T090847Z
+DTSTART;TZID=America/New_York:20261006T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14727,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-10-06 Special Board of Al
+ dermen - Public Hearing R-26-059 060 061 062 \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14727\,plainText=false)\n
+ \nNotice: Board of Aldermen Notice 2026-10-06 Board of Aldermen - Public H
+ earing - R-26-059\, 060\, 061\, 062\, 06\nhttps://nashuanh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=14652\,plainText=false)\n\nMin
+ utes: Board of Aldermen Minutes 2026-10-06 Special Board of Aldermen - Pub
+ lic Hearing - 10/06/26 verbatim \nhttps://nashuanh.api.civicclerk.com/v1/M
+ eetings/GetMeetingFileStream(fileId=15089\,plainText=false)\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:103d09876d24bccc1e58@granite-docket
+DTSTAMP:20261130T090257Z
+DTSTART;TZID=America/New_York:20261013T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14781,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-10-13 Board of Aldermen -
+  10/13/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeti
+ ngFileStream(fileId=14781\,plainText=false)\n\nNotice: Board of Aldermen N
+ otice 2026-10-13 Board of Alderman - 10/13/26\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14782\,plainText=false)\n
+ \nMinutes: Board of Aldermen Minutes 2026-10-13 Board of Aldermen - 10/13/
+ 26 verbatim minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=14957\,plainText=false)\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:18e87f38b70ae7c05675@granite-docket
+DTSTAMP:20261130T090146Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15063,plainText=false)
+DESCRIPTION:Minutes: Trustees of Trust Funds and Capital Reserve Funds Minu
+ tes 2026-10-14 totf20261014-minutes\nhttps://nashuanh.api.civicclerk.com/v
+ 1/Meetings/GetMeetingFileStream(fileId=15063\,plainText=false)\n\nMinutes:
+  Board of Public Works Minutes 2026-10-14 Holman Stadium Activation BPW su
+ bcommittee\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=14878\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:55c9b3dc794f3de22f0a@granite-docket
+DTSTAMP:20261130T085726Z
+DTSTART;TZID=America/New_York:20261019T190000
+DURATION:PT2H
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14809,plainText=false)
+DESCRIPTION:Agenda: Human Affairs Committee Agenda 2026-10-19 Human Affairs
+  Committee - 10/19/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
+ ngs/GetMeetingFileStream(fileId=14809\,plainText=false)\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a0efb563d0a65a0c6623@granite-docket
+DTSTAMP:20261130T085717Z
+DTSTART;TZID=America/New_York:20261020T093000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14819,plainText=false)
+DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-10-20 Mayor's Opio
+ id Task Force-October 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
+ s/GetMeetingFileStream(fileId=14819\,plainText=false)\n\nMinutes: Mayor's 
+ Opioid Taskforce Minutes 2026-10-20 Mayor's Opioid Task Force-October 2026
+ \nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fil
+ eId=14901\,plainText=false)\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8405323b3ff539e1b7ea@granite-docket
+DTSTAMP:20261130T085536Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15115,plainText=false)
+DESCRIPTION:Minutes: Board of Public Works Unsealed Non-Public Minutes 2026
+ -10-22 BPW October - Unsealed Non Public Minut\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15115\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a33ea935e88ce446cef3@granite-docket
+DTSTAMP:20261130T085346Z
+DTSTART;TZID=America/New_York:20261026T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14847,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-10-26 Special Board of Al
+ dermen - Public Hearing R-26-064 067 068 069 \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14847\,plainText=false)\n
+ \nNotice: Board of Aldermen Notice 2026-10-26 Special Board of Aldermen-Pu
+ blic Hearing-R26-064\, 067\, 068\, 069\,\nhttps://nashuanh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=14876\,plainText=false)\n\nMin
+ utes: Board of Aldermen Minutes 2026-10-26 Special Board of Aldermen - Pub
+ lic Hearing - 10/26/26 verbatim \nhttps://nashuanh.api.civicclerk.com/v1/M
+ eetings/GetMeetingFileStream(fileId=15073\,plainText=false)\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8e872fb71c75f73fe0ee@granite-docket
+DTSTAMP:20261130T085206Z
+DTSTART;TZID=America/New_York:20261027T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14897,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-10-27 Board of Aldermen -
+  10/27/26 amended agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=14897\,plainText=false)\n\nNotice: Board of Al
+ dermen Notice 2026-10-27 Board of Aldermen - 10/27/26 Notice\nhttps://nash
+ uanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14874\,pla
+ inText=false)\n\nMinutes: Board of Aldermen Minutes 2026-10-27 Board of Al
+ dermen - 10/27/26 minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings
+ /GetMeetingFileStream(fileId=14908\,plainText=false)\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b32945da0ee7f48e6c0c@granite-docket
+DTSTAMP:20261130T084456Z
+DTSTART;TZID=America/New_York:20261109T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14987,plainText=false)
+DESCRIPTION:Agenda: Citizen's Advisory Commission Agenda 2026-11-09 Citizen
+ 's Advisory Commission Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meet
+ ings/GetMeetingFileStream(fileId=14987\,plainText=false)\n\nNotice: Board 
+ of Aldermen Notice 2026-11-09 Board of Aldermen - Workshop - 11/09/26\nhtt
+ ps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1
+ 4983\,plainText=false)\n\nNotice: Mayor’s Veterans Council Notice 2026-1
+ 1-09 Mayor's Veterans Council Meeting 20261109\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14944\,plainText=false)\
+ n\nMinutes: Board of Aldermen Minutes 2026-11-09 Special Board of Aldermen
+  - Workshop - 11/09/26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
+ tMeetingFileStream(fileId=15007\,plainText=false)\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1ebf347e56404a94aafd@granite-docket
+DTSTAMP:20261130T084156Z
+DTSTART;TZID=America/New_York:20261110T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14971,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-10 Board of Aldermen -
+  11/10/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeti
+ ngFileStream(fileId=14971\,plainText=false)\n\nAgenda: Board of Aldermen A
+ genda 2026-11-10 Special Board of Aldermen - Paving Program 11-10-26 agend
+ a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14967\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-11-1
+ 0 Board of Aldermen - 11/10/26 - Notice\nhttps://nashuanh.api.civicclerk.c
+ om/v1/Meetings/GetMeetingFileStream(fileId=14985\,plainText=false)\n\nNoti
+ ce: Board of Aldermen Notice 2026-11-10 Special Board of Aldermen - Paving
+  Program - 11/10/26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=14984\,plainText=false)\n\nMinutes: Board of Alderm
+ en Minutes 2026-11-10 Board of Aldermen - 11/10/26 brief minutes\nhttps://
+ nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15021\
+ ,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-11-10 Special
+  Board of Aldermen - paving program - 11/10/26\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15016\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:12562760ae0d8690c74c@granite-docket
+DTSTAMP:20261130T083956Z
+DTSTART;TZID=America/New_York:20261114T090000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15040,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-14 Special Board of Al
+ dermen - recount - 11/14/26\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
+ gs/GetMeetingFileStream(fileId=15040\,plainText=false)\n\nNotice: Board of
+  Aldermen Notice 2026-11-14 Special Board of Aldermen - Recount on Statuto
+ ry question on bal\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMee
+ tingFileStream(fileId=15029\,plainText=false)\n\nMinutes: Board of Alderme
+ n Minutes 2026-11-14 Special Board of Aldermen - recount HB1300 question 2
+  - 11/14/2\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=15061\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8f24fd3e4343a55b7645@granite-docket
+DTSTAMP:20261130T083836Z
+DTSTART;TZID=America/New_York:20261116T190000
+DURATION:PT2H
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15024,plainText=false)
+DESCRIPTION:Agenda: Human Affairs Committee Agenda 2026-11-16 Human Affairs
+  Committee - 11/16/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
+ ngs/GetMeetingFileStream(fileId=15024\,plainText=false)\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7e776de8c11abbed95b@granite-docket
+DTSTAMP:20261130T083826Z
+DTSTART;TZID=America/New_York:20261117T093000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15050,plainText=false)
+DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-11-17 Mayor's Opio
+ id Task Force-November 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
+ gs/GetMeetingFileStream(fileId=15050\,plainText=false)\n\nMinutes: Mayor's
+  Opioid Taskforce Minutes 2026-11-17 Mayor's Opioid Task Force-November 20
+ 26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=15143\,plainText=false)\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e5f91ef47f782a029124@granite-docket
+DTSTAMP:20261130T083416Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15138,plainText=false)
+DESCRIPTION:Minutes: Board of Public Works Minutes 2026-11-19 BPW DRAFT MIN
+ UTES _ NOVEMBER 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetM
+ eetingFileStream(fileId=15138\,plainText=false)\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb721fe5a10b42dd1a8d@granite-docket
+DTSTAMP:20261130T083125Z
+DTSTART;TZID=America/New_York:20261123T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15097,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-23 Special Board of Al
+ dermen - Public Hearing R-26-077 11-23-26 age\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15097\,plainText=false)\n
+ \nNotice: Board of Aldermen Notice 2026-11-23 Special Board of Aldermen - 
+ Public Hearing - 11/23/26 - R-26-077\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=14932\,plainText=false)\n\nMinutes
+ : Board of Aldermen Minutes 2026-11-23 Special Board of Aldermen - Public 
+ Hearing R-26-077 - 11/23/26\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
+ gs/GetMeetingFileStream(fileId=15132\,plainText=false)\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b298c72ec3dc97113822@granite-docket
+DTSTAMP:20261130T082955Z
+DTSTART;TZID=America/New_York:20261124T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15108,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-24 Board of Aldermen -
+  11/24/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeti
+ ngFileStream(fileId=15108\,plainText=false)\n\nAgenda: Board of Aldermen A
+ genda 2026-11-24 Special Board of Aldermen - school finances 11-24-26 agen
+ da\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=15100\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-11-
+ 24 Board of Aldermen - 11/24/26 - Notice\nhttps://nashuanh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=15103\,plainText=false)\n\nNot
+ ice: Board of Aldermen Notice 2026-11-24 Special Board of Aldermen - Schoo
+ l Finances - 11/24/26 - Notice\nhttps://nashuanh.api.civicclerk.com/v1/Mee
+ tings/GetMeetingFileStream(fileId=15101\,plainText=false)\n\nMinutes: Boar
+ d of Aldermen Minutes 2026-11-24 Board of Aldermen - 11/24/26 brief minute
+ s\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15146\,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-11
+ -24 Special Board of Aldermen - school finances - 11/24/26\nhttps://nashua
+ nh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15145\,plain
+ Text=false)\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

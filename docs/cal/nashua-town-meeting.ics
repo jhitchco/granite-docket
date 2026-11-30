@@ -1,0 +1,62 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nashua Town meeting / warrant
+X-WR-CALDESC:Town meeting / warrant meetings in Nashua\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9950f05ae2001af9085e@granite-docket
+DTSTAMP:20261130T083656Z
+DTSTART;TZID=America/New_York:20261118T190000
+DURATION:PT2H
+SUMMARY:Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14995,plainText=false)
+DESCRIPTION:Agenda: Nashua Public Library Board of Trustees Agenda 2026-11-
+ 18 Nashua Public Library Board of Trustees Sp\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14995\,plainText=false)\n
+ \nAgenda: Board of Fire Commission Agenda 2026-11-18 BoFC 11132026 Agenda\
+ nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(file
+ Id=15044\,plainText=false)\n\nMinutes: Board of Fire Commission Minutes 20
+ 26-11-18 BoFC Special Meeting Minutes\nhttps://nashuanh.api.civicclerk.com
+ /v1/Meetings/GetMeetingFileStream(fileId=15147\,plainText=false)\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
+UID:57a6d709c156970c58bb@granite-docket
+DTSTAMP:20261130T082655Z
+DTSTART;TZID=America/New_York:20261202T173000
+DURATION:PT2H
+SUMMARY:Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15150,plainText=false)
+DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-02 BoFC 1202202
+ 6 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
+ ream(fileId=15150\,plainText=false)\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

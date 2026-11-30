@@ -27,6 +27,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:efe55a08679e793bdb88@granite-docket
+DTSTAMP:20261130T082825Z
+DTSTART;TZID=America/New_York:20261005T180000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7856,plainText=false)
+DESCRIPTION:Agenda: General Agenda 2026-10-05 Arts\, Culture & Tourism Comm
+ ission 10/06/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetM
+ eetingFileStream(fileId=7856\,plainText=false)\n\nMinutes: General Minutes
+  2026-10-05 October 6\, 2026\nhttps://newmarketnh.api.civicclerk.com/v1/Me
+ etings/GetMeetingFileStream(fileId=7870\,plainText=false)\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:01f318da245a68f8d263@granite-docket
 DTSTAMP:20261103T095350Z
 DTSTART;VALUE=DATE:20261007
@@ -40,5 +56,111 @@ DESCRIPTION:Other: Town Manager's Budget Presentation to the Town Council\n
  https://www.newmarketnh.gov/DocumentCenter/View/1875/Town-Manager-Proposed
  -FY-28-Budget\n\nFrom the town's posted records via Granite Docket. Check 
  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c8c8a35075e91e12c1bb@granite-docket
+DTSTAMP:20261130T082755Z
+DTSTART;TZID=America/New_York:20261007T190000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7854,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-10-07 October 7\, 2026\nhttps:
+ //newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7
+ 854\,plainText=false)\n\nMinutes: Town Council Minutes 2026-10-07 October 
+ 7\, 2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=7864\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bf7d275bd1626349cdcb@granite-docket
+DTSTAMP:20261130T082735Z
+DTSTART;TZID=America/New_York:20261021T190000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7859,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-10-21 October 21\, 2026\nhttps
+ ://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=
+ 7859\,plainText=false)\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e78ff0731032a41638b1@granite-docket
+DTSTAMP:20261130T082725Z
+DTSTART;TZID=America/New_York:20261031T090000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7865,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-10-31 Town Council FY2028 Budg
+ et Work Session 10/31/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meet
+ ings/GetMeetingFileStream(fileId=7865\,plainText=false)\n\nMinutes: Town C
+ ouncil Minutes 2026-10-31 Town Council FY2028 Budget Work Session 10/31/20
+ 26\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=7884\,plainText=false)\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e04f6e03444751297e0f@granite-docket
+DTSTAMP:20261130T082706Z
+DTSTART;TZID=America/New_York:20261104T190000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7868,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-11-04 November 4\, 2026\nhttps
+ ://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=
+ 7868\,plainText=false)\n\nMinutes: Town Council Minutes 2026-11-04 Novembe
+ r 4\, 2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingF
+ ileStream(fileId=7883\,plainText=false)\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:44696ab6640dc5121b4b@granite-docket
+DTSTAMP:20261130T082645Z
+DTSTART;TZID=America/New_York:20261113T183000
+DURATION:PT2H
+SUMMARY:Newmarket Budget / CIP
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7876,plainText=false)
+DESCRIPTION:Agenda: Budget Committee Agenda 2026-11-13 Budget Committee 11/
+ 17/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=7876\,plainText=false)\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c659a6f7599d6640de3f@granite-docket
+DTSTAMP:20261130T082635Z
+DTSTART;TZID=America/New_York:20261118T190000
+DURATION:PT2H
+SUMMARY:Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7881,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-11-18 November 18\, 2026\nhttp
+ s://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId
+ =7881\,plainText=false)\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b4da99dbb710c6ab51ab@granite-docket
+DTSTAMP:20261130T082625Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7885,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-12-02 December 2\, 2026\nhttps
+ ://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=
+ 7885\,plainText=false)\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

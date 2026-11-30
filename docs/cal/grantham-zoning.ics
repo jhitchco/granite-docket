@@ -26,8 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:e902093bab16dbc8918d@granite-docket
+DTSTAMP:20261130T104128Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:Grantham Zoning / ZBA
+LOCATION:Grantham\, NH
+URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
+ F96E35%7D/uploads/2026-10-15-TTF-Meeting-Minutes.pdf
+DESCRIPTION:Minutes: 2026-10-15-TTF-Meeting-Minutes\nhttps://granthamnh.gov
+ /vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-10
+ -15-TTF-Meeting-Minutes.pdf\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c79b240d486e7edce67c@granite-docket
-DTSTAMP:20261103T113954Z
+DTSTAMP:20261130T100857Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 TRANSP:TRANSPARENT
@@ -39,19 +54,21 @@ DESCRIPTION:Notice: 2026-10-22-Notice-of-Decision\nhttps://granthamnh.gov/v
  ertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-10-2
  2-_Notice-of-Decision-Special_Exception.pdf\n\nMinutes: 2026-10-22-ZBA-Mee
  ting-Minutes\nhttps://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-
- B5FA-19873AF96E35%7D/uploads/2026-10-22-ZBA-Meeting-Minutes_DRAFT.pdf\n\nM
- inutes: 2026-10-22-ZBA-Application-10-02-2026-Special-Exception\nhttps://g
- ranthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/up
- loads/ZBA_Application_10-02-2026_Shepherd_(Redacted).pdf\n\nMinutes: 2026-
- 10-22-ZBA-Application-10-01-2026-Variance\nhttps://granthamnh.gov/vertical
- /sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/ZBA_Application_
- 10-01-2026_Bierwirth_(Redacted).pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ B5FA-19873AF96E35%7D/uploads/2026-10-22-ZBA-Meeting-Minutes.pdf\n\nMinutes
+ : 2026-10-22-ZBA-Meeting-Minutes\nhttps://granthamnh.gov/vertical/sites/%7
+ B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-10-22-ZBA-Meeting-Mi
+ nutes_DRAFT.pdf\n\nMinutes: 2026-10-22-ZBA-Application-10-02-2026-Special-
+ Exception\nhttps://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5F
+ A-19873AF96E35%7D/uploads/ZBA_Application_10-02-2026_Shepherd_(Redacted).p
+ df\n\nMinutes: 2026-10-22-ZBA-Application-10-01-2026-Variance\nhttps://gra
+ nthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uplo
+ ads/ZBA_Application_10-01-2026_Bierwirth_(Redacted).pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a902a44ba1d7ba60057e@granite-docket
-DTSTAMP:20261109T095703Z
+DTSTAMP:20261130T100907Z
 DTSTART;TZID=America/New_York:20261029T180000
 DURATION:PT2H
 SUMMARY:Grantham Zoning / ZBA
@@ -61,9 +78,64 @@ URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
 DESCRIPTION:Agenda: 2026-10-29-ZBA-Special-Meeting-Agenda\nhttps://grantham
  nh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2
  026-10-29-ZBA_Special_Meeting_Agenda.pdf\n\nMinutes: 2026-10-29-ZBA-Meetin
- g-Minutes-DRAFT\nhttps://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E
- 63-B5FA-19873AF96E35%7D/uploads/2026-10-29-ZBA-Meeting-Minutes_DRAFT.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ g-Minutes\nhttps://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5F
+ A-19873AF96E35%7D/uploads/2026-10-29-ZBA-Meeting-Minutes.pdf\n\nMinutes: 2
+ 026-10-29-ZBA-Meeting-Minutes-DRAFT\nhttps://granthamnh.gov/vertical/sites
+ /%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-10-29-ZBA-Meeting
+ -Minutes_DRAFT.pdf\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4fb026d5b574b23cae@granite-docket
+DTSTAMP:20261130T103918Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Grantham Zoning / ZBA
+LOCATION:Grantham\, NH
+URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
+ F96E35%7D/uploads/2026-11-17-Cemetery-Meeting-Minutes.pdf
+DESCRIPTION:Minutes: 2026-11-17-Cemetery-Meeting-Minutes-DRAFT\nhttps://gra
+ nthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uplo
+ ads/2026-11-17-Cemetery-Meeting-Minutes.pdf\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5b7205441c7594ab93e@granite-docket
+DTSTAMP:20261130T104138Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Grantham Zoning / ZBA
+LOCATION:Grantham\, NH
+URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
+ F96E35%7D/uploads/2026-11-19_Notice-of-Decision-Special_Exception_Bierwirt
+ h_436_Route_10_S.pdf
+DESCRIPTION:Notice: 2026-11-19-Notice-of-Decision\nhttps://granthamnh.gov/v
+ ertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-11-1
+ 9_Notice-of-Decision-Special_Exception_Bierwirth_436_Route_10_S.pdf\n\nMin
+ utes: 2026-11-19-ZBA-Meeting-Minutes-DRAFT\nhttps://granthamnh.gov/vertica
+ l/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-11-19-ZBA-
+ Meeting-Minutes_DRAFT.pdf\n\nMinutes: 2026-11-19-TTF-Meeting-Minutes DRAFT
+ \nhttps://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF
+ 96E35%7D/uploads/2026-11-19-TTF-Meeting-Minutes_DRAFT.pdf\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d72af34bf0e8920431cc@granite-docket
+DTSTAMP:20261130T095527Z
+DTSTART;TZID=America/New_York:20261203T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Grantham Zoning / ZBA
+LOCATION:Grantham\, NH
+URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
+ F96E35%7D/uploads/2026-12-03-PB-Meeting-Materials-Rev2(1).pdf
+DESCRIPTION:Notice: To view proposed changes to the Town of Grantham Zoning
+  Ordinance\, please visit this link .. These c\nhttps://granthamnh.gov/ver
+ tical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/2026-12-03-
+ PB-Meeting-Materials-Rev2(1).pdf\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

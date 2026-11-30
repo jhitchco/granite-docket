@@ -116,6 +116,20 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:d3973bcc787069a6b7d8@granite-docket
+DTSTAMP:20261130T105257Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Middleton Select board / council
+LOCATION:Middleton\, NH
+URL:https://middletonnh.gov/uploads/2026.11.09-board-of-selectman-departmen
+ t-head-meeting.pdf
+DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.11.09-b
+ oard-of-selectman-department-head-meeting.pdf\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dcc16c894af42f37a53e@granite-docket
 DTSTAMP:20261123T095009Z
 DTSTART;VALUE=DATE:20261110
@@ -144,5 +158,20 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
  nutes: Minutes PDF\nhttps://towncloud.io/go/middleton-nh/agendas/459/minut
  es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:879049668c47713f39d7@granite-docket
+DTSTAMP:20261130T105302Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Middleton Budget / CIP
+LOCATION:Middleton\, NH
+URL:https://middletonnh.gov/uploads/stock-notice-of-approval-updated-and-si
+ gned.pdf
+DESCRIPTION:Notice: Download\nhttps://middletonnh.gov/uploads/stock-notice-
+ of-approval-updated-and-signed.pdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

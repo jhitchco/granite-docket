@@ -27,15 +27,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:7b0a6cc832ad92016c03@granite-docket
-DTSTAMP:20261103T100113Z
+DTSTAMP:20261130T082459Z
 DTSTART;TZID=America/New_York:20261001T180000
 DURATION:PT2H
 SUMMARY:Plaistow Select board / council
 LOCATION:Plaistow\, NH
 URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10012026-291
 DESCRIPTION:Agenda: ConCom Agenda\nhttps://www.plaistow.com/AgendaCenter/Vi
- ewFile/Agenda/_10012026-291\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ ewFile/Agenda/_10012026-291\n\nMinutes: Oct 1\, 2026 ConCom Agenda\nhttps:
+ //www.plaistow.com/AgendaCenter/ViewFile/Minutes/_10012026-291\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:f35999be529c031c7398@granite-docket
@@ -241,5 +243,17 @@ URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_11302026-315
 DESCRIPTION:Agenda: CIP Committee\nhttps://www.plaistow.com/AgendaCenter/Vi
  ewFile/Agenda/_11302026-315\n\nFrom the town's posted records via Granite 
  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9a3abc0ff6cd6b0572d4@granite-docket
+DTSTAMP:20261130T082519Z
+DTSTART;TZID=America/New_York:20261202T170000
+DURATION:PT2H
+SUMMARY:Plaistow Select board / council
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12022026-318
+DESCRIPTION:Agenda: Energy Committee/Community Power Committee\nhttps://www
+ .plaistow.com/AgendaCenter/ViewFile/Agenda/_12022026-318\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

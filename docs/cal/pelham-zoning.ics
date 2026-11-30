@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:07be2d854482772f347b@granite-docket
+DTSTAMP:20261130T073930Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Pelham Zoning / ZBA
+LOCATION:Pelham\, NH
+URL:https://www.pelhamweb.com/922/First-Public-Hearing---Proposed-Zoning-A
+DESCRIPTION:Notice: First Public Hearing - Proposed Zoning Amendments - 12/
+ 07/2026\nhttps://www.pelhamweb.com/922/First-Public-Hearing---Proposed-Zon
+ ing-A\n\nNotice: Legal Notice of Hearing for Proposed Zoning Amendments 12
+ /7/2026\nhttps://www.pelhamweb.com/DocumentCenter/View/6563/Legal-Notice-o
+ f-Hearing-for-Proposed-Zoning-Amendments-1272026\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:34e1ba58fa83eb6f5dce@granite-docket
 DTSTAMP:20261123T074718Z
 DTSTART;VALUE=DATE:20270111

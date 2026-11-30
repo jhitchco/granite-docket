@@ -27,19 +27,20 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:d1ca4ea3231d504d4d2d@granite-docket
-DTSTAMP:20261103T094654Z
+DTSTAMP:20261130T071920Z
 DTSTART;VALUE=DATE:20261001
 DTEND;VALUE=DATE:20261002
 TRANSP:TRANSPARENT
 SUMMARY:Hanover Zoning / ZBA
 LOCATION:Hanover\, NH
-URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1345
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 1\, 2026 Delibera
- tions on Case heard 9/24/22026\nhttps://www.hanovernh.org/AgendaCenter/Vie
- wFile/Agenda/_10012026-1345\n\nMinutes: Oct 1\, 2026 Deliberations on Case
-  heard 9/24/22026\nhttps://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10
- 012026-1345\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1370
+DESCRIPTION:Agenda: ZBA Deliberations\nhttps://hanovernh.org/AgendaCenter/V
+ iewFile/Agenda/_10012026-1370\n\nAgenda: Zoning Board of Adjustment Agenda
+  Oct 1\, 2026 Deliberations on Case heard 9/24/22026\nhttps://www.hanovern
+ h.org/AgendaCenter/ViewFile/Agenda/_10012026-1345\n\nMinutes: Oct 1\, 2026
+  Deliberations on Case heard 9/24/22026\nhttps://hanovernh.org/AgendaCente
+ r/ViewFile/Minutes/_10012026-1345\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6e9266612ee01bdd9a3f@granite-docket
@@ -78,5 +79,20 @@ URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_11162026-1357
 DESCRIPTION:Agenda: 11-16-2026 Workforce Housing Taskforce\nhttps://hanover
  nh.org/AgendaCenter/ViewFile/Agenda/_11162026-1357\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:26a92d37f1bf2c595a3d@granite-docket
+DTSTAMP:20261130T071900Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hanover Zoning / ZBA
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_11192026-1369
+DESCRIPTION:Agenda: ZBA Hearings\nhttps://hanovernh.org/AgendaCenter/ViewFi
+ le/Agenda/_11192026-1369\n\nMinutes: Nov 19\, 2026 ZBA Hearings\nhttps://h
+ anovernh.org/AgendaCenter/ViewFile/Minutes/_11192026-1369\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

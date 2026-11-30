@@ -356,4 +356,20 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
  om the town's posted records via Granite Docket. Check the town's site for
   changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:d7f4ff840c077757d481@granite-docket
+DTSTAMP:20261130T105731Z
+DTSTART;TZID=America/New_York:20261125T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Effingham Planning board
+LOCATION:Effingham\, NH
+URL:https://towncloud.io/go/effingham-nh/agendas/729/PDF/get_agenda_documen
+ t_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
+ s/729/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
+ d.io/go/effingham-nh/agendas/729/pdf_packet/get_agenda_document_link\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

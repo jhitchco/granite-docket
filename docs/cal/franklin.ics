@@ -108,7 +108,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6a76801bd5541e99f9c5@granite-docket
-DTSTAMP:20261103T104912Z
+DTSTAMP:20261130T083826Z
 DTSTART;TZID=America/New_York:20261007T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Franklin Planning board
@@ -118,8 +118,11 @@ DESCRIPTION:Agenda: Planning Board Agenda\nhttps://franklinnh.gov/AgendaCen
  ter/ViewFile/Agenda/_10072026-200\n\nNotice: 10/07/2026 Planning Board Mee
  ting Notice Click to Open\nhttps://www.franklinnh.gov/DocumentCenter/View/
  3077\n\nMinutes: Oct 7\, 2026 Planning Board Agenda\nhttps://franklinnh.go
- v/AgendaCenter/ViewFile/Minutes/_10072026-200\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Minutes/_10072026-200\n\nMinutes: Planning Board M
+ inutes 2026-10-07 2026-10-07 PB Minutes -Approved\nhttps://franklinnh.api.
+ civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=428\,plainText=fals
+ e)\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -420,6 +423,21 @@ DESCRIPTION:Agenda: Legislative Committee Agenda 2026-11-19 2026-11-19 LC A
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:43909c2ffe4244723acf@granite-docket
+DTSTAMP:20261130T083806Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Franklin Select board / council
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=429,plainText=false)
+DESCRIPTION:Minutes: Legislative Committee Minutes 2026-11-19 2026-11-19 Le
+ gislative minutes draft\nhttps://franklinnh.api.civicclerk.com/v1/Meetings
+ /GetMeetingFileStream(fileId=429\,plainText=false)\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:e82802d39bf6265af256@granite-docket
 DTSTAMP:20261103T104908Z
 DTSTART;TZID=America/New_York:20261119T180000
@@ -432,6 +450,20 @@ DESCRIPTION:Notice: 11/19/2026 Legislative Committee Meeting Notice Click t
  o Open\nhttps://www.franklinnh.gov/DocumentCenter/View/3099\n\nFrom the to
  wn's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:38c2d7433c694851bf97@granite-docket
+DTSTAMP:20261130T083756Z
+DTSTART;TZID=America/New_York:20261130T180000
+DURATION:PT2H
+SUMMARY:Franklin Historic district
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=431,plainText=false)
+DESCRIPTION:Agenda: Heritage Commission Agenda 2026-11-30 2026-11-30 Herita
+ ge Commission Agenda\nhttps://franklinnh.api.civicclerk.com/v1/Meetings/Ge
+ tMeetingFileStream(fileId=431\,plainText=false)\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:43bc607501d1dbf74f8a@granite-docket

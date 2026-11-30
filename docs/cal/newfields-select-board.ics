@@ -49,6 +49,20 @@ DESCRIPTION:Agenda: Select Board Agenda Oct 13\, 2026 Select Board Meeting
  .
 END:VEVENT
 BEGIN:VEVENT
+UID:d8fd3adfab523b80dae2@granite-docket
+DTSTAMP:20261130T105519Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Newfields Select board / council
+LOCATION:Newfields\, NH
+URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-207
+DESCRIPTION:Minutes: Public Safety Building Committee Minutes Oct 20\, 2026
+  Public Safety Building Committee Agenda\nhttps://www.newfieldsnh.gov/Agen
+ daCenter/ViewFile/Minutes/_10202026-207\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:da4f244437c284f6a3f9@granite-docket
 DTSTAMP:20261109T103543Z
 DTSTART;TZID=America/New_York:20261027T190000
@@ -84,7 +98,7 @@ DESCRIPTION:Agenda: Select Board Agenda Nov 9\, 2026 Select Board/Library T
 END:VEVENT
 BEGIN:VEVENT
 UID:628203ab90e7155d78bd@granite-docket
-DTSTAMP:20261116T110338Z
+DTSTAMP:20261130T105559Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
 SUMMARY:Newfields Select board / council
@@ -97,7 +111,37 @@ DESCRIPTION:Agenda: Select Board Agenda Nov 10\, 2026 Select Board Meeting
  nda: Select Board Meeting Agenda 11-10-26\nhttps://www.newfieldsnh.gov/Age
  ndaCenter/ViewFile/ArchivedAgenda/_11102026-267\n\nAgenda: Select Board Me
  eting Agenda 11-10-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_11102026-266\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ rchivedAgenda/_11102026-266\n\nMinutes: Select Board Minutes Nov 10\, 2026
+  Select Board Meeting Agenda 11-10-26\nhttps://www.newfieldsnh.gov/AgendaC
+ enter/ViewFile/Minutes/_11102026-215\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:05157478cf4685dcef7a@granite-docket
+DTSTAMP:20261130T105549Z
+DTSTART;TZID=America/New_York:20261123T190000
+DURATION:PT2H
+SUMMARY:Newfields Select board / council
+LOCATION:Newfields\, NH
+URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-223
+DESCRIPTION:Agenda: Select Board Agenda Nov 23\, 2026 Select Board Meeting 
+ Agenda 11-23-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11232026-223\n\nMinutes: Select Board Minutes Nov 23\, 2026 Select Board 
+ Meeting Agenda 11-23-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile
+ /Minutes/_11232026-223\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb198cf001ced2a57333@granite-docket
+DTSTAMP:20261130T105529Z
+DTSTART;TZID=America/New_York:20261201T190000
+DURATION:PT2H
+SUMMARY:Newfields Select board / council
+LOCATION:Newfields\, NH
+URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-225
+DESCRIPTION:Agenda: Select Board Agenda Dec 1\, 2026 Select Board Meeting A
+ genda 12/01/2026\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda
+ /_12012026-225\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,4 +26,20 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:076dc616f080b33d6292@granite-docket
+DTSTAMP:20261130T095525Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Wilton Temple Rd Bridge Presentation
+LOCATION:Wilton\, NH
+URL:https://www.wiltonnh.gov/UserFiles/Servers/Server_13599840/File/Governm
+ ent/Temple%20Road%20Bridge%20-%20Public%20Input%20Session%20Presentation%2
+ 011-16-26.pdf
+DESCRIPTION:Other: Temple Rd Bridge Presentation\nhttps://www.wiltonnh.gov/
+ UserFiles/Servers/Server_13599840/File/Government/Temple%20Road%20Bridge%2
+ 0-%20Public%20Input%20Session%20Presentation%2011-16-26.pdf\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

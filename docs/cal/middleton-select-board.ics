@@ -87,6 +87,20 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:d3973bcc787069a6b7d8@granite-docket
+DTSTAMP:20261130T105257Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Middleton Select board / council
+LOCATION:Middleton\, NH
+URL:https://middletonnh.gov/uploads/2026.11.09-board-of-selectman-departmen
+ t-head-meeting.pdf
+DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.11.09-b
+ oard-of-selectman-department-head-meeting.pdf\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:eb019d981c627e737252@granite-docket
 DTSTAMP:20261116T105242Z
 DTSTART;TZID=America/New_York:20261110T183000

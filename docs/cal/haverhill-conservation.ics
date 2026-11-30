@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:df2c4d2eee3340b4bea6@granite-docket
+DTSTAMP:20261130T091747Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Haverhill Conservation commission
+LOCATION:Haverhill\, NH
+URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
+ 81AAD9EE8E62%7D/uploads/Conservation_Commission_Meeting_Minutes_FINAL_10-2
+ 0-26.pdf
+DESCRIPTION:Minutes: Conservation Commission Meeting Minutes FINAL10-20-26\
+ nhttps://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81
+ AAD9EE8E62%7D/uploads/Conservation_Commission_Meeting_Minutes_FINAL_10-20-
+ 26.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:8c063706cb39143e4422@granite-docket
 DTSTAMP:20261103T112044Z
 DTSTART;VALUE=DATE:20261021

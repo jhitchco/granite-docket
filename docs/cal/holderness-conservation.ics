@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:01b04b8a0aaee092820e@granite-docket
-DTSTAMP:20261103T120058Z
+DTSTAMP:20261130T104050Z
 DTSTART;TZID=America/New_York:20261013T160000
 DURATION:PT2H
 SUMMARY:Holderness Conservation commission
@@ -38,12 +38,15 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Oct 13\, 2026 — Amende
  d Oct 6\, 2026 3:33 PM Conservation Commission Me\nhttps://www.holderness-
  nh.gov/AgendaCenter/ViewFile/Agenda/_10132026-149\n\nAgenda: Conservation 
  Commission Meeting\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_10132026-22\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ chivedAgenda/_10132026-22\n\nMinutes: Conservation Commission Minutes Oct 
+ 13\, 2026 — Amended Oct 6\, 2026 3:33 PM Conservation Commission M\nhttp
+ s://www.holderness-nh.gov/AgendaCenter/ViewFile/Minutes/_10132026-149\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b8e00920a4d5553ddf76@granite-docket
-DTSTAMP:20261109T102252Z
+DTSTAMP:20261130T104220Z
 DTSTART;TZID=America/New_York:20261110T160000
 DURATION:PT2H
 SUMMARY:Holderness Conservation commission
@@ -52,7 +55,23 @@ URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11102026-15
  7
 DESCRIPTION:Agenda: Conservation Commission Agenda Nov 10\, 2026 Conservati
  on Commission Meeting Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/V
- iewFile/Agenda/_11102026-157\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ iewFile/Agenda/_11102026-157\n\nAgenda: Conservation Commission Meeting Ag
+ enda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
+ 11102026-29\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d42c94830d4d146245d@granite-docket
+DTSTAMP:20261130T104040Z
+DTSTART;TZID=America/New_York:20261117T160000
+DURATION:PT2H
+SUMMARY:Holderness Conservation commission
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-15
+ 7
+DESCRIPTION:Agenda: Conservation Commission Agenda Nov 17\, 2026 — Amende
+ d Nov 16\, 2026 12:33 PM Conservation Commission \nhttps://www.holderness-
+ nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-157\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

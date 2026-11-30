@@ -115,6 +115,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:16ce5628be76fc2ed4e4@granite-docket
+DTSTAMP:20261130T104131Z
+DTSTART;TZID=America/New_York:20261203T173000
+DURATION:PT2H
+SUMMARY:Ashland Planning board
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/366/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 366/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
+ io/go/ashland-nh/agendas/366/pdf_packet/get_agenda_document_link\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
 UID:f64ede57786c2ac766d3@granite-docket
 DTSTAMP:20261103T120606Z
 DTSTART;VALUE=DATE:20261218

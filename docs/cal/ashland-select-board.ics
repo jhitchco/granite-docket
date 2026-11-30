@@ -98,4 +98,30 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
  he town's posted records via Granite Docket. Check the town's site for cha
  nges.
 END:VEVENT
+BEGIN:VEVENT
+UID:f2a4bacf7e0f6012499c@granite-docket
+DTSTAMP:20261130T104131Z
+DTSTART;TZID=America/New_York:20261123T173000
+DURATION:PT2H
+SUMMARY:Ashland Select board / council
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/364/pdf_packet/get_agenda_do
+ cument_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 364/pdf_packet/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8027a568ca5a8ef990d1@granite-docket
+DTSTAMP:20261130T104129Z
+DTSTART;TZID=America/New_York:20261130T173000
+DURATION:PT2H
+SUMMARY:Ashland Select board / council
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/364/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 364/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

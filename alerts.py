@@ -173,8 +173,22 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
                          "slugs": {t: slug(t) for t in list(towns) + list(labels)}})
     body = f"""<header class="hd"><div class="eyebrow">Alerts</div><h1>Get alerts for a town and a topic</h1>
 <p class="lede">Follow what New Hampshire boards say about energy projects, data centers and housing. Pick a town (or every town), tick the topics you want, and add the feed to a feed reader. New matches show up as towns post agendas and minutes.</p>
-<p class="note">Email alerts (daily or weekly) are coming. Until then, any feed reader works, and most can email you new items on the schedule you choose. A match means a record names the topic near land-use words like ordinance, application or moratorium. Covers meetings {PAST} days back and {AHEAD} days ahead.</p></header>
-<section class="calbox"><h2>Build your alert</h2>
+<p class="note">Get the weekly email below, or follow a feed in any feed reader. A match means a record names the topic near land-use words like ordinance, application or moratorium. Covers meetings {PAST} days back and {AHEAD} days ahead.</p></header>
+<section class="calbox signup" id="signup"><h2>Get the weekly email</h2>
+<p class="note">Every Monday: new records on the topics you pick, each with a one-line summary. <a href="../digest/index.html">See past digests</a>.</p>
+<form method="post" action="/api/subscribe">
+<label class="em">Email <input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="you@example.com"></label>
+<fieldset class="groups"><legend>Topics</legend>
+<label><input type="checkbox" name="groups" value="housing" checked> Housing</label>
+<label><input type="checkbox" name="groups" value="energy" checked> Energy <small>(includes nuclear)</small></label>
+<label><input type="checkbox" name="groups" value="nuclear"> Nuclear only <small>(skip if you ticked Energy)</small></label>
+<label><input type="checkbox" name="groups" value="data_center" checked> Data centers</label></fieldset>
+<label>Town <select name="town"><option value="">Every town</option>{"".join(f'<option>{e(t)}</option>' for t in sorted(towns))}</select></label>
+<label class="hp" aria-hidden="true">Leave this empty <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+<button type="submit">Sign up</button>
+<p class="note">We'll email you a link to confirm; nothing is sent until you do. We keep only your address and choices, never share them, and every email has a one-click unsubscribe. <a href="../privacy/index.html">Privacy</a>.</p>
+</form></section>
+<section class="calbox"><h2>Or follow a feed</h2>
 <div class="pick"><label>Town <select id="at"><option value="">Every town</option></select></label>
 </div>
 <fieldset class="groups" id="ag"><legend>Topics</legend>
@@ -188,6 +202,7 @@ def build(conn, page, write, slug, e, BOARD, clean_title, towns):
 <section><h2>Latest matches</h2><div class="ares">{recent or '<p class="empty">No matches in the window.</p>'}</div></section>
 <script>window.ALERTS={picker};</script><script src="../assets/alerts.js?v={today:%Y%m%d}"></script>"""
     write("alerts/index.html", page("Alerts · Granite Docket", 1, body, "Alerts for New Hampshire town meetings by town and topic"))
+    signup_pages(page, write, e)
     return its
 
 
@@ -203,3 +218,35 @@ if __name__ == "__main__":
     ap.add_argument("--data")
     a = ap.parse_args()
     print(digest(a.period, a.town, a.topic, a.data))
+
+
+# ---- pages the sign-up service (railway/subscribe.py) sends people to, and the privacy page
+OOPS = {"email": "That email address doesn't look right.", "groups": "Pick at least one topic.", "town": "Pick a town from the list.",
+        "busy": "Too many sign-ups at once. Please try again in an hour.", "mail": "We couldn't send the confirmation email. Please try again later.",
+        "link": "That link has expired or was already used."}
+
+
+def signup_pages(page, write, e):
+    back = '<p><a href="../index.html#signup">Back to alerts</a></p>'
+    simple = {
+        "thanks": ("Check your email", "We sent you a link to confirm your weekly email. It can take a minute; check spam if it doesn't arrive. Nothing is sent until you confirm."),
+        "confirmed": ("You're signed up", "You'll get the Granite Docket weekly email on Mondays. Every email has a one-click unsubscribe link. To change topics or town, sign up again with new choices."),
+        "unsubscribed": ("You're unsubscribed", "You won't get any more Granite Docket emails. You can sign up again any time."),
+    }
+    for slug_, (h, p) in simple.items():
+        write(f"alerts/{slug_}/index.html", page(f"{h} · Granite Docket", 2, f'<header class="hd"><div class="eyebrow">Weekly email</div><h1>{e(h)}</h1><p class="lede">{e(p)}</p>{back}</header>'))
+    msgs = json.dumps(OOPS)
+    write("alerts/oops/index.html", page("Something went wrong · Granite Docket", 2,
+          f'<header class="hd"><div class="eyebrow">Weekly email</div><h1>Something went wrong</h1><p class="lede" id="why">Please try again.</p>{back}</header>'
+          f'<script>const M={msgs};const m=new URLSearchParams(location.search).get("m");if(M[m])document.getElementById("why").textContent=M[m];</script>'))
+    write("alerts/unsubscribe/index.html", page("Unsubscribe · Granite Docket", 2,
+          '<header class="hd"><div class="eyebrow">Weekly email</div><h1>Unsubscribe</h1><p class="lede">Stop the Granite Docket weekly email?</p>'
+          '<form method="post" action="/api/unsubscribe" id="uf"><input type="hidden" name="t" id="ut"><button type="submit">Unsubscribe</button></form></header>'
+          '<script>document.getElementById("ut").value=new URLSearchParams(location.search).get("t")||"";</script>'))
+    write("privacy/index.html", page("Privacy · Granite Docket", 1, """<header class="hd"><div class="eyebrow">Granite Docket</div><h1>Privacy</h1></header>
+<section class="prose"><p>Granite Docket is run by StarCube, UNH Olson Center, Durham, NH 03824.</p>
+<h2>The weekly email</h2><p>When you sign up we keep your email address, the topics and town you picked, and when you signed up, confirmed or left. That's all. We use it only to send the weekly email you asked for. We never sell or share it, and it is not part of the public data this project publishes.</p>
+<p>Nothing is sent until you confirm by clicking the link we email you. Every email has a one-click unsubscribe link; after you unsubscribe we keep only your address and the date, so we don't email you again. To have it deleted entirely, email jeremy@starcube.tech.</p>
+<p>Emails are sent through SendGrid. We don't track opens or clicks.</p>
+<h2>The site</h2><p>The site sets no cookies and runs no analytics. Our web server keeps standard access logs (address, page, time) for a short time to keep the service running. Fonts load from Google Fonts, which sees your address when your browser fetches them.</p>
+<h2>Summaries</h2><p>Summaries and the green / neutral / red signals in the email are written by an AI model (Claude) from public meeting records. They are a reading of the record, not the town's words; open the linked record before relying on one.</p></section>""", "How Granite Docket handles your email address"))

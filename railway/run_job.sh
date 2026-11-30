@@ -15,7 +15,8 @@ REPO="$DATA/repo"
 SLUG="jhitchco/granite-docket"
 STAMP="$(date -u +%Y%m%dT%H%MZ)"
 mkdir -p "$DATA/logs" "$DATA/tmp" "$DATA/site"
-exec > >(tee -a "$DATA/logs/$KIND-$STAMP.log") 2>&1
+LOG="$DATA/logs/$KIND-$STAMP.log"
+exec > >(tee -a "$LOG") 2>&1
 ls -1t "$DATA"/logs/*.log 2>/dev/null | tail -n +61 | xargs -r rm -f   # keep the last 60 logs
 
 # one job at a time (replaces the Actions concurrency group); a second job waits up to 6 hours
@@ -92,19 +93,25 @@ if [ -d raw ] && [ -n "$(ls -A raw)" ]; then
   rm -f "$DATA"/tmp/raw-*.tar.part*
 fi
 
-[ $BUILD_OK -eq 0 ] || exit $BUILD_OK
+[ $BUILD_OK -eq 0 ] || { python /app/railway/notify.py job "$KIND" failed "$LOG"; exit $BUILD_OK; }
 
 if [ "$KIND" = weekly ] || [[ ",${DIGEST_PERIODS:-weekly}," == *",$KIND,"* ]]; then
   step "email the $KIND digest"
   python /app/railway/send_digest.py "$KIND" || echo "digest failed"
 fi
 
+# Slack (#granitedocket): new nuclear records always; one job notice, capped at SLACK_DAILY_MAX a day. Posted before
+# the push, because the push redeploys and restarts this container.
+step "slack notices"
+python /app/railway/notify.py nuclear
+python /app/railway/notify.py job "$KIND" done "$LOG"
+
 step "publish to main"
-if [ "$KIND" = weekly ]; then git add docs hits.csv housing.db; else git add docs hits.csv; fi
+if [ "$KIND" = weekly ]; then git add docs hits.csv housing.db $([ -d digests ] && echo digests); else git add docs hits.csv; fi
 if git diff --cached --quiet; then
   echo "no changes"
 else
   git commit -q -m "$([ "$KIND" = weekly ] && echo Weekly || echo Daily) update $(date -u +%F)"
-  git "${GIT_AUTH[@]}" pull -q --rebase origin main && git "${GIT_AUTH[@]}" push -q origin HEAD:main || { echo "push failed"; exit 1; }
+  git "${GIT_AUTH[@]}" pull -q --rebase origin main && git "${GIT_AUTH[@]}" push -q origin HEAD:main || { echo "push failed"; python /app/railway/notify.py job "$KIND" failed "$LOG"; exit 1; }
 fi
 step "$KIND job done"

@@ -1,15 +1,26 @@
 # Railway sets PORT and terminates HTTPS in front of the service.
 # /data/site/current is a symlink the jobs swap after each rebuild (railway/run_job.sh).
+# /api/* goes to the sign-up service (railway/subscribe.py, started by railway/start.sh).
 {
 	admin off
+	servers {
+		# Railway's edge reaches Caddy from private addresses; keep the client address it forwards
+		trusted_proxies static private_ranges 100.64.0.0/10
+	}
 }
 
 :{$PORT:8080} {
-	root * {$SITE_ROOT:/data/site/current}
 	encode zstd gzip
-	file_server
-	header Cache-Control "public, max-age=300"
 	log {
 		output stdout
+	}
+	handle /api/* {
+		header Cache-Control "no-store"
+		reverse_proxy 127.0.0.1:{$SUBSCRIBE_PORT:8081}
+	}
+	handle {
+		root * {$SITE_ROOT:/data/site/current}
+		file_server
+		header Cache-Control "public, max-age=300"
 	}
 }

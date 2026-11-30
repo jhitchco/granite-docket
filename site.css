@@ -271,3 +271,13 @@ ol.docs a{display:block}
 .echip{font:11px var(--f-mono);border:1px solid var(--rule);border-radius:999px;padding:1px 7px;color:var(--ink)}
 .fchip.echip{padding:3px 9px;font-size:12px}.echip b{font-weight:700}
 .etag{font:11px var(--f-mono);color:var(--e5);background:color-mix(in srgb,var(--e3) 18%,transparent);border-radius:3px;padding:0 5px}
+/* weekly email sign-up (alerts page) */
+.signup form{display:flex;flex-direction:column;gap:10px;max-width:520px}
+.signup label{font:14px var(--f-sans);display:flex;flex-direction:column;gap:4px}
+.signup .groups label{flex-direction:row;gap:8px;align-items:baseline}
+.signup input[type=email],.signup select{font:15px var(--f-sans);padding:8px;border:1px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink)}
+.signup button,#uf button{align-self:flex-start;font:600 15px var(--f-sans);padding:9px 18px;border:0;border-radius:4px;background:var(--accent);color:var(--panel);cursor:pointer}
+.signup .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.prose{max-width:720px}.prose h2{margin-top:22px}
+.dlist{font:16px var(--f-sans);line-height:1.9}
+.signup{scroll-margin-top:90px}

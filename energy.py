@@ -15,6 +15,31 @@ DESC = ("Solar, battery storage, wind, transmission, community power, natural ga
         "efficiency in New Hampshire town meetings: ordinances, applications, hearings and votes.")
 
 
+# State House context for the Energy page (GD-40): public, sourced facts only (results as of 2026-11-11, bills, committees).
+# No outreach notes, contacts or company material on this public page. Update by hand when results are certified and
+# committee chairs are named.
+STATEHOUSE = """<section class="callout statehouse" aria-label="Energy at the State House">
+<h2>Energy at the State House, 2027</h2>
+<p class="note">As of November 11, 2026, from unofficial results; recounts were underway and committee chairs are named after Organization Day.</p>
+<div class="shgrid">
+<div><b>NH House</b> 291 D · 108 R · 1 I (clerk's preliminary estimate). Speaker Packard lost his seat.</div>
+<div><b>NH Senate</b> 15 D · 9 R, one seat short of a veto-proof majority.</div>
+<div><b>Governor</b> Kelly Ayotte (R), re-elected. Vetoed HB 221 in May 2026 over ratepayer impact.</div>
+<div><b>Executive Council</b> 5 D · 0 R. The Council confirms PUC and Department of Energy nominees.</div>
+</div>
+<p><b>What happens next.</b> Organization Day is December 2, 2026, when the House elects a Speaker and the Senate a President. Committee chairs follow, typically mid-December. The session opens in January 2027, and the two-year budget is due by July 2027. Energy bills go to House Science, Technology &amp; Energy and Senate Energy &amp; Natural Resources; both lose their 2025-26 chairs (Michael Vose resigned; Kevin Avard was defeated).</p>
+<details><summary>The 2025-26 nuclear bills</summary><ul>
+<li><b>HB 189</b> (signed July 2025): "clean energy" now includes nuclear. House vote 206-148.</li>
+<li><b>HB 221</b> (utility advanced-nuclear power purchase agreements, net metering): passed both chambers, vetoed May 2026; override failed 152-167 on August 19, 2026.</li>
+<li><b>HB 1738</b> (signed July 2026, Ch. 332): RGGI update plus nuclear coordinator duties and procurement.</li>
+<li><b>HB 1775</b> (signed July 2026, Ch. 334): lets utilities own gas or nuclear units under 5 MW.</li>
+<li><b>SB 447</b> (utility-owned advanced reactors): passed the Senate, killed in the House April 2026.</li>
+<li><b>EO 2026-01</b>: Department of Energy nuclear roadmap; draft due September 2026, final by March 2028.</li>
+</ul></details>
+<p class="src">Sources: <a href="https://multistate.us/elections/results/new-hampshire-2026">MultiState NH 2026 results</a>, <a href="https://www.newsfromthestates.com/article/after-staggering-legislative-upset-democrats-and-republicans-process-new-reality-concord">New Hampshire Bulletin</a>, <a href="https://fastdemocracy.com/bill/nh/2026/bills/NHB00012676/">HB 189</a>, <a href="https://fastdemocracy.com/bill/nh/2026/bills/NHB00014953/">HB 221</a>, <a href="https://fastdemocracy.com/bill/nh/2026/bills/NHB00014261/">HB 1738</a>, <a href="https://fastdemocracy.com/bill/nh/2026/bills/NHB00014174/">HB 1775</a>, <a href="https://www.nhpr.org/environment/2026-06-10/nuclear-power-dominated-energy-debate-statehouse-bills-head-to-ayotte-desk">NHPR, June 10</a>, <a href="https://www.nhpr.org/politics/2026-08-26/nuclear-energy-why-now-newhampshire-nh">NHPR, August 26</a>. Verify against the Secretary of State's certified results.</p>
+</section>"""
+
+
 def subtopics():
     kw = json.load(open(os.path.join(ROOT, "keywords.json"), encoding="utf8"))["topics"]
     subs = [k for k in ORDER if kw.get(k, {}).get("group") == "energy"]
@@ -78,6 +103,7 @@ def page(conn, e, slug, BOARD):
 <p class="note">A town is shaded by how many of its records match the subtopics and time window you pick, not by a stance: one town can welcome solar and fight a pipeline. For where towns stand on nuclear, see the <a href="../nuclear/index.html">nuclear page</a>; data centers have <a href="../data-centers/index.html">their own page</a>.</p></header>
 <div class="stats"><div><b>{len(cards)}</b><span>towns with energy records</span></div><div><b>{nrec:,}</b><span>records</span></div>
 <div><b>{n90:,}</b><span>for meetings in the last 90 days or coming up</span></div><div><b>{sum(1 for s in subs if tot[s])}</b><span>subtopics</span></div></div>
+{STATEHOUSE}
 <section class="mapsplit">
  <div class="mappanel"><div class="mctl" id="mctl"></div><svg class="nhmap" id="map" role="img" aria-label="Map of New Hampshire towns shaded by energy records"></svg>
   <div class="elegend" id="elegend"></div><p class="mhint">Scroll or pinch to zoom, drag to move. Click a town to jump to it.</p></div>

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2aa2a4e8500d85ebf792@granite-docket
-DTSTAMP:20261103T141243Z
+DTSTAMP:20261130T042315Z
 DTSTART;TZID=America/New_York:20261015T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Zoning / ZBA
@@ -43,8 +43,10 @@ DESCRIPTION:Agenda: Zoning Board Meeting Agenda (PDF)\nhttps://chesterfield
  .nh.gov/DocumentCenter/View/1064/ZBA-Public-Notice---Wright---46-Canal-St-
  --10152026-PDF\n\nNotice: ZBA Public notice - Gallant - Continuance - 1015
  2026 (PDF)\nhttps://chesterfield.nh.gov/DocumentCenter/View/1063/ZBA-Publi
- c-notice---Gallant---Continuance---10152026-PDF\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
+ c-notice---Gallant---Continuance---10152026-PDF\n\nMinutes: Oct 15\, 2026 
+ Zoning Board Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/AgendaCente
+ r/ViewFile/Minutes/_10152026-652\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -62,5 +64,17 @@ DESCRIPTION:Notice: Public Notice November 16\, 2026 - Zoning Ordinance - A
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d0954c7a57190ad5f6a7@granite-docket
+DTSTAMP:20261130T042305Z
+DTSTART;TZID=America/New_York:20261119T183000
+DURATION:PT2H
+SUMMARY:Chesterfield Zoning / ZBA
+LOCATION:Chesterfield\, NH
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_11192026-683
+DESCRIPTION:Agenda: Zoning Board Meeting Agenda (PDF)\nhttps://chesterfield
+ .nh.gov/AgendaCenter/ViewFile/Agenda/_11192026-683\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

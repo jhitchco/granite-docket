@@ -52,4 +52,31 @@ DESCRIPTION:Agenda: 2027 Schedule of Meetings and Holidays\nhttps://www.gil
  ys\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:35086d856d5386db2834@granite-docket
+DTSTAMP:20261130T035914Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Gilmanton Zoning / ZBA
+LOCATION:Gilmanton\, NH
+URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-431
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Nov 19\, 2026 ZBA Mee
+ ting Canceled\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_1
+ 1192026-431\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:31d7cffef93df978ef40@granite-docket
+DTSTAMP:20261130T035854Z
+DTSTART;TZID=America/New_York:20261214T083000
+DURATION:PT2H
+SUMMARY:Gilmanton Zoning / ZBA
+LOCATION:Gilmanton\, NH
+URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-433
+DESCRIPTION:Agenda: Trustees of the Trust Fund Agenda Dec 14\, 2026 Trustee
+ s of the Trust Fund Meeting Agenda\nhttps://www.gilmantonnh.gov/AgendaCent
+ er/ViewFile/Agenda/_12142026-433\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

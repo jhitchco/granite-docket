@@ -1,7 +1,7 @@
 // Alerts page: pick a town and topic, get the matching feed link.
 (function () {
   const A = window.ALERTS, $ = (s) => document.querySelector(s);
-  const BASE = "https://granite-docket.up.railway.app/alerts/feeds/";
+  const BASE = "https://granitedocket.starcube.tech/alerts/feeds/";
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   A.towns.forEach((t) => $("#at").insertAdjacentHTML("beforeend", `<option value="${esc(t)}">${esc(t)}</option>`));
   Object.entries(A.labels).forEach(([k, v]) => $("#ap").insertAdjacentHTML("beforeend", `<option value="${esc(k)}">${esc(v)}</option>`));

@@ -27,10 +27,10 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:ac502217eab4c5e7643e@granite-docket
-DTSTAMP:20261103T114457Z
+DTSTAMP:20261130T044245Z
 DTSTART;TZID=America/New_York:20261027T220000
 DURATION:PT2H
-SUMMARY:Hampton Falls Planning board
+SUMMARY:Public hearing: Hampton Falls Planning board
 LOCATION:Hampton Falls\, NH
 URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_10272026-187
 DESCRIPTION:Agenda: Planning Board Agenda Oct 27\, 2026 Ords & Regs Meeting
@@ -40,8 +40,11 @@ DESCRIPTION:Agenda: Planning Board Agenda Oct 27\, 2026 Ords & Regs Meeting
  enda: Planning Board Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/Vi
  ewFile/ArchivedAgenda/_10272026-134\n\nAgenda: Planning Board Meeting\nhtt
  ps://www.hamptonfalls.org/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-1
- 33\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 33\n\nMinutes: Planning Board Minutes Oct 27\, 2026 Planning Board Meeting
+ \nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Minutes/_10272026-188
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:fb4b2baa48720e356c1b@granite-docket
@@ -56,6 +59,23 @@ DESCRIPTION:Agenda: Planning Board Agenda Nov 17\, 2026 Planning Board Meet
  95\n\nAgenda: Planning Board Meeting\nhttps://www.hamptonfalls.org/AgendaC
  enter/ViewFile/ArchivedAgenda/_11172026-144\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1456dbb63fd9e33ee37e@granite-docket
+DTSTAMP:20261130T045316Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hampton Falls Planning board
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12152026-200
+DESCRIPTION:Agenda: Planning Board Agenda Dec 15\, 2026 Planning Board Meet
+ ing\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12152026-2
+ 00\n\nAgenda: Planning Board Meeting\nhttps://www.hamptonfalls.org/AgendaC
+ enter/ViewFile/ArchivedAgenda/_12152026-156\n\nAgenda: Packet\nhttps://www
+ .hamptonfalls.org/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-156?packe
+ t=true\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

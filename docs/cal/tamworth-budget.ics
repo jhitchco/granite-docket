@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:403d281546c548101501@granite-docket
+DTSTAMP:20261130T040134Z
+DTSTART;VALUE=DATE:20261001
+DTEND;VALUE=DATE:20261002
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Budget / CIP
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-321?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_10012026-321?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:37b003be642f7d747c43@granite-docket
 DTSTAMP:20261103T113403Z
 DTSTART;VALUE=DATE:20261005
@@ -82,6 +96,64 @@ URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-315?p
  acket=true
 DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
  e/Agenda/_10192026-315?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2dfb3d5d2628aac14b6@granite-docket
+DTSTAMP:20261130T040304Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Budget / CIP
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-320?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_11042026-320?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3f0436483c959aad0c4a@granite-docket
+DTSTAMP:20261130T040214Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Budget / CIP
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-323?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_11092026-323?packet=true\n\nAgenda: Packet\nhttps://www.tamworth
+ nh.gov/AgendaCenter/ViewFile/Agenda/_11092026-324?packet=true\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
+UID:acb8964ce7666ae37f8f@granite-docket
+DTSTAMP:20261130T035954Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Budget / CIP
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-322?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_11102026-322?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0633dc506f5340fb5654@granite-docket
+DTSTAMP:20261130T035914Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Budget / CIP
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-325?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_11172026-325?packet=true\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

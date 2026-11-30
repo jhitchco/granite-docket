@@ -2,7 +2,8 @@
 # One crawl run on Railway: the steps of the old weekly.yml / daily.yml, on the /data volume.
 #
 #   /app/railway/run_job.sh weekly [since_days]     every town (default 120 days back)
-#   /app/railway/run_job.sh daily  [since_days]     civic.json pilot towns (default 30 days back)
+#   /app/railway/run_job.sh daily  [since_days]     pilot towns, the watch list, then the longest-unvisited towns
+#                                                   (crawl_plan.py; default 30 days back). TOWNS="A,B" overrides.
 #
 # Order matters: the git push comes last because it makes Railway redeploy (and restart) this service.
 # Needs GITHUB_TOKEN (fine-grained, contents read/write on jhitchco/granite-docket).
@@ -49,13 +50,15 @@ fi
 build() {
   set -e
   if [ "$KIND" = weekly ]; then
-    step crawl; python nhmeet.py crawl --since-days "$SINCE" --workers 24 --max-minutes 240
+    step crawl; python nhmeet.py crawl --since-days "$SINCE" --workers 24 --max-minutes 330
     step ocr; timeout 40m python ocr.py --workers 4 || echo "OCR stopped at the time limit; the rest carries to next week"
     step report; python report.py
     step housing; python housing.py fetch; python housing.py projects; python housing.py dra
   else
-    TOWNS="${TOWNS:-$(python -c "import json;print(','.join(json.load(open('civic.json'))['towns']))")}"
-    step "crawl $TOWNS"; python nhmeet.py crawl --towns "$TOWNS" --since-days "$SINCE" --workers 10 --max-minutes 60
+    # with the Monday crawl this visits every crawlable town about once a week (GD-37)
+    TOWNS="${TOWNS:-$(python crawl_plan.py)}"
+    python crawl_plan.py --explain || true
+    step "crawl (pilot, watch list, longest-unvisited)"; python nhmeet.py crawl --towns "$TOWNS" --keep-order --since-days "$SINCE" --workers 24 --max-minutes 90
     step ocr; timeout 15m python ocr.py --workers 4 || echo "OCR stopped at the time limit; the rest carries to the next run"
     step report; python report.py
   fi

@@ -440,6 +440,10 @@ def main():
     if a.skip_done:
         done = {r[0] for r in conn.execute("SELECT name FROM towns WHERE crawl_status IN ('done','blocked_bot_challenge','no_website','robots_disallowed')")}
         T = [t for t in T if t["name"] not in done]
+    # least recently crawled first: a run that hits --max-minutes skips the towns it reached last, and those then lead
+    # the next run instead of being skipped every week (towns.json is in population order, ties keep it)
+    last = dict(conn.execute("SELECT name,crawled_at FROM towns").fetchall())
+    T.sort(key=lambda t: last.get(t["name"]) or "")
     print(f"crawling {len(T)} towns since {a.since}", flush=True)
     with cf.ThreadPoolExecutor(a.workers) as ex:
         for name, res in ex.map(lambda t: crawl_town(t, a.since), T):

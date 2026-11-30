@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rochester Planning board
+X-WR-CALDESC:Planning board meetings in Rochester\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b0021d9c272a72a2aa18@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-10-05__Planning-Board-Minutes.pd
+ f
+DESCRIPTION:Minutes: Planning-Board__2026-10-05__Planning-Board-Minutes\nin
+ box://Rochester/Planning-Board__2026-10-05__Planning-Board-Minutes.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cba2a3cd8ace3710e4d2@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-10-19__Planning-Board-Minutes.pd
+ f
+DESCRIPTION:Minutes: Planning-Board__2026-10-19__Planning-Board-Minutes\nin
+ box://Rochester/Planning-Board__2026-10-19__Planning-Board-Minutes.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:86baba4ea828223e2654@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-10-28__Minor-Site-Minutes.pdf
+DESCRIPTION:Minutes: Planning-Board__2026-10-28__Minor-Site-Minutes\ninbox:
+ //Rochester/Planning-Board__2026-10-28__Minor-Site-Minutes.pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:4e1a10f48df4ad83dd28@granite-docket
+DTSTAMP:20261130T214321Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-11-02__Planning-Board-Minutes.pd
+ f
+DESCRIPTION:Minutes: Planning-Board__2026-11-02__Planning-Board-Minutes\nin
+ box://Rochester/Planning-Board__2026-11-02__Planning-Board-Minutes.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4c37066d68097d9d599b@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-11-16__Planning-Board-Minutes-dr
+ aft.pdf
+DESCRIPTION:Minutes: Planning-Board__2026-11-16__Planning-Board-Minutes-dra
+ ft\ninbox://Rochester/Planning-Board__2026-11-16__Planning-Board-Minutes-d
+ raft.pdf\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:12b2024a8a9a559c9e79@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Planning board
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Planning-Board__2026-11-18__Minor-Site-Minutes-Draft.
+ pdf
+DESCRIPTION:Minutes: Planning-Board__2026-11-18__Minor-Site-Minutes-Draft\n
+ inbox://Rochester/Planning-Board__2026-11-18__Minor-Site-Minutes-Draft.pdf
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
+END:VEVENT
+END:VCALENDAR

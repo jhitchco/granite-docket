@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lee Select board / council
+X-WR-CALDESC:Select board / council meetings in Lee\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a932dcdfd28d923b23e3@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+TRANSP:TRANSPARENT
+SUMMARY:Lee Select board / council
+LOCATION:Lee\, NH
+URL:inbox://Lee/Select-Board__2026-10-06__BOS-ABC-Minutes.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-06__BOS-ABC-Minutes\ninbox://Lee
+ /Select-Board__2026-10-06__BOS-ABC-Minutes.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a37bfe795b137184ceaf@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+TRANSP:TRANSPARENT
+SUMMARY:Lee Select board / council
+LOCATION:Lee\, NH
+URL:inbox://Lee/Select-Board__2026-10-13__Select-Board-Minutes.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-13__Select-Board-Minutes\ninbox:
+ //Lee/Select-Board__2026-10-13__Select-Board-Minutes.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f28ac19ce180a75b0143@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Lee Select board / council
+LOCATION:Lee\, NH
+URL:inbox://Lee/Select-Board__2026-10-20__BOS-ABC-Minutes.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-20__BOS-ABC-Minutes\ninbox://Lee
+ /Select-Board__2026-10-20__BOS-ABC-Minutes.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:854bdc80492a1c579fd0@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Lee Select board / council
+LOCATION:Lee\, NH
+URL:inbox://Lee/Select-Board__2026-10-26__Select-Board-Minutes.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-26__Select-Board-Minutes\ninbox:
+ //Lee/Select-Board__2026-10-26__Select-Board-Minutes.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e25e56237568d1803669@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Lee Select board / council
+LOCATION:Lee\, NH
+URL:inbox://Lee/Select-Board__2026-11-09__Select-Board-Minutes.pdf
+DESCRIPTION:Minutes: Select-Board__2026-11-09__Select-Board-Minutes\ninbox:
+ //Lee/Select-Board__2026-11-09__Select-Board-Minutes.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

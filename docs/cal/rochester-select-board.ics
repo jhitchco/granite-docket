@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Rochester Select board / council
+X-WR-CALDESC:Select board / council meetings in Rochester\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:ca1dfa594f29c2506b20@granite-docket
+DTSTAMP:20261130T214321Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Select board / council
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/City-Council__2026-10-06__Regular-City-Council-Meetin
+ g.pdf
+DESCRIPTION:Other: City-Council__2026-10-06__Regular-City-Council-Meeting\n
+ inbox://Rochester/City-Council__2026-10-06__Regular-City-Council-Meeting.p
+ df\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a18e2adb769d7c932c5@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Select board / council
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Data-Center-Ad-hoc-Committee__2026-10-07__Data-Center
+ -Committee.pdf
+DESCRIPTION:Minutes: Data-Center-Ad-hoc-Committee__2026-10-07__Data-Center-
+ Committee\ninbox://Rochester/Data-Center-Ad-hoc-Committee__2026-10-07__Dat
+ a-Center-Committee.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0b9181fdeb56830afb@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;TZID=America/New_York:20261020T185000
+DURATION:PT2H
+SUMMARY:Public hearing: Rochester Select board / council
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/City-Council__2026-10-20__City-Council-Public-Hearing
+ .pdf
+DESCRIPTION:Notice: City-Council__2026-10-20__City-Council-Public-Hearing\n
+ inbox://Rochester/City-Council__2026-10-20__City-Council-Public-Hearing.pd
+ f\n\nOther: City-Council__2026-10-20__City-Council-Workshop\ninbox://Roche
+ ster/City-Council__2026-10-20__City-Council-Workshop.pdf\n\nOther: City-Co
+ uncil__2026-10-20__Special-City-Council-Meeting-REVISED\ninbox://Rochester
+ /City-Council__2026-10-20__Special-City-Council-Meeting-REVISED-.pdf\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2fd940573465bf0e53f5@granite-docket
+DTSTAMP:20261130T214321Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Rochester Select board / council
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/Data-Center-Ad-hoc-Committee__2026-11-04__Data-Center
+ -Committee.pdf
+DESCRIPTION:Minutes: Data-Center-Ad-hoc-Committee__2026-11-04__Data-Center-
+ Committee\ninbox://Rochester/Data-Center-Ad-hoc-Committee__2026-11-04__Dat
+ a-Center-Committee.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2d608bc89c0f42a8341d@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Rochester Select board / council
+LOCATION:Rochester\, NH
+URL:inbox://Rochester/City-Council__2026-11-10__Regular-City-Council-Meetin
+ g.pdf
+DESCRIPTION:Other: City-Council__2026-11-10__Regular-City-Council-Meeting\n
+ inbox://Rochester/City-Council__2026-11-10__Regular-City-Council-Meeting.p
+ df\n\nOther: City-Council__2026-11-10__Committee-of-the-Whole-Workshop\nin
+ box://Rochester/City-Council__2026-11-10__Committee-of-the-Whole-Workshop.
+ pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

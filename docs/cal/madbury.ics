@@ -26,4 +26,50 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:00690c86a0a0eee2be0e@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+TRANSP:TRANSPARENT
+SUMMARY:Madbury Planning board
+LOCATION:Madbury\, NH
+URL:inbox://Madbury/Planning-Board__2026-10-07__2026-10-07_approved_plannin
+ g_board_minut__2.pdf
+DESCRIPTION:Minutes: Planning-Board__2026-10-07__2026-10-07_approved_planni
+ ng_board_minut__2\ninbox://Madbury/Planning-Board__2026-10-07__2026-10-07_
+ approved_planning_board_minut__2.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bd50ef6858c48f9cf303@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+TRANSP:TRANSPARENT
+SUMMARY:Madbury Planning board
+LOCATION:Madbury\, NH
+URL:inbox://Madbury/Planning-Board__2026-10-21__2026-10-21_approved_plannin
+ g_board_minut__1.pdf
+DESCRIPTION:Minutes: Planning-Board__2026-10-21__2026-10-21_approved_planni
+ ng_board_minut__1\ninbox://Madbury/Planning-Board__2026-10-21__2026-10-21_
+ approved_planning_board_minut__1.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e1cec03d1f884be5d8@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Madbury Planning board
+LOCATION:Madbury\, NH
+URL:inbox://Madbury/Planning-Board__2026-11-04__2026-11-04_approved_plannin
+ g_board_minut__0.pdf
+DESCRIPTION:Minutes: Planning-Board__2026-11-04__2026-11-04_approved_planni
+ ng_board_minut__0\ninbox://Madbury/Planning-Board__2026-11-04__2026-11-04_
+ approved_planning_board_minut__0.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

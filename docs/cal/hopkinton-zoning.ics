@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hopkinton Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Hopkinton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c15cc0ad57b6664e1608@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Zoning / ZBA
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Planning-and-ZBA__2026-10-06__Planning-Board-Minutes-
+ Video.pdf
+DESCRIPTION:Minutes: Planning-and-ZBA__2026-10-06__Planning-Board-Minutes-V
+ ideo\ninbox://Hopkinton/Planning-and-ZBA__2026-10-06__Planning-Board-Minut
+ es-Video.pdf\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7aa6c88dbc8575d00ed4@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Zoning / ZBA
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Planning-and-ZBA__2026-10-20__Planning-Board-Minutes-
+ Video.html
+DESCRIPTION:Minutes: Planning-and-ZBA__2026-10-20__Planning-Board-Minutes-V
+ ideo\ninbox://Hopkinton/Planning-and-ZBA__2026-10-20__Planning-Board-Minut
+ es-Video.html\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c32aa239de092ce5f893@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Zoning / ZBA
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Planning-and-ZBA__2026-11-04__Zoning-Board-of-Adjustm
+ ent-Minutes-Video.html
+DESCRIPTION:Minutes: Planning-and-ZBA__2026-11-04__Zoning-Board-of-Adjustme
+ nt-Minutes-Video\ninbox://Hopkinton/Planning-and-ZBA__2026-11-04__Zoning-B
+ oard-of-Adjustment-Minutes-Video.html\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b45acecea4a6bfa56540@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Zoning / ZBA
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Planning-and-ZBA__2026-11-10__Planning-Board-Minutes-
+ Video.html
+DESCRIPTION:Minutes: Planning-and-ZBA__2026-11-10__Planning-Board-Minutes-V
+ ideo\ninbox://Hopkinton/Planning-and-ZBA__2026-11-10__Planning-Board-Minut
+ es-Video.html\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+END:VCALENDAR

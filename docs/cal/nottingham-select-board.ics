@@ -1,0 +1,114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nottingham Select board / council
+X-WR-CALDESC:Select board / council meetings in Nottingham\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:00ca58c66c6cddb1bf2f@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Nottingham Select board / council
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Select-Board__2026-10-05__Select-Board-Meeting-Minut
+ es-10-05-2026__6.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-05__Select-Board-Meeting-Minutes
+ -10-05-2026__6\ninbox://Nottingham/Select-Board__2026-10-05__Select-Board-
+ Meeting-Minutes-10-05-2026__6.pdf\n\nMinutes: Select-Board__2026-10-05__Se
+ lect-Board-Non-Public-Session-Minutes-__7\ninbox://Nottingham/Select-Board
+ __2026-10-05__Select-Board-Non-Public-Session-Minutes-__7.pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:10ff8b9f96bb71c427ce@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Nottingham Select board / council
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Select-Board__2026-10-19__Select-Board-Meeting-Minut
+ es-10-19-2026__5.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-19__Select-Board-Meeting-Minutes
+ -10-19-2026__5\ninbox://Nottingham/Select-Board__2026-10-19__Select-Board-
+ Meeting-Minutes-10-19-2026__5.pdf\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:820fc484347ae8777587@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Nottingham Select board / council
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Select-Board__2026-10-26__Select-Board-Meeting-Minut
+ es-10-26-2026__4.pdf
+DESCRIPTION:Minutes: Select-Board__2026-10-26__Select-Board-Meeting-Minutes
+ -10-26-2026__4\ninbox://Nottingham/Select-Board__2026-10-26__Select-Board-
+ Meeting-Minutes-10-26-2026__4.pdf\n\nMinutes: Select-Board__2026-10-26__Se
+ lect-Board-Non-Public-Session-Minutes-__3\ninbox://Nottingham/Select-Board
+ __2026-10-26__Select-Board-Non-Public-Session-Minutes-__3.pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
+UID:88975a80389f5e5d14d4@granite-docket
+DTSTAMP:20261130T214321Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Nottingham Select board / council
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Select-Board__2026-11-02__Select-Board-Meeting-Minut
+ es-11-02-2026__1.pdf
+DESCRIPTION:Minutes: Select-Board__2026-11-02__Select-Board-Meeting-Minutes
+ -11-02-2026__1\ninbox://Nottingham/Select-Board__2026-11-02__Select-Board-
+ Meeting-Minutes-11-02-2026__1.pdf\n\nMinutes: Select-Board__2026-11-02__Se
+ lect-Board-Non-Public-Session-Minutes-__2\ninbox://Nottingham/Select-Board
+ __2026-11-02__Select-Board-Non-Public-Session-Minutes-__2.pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
+UID:c429bb15636f75920710@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Nottingham Select board / council
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Select-Board__2026-11-16__Select-Board-Meeting-Minut
+ es-11-16-2026-__0.pdf
+DESCRIPTION:Minutes: Select-Board__2026-11-16__Select-Board-Meeting-Minutes
+ -11-16-2026-__0\ninbox://Nottingham/Select-Board__2026-11-16__Select-Board
+ -Meeting-Minutes-11-16-2026-__0.pdf\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

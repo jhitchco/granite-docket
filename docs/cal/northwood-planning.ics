@@ -1,0 +1,90 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwood Planning board
+X-WR-CALDESC:Planning board meetings in Northwood\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:86d8b71556ac17ddf79e@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261005
+DTEND;VALUE=DATE:20261006
+TRANSP:TRANSPARENT
+SUMMARY:Northwood Planning board
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Planning-Board__2026-10-05__10052026-Minutes-Draft.pd
+ f
+DESCRIPTION:Minutes: Planning-Board__2026-10-05__10052026-Minutes-Draft\nin
+ box://Northwood/Planning-Board__2026-10-05__10052026-Minutes-Draft.pdf\n\n
+ Other: Planning-Board__2026-10-05__10052026-Site-Walk\ninbox://Northwood/P
+ lanning-Board__2026-10-05__10052026-Site-Walk.pdf\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:facd6020308a946c1ac0@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Northwood Planning board
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official
+ .pdf
+DESCRIPTION:Minutes: Planning-Board__2026-10-14__10142026-Minutes-Official\
+ ninbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official.p
+ df\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:62039877c4f4a67762b5@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Northwood Planning board
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Planning-Board__2026-10-28__10282026-Minutes-Official
+ .pdf
+DESCRIPTION:Minutes: Planning-Board__2026-10-28__10282026-Minutes-Official\
+ ninbox://Northwood/Planning-Board__2026-10-28__10282026-Minutes-Official.p
+ df\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c8ff002c29c21598a2a1@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Northwood Planning board
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Planning-Board__2026-11-09__11092026-Minutes-Draft.pd
+ f
+DESCRIPTION:Minutes: Planning-Board__2026-11-09__11092026-Minutes-Draft\nin
+ box://Northwood/Planning-Board__2026-11-09__11092026-Minutes-Draft.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,118 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hopkinton Select board / council
+X-WR-CALDESC:Select board / council meetings in Hopkinton\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:c42f82ff48f7a4a287ba@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-10-13__Select-Board-Meeting-Video-
+ Link.html
+DESCRIPTION:Other: Select-Board__2026-10-13__Select-Board-Meeting-Video-Lin
+ k\ninbox://Hopkinton/Select-Board__2026-10-13__Select-Board-Meeting-Video-
+ Link.html\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c1b86bb7fe9d6eae52c9@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-10-26__Select-Board-and-School-Boa
+ rd-Joint-Meet.html
+DESCRIPTION:Other: Select-Board__2026-10-26__Select-Board-and-School-Board-
+ Joint-Meet\ninbox://Hopkinton/Select-Board__2026-10-26__Select-Board-and-S
+ chool-Board-Joint-Meet.html\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:819b45a40f2dcc3fbbf7@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-11-02__Select-Board-Meeting-Video-
+ Link.html
+DESCRIPTION:Other: Select-Board__2026-11-02__Select-Board-Meeting-Video-Lin
+ k\ninbox://Hopkinton/Select-Board__2026-11-02__Select-Board-Meeting-Video-
+ Link.html\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9c5ff2050fb3341b3951@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-11-09__Select-Board-Meeting-Video-
+ Link.html
+DESCRIPTION:Other: Select-Board__2026-11-09__Select-Board-Meeting-Video-Lin
+ k\ninbox://Hopkinton/Select-Board__2026-11-09__Select-Board-Meeting-Video-
+ Link.html\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:27d21befdeddd76eb5c1@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-11-16__Select-Board-Meeting-Video-
+ Link.html
+DESCRIPTION:Other: Select-Board__2026-11-16__Select-Board-Meeting-Video-Lin
+ k\ninbox://Hopkinton/Select-Board__2026-11-16__Select-Board-Meeting-Video-
+ Link.html\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:292925ea02015eea27ad@granite-docket
+DTSTAMP:20261130T214319Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Hopkinton Select board / council
+LOCATION:Hopkinton\, NH
+URL:inbox://Hopkinton/Select-Board__2026-11-23__Select-Board-Meeting-Video-
+ Link.html
+DESCRIPTION:Other: Select-Board__2026-11-23__Select-Board-Meeting-Video-Lin
+ k\ninbox://Hopkinton/Select-Board__2026-11-23__Select-Board-Meeting-Video-
+ Link.html\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+END:VCALENDAR

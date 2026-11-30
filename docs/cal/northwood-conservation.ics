@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northwood Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Northwood\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:15640a9dc5c33239aad4@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+TRANSP:TRANSPARENT
+SUMMARY:Northwood Conservation commission
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Conservation-Commission__2026-10-06__10062026-Draft.p
+ df
+DESCRIPTION:Minutes: Conservation-Commission__2026-10-06__10062026-Draft\ni
+ nbox://Northwood/Conservation-Commission__2026-10-06__10062026-Draft.pdf\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5cdeb58735e8f2ebcfcf@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Northwood Conservation commission
+LOCATION:Northwood\, NH
+URL:inbox://Northwood/Conservation-Commission__2026-11-03__11032026-Draft.p
+ df
+DESCRIPTION:Minutes: Conservation-Commission__2026-11-03__11032026-Draft\ni
+ nbox://Northwood/Conservation-Commission__2026-11-03__11032026-Draft.pdf\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,72 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Somersworth Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Somersworth\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:9d72be32c2c4fdb3a2fa@granite-docket
+DTSTAMP:20261130T214325Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Somersworth Conservation commission
+LOCATION:Somersworth\, NH
+URL:inbox://Somersworth/Conservation-Commission__2026-10-14__Minutes.pdf
+DESCRIPTION:Minutes: Conservation-Commission__2026-10-14__Minutes\ninbox://
+ Somersworth/Conservation-Commission__2026-10-14__Minutes.pdf\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:39eb02c0ae4ab5270b58@granite-docket
+DTSTAMP:20261130T214325Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Somersworth Conservation commission
+LOCATION:Somersworth\, NH
+URL:inbox://Somersworth/Conservation-Commission__2026-10-20__Site-Walk-Minu
+ tes.pdf
+DESCRIPTION:Minutes: Conservation-Commission__2026-10-20__Site-Walk-Minutes
+ \ninbox://Somersworth/Conservation-Commission__2026-10-20__Site-Walk-Minut
+ es.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c60d430dfc531d3b5fbf@granite-docket
+DTSTAMP:20261130T214322Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Somersworth Conservation commission
+LOCATION:Somersworth\, NH
+URL:inbox://Somersworth/Conservation-Commission__2026-11-12__Minutes.pdf
+DESCRIPTION:Minutes: Conservation-Commission__2026-11-12__Minutes\ninbox://
+ Somersworth/Conservation-Commission__2026-11-12__Minutes.pdf\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

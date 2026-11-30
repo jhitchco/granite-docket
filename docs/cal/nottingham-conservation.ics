@@ -1,0 +1,63 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Nottingham Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Nottingham\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:bd85841536c5aab56ccb@granite-docket
+DTSTAMP:20261130T214320Z
+DTSTART;VALUE=DATE:20261019
+DTEND;VALUE=DATE:20261020
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Nottingham Conservation commission
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Conservation-Commission__2026-10-19__Conservation-Co
+ mmission-Minutes-10-19-20__1.pdf
+DESCRIPTION:Minutes: Conservation-Commission__2026-10-19__Conservation-Comm
+ ission-Minutes-10-19-20__1\ninbox://Nottingham/Conservation-Commission__20
+ 26-10-19__Conservation-Commission-Minutes-10-19-20__1.pdf\n\nMinutes: Cons
+ ervation-Commission__2026-10-19__Conservation-Commission-Minutes-Public-H_
+ _2\ninbox://Nottingham/Conservation-Commission__2026-10-19__Conservation-C
+ ommission-Minutes-Public-H__2.pdf\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:49facbc8cf27bdf76fe5@granite-docket
+DTSTAMP:20261130T214321Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Nottingham Conservation commission
+LOCATION:Nottingham\, NH
+URL:inbox://Nottingham/Conservation-Commission__2026-11-09__Conservation-Co
+ mmission-DRAFT-Minutes-11__0.pdf
+DESCRIPTION:Minutes: Conservation-Commission__2026-11-09__Conservation-Comm
+ ission-DRAFT-Minutes-11__0\ninbox://Nottingham/Conservation-Commission__20
+ 26-11-09__Conservation-Commission-DRAFT-Minutes-11__0.pdf\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

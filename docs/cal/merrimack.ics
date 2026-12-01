@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4281137af2b65c1d7ee8@granite-docket
-DTSTAMP:20261103T092445Z
-DTSTART;TZID=America/New_York:20261001T130000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10012026-367
-DESCRIPTION:Agenda: Highway Safety Committee Meeting\nhttps://www.merrimack
- nh.gov/AgendaCenter/ViewFile/Agenda/_10012026-367\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:745e14b431bdaa6180d2@granite-docket
 DTSTAMP:20261103T092357Z
 DTSTART;TZID=America/New_York:20261004T100000
@@ -651,6 +639,19 @@ URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404
 DESCRIPTION:Agenda: Town Council Regular Meeting agenda\nhttps://www.merrim
  acknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2126da24e9cfb7408922@granite-docket
+DTSTAMP:20261201T103058Z
+DTSTART;TZID=America/New_York:20261215T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Merrimack Planning board
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12152026-405
+DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
+ imacknh.gov/AgendaCenter/ViewFile/Agenda/_12152026-405\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

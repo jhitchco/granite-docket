@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d3d0a0171ca69f2cf381@granite-docket
-DTSTAMP:20261103T124207Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Groton Select board / council
-LOCATION:Groton\, NH
-URL:https://grotonnh.gov/Select%20Board%20Meetings/2010/100126.pdf
-DESCRIPTION:Minutes: January 5\, 2010 January 12\, 2010 January 19\, 2010 J
- anuary 26\, 2010\nhttps://grotonnh.gov/Select%20Board%20Meetings/2010/1001
- 26.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1176e97e1b5bc74ed1a1@granite-docket
 DTSTAMP:20261103T124220Z
 DTSTART;VALUE=DATE:20261006
@@ -143,6 +129,19 @@ DESCRIPTION:Agenda: Agenda (the agenda for the current week will be availab
  le on Mondays after 4:00pm)\nhttps://grotonnh.gov/Select%20Board%20Meeting
  s/11-17-26%20Agenda.pdf\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8796e4b2a4d42dd32e@granite-docket
+DTSTAMP:20261201T115532Z
+DTSTART;TZID=America/New_York:20261201T180000
+DURATION:PT2H
+SUMMARY:Groton Select board / council
+LOCATION:Groton\, NH
+URL:https://grotonnh.gov/Select%20Board%20Meetings/12-1-26%20Agenda.pdf
+DESCRIPTION:Agenda: Agenda (the agenda for the current week will be availab
+ le on Mondays after 4:00pm)\nhttps://grotonnh.gov/Select%20Board%20Meeting
+ s/12-1-26%20Agenda.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0c05110bef1bf3c9a8cf@granite-docket

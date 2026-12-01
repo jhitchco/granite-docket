@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f2466ce7b89b49ea1d2e@granite-docket
-DTSTAMP:20261103T141954Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Bow Zoning / ZBA
-LOCATION:Bow\, NH
-URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10012026-2778
-DESCRIPTION:Agenda: Planning Board Zoning Amendment Review - CANCELED\nhttp
- ://bownh.gov/AgendaCenter/ViewFile/Agenda/_10012026-2778\n\nAgenda: Planni
- ng Board Zoning Amendment Review\nhttp://bownh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10012026-2652\n\nAgenda: Planning Board Zoning Amendment Re
- view\nhttp://bownh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10012026-2650
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d6745bf416db989f6ace@granite-docket
 DTSTAMP:20261116T094018Z
 DTSTART;TZID=America/New_York:20261105T190000
@@ -85,6 +69,21 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttp://bownh.gov/Ag
   Board of Adjustment Meeting\nhttp://bownh.gov/AgendaCenter/ViewFile/Minut
  es/_11172026-2795\n\nFrom the town's posted records via Granite Docket. Ch
  eck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d9904b5ef3f24ae971f1@granite-docket
+DTSTAMP:20261201T115824Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Bow Zoning / ZBA
+LOCATION:Bow\, NH
+URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2810
+DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttp://bownh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12152026-2810\n\nAgenda: Zoning Board of Adjus
+ tment Meeting\nhttp://bownh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1215
+ 2026-2694\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Barrington Energy committee
-X-WR-CALDESC:Energy committee meetings in Barrington\, NH.
+X-WR-CALNAME:Sandwich Historic district
+X-WR-CALDESC:Historic district meetings in Sandwich\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f74035554a1e5f84e9f7@granite-docket
-DTSTAMP:20261130T214318Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
+UID:dc522b26a9ba644d0efd@granite-docket
+DTSTAMP:20261201T115011Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
 TRANSP:TRANSPARENT
-SUMMARY:Barrington Energy committee
-LOCATION:Barrington\, NH
-URL:inbox://Barrington/Energy-Committee__2026-10-01__October-minutes.pdf
-DESCRIPTION:Minutes: Energy-Committee__2026-10-01__October-minutes\ninbox:/
- /Barrington/Energy-Committee__2026-10-01__October-minutes.pdf\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
+SUMMARY:Sandwich Historic district
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2026-11-17 HDC agenda.pdf?t=202611161539270
+DESCRIPTION:Agenda: 11/17/26 Regular Meeting Agenda\nhttps://sandwichnh.org
+ /2026-11-17 HDC agenda.pdf?t=202611161539270\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

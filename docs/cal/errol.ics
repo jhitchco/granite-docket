@@ -69,16 +69,32 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://www.
   via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:3f14e297e759a2f39629@granite-docket
+DTSTAMP:20261201T115721Z
+DTSTART;TZID=America/New_York:20261112T180000
+DURATION:PT2H
+SUMMARY:Errol Planning board
+LOCATION:Errol\, NH
+URL:https://www.errolnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-68
+DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.erro
+ lnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-68\n\nMinutes: Nov 12\, 202
+ 6 Planning Board Regular Meeting Agenda\nhttps://www.errolnh.gov/AgendaCen
+ ter/ViewFile/Minutes/_11122026-68\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1686813bb62a83a6556d@granite-docket
-DTSTAMP:20261123T100709Z
+DTSTAMP:20261201T115751Z
 DTSTART;TZID=America/New_York:20261116T180000
 DURATION:PT2H
 SUMMARY:Errol Select board / council
 LOCATION:Errol\, NH
 URL:https://www.errolnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-65
 DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://www.
- errolnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-65\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ errolnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-65\n\nMinutes: Nov 16\,
+  2026 Board of Selectmen Regular Meeting Agenda\nhttps://www.errolnh.gov/A
+ gendaCenter/ViewFile/ArchivedMinutes/_11162026-9\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5fc4bcf4e2c7259dbdfc@granite-docket
@@ -93,5 +109,17 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://www.
  errolnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192026-1\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+END:VEVENT
+BEGIN:VEVENT
+UID:5a9e5c1a776a3549658c@granite-docket
+DTSTAMP:20261201T115701Z
+DTSTART;TZID=America/New_York:20261124T180000
+DURATION:PT2H
+SUMMARY:Errol Planning board
+LOCATION:Errol\, NH
+URL:https://www.errolnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-65
+DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://www.
+ errolnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-65\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

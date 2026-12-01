@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sandwich Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Sandwich\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:e40faba46efb1bfa872d@granite-docket
+DTSTAMP:20261201T115041Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sandwich Conservation commission
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2026 State General Election_Sandwich_SAMPLE BALL
+ OT FOR 11032026.pdf?t=202610271643250
+DESCRIPTION:Notice: SAMPLE BALLOT attached\nhttps://sandwichnh.org/2026 Sta
+ te General Election_Sandwich_SAMPLE BALLOT FOR 11032026.pdf?t=202610271643
+ 250\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b837667119f78ca15463@granite-docket
+DTSTAMP:20261201T115006Z
+DTSTART;TZID=America/New_York:20261202T180000
+DURATION:PT2H
+SUMMARY:Sandwich Conservation commission
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/12.02.26 SCC Agenda  .docx?t=202611301230050
+DESCRIPTION:Agenda: 12/02/26 Regular Meeting Agenda\nhttps://sandwichnh.org
+ /12.02.26 SCC Agenda  .docx?t=202611301230050\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9c61cf77d9732e3d01b9@granite-docket
-DTSTAMP:20261109T072125Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Litchfield Select board / council
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-964
-DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/Agenda/_10012026-964\n\nAgenda: Conservation Commission 
- Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-9
- 65\n\nMinutes: Oct 1\, 2026 Budget Committee Meeting\nhttps://litchfieldnh
- .gov/AgendaCenter/ViewFile/Minutes/_10012026-964\n\nMinutes: Oct 1\, 2026 
- Conservation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCenter/Vie
- wFile/Minutes/_10012026-965\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:79109325896b3503edff@granite-docket
 DTSTAMP:20261103T095534Z
 DTSTART;TZID=America/New_York:20261005T183000
@@ -218,15 +201,17 @@ DESCRIPTION:Agenda: Circumferential HWY Exploratory Comm.\nhttps://litchfie
 END:VEVENT
 BEGIN:VEVENT
 UID:19b09f6af4835063422e@granite-docket
-DTSTAMP:20261103T095524Z
+DTSTAMP:20261201T103038Z
 DTSTART;TZID=America/New_York:20261112T190000
 DURATION:PT2H
 SUMMARY:Litchfield Select board / council
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-978
 DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/Agenda/_11122026-978\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+ daCenter/ViewFile/Agenda/_11122026-978\n\nMinutes: Nov 12\, 2026 Budget Co
+ mmittee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_1
+ 1122026-978\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e31ef61377186ce888e8@granite-docket
@@ -257,14 +242,16 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Meeting (PDF)\nhttps://litch
 END:VEVENT
 BEGIN:VEVENT
 UID:baf1ac0e76cfa962ab13@granite-docket
-DTSTAMP:20261130T071858Z
+DTSTAMP:20261201T103048Z
 DTSTART;TZID=America/New_York:20261124T193000
 DURATION:PT2H
 SUMMARY:Litchfield Select board / council
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-986
 DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
- /AgendaCenter/ViewFile/Agenda/_11242026-986\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ /AgendaCenter/ViewFile/Agenda/_11242026-986\n\nMinutes: Nov 24\, 2026 Recr
+ eation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/
+ Minutes/_11242026-986\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

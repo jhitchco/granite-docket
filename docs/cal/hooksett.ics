@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d5241b60d1d47f141077@granite-docket
-DTSTAMP:20261103T093007Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Zoning / ZBA
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/9.30.26 Minutes Site Walk BROX.pdf?t=202610011
- 018050
-DESCRIPTION:Minutes: Site Walk Brox document date 10-01-2026 9/30/2026\nhtt
- ps://www.hooksett.gov/9.30.26 Minutes Site Walk BROX.pdf?t=202610011018050
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f3780c9c8102f011d23d@granite-docket
-DTSTAMP:20261103T092247Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Documents/Departments/Code Enforcement/Other O
- rdinances 10-1-2026 (update 00-13 from 2024 amendment).pdf
-DESCRIPTION:Minutes: Other Ordinances\nhttps://www.hooksett.gov/Documents/D
- epartments/Code Enforcement/Other Ordinances 10-1-2026 (update 00-13 from 
- 2024 amendment).pdf\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0061186689cb5e971284@granite-docket
 DTSTAMP:20261103T135641Z
 DTSTART;VALUE=DATE:20261002
@@ -815,8 +785,21 @@ DESCRIPTION:Minutes: Cemetery Commission Meeting Minutes document date 02-2
  ite for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5a8eaee3f78a44498c45@granite-docket
+DTSTAMP:20261201T103122Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett 11/17/2026 document date 11-30-2026 Meeting Minutes
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/111726prm.pdf?t=202611300816000
+DESCRIPTION:Minutes: 11/17/2026 document date 11-30-2026 Meeting Minutes\nh
+ ttps://www.hooksett.gov/111726prm.pdf?t=202611300816000\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:82affbd56e7b19248905@granite-docket
-DTSTAMP:20261123T070509Z
+DTSTAMP:20261201T103121Z
 DTSTART;TZID=America/New_York:20261117T090000
 DURATION:PT2H
 SUMMARY:Hooksett Select board / council
@@ -828,10 +811,12 @@ DESCRIPTION:Agenda: 11/17/2026 document date 10-20-2026 Meeting Agenda\nhtt
  cca.pdf?t=202611090909590\n\nAgenda: 11/17/2026 document date 11-12-2026 M
  eeting Agenda\nhttps://www.hooksett.gov/111726pra.pdf?t=202611120659280\n\
  nAgenda: 11/17/2026 document date 10-20-2026 Meeting Agenda\nhttps://www.h
- ooksett.gov/111726cca.pdf?t=202611160935340\n\nMinutes: 11/17/2026 documen
- t date 11-18-2026 Meeting Minutes\nhttps://www.hooksett.gov/111726ccm.pdf?
- t=202611181346180\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
+ ooksett.gov/111726cca.pdf?t=202611160935340\n\nAgenda: 11/17/2026 document
+  date 11-12-2026 Meeting Agenda\nhttps://www.hooksett.gov/111726pra.pdf?t=
+ 202611160856240\n\nMinutes: 11/17/2026 document date 11-18-2026 Meeting Mi
+ nutes\nhttps://www.hooksett.gov/111726ccm.pdf?t=202611181346180\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 END:VEVENT
 BEGIN:VEVENT
 UID:0884dbaa9273e021f709@granite-docket
@@ -863,7 +848,7 @@ DESCRIPTION:Minutes: Site Walk Pike Industries document date 10-28-2026 11/
 END:VEVENT
 BEGIN:VEVENT
 UID:72d14cd01bca51bc8472@granite-docket
-DTSTAMP:20261123T070554Z
+DTSTAMP:20261201T103011Z
 DTSTART;TZID=America/New_York:20261118T173000
 DURATION:PT2H
 SUMMARY:Hooksett Select board / council
@@ -872,9 +857,11 @@ URL:https://www.hooksett.gov/Town Council - 18 Nov 2026 - Agenda - Pdf.pdf?
  t=202611120949230
 DESCRIPTION:Agenda: Town Council Agenda 11/18/2026 document seq 11.18\nhttp
  s://www.hooksett.gov/Town Council - 18 Nov 2026 - Agenda - Pdf.pdf?t=20261
- 1120949230\n\nOther: November 18th\, 2026\nhttps://www.hooksett.gov/Novemb
- er 18 Recap.pdf?t=202611200750460\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+ 1120949230\n\nMinutes: Town Council Minutes 11/18/2026 document seq 11.18\
+ nhttps://www.hooksett.gov/11.18.2026 TC Minutes.pdf?t=202611300743250\n\nO
+ ther: November 18th\, 2026\nhttps://www.hooksett.gov/November 18 Recap.pdf
+ ?t=202611200750460\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:831acd0891e0274813e2@granite-docket

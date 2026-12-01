@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce08567f0fadffa5e0d1@granite-docket
-DTSTAMP:20261103T124045Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Hill Select board / council
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2026/10/Lead-Education-Pamp
- hlet-Hill-Water-Works20261001.pdf
-DESCRIPTION:Notice: 10/01/2026: Lead Public Education Notice. To view the n
- otice\, please select the following link: Lead\nhttps://townofhillnh.org/w
- p-content/uploads/2026/10/Lead-Education-Pamphlet-Hill-Water-Works20261001
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:590bc182e5486f0d539f@granite-docket
 DTSTAMP:20261123T095727Z
 DTSTART;VALUE=DATE:20261006
@@ -138,5 +121,19 @@ DESCRIPTION:Notice: Notice from the Town Clerk/Tax Collector: tctxresignati
  ation20261119.pdf\n\nFrom the town's posted records via Granite Docket. Ch
  eck the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:71fd9305c98cece977fb@granite-docket
+DTSTAMP:20261201T115113Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Hill Select board / council
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectme
+ ns-mtg-agenda.pdf
+DESCRIPTION:Agenda: Selectmen’s meeting agenda – December 1 2026\nhttps
+ ://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectmens-mtg-a
+ genda.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 END:VCALENDAR

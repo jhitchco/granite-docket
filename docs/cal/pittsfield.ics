@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c5bc00cbc68f814a4497@granite-docket
-DTSTAMP:20261103T110032Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Pittsfield Zoning / ZBA
-LOCATION:Pittsfield\, NH
-URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-235
-DESCRIPTION:Agenda: Zoning Board of Adjustment Regular Meeting Agenda (PDF)
- \nhttps://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-235\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1e12646f0278cf9f9584@granite-docket
 DTSTAMP:20261103T110040Z
 DTSTART;TZID=America/New_York:20261006T180000
@@ -192,15 +178,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8d7c04c4c1c0f8eb5b60@granite-docket
-DTSTAMP:20261109T092427Z
+DTSTAMP:20261201T111604Z
 DTSTART;TZID=America/New_York:20261110T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Pittsfield Select board / council
 LOCATION:Pittsfield\, NH
 URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-244
 DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
- ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-244\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-244\n\nMinutes: Nov 
+ 10\, 2026 Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pittsfieldn
+ h.gov/AgendaCenter/ViewFile/Minutes/_11102026-244\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -218,15 +206,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f58df30ac446a901037d@granite-docket
-DTSTAMP:20261116T093020Z
+DTSTAMP:20261201T111554Z
 DTSTART;TZID=America/New_York:20261117T170000
 DURATION:PT2H
 SUMMARY:Pittsfield Select board / council
 LOCATION:Pittsfield\, NH
 URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-247
 DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
- ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-247\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11172026-247\n\nMinutes: Nov 
+ 17\, 2026 Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pittsfieldn
+ h.gov/AgendaCenter/ViewFile/Minutes/_11172026-247\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9020dcb771b5138e7cec@granite-docket
@@ -266,5 +256,31 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
  ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-248\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e2f1c268d77ba7131409@granite-docket
+DTSTAMP:20261201T111944Z
+DTSTART;TZID=America/New_York:20261124T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Pittsfield Planning board
+LOCATION:Pittsfield\, NH
+URL:https://www.pittsfieldnh.gov/DocumentCenter/View/2059
+DESCRIPTION:Notice: Notice of Public Hearing\nhttps://www.pittsfieldnh.gov/
+ DocumentCenter/View/2059\n\nNotice: Notice of Public Hearing\nhttps://www.
+ pittsfieldnh.gov/DocumentCenter/View/2058\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4b11713eac5f76d15930@granite-docket
+DTSTAMP:20261201T111614Z
+DTSTART;TZID=America/New_York:20261202T180000
+DURATION:PT2H
+SUMMARY:Pittsfield Select board / council
+LOCATION:Pittsfield\, NH
+URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-249
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://www.pitt
+ sfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-249\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f89f27802422cbe1d513@granite-docket
-DTSTAMP:20261103T141257Z
-DTSTART;TZID=America/New_York:20261001T160000
-DURATION:PT2H
-SUMMARY:Portsmouth Select board / council
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Cemetery%20Committee/Cemete
- ry%20Committee%20Packet%20Oct%201,%202026.pdf
-DESCRIPTION:Agenda: Packet\nhttps://files.portsmouthnh.gov/agendas/2026/Cem
- etery%20Committee/Cemetery%20Committee%20Packet%20Oct%201\,%202026.pdf\n\n
- Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Cemetery%20Com
- mittee/Cemetery%20Committee%20Agenda%202026.10.01%20rev.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f8edf85cd822e35b9e16@granite-docket
 DTSTAMP:20261103T092930Z
 DTSTART;TZID=America/New_York:20261007T180000
@@ -199,16 +184,32 @@ DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
-UID:27ffd545b3c3741b2cd2@granite-docket
-DTSTAMP:20261130T012828Z
-DTSTART;TZID=America/New_York:20261202T183000
+UID:faffcb38a69d8a424165@granite-docket
+DTSTAMP:20261201T103501Z
+DTSTART;TZID=America/New_York:20261130T170000
 DURATION:PT2H
 SUMMARY:Portsmouth Select board / council
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Seacoast Shuttle Group/11-3
+ 0-26 Agenda.pdf
+DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sea
+ coast Shuttle Group/11-30-26 Agenda.pdf\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:27ffd545b3c3741b2cd2@granite-docket
+DTSTAMP:20261201T103049Z
+DTSTART;TZID=America/New_York:20261202T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Select board / council
 LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-
  02-26_HDC_ln.pdf
 DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
- 26/HDC/December+02%2C+2026/12-02-26_HDC_ln.pdf\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+ 26/HDC/December+02%2C+2026/12-02-26_HDC_ln.pdf\n\nAgenda: Agenda- Revised\
+ nhttps://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-02
+ -26_HDC_ag_2_REV.pdf\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

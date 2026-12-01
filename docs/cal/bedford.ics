@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9cc5d15937e0b6b2b9f8@granite-docket
-DTSTAMP:20261103T093255Z
-DTSTART;TZID=America/New_York:20261001T083000
-DURATION:PT2H
-SUMMARY:Bedford Water & Sewer Advisory Committee Meeting
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3013
-DESCRIPTION:Agenda: Water & Sewer Advisory Committee Meeting\nhttps://bedfo
- rdnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3013\n\nAgenda: Water & Se
- wer Advisory Committee Meeting\nhttps://bedfordnh.gov/AgendaCenter/ViewFil
- e/ArchivedAgenda/_10012026-3204\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e726dc325c2cfc66b7ea@granite-docket
-DTSTAMP:20261103T095341Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Town meeting / warrant
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/Archive.aspx?ADID=1489
-DESCRIPTION:Warrant: Oct 01\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/
- Archive.aspx?ADID=1489\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:407fd57acecfd5cf6f60@granite-docket
 DTSTAMP:20261103T092928Z
 DTSTART;TZID=America/New_York:20261005T183000

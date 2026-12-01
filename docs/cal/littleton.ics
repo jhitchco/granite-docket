@@ -442,19 +442,38 @@ DESCRIPTION:Agenda: Parks and Recreation Agenda Nov 19\, 2026 Pool Subcommi
  ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:c9769922c94fe686aba9@granite-docket
+DTSTAMP:20261201T103017Z
+DTSTART;TZID=America/New_York:20261119T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Littleton Budget / CIP
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11192026-
+ 228
+DESCRIPTION:Agenda: Parks and Recreation Agenda Nov 19\, 2026 Parks and Rec
+ reation Commission - 11/19/2026\nhttps://www.townoflittleton.org/AgendaCen
+ ter/ViewFile/Agenda/_11192026-228\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:ef428174b88cd6fbe32f@granite-docket
-DTSTAMP:20261130T024332Z
+DTSTAMP:20261201T103027Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
-SUMMARY:Littleton School
+SUMMARY:Public hearing: Littleton School
 LOCATION:Littleton\, NH
 URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Minutes/_11192026
  -220
 DESCRIPTION:Minutes: Parks and Recreation Minutes Nov 19\, 2026 Pool Subcom
  mittee Agenda - November 19\, 2026\nhttps://www.townoflittleton.org/Agenda
- Center/ViewFile/Minutes/_11192026-220\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
+ Center/ViewFile/Minutes/_11192026-220\n\nMinutes: Parks and Recreation Min
+ utes Nov 19\, 2026 Parks and Recreation Commission - 11/19/2026\nhttps://w
+ ww.townoflittleton.org/AgendaCenter/ViewFile/Minutes/_11192026-228\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b97c8c9f479a2f7c6c48@granite-docket
@@ -472,5 +491,19 @@ DESCRIPTION:Minutes: Select Board Meeting - Minutes & Agenda Agenda Nov 23\
   Agenda Minutes Nov 23\, 2026 Select Board Meeting\nhttps://www.townoflitt
  leton.org/AgendaCenter/ViewFile/Minutes/_11232026-227\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3db6deb804ffec2af72f@granite-docket
+DTSTAMP:20261201T103037Z
+DTSTART;TZID=America/New_York:20261201T173000
+DURATION:PT2H
+SUMMARY:Littleton Zoning / ZBA
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_12012026-
+ 229
+DESCRIPTION:Agenda: Planning & Zoning Board Agenda Dec 1\, 2026 Planning Bo
+ ard - Agenda\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda
+ /_12012026-229\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 END:VCALENDAR

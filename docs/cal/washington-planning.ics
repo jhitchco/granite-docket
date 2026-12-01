@@ -61,16 +61,53 @@ DESCRIPTION:Agenda: Planning Board Agenda Oct 27\, 2026 Planning Board Work
 END:VEVENT
 BEGIN:VEVENT
 UID:7f6b9ec5ba0e8da2e40b@granite-docket
-DTSTAMP:20261103T122009Z
+DTSTAMP:20261201T103525Z
 DTSTART;TZID=America/New_York:20261103T183000
 DURATION:PT2H
-SUMMARY:Washington Planning board
+SUMMARY:Public hearing: Washington Planning board
 LOCATION:Washington\, NH
 URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_11032026-24
  0
 DESCRIPTION:Agenda: Planning Board Agenda Nov 3\, 2026 Planning Board Meeti
  ng\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_11032026-2
- 40\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 40\n\nMinutes: Planning Board Minutes Nov 3\, 2026 Planning Board Meeting\
+ nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Minutes/_11032026-240
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:539251b7c26ffaeae3a6@granite-docket
+DTSTAMP:20261201T103515Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Washington Planning board
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_11102026-24
+ 6
+DESCRIPTION:Agenda: Planning Board Agenda Nov 10\, 2026 Planning Board Work
+ ing Meeting\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_1
+ 1102026-246\n\nMinutes: Planning Board Minutes Nov 10\, 2026 Planning Boar
+ d Working Meeting\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Min
+ utes/_11102026-246\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e6ee22ffff01b14f5e38@granite-docket
+DTSTAMP:20261201T104626Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Washington Planning board
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_12012026-25
+ 0
+DESCRIPTION:Agenda: Planning Board Agenda Dec 1\, 2026 Planing Board Meetin
+ g and Public Hearing\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/
+ Agenda/_12012026-250\n\nNotice: Notice of Public Hearing Barkie Subdivisio
+ ns\nhttps://www.washington.nh.gov/DocumentCenter/View/1857/Notice-of-Publi
+ c-Hearing-Barkie-Subdivisions\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

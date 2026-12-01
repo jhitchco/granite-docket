@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e03f697805e7842b3384@granite-docket
-DTSTAMP:20261116T072047Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Durham Historic district
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-415
-DESCRIPTION:Agenda: Historic District/Heritage Commission Meeting\nhttps://
- www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-415\n\nMinutes: Oc
- t 1\, 2026 Historic District/Heritage Commission Meeting\nhttps://www.durh
- amnh.gov/AgendaCenter/ViewFile/Minutes/_10012026-415\n\nMinutes: Oct 1\, 2
- 026 Historic District/Heritage Commission Meeting\nhttps://www.durhamnh.go
- v/AgendaCenter/ViewFile/ArchivedMinutes/_10012026-234\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d56f9ae7455839565705@granite-docket
 DTSTAMP:20261116T072016Z
 DTSTART;TZID=America/New_York:20261105T190000

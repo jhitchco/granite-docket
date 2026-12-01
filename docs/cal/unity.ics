@@ -26,4 +26,17 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:039b8969fb62ad5caa01@granite-docket
+DTSTAMP:20261201T114507Z
+DTSTART;TZID=America/New_York:20261124T110000
+DURATION:PT2H
+SUMMARY:Unity Select board / council
+LOCATION:Unity\, NH
+URL:https://townofunitynh.org/wp-content/uploads/2026/11/Agenda-11-24-2026.
+ pdf
+DESCRIPTION:Agenda: Agenda 11-24-2026\nhttps://townofunitynh.org/wp-content
+ /uploads/2026/11/Agenda-11-24-2026.pdf\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

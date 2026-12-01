@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2895c56563ff3b8cdaf2@granite-docket
-DTSTAMP:20261103T110642Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Allenstown 2026 General Election - Sample Ballot El
- ection/Voting Information Post
-LOCATION:Allenstown\, NH
-URL:https://www.allenstownnh.gov/DocumentCenter/View/19769/2027-Allenstown-
- General-Election-Sample-Ballot---Nov-3rd
-DESCRIPTION:Notice: 2026 General Election - Sample Ballot Election/Voting I
- nformation Posted on October 01\, 2026\nhttps://www.allenstownnh.gov/Docum
- entCenter/View/19769/2027-Allenstown-General-Election-Sample-Ballot---Nov-
- 3rd\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:fd0b87a726abbcae3f6c@granite-docket
 DTSTAMP:20261103T110643Z
 DTSTART;TZID=America/New_York:20261005T180000

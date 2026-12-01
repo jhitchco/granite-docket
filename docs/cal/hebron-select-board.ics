@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c6c46012d0b04c70e7fb@granite-docket
-DTSTAMP:20261103T124850Z
-DTSTART;TZID=America/New_York:20261001T143000
-DURATION:PT2H
-SUMMARY:Hebron Select board / council
-LOCATION:Hebron\, NH
-URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-154
-DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://hebronnh.gov/Agend
- aCenter/ViewFile/Agenda/_10012026-154\n\nMinutes: Oct 1\, 2026 Select Boar
- d Meeting Agenda\nhttps://hebronnh.gov/AgendaCenter/ViewFile/Minutes/_1001
- 2026-154\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bc4ebb67cb68ecc58235@granite-docket
 DTSTAMP:20261103T124850Z
 DTSTART;TZID=America/New_York:20261015T143000
@@ -62,5 +48,32 @@ URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_11052026-162
 DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://hebronnh.gov/Agend
  aCenter/ViewFile/Agenda/_11052026-162\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:35e922b7db42bc094be5@granite-docket
+DTSTAMP:20261201T115424Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Hebron Select board / council
+LOCATION:Hebron\, NH
+URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-163
+DESCRIPTION:Minutes: Common and Landscape Committee Minutes Nov 12\, 2026 C
+ ommon Landscaping Committee Meeting Agenda (pdf\nhttps://www.hebronnh.gov/
+ AgendaCenter/ViewFile/Minutes/_11122026-163\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a588f06891b3a10d68b9@granite-docket
+DTSTAMP:20261201T115624Z
+DTSTART;TZID=America/New_York:20261119T143000
+DURATION:PT2H
+SUMMARY:Hebron Select board / council
+LOCATION:Hebron\, NH
+URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-165
+DESCRIPTION:Agenda: Select Board Agenda Nov 19\, 2026 Select Board Meeting 
+ Agenda\nhttps://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-16
+ 5\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,66 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:737dc9199a46569b8df2@granite-docket
-DTSTAMP:20261123T070429Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Budget / CIP
-LOCATION:Hanover\, NH
-URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1365
-DESCRIPTION:Agenda: Capital Improvement Program Committee Agenda Oct 1\, 20
- 26 10/01/2026 CIPC Agenda\nhttps://www.hanovernh.org/AgendaCenter/ViewFile
- /Agenda/_10012026-1365\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b7b482189b596c42b03a@granite-docket
-DTSTAMP:20261123T072618Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Packet
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1345?packe
- t=true
-DESCRIPTION:Agenda: Packet\nhttps://hanovernh.org/AgendaCenter/ViewFile/Age
- nda/_10012026-1345?packet=true\n\nAgenda: Packet\nhttps://hanovernh.org/Ag
- endaCenter/ViewFile/Agenda/_10012026-1365?packet=true\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b956e2ca55efda03e342@granite-docket
-DTSTAMP:20261123T072608Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hanover PDF
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1345
-DESCRIPTION:Agenda: PDF\nhttps://hanovernh.org/AgendaCenter/ViewFile/Agenda
- /_10012026-1345\n\nAgenda: PDF\nhttps://hanovernh.org/AgendaCenter/ViewFil
- e/Agenda/_10012026-1365\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d1ca4ea3231d504d4d2d@granite-docket
-DTSTAMP:20261130T071920Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Zoning / ZBA
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10012026-1370
-DESCRIPTION:Agenda: ZBA Deliberations\nhttps://hanovernh.org/AgendaCenter/V
- iewFile/Agenda/_10012026-1370\n\nAgenda: Zoning Board of Adjustment Agenda
-  Oct 1\, 2026 Deliberations on Case heard 9/24/22026\nhttps://www.hanovern
- h.org/AgendaCenter/ViewFile/Agenda/_10012026-1345\n\nMinutes: Oct 1\, 2026
-  Deliberations on Case heard 9/24/22026\nhttps://hanovernh.org/AgendaCente
- r/ViewFile/Minutes/_10012026-1345\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:57412738363da3d60d27@granite-docket
 DTSTAMP:20261103T094650Z
 DTSTART;TZID=America/New_York:20261005T134500

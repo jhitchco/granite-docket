@@ -26,4 +26,32 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:35121a1cdd80a96c8e81@granite-docket
+DTSTAMP:20261201T115442Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Lyman Select board / council
+LOCATION:Lyman\, NH
+URL:https://lymannh.gov/11.02.2026 SB Minutes.pdf?t=202611181350290
+DESCRIPTION:Minutes: 11/02/26 Selectboard Minutes 11.2.2026 Minutes\nhttps:
+ //lymannh.gov/11.02.2026 SB Minutes.pdf?t=202611181350290\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb02bd5d6dad4fb5f6db@granite-docket
+DTSTAMP:20261201T115449Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Lyman 11/05/26 Election Results 2026 Packet
+LOCATION:Lyman\, NH
+URL:https://lymannh.gov/Lyman Election results combined 2026.pdf?t=20261105
+ 1334160
+DESCRIPTION:Agenda: 11/05/26 Election Results 2026 Packet\nhttps://lymannh.
+ gov/Lyman Election results combined 2026.pdf?t=202611051334160\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
 END:VCALENDAR

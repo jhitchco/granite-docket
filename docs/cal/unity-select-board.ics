@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Windham Energy committee
-X-WR-CALDESC:Energy committee meetings in Windham\, NH.
+X-WR-CALNAME:Unity Select board / council
+X-WR-CALDESC:Select board / council meetings in Unity\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,15 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:622dbf548a6d403e8f01@granite-docket
-DTSTAMP:20261103T135045Z
-DTSTART;TZID=America/New_York:20261001T194500
+UID:039b8969fb62ad5caa01@granite-docket
+DTSTAMP:20261201T114507Z
+DTSTART;TZID=America/New_York:20261124T110000
 DURATION:PT2H
-SUMMARY:Windham Energy committee
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3055
-DESCRIPTION:Agenda: Local Energy Committee Meeting\nhttps://windhamnh.gov/A
- gendaCenter/ViewFile/Agenda/_10012026-3055\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+SUMMARY:Unity Select board / council
+LOCATION:Unity\, NH
+URL:https://townofunitynh.org/wp-content/uploads/2026/11/Agenda-11-24-2026.
+ pdf
+DESCRIPTION:Agenda: Agenda 11-24-2026\nhttps://townofunitynh.org/wp-content
+ /uploads/2026/11/Agenda-11-24-2026.pdf\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

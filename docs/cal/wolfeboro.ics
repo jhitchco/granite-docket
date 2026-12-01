@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:813871487ca0f7fcde19@granite-docket
-DTSTAMP:20261116T091740Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Wolfeboro Town meeting / warrant
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/DocumentCenter/View/1749/Municipal-Welfare-A
- ssistance
-DESCRIPTION:Other: Social Services & Welfare\nhttps://www.wolfeboronh.us/Do
- cumentCenter/View/1749/Municipal-Welfare-Assistance\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:870d80b7095b5585d59c@granite-docket
 DTSTAMP:20261103T103104Z
 DTSTART;TZID=America/New_York:20261005T180000

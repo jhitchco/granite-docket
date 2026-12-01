@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d34ce72f5ae363108c8c@granite-docket
-DTSTAMP:20261103T131544Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Stoddard Zoning / ZBA
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10012026-349
-DESCRIPTION:Minutes: ZBA Special Meeting-Agenda & Minutes\nhttps://stoddard
- nh.org/AgendaCenter/ViewFile/Agenda/_10012026-349\n\nMinutes: Oct 1\, 2026
-  ZBA Special Meeting-Agenda & Minutes\nhttps://stoddardnh.org/AgendaCenter
- /ViewFile/Minutes/_10012026-349\n\nMinutes: Oct 1\, 2026 ZBA Meeting-Agend
- a\nhttps://stoddardnh.org/AgendaCenter/ViewFile/ArchivedMinutes/_10012026-
- 230\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dc42cd727c200933eff3@granite-docket
-DTSTAMP:20261103T131418Z
-DTSTART;TZID=America/New_York:20261001T173000
-DURATION:PT2H
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10012026-350
-DESCRIPTION:Agenda: Joint Selectboard & Solid Waste Committee Meeting\nhttp
- s://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10012026-350\n\nMinutes: 
- Oct 1\, 2026 Joint Selectboard & Solid Waste Committee Meeting\nhttps://st
- oddardnh.org/AgendaCenter/ViewFile/Minutes/_10012026-350\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3ce9e7527c84480d01a7@granite-docket
 DTSTAMP:20261103T131455Z
 DTSTART;TZID=America/New_York:20261005T141500
@@ -306,17 +275,138 @@ DESCRIPTION:Agenda: Annual Public Meeting\nhttps://stoddardnh.org/AgendaCen
  anite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:afb49eff7fc5b5f79bb4@granite-docket
+DTSTAMP:20261201T114704Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Stoddard Town meeting / warrant
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Minutes/_11052026-351
+DESCRIPTION:Minutes: Cemetery Commission Minutes Nov 5\, 2026 Annual Public
+  Meeting\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Minutes/_110520
+ 26-351\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:94c2827efb97a4f2ac65@granite-docket
-DTSTAMP:20261103T131417Z
+DTSTAMP:20261201T114654Z
 DTSTART;TZID=America/New_York:20261109T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Stoddard Select board / council
 LOCATION:Stoddard\, NH
 URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362
 DESCRIPTION:Agenda: Public Hearing to Discuss Building Permit and Fee's\nht
- tps://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
+ tps://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362\n\nAgenda:
+  Board of Selectmen Agenda Nov 9\, 2026 Board of Selectmen Regular Meeting
+  Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026
+ -364\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e8968931545846ccf10b@granite-docket
+DTSTAMP:20261201T115444Z
+DTSTART;TZID=America/New_York:20261110T190000
+DURATION:PT2H
+SUMMARY:Stoddard Planning board
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11102026-365
+DESCRIPTION:Agenda: Planning Board Agenda Nov 10\, 2026 — Amended Nov 9\,
+  2026 6:00 PM Planning Board Agenda\nhttps://www.stoddardnh.org/AgendaCent
+ er/ViewFile/Agenda/_11102026-365\n\nAgenda: Planning Board Monthly Meeting
+ \nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1110202
+ 6-241\n\nMinutes: Planning Board Minutes Nov 10\, 2026 — Amended Nov 9\,
+  2026 6:00 PM Planning Board Agenda\nhttps://www.stoddardnh.org/AgendaCent
+ er/ViewFile/Minutes/_11102026-365\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb9abe519559a78a11e@granite-docket
+DTSTAMP:20261201T114714Z
+DTSTART;TZID=America/New_York:20261117T190000
+DURATION:PT2H
+SUMMARY:Stoddard Conservation commission
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11172026-369
+DESCRIPTION:Agenda: Conservation Commission Agenda Nov 17\, 2026 All SCC Mo
+ nthly Meetings will now be held on the 3rd Tue\nhttps://www.stoddardnh.org
+ /AgendaCenter/ViewFile/Agenda/_11172026-369\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bbab02f717a6115813f8@granite-docket
+DTSTAMP:20261201T114754Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Stoddard Little Big Forest Stewardship Committee Agenda Nov 18\, 20
+ 26 Little Big
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11182026-378
+DESCRIPTION:Agenda: Little Big Forest Stewardship Committee Agenda Nov 18\,
+  2026 Little Big Forest Stewardship Committee \nhttps://www.stoddardnh.org
+ /AgendaCenter/ViewFile/Agenda/_11182026-378\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ecabf7d52b4aca14ed64@granite-docket
+DTSTAMP:20261201T115814Z
+DTSTART;TZID=America/New_York:20261119T193000
+DURATION:PT2H
+SUMMARY:Stoddard Zoning / ZBA
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_111920
+ 26-244
+DESCRIPTION:Agenda: ZBA Meeting-Agenda\nhttps://www.stoddardnh.org/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_11192026-244\n\nMinutes: Zoning Board of Adj
+ ustment Agenda Nov 19\, 2026 ZBA Meeting-Agenda & Minutes\nhttps://www.sto
+ ddardnh.org/AgendaCenter/ViewFile/Agenda/_11192026-371\n\nMinutes: Zoning 
+ Board of Adjustment Minutes Nov 19\, 2026 ZBA Meeting-Agenda & Minutes\nht
+ tps://www.stoddardnh.org/AgendaCenter/ViewFile/Minutes/_11192026-371\n\nMi
+ nutes: Nov 19\, 2026 ZBA Meeting-Agenda & Minutes\nhttps://www.stoddardnh.
+ org/AgendaCenter/ViewFile/ArchivedMinutes/_11192026-252\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3fe1d5c49cadd3f3050e@granite-docket
+DTSTAMP:20261201T114644Z
+DTSTART;TZID=America/New_York:20261123T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Stoddard Select board / council
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11232026-372
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 23\, 2026 Board of Select
+ men Regular Meeting Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFi
+ le/Agenda/_11232026-372\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f6fa22bc118989c0b525@granite-docket
+DTSTAMP:20261201T114634Z
+DTSTART;TZID=America/New_York:20261130T180000
+DURATION:PT2H
+SUMMARY:Stoddard Select board / council
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11302026-380
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 30\, 2026 Board of Select
+ men Regular Meeting Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFi
+ le/Agenda/_11302026-380\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e46eea21fa9bd431002b@granite-docket
+DTSTAMP:20261201T115414Z
+DTSTART;TZID=America/New_York:20261201T190000
+DURATION:PT2H
+SUMMARY:Stoddard Planning board
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12012026-379
+DESCRIPTION:Agenda: Planning Board Agenda Dec 1\, 2026 Planning Board Agend
+ a\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12012026-379\n
+ \nAgenda: Planning Board Agenda\nhttps://www.stoddardnh.org/AgendaCenter/V
+ iewFile/ArchivedAgenda/_12012026-250\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

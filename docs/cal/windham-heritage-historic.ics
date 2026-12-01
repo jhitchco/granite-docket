@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:db7c2d50b8f827f9176a@granite-docket
-DTSTAMP:20261103T135033Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Windham Historic district
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3054
-DESCRIPTION:Agenda: Historic District / Heritage Commission\nhttps://windha
- mnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3054\n\nMinutes: Oct 1\, 20
- 26 Historic District / Heritage Commission\nhttps://windhamnh.gov/AgendaCe
- nter/ViewFile/Minutes/_10012026-3054\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1b777737ed511f12848a@granite-docket
 DTSTAMP:20261109T075724Z
 DTSTART;TZID=America/New_York:20261105T180000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c976b355014fba266c8e@granite-docket
-DTSTAMP:20261130T095624Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Hinsdale Select board / council
-LOCATION:Hinsdale\, NH
-URL:https://hinsdalenh.gov/vertical/sites/%7B8C942171-06B1-40C3-B454-A57F3B
- F70DA5%7D/uploads/10_1_26_HCRC_Minutes_(1).pdf
-DESCRIPTION:Minutes: 10-1-26\nhttps://hinsdalenh.gov/vertical/sites/%7B8C94
- 2171-06B1-40C3-B454-A57F3BF70DA5%7D/uploads/10_1_26_HCRC_Minutes_(1).pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:56415f710226ea7dc9d5@granite-docket
 DTSTAMP:20261103T110911Z
 DTSTART;TZID=America/New_York:20261005T180000

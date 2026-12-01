@@ -26,18 +26,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:f74035554a1e5f84e9f7@granite-docket
-DTSTAMP:20261130T214318Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Barrington Energy committee
-LOCATION:Barrington\, NH
-URL:inbox://Barrington/Energy-Committee__2026-10-01__October-minutes.pdf
-DESCRIPTION:Minutes: Energy-Committee__2026-10-01__October-minutes\ninbox:/
- /Barrington/Energy-Committee__2026-10-01__October-minutes.pdf\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
 END:VCALENDAR

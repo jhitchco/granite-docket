@@ -1,0 +1,160 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sandwich Select board / council
+X-WR-CALDESC:Select board / council meetings in Sandwich\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:2130e6186bfeabdc34a6@granite-docket
+DTSTAMP:20261201T114757Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/11.2.26 mins.docx?t=202611052116140
+DESCRIPTION:Minutes: 11/02/26 Work Session & Regular Meeting Agenda Minutes
+  More...\nhttps://sandwichnh.org/11.2.26 mins.docx?t=202611052116140\n\nMi
+ nutes: 11/02/26 Work Session & Regular Meeting Agenda Minutes More...\nhtt
+ ps://sandwichnh.org/Agenda 11.2.26.doc?t=202610291653490\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0158d401e1d9b1100ff1@granite-docket
+DTSTAMP:20261201T114919Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/11.3.26 BOS update.docx?t=202611121126150
+DESCRIPTION:Other: November 2\, 2026 document _recordid 1469\nhttps://sandw
+ ichnh.org/11.3.26 BOS update.docx?t=202611121126150\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff12c1d3c6f5dc531621@granite-docket
+DTSTAMP:20261201T114913Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/11.9.26 Mins.docx?t=202611121734380
+DESCRIPTION:Minutes: 11/09/26 Budget Advisory Committee & Regular Meeting A
+ genda Minutes More...\nhttps://sandwichnh.org/11.9.26 Mins.docx?t=20261112
+ 1734380\n\nMinutes: 11/09/26 Budget Advisory Committee & Regular Meeting A
+ genda Minutes More...\nhttps://sandwichnh.org/Agenda 11.9.26.doc?t=2026112
+ 00735410\n\nOther: Building Permit Application document seq 0.00\nhttps://
+ sandwichnh.org/Documents/Departments/Selectmens Office/Building Permit App
+ lication/BP application 11.9.26.pdf?t=202611101000050\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa558c8e7cce213ee782@granite-docket
+DTSTAMP:20261201T114756Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/11.16.26 mins.docx?t=202611191547150
+DESCRIPTION:Minutes: 11/16/26 Regular Meeting Agenda Minutes\nhttps://sandw
+ ichnh.org/11.16.26 mins.docx?t=202611191547150\n\nMinutes: 11/16/26 Regula
+ r Meeting Agenda Minutes\nhttps://sandwichnh.org/Agenda 11.16.26.doc?t=202
+ 611121633040\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b4dc167a6f54f09580d9@granite-docket
+DTSTAMP:20261201T114918Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/11.17.26 BOS Update.docx?t=202611200729360
+DESCRIPTION:Other: November 17\, 2026 document _recordid 1470\nhttps://sand
+ wichnh.org/11.17.26 BOS Update.docx?t=202611200729360\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b34596c6c6586c7cf3ef@granite-docket
+DTSTAMP:20261201T114758Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Town Facilities Overview 2027 rev 11.19.26.docx?
+ t=202611200734140
+DESCRIPTION:Agenda: 2027 Town Facilities Review\nhttps://sandwichnh.org/Tow
+ n Facilities Overview 2027 rev 11.19.26.docx?t=202611200734140\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:d18d96df72b489efa910@granite-docket
+DTSTAMP:20261201T114755Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Agenda 11.23.26.doc?t=202611200738380
+DESCRIPTION:Agenda: 11/23/26 Budget Advisory Committee & Selectmen's Meetin
+ g Agenda More...\nhttps://sandwichnh.org/Agenda 11.23.26.doc?t=20261120073
+ 8380\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2241f93a89850feb570@granite-docket
+DTSTAMP:20261201T114758Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2027 Budget 11.26.26 Expenses w Projections.pdf?
+ t=202611200732510
+DESCRIPTION:Agenda: 2027 Proposed Budget Draft - 2026 Projections\nhttps://
+ sandwichnh.org/2027 Budget 11.26.26 Expenses w Projections.pdf?t=202611200
+ 732510\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:628000b58da0b91ea4b9@granite-docket
+DTSTAMP:20261201T114755Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Agenda 11.30.26.doc?t=202611241729160
+DESCRIPTION:Agenda: 11/30/26 Work Session & Regular Meeting Agenda\nhttps:/
+ /sandwichnh.org/Agenda 11.30.26.doc?t=202611241729160\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

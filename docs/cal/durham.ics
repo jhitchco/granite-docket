@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e03f697805e7842b3384@granite-docket
-DTSTAMP:20261116T072047Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Durham Historic district
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-415
-DESCRIPTION:Agenda: Historic District/Heritage Commission Meeting\nhttps://
- www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-415\n\nMinutes: Oc
- t 1\, 2026 Historic District/Heritage Commission Meeting\nhttps://www.durh
- amnh.gov/AgendaCenter/ViewFile/Minutes/_10012026-415\n\nMinutes: Oct 1\, 2
- 026 Historic District/Heritage Commission Meeting\nhttps://www.durhamnh.go
- v/AgendaCenter/ViewFile/ArchivedMinutes/_10012026-234\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2f8566240c0eb6572864@granite-docket
 DTSTAMP:20261103T093029Z
 DTSTART;TZID=America/New_York:20261005T190000
@@ -696,6 +680,20 @@ DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
  ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:34f133dcfcc26a35dca2@granite-docket
+DTSTAMP:20261201T103111Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Durham Nov 12\, 2026 Land Stewardship Subcommittee Meeting
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-434
+DESCRIPTION:Minutes: Nov 12\, 2026 Land Stewardship Subcommittee Meeting\nh
+ ttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-434\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:71c40de8c7febf5176ea@granite-docket
 DTSTAMP:20261116T071356Z
 DTSTART;VALUE=DATE:20261116
@@ -744,7 +742,7 @@ DESCRIPTION:Agenda: Parks & Rec Committee Meeting\nhttps://www.durhamnh.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:6a20a2118b3dbf02239d@granite-docket
-DTSTAMP:20261123T075918Z
+DTSTAMP:20261201T103131Z
 DTSTART;TZID=America/New_York:20261118T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Planning board
@@ -802,15 +800,17 @@ DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:7898b14918bb1365e16b@granite-docket
-DTSTAMP:20261123T070459Z
+DTSTAMP:20261201T103041Z
 DTSTART;TZID=America/New_York:20261123T190000
 DURATION:PT2H
 SUMMARY:Durham Conservation commission
 LOCATION:Durham\, NH
 URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-442
 DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_11232026-442\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/Agenda/_11232026-442\n\nMinutes: Nov 23\, 2026 Co
+ nservation Commission Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewF
+ ile/Minutes/_11232026-442\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bf3084eb691e65aa30dc@granite-docket
@@ -826,6 +826,18 @@ DESCRIPTION:Other: 2026-17 - Small Business Saturday\nhttps://www.durhamnh.
  gov/DocumentCenter/View/20831/2026-17---Small-Business-Saturday\n\nFrom th
  e town's posted records via Granite Docket. Check the town's site for chan
  ges.
+END:VEVENT
+BEGIN:VEVENT
+UID:189123277891f9d93727@granite-docket
+DTSTAMP:20261201T103101Z
+DTSTART;TZID=America/New_York:20261202T080000
+DURATION:PT2H
+SUMMARY:Durham Planning board
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-445
+DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12022026-445\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ef508b0961ed388afeb3@granite-docket

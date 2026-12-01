@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dc42cd727c200933eff3@granite-docket
-DTSTAMP:20261103T131418Z
-DTSTART;TZID=America/New_York:20261001T173000
-DURATION:PT2H
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10012026-350
-DESCRIPTION:Agenda: Joint Selectboard & Solid Waste Committee Meeting\nhttp
- s://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10012026-350\n\nMinutes: 
- Oct 1\, 2026 Joint Selectboard & Solid Waste Committee Meeting\nhttps://st
- oddardnh.org/AgendaCenter/ViewFile/Minutes/_10012026-350\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3ce9e7527c84480d01a7@granite-docket
 DTSTAMP:20261103T131455Z
 DTSTART;TZID=America/New_York:20261005T141500
@@ -145,16 +131,45 @@ DESCRIPTION:Agenda: Annual Public Meeting\nhttps://stoddardnh.org/AgendaCen
 END:VEVENT
 BEGIN:VEVENT
 UID:94c2827efb97a4f2ac65@granite-docket
-DTSTAMP:20261103T131417Z
+DTSTAMP:20261201T114654Z
 DTSTART;TZID=America/New_York:20261109T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Stoddard Select board / council
 LOCATION:Stoddard\, NH
 URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362
 DESCRIPTION:Agenda: Public Hearing to Discuss Building Permit and Fee's\nht
- tps://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
+ tps://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026-362\n\nAgenda:
+  Board of Selectmen Agenda Nov 9\, 2026 Board of Selectmen Regular Meeting
+  Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11092026
+ -364\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3fe1d5c49cadd3f3050e@granite-docket
+DTSTAMP:20261201T114644Z
+DTSTART;TZID=America/New_York:20261123T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Stoddard Select board / council
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11232026-372
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 23\, 2026 Board of Select
+ men Regular Meeting Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFi
+ le/Agenda/_11232026-372\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f6fa22bc118989c0b525@granite-docket
+DTSTAMP:20261201T114634Z
+DTSTART;TZID=America/New_York:20261130T180000
+DURATION:PT2H
+SUMMARY:Stoddard Select board / council
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11302026-380
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 30\, 2026 Board of Select
+ men Regular Meeting Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFi
+ le/Agenda/_11302026-380\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

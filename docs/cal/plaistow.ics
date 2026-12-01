@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b0a6cc832ad92016c03@granite-docket
-DTSTAMP:20261130T082459Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Plaistow Select board / council
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10012026-291
-DESCRIPTION:Agenda: ConCom Agenda\nhttps://www.plaistow.com/AgendaCenter/Vi
- ewFile/Agenda/_10012026-291\n\nMinutes: Oct 1\, 2026 ConCom Agenda\nhttps:
- //www.plaistow.com/AgendaCenter/ViewFile/Minutes/_10012026-291\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:bbf6636b4f951df94e1d@granite-docket
-DTSTAMP:20261103T100147Z
-DTSTART;TZID=America/New_York:20261001T140000
-DURATION:PT2H
-SUMMARY:Plaistow Zoning / ZBA
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10012026-296
-DESCRIPTION:Agenda: Zoning Ordinance Subcommittee Meeting\nhttps://www.plai
- stow.com/AgendaCenter/ViewFile/Agenda/_10012026-296\n\nMinutes: Oct 1\, 20
- 26 Zoning Ordinance Subcommittee Meeting\nhttps://www.plaistow.com/AgendaC
- enter/ViewFile/Minutes/_10012026-296\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9695855adc308c7721be@granite-docket
 DTSTAMP:20261103T102201Z
 DTSTART;VALUE=DATE:20261002

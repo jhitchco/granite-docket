@@ -362,4 +362,45 @@ DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/center-harbor-nh/
  agendas/322/minutes/get_agenda_document_link\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:a6f4f061c505002dd9ee@granite-docket
+DTSTAMP:20261201T115009Z
+DTSTART;TZID=America/New_York:20261120T180000
+DURATION:PT2H
+SUMMARY:Center Harbor Planning board
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/358/PDF/get_agenda_doc
+ ument_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
+ endas/358/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://town
+ cloud.io/go/center-harbor-nh/agendas/358/pdf_packet/get_agenda_document_li
+ nk\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4b16f3e3d036cdbe76dc@granite-docket
+DTSTAMP:20261201T115010Z
+DTSTART;TZID=America/New_York:20261130T100000
+DURATION:PT2H
+SUMMARY:Center Harbor Packet PDF
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/359/pdf_packet/get_age
+ nda_document_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
+ endas/359/pdf_packet/get_agenda_document_link\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e88502450882726040f6@granite-docket
+DTSTAMP:20261201T115008Z
+DTSTART;TZID=America/New_York:20261130T100000
+DURATION:PT2H
+SUMMARY:Center Harbor Agenda PDF
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/359/PDF/get_agenda_doc
+ ument_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
+ endas/359/PDF/get_agenda_document_link\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

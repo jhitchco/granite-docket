@@ -26,4 +26,38 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:07235722ce723528d76d@granite-docket
+DTSTAMP:20261201T115257Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Carroll Select board / council
+LOCATION:Carroll\, NH
+URL:https://townofcarrollnh.gov/wp-content/uploads/2026/10/Event-Applicatio
+ n-11.24.2026.docx
+DESCRIPTION:Other: EVENT PERMIT ( 1 & 2 )\nhttps://townofcarrollnh.gov/wp-c
+ ontent/uploads/2026/10/Event-Application-11.24.2026.docx\n\nOther: EVENT P
+ ERMIT ( 1 & 2 )\nhttps://townofcarrollnh.gov/wp-content/uploads/2026/10/re
+ quirments-for-events-11.24.2026.docx\n\nOther: NUISANCE PROPERTY ORDINANCE
+ \nhttps://townofcarrollnh.gov/wp-content/uploads/2026/11/2026.12.1-TOC-Nui
+ sance-Property-Ordinance-rev-nov.9.2026_OR-Rev.-w.11.24.26-edits.pdf\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3b99f31f03d5db06af0a@granite-docket
+DTSTAMP:20261201T115253Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Carroll Select board / council
+LOCATION:Carroll\, NH
+URL:https://townofcarrollnh.gov/wp-content/uploads/2026/11/Road-Ordinance-1
+ 2.1.26-final-OR-Rev.-11.24.26-w.-edits-from-11.24.26-mtg.pdf
+DESCRIPTION:Other: WEIGHT LIMIT ORDINANCE\nhttps://townofcarrollnh.gov/wp-c
+ ontent/uploads/2026/11/Road-Ordinance-12.1.26-final-OR-Rev.-11.24.26-w.-ed
+ its-from-11.24.26-mtg.pdf\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

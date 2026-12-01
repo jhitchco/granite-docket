@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1c283fa6ca3507dd1164@granite-docket
-DTSTAMP:20261103T131247Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Croydon Select board / council
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/250/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 250/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/croydon-nh/agendas/250/pdf_packet/get_agenda_document_link\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
-UID:ad6a82ab0cb0e6847289@granite-docket
-DTSTAMP:20261103T131252Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Croydon Planning board
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/279/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 279/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/croydon-nh/agendas/279/pdf_packet/get_agenda_document_link\n\nMinute
- s: Minutes PDF\nhttps://towncloud.io/go/croydon-nh/agendas/279/minutes/get
- _agenda_document_link\n\nMinutes: Minutes PDF\nhttps://towncloud.io/go/cro
- ydon-nh/agendas/277/minutes/get_agenda_document_link\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:95293ea383ac7093fb56@granite-docket
 DTSTAMP:20261103T131247Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -178,5 +145,20 @@ URL:https://towncloud.io/go/croydon-nh/agendas/251/minutes/get_agenda_docum
 DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/croydon-nh/agenda
  s/251/minutes/get_agenda_document_link\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fa47bad83ee1bc66b9b@granite-docket
+DTSTAMP:20261201T115232Z
+DTSTART;TZID=America/New_York:20261127T160000
+DURATION:PT2H
+SUMMARY:Croydon Select board / council
+LOCATION:Croydon\, NH
+URL:https://towncloud.io/go/croydon-nh/agendas/340/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
+ 340/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
+ io/go/croydon-nh/agendas/340/pdf_packet/get_agenda_document_link\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 END:VCALENDAR

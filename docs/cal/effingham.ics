@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:61b288fe80a47515f6f6@granite-docket
-DTSTAMP:20261103T120543Z
-DTSTART;TZID=America/New_York:20261001T090000
-DURATION:PT2H
-SUMMARY:Effingham Select board / council
-LOCATION:Effingham\, NH
-URL:https://towncloud.io/go/effingham-nh/agendas/672/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
- s/672/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/effingham-nh/agendas/672/pdf_packet/get_agenda_document_link\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9216f90f854e48044e25@granite-docket
 DTSTAMP:20261103T120544Z
 DTSTART;TZID=America/New_York:20261005T180000

@@ -282,6 +282,20 @@ DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:588d3c79db1c72f22099@granite-docket
+DTSTAMP:20261201T103325Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11212026-13
+ 52?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
+ File/Agenda/_11212026-1352?packet=true\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:79980ead365f30f1c75c@granite-docket
 DTSTAMP:20261123T070700Z
 DTSTART;TZID=America/New_York:20261123T180000

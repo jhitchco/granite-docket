@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5041fb742c70660b6ae6@granite-docket
-DTSTAMP:20261103T122153Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Dublin Planning board
-LOCATION:Dublin\, NH
-URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10012026-247
-DESCRIPTION:Agenda: Planning Board Agenda Oct 1\, 2026 Planning Board Agend
- a\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10012026-247
- \n\nAgenda: Planning Board Agenda\nhttps://www.townofdublin.org/AgendaCent
- er/ViewFile/ArchivedAgenda/_10012026-74\n\nMinutes: Planning Board Minutes
-  Oct 1\, 2026 Planning Board Agenda\nhttps://www.townofdublin.org/AgendaCe
- nter/ViewFile/Minutes/_10012026-247\n\nMinutes: Oct 1\, 2026 Planning Boar
- d Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/ArchivedMinut
- es/_10012026-73\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8669be075984f5a70b18@granite-docket
 DTSTAMP:20261103T121854Z
 DTSTART;TZID=America/New_York:20261015T190000
@@ -59,5 +40,33 @@ DESCRIPTION:Agenda: Planning Board Agenda Oct 15\, 2026 Planning Board Agen
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7d75f6c18d53eb47b72c@granite-docket
+DTSTAMP:20261201T104707Z
+DTSTART;TZID=America/New_York:20261110T160000
+DURATION:PT2H
+SUMMARY:Dublin Planning board
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_11102026-268
+DESCRIPTION:Agenda: Planning Board Agenda Nov 10\, 2026 Planning Board Site
+  Visit\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_1110202
+ 6-268\n\nMinutes: Planning Board Minutes Nov 10\, 2026 Planning Board Site
+  Visit\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_111020
+ 26-268\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:65a79a3308bc70d07b9a@granite-docket
+DTSTAMP:20261201T104647Z
+DTSTART;TZID=America/New_York:20261119T190000
+DURATION:PT2H
+SUMMARY:Dublin Planning board
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_11192026-266
+DESCRIPTION:Agenda: Planning Board Agenda Nov 19\, 2026 Planning Board Agen
+ da\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_11192026-26
+ 6\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 END:VEVENT
 END:VCALENDAR

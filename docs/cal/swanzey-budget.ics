@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fee8b926002466ebaa8a@granite-docket
-DTSTAMP:20261103T100630Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Swanzey Budget / CIP
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/RTAC Agenda 10-1-2026.pdf?t=202609281231110
-DESCRIPTION:Agenda: 10/01/26 Rail Trails Advisory Committee Agenda\nhttps:/
- /www.swanzeynh.gov/RTAC Agenda 10-1-2026.pdf?t=202609281231110\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
 UID:4798cda57f5083bbdc0d@granite-docket
 DTSTAMP:20261103T102824Z
 DTSTART;TZID=America/New_York:20261012T100000
@@ -88,5 +75,56 @@ DESCRIPTION:Notice: Public Notice - Capital Improvement Program Committee -
  t Minutes v2.pdf?t=202610280734070\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3a701ceb2682eca1e440@granite-docket
+DTSTAMP:20261201T103420Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Swanzey Budget / CIP
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Boards and Committees/Ca
+ pital Improvement Program Committee/2027 CIPC Workbook FINAL as voted.pdf?
+ t=202611040830020
+DESCRIPTION:Minutes: 2027 CIPC Workbook FINAL as voted\nhttps://www.swanzey
+ nh.gov/Documents/Government/Boards and Committees/Capital Improvement Prog
+ ram Committee/2027 CIPC Workbook FINAL as voted.pdf?t=202611040830020\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c5fc6bba3bdfb2cb8283@granite-docket
+DTSTAMP:20261201T103018Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Swanzey Budget / CIP
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Rail
+  Trails Advisory Committee/2026/Minutes/RTAC Agenda November 19.pdf?t=2026
+ 11181249170
+DESCRIPTION:Minutes: RTAC Agenda Copy document link\nhttps://www.swanzeynh.
+ gov/Documents/Government/Agendas and Minutes/Rail Trails Advisory Committe
+ e/2026/Minutes/RTAC Agenda November 19.pdf?t=202611181249170\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:49b188daedb237e22085@granite-docket
+DTSTAMP:20261201T103017Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Swanzey Budget / CIP
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Swan
+ zey Governance Committee/2026/Agenda/Minutes/2026-11-23 SGC meeting notes 
+ 11.23. 26.pdf?t=202611301449030
+DESCRIPTION:Minutes: SGC meeting notes Copy document link\nhttps://www.swan
+ zeynh.gov/Documents/Government/Agendas and Minutes/Swanzey Governance Comm
+ ittee/2026/Agenda/Minutes/2026-11-23 SGC meeting notes 11.23. 26.pdf?t=202
+ 611301449030\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
 END:VEVENT
 END:VCALENDAR

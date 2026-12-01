@@ -119,7 +119,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6a20a2118b3dbf02239d@granite-docket
-DTSTAMP:20261123T075918Z
+DTSTAMP:20261201T103131Z
 DTSTART;TZID=America/New_York:20261118T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Planning board
@@ -139,5 +139,17 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
  182026-237?packet=true\n\nFrom the town's posted records via Granite Docke
  t. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:189123277891f9d93727@granite-docket
+DTSTAMP:20261201T103101Z
+DTSTART;TZID=America/New_York:20261202T080000
+DURATION:PT2H
+SUMMARY:Durham Planning board
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-445
+DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12022026-445\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

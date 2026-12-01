@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e8784b4bdf06b8b96efb@granite-docket
-DTSTAMP:20261103T115905Z
-DTSTART;TZID=America/New_York:20261001T173000
-DURATION:PT2H
-SUMMARY:Troy Select board / council
-LOCATION:Troy\, NH
-URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
- 5B4%7D/uploads/BOS_Agenda_10.1.2026(1).pdf
-DESCRIPTION:Agenda: BOS_Agenda_10.1.2026(1).pdf\nhttps://troy.nh.gov/vertic
- al/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/BOS_Agenda_10.
- 1.2026(1).pdf\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2cd0c25d93d4026e15d1@granite-docket
 DTSTAMP:20261130T102507Z
 DTSTART;VALUE=DATE:20261015

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7d33f67beb8672f2dac4@granite-docket
-DTSTAMP:20261103T092545Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/09/2026_10_01_City-Council-
- Agenda_optimized.pdf
-DESCRIPTION:Agenda: City Council Agendas for October 1\, 2026\nhttps://keen
- enh.gov/wp-content/uploads/2026/09/2026_10_01_City-Council-Agenda_optimize
- d.pdf\n\nAgenda: City Council Actions for October 1\, 2026\nhttps://keenen
- h.gov/wp-content/uploads/2026/10/2026_10_01_City-Council-Referral-Packet-w
- ith-Signature-line_optimized.pdf\n\nMinutes: City Council Minutes for Octo
- ber 1\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10_01_Ci
- ty_Council_Minutes_Adopted.pdf\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:9215ffba2b5809c83e8b@granite-docket
 DTSTAMP:20261116T070928Z
 DTSTART;VALUE=DATE:20261005

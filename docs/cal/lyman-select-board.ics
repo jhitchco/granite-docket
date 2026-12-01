@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Sullivan Zoning / ZBA
-X-WR-CALDESC:Zoning / ZBA meetings in Sullivan\, NH.
+X-WR-CALNAME:Lyman Select board / council
+X-WR-CALDESC:Select board / council meetings in Lyman\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,18 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9b776dfe6c470244000f@granite-docket
-DTSTAMP:20261103T124042Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
+UID:35121a1cdd80a96c8e81@granite-docket
+DTSTAMP:20261201T115442Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
 TRANSP:TRANSPARENT
-SUMMARY:Sullivan Zoning / ZBA
-LOCATION:Sullivan\, NH
-URL:https://townofsullivannh.com/vertical/sites/%7B55112C42-38E1-4306-9104-
- 21AA508BD373%7D/uploads/ZBA_Public_Meeting_Minutes_10-01-2026.pdf
-DESCRIPTION:Minutes: ZBA_Public_Meeting_Minutes_10-01-2026 DRAFT.pdf\nhttps
- ://townofsullivannh.com/vertical/sites/%7B55112C42-38E1-4306-9104-21AA508B
- D373%7D/uploads/ZBA_Public_Meeting_Minutes_10-01-2026.pdf\n\nFrom the town
+SUMMARY:Lyman Select board / council
+LOCATION:Lyman\, NH
+URL:https://lymannh.gov/11.02.2026 SB Minutes.pdf?t=202611181350290
+DESCRIPTION:Minutes: 11/02/26 Selectboard Minutes 11.2.2026 Minutes\nhttps:
+ //lymannh.gov/11.02.2026 SB Minutes.pdf?t=202611181350290\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

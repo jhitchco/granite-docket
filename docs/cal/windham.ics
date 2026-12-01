@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:622dbf548a6d403e8f01@granite-docket
-DTSTAMP:20261103T135045Z
-DTSTART;TZID=America/New_York:20261001T194500
-DURATION:PT2H
-SUMMARY:Windham Energy committee
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3055
-DESCRIPTION:Agenda: Local Energy Committee Meeting\nhttps://windhamnh.gov/A
- gendaCenter/ViewFile/Agenda/_10012026-3055\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:db7c2d50b8f827f9176a@granite-docket
-DTSTAMP:20261103T135033Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Windham Historic district
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3054
-DESCRIPTION:Agenda: Historic District / Heritage Commission\nhttps://windha
- mnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-3054\n\nMinutes: Oct 1\, 20
- 26 Historic District / Heritage Commission\nhttps://windhamnh.gov/AgendaCe
- nter/ViewFile/Minutes/_10012026-3054\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:03f6d55274e2cd5bfb29@granite-docket
 DTSTAMP:20261103T095839Z
 DTSTART;TZID=America/New_York:20261005T190000
@@ -523,6 +497,21 @@ DESCRIPTION:Agenda: Planning Board Meeting\nhttps://windhamnh.gov/AgendaCen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:76c89556b52859375c7f@granite-docket
+DTSTAMP:20261201T113410Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Windham Zoning / ZBA
+LOCATION:Windham\, NH
+URL:https://www.windhamnh.gov/DocumentCenter/View/21869/Public-Data-Novembe
+ r-19-2026-Deeds-With-Zoning-and-Acres
+DESCRIPTION:Other: Public Data November 19\, 2026 Deeds With Zoning and Acr
+ es\nhttps://www.windhamnh.gov/DocumentCenter/View/21869/Public-Data-Novemb
+ er-19-2026-Deeds-With-Zoning-and-Acres\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:32d14a620642db43504d@granite-docket
 DTSTAMP:20261130T075342Z
 DTSTART;VALUE=DATE:20261123
@@ -619,6 +608,20 @@ URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-3087
 DESCRIPTION:Agenda: Select Board Meeting\nhttps://windhamnh.gov/AgendaCente
  r/ViewFile/Agenda/_11302026-3087\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8dc95cd5ee4523beaff1@granite-docket
+DTSTAMP:20261130T075602Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Windham Zoning / ZBA
+LOCATION:Windham\, NH
+URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-3084
+DESCRIPTION:Minutes: Zoning Board of Adjustment Meeting- Minute Review and 
+ Approvals- Resident Interview for ZBA Alternat\nhttps://windhamnh.gov/Agen
+ daCenter/ViewFile/Agenda/_12012026-3084\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b41d7ca4f6594e9d1856@granite-docket

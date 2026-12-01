@@ -27,43 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1c6e871f861a7b793996@granite-docket
-DTSTAMP:20261103T145353Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10012026-1806
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_10012026-1806\n\nAgenda: Town Council Meeting Agen
- da\nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10012026-259
- 1\n\nAgenda: Town Council Meeting Agenda\nhttps://salemnh.gov/AgendaCenter
- /ViewFile/ArchivedAgenda/_10012026-2590\n\nAgenda: Town Council Meeting Ag
- enda\nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10012026-2
- 589\n\nAgenda: Town Council Meeting Agenda\nhttps://salemnh.gov/AgendaCent
- er/ViewFile/ArchivedAgenda/_10012026-2587\n\nAgenda: Town Council Meeting 
- Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10012026
- -2567\n\nAgenda: Town Council Meeting Agenda\nhttps://salemnh.gov/AgendaCe
- nter/ViewFile/ArchivedAgenda/_10012026-2566\n\nMinutes: Oct 1\, 2026 Town 
- Council Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/
- _10012026-1806\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:4b84c2118a401e367179@granite-docket
-DTSTAMP:20261103T151741Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Salem Town meeting / warrant
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/DocumentCenter/View/7474
-DESCRIPTION:Other: Finance Committee 2027 Budget Review and Process Recomme
- ndations (PDF)\nhttps://www.salemnh.gov/DocumentCenter/View/7474\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:8b5a9a7808832feddedd@granite-docket
 DTSTAMP:20261103T152107Z
 DTSTART;VALUE=DATE:20261005
@@ -788,7 +751,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c5e33f7aae0da8def9bc@granite-docket
-DTSTAMP:20261130T082335Z
+DTSTAMP:20261201T111009Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Planning board
@@ -895,6 +858,18 @@ DESCRIPTION:Agenda: WNT Salem - Change of Use Plans 11-16-26.pdf\nhttps://s
  s site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2d9f244494a7d6801759@granite-docket
+DTSTAMP:20261201T113738Z
+DTSTART;TZID=America/New_York:20261116T160000
+DURATION:PT2H
+SUMMARY:Salem Transfer Station Study Committee Meeting
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11162026-2768
+DESCRIPTION:Agenda: Transfer Station Study Committee Meeting\nhttps://salem
+ nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11162026-2768\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:57375804ab4d37a38ca6@granite-docket
 DTSTAMP:20261130T083056Z
 DTSTART;TZID=America/New_York:20261116T183000
@@ -917,6 +892,32 @@ DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
  waydin-Drive\n\nFrom the town's posted records via Granite Docket. Check t
  he town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:60ed28eb1461e4d7e5f5@granite-docket
+DTSTAMP:20261201T110858Z
+DTSTART;TZID=America/New_York:20261116T160000
+DURATION:PT2H
+SUMMARY:Salem Budget / CIP
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-1849
+DESCRIPTION:Agenda: Transfer Station Study Committee Agenda\nhttps://salemn
+ h.gov/AgendaCenter/ViewFile/Agenda/_11162026-1849\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:80edcae789302d4712a0@granite-docket
+DTSTAMP:20261201T103110Z
+DTSTART;TZID=America/New_York:20261116T160000
+DURATION:PT2H
+SUMMARY:Salem Transfer Station Study Committee Agenda Nov 16\, 2026 Transfe
+ r Station 
+LOCATION:Salem\, NH
+URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-1849
+DESCRIPTION:Agenda: Transfer Station Study Committee Agenda Nov 16\, 2026 T
+ ransfer Station Study Committee Agenda\nhttps://www.salemnh.gov/AgendaCent
+ er/ViewFile/Agenda/_11162026-1849\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:58454cd7e32cef8eb79d@granite-docket
@@ -1001,7 +1002,7 @@ DESCRIPTION:Agenda: ENH Town Forest Visit.pdf\nhttps://www.salemnh.gov/Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:da8803fe8c89c85b0bba@granite-docket
-DTSTAMP:20261123T080902Z
+DTSTAMP:20261201T110818Z
 DTSTART;TZID=America/New_York:20261119T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Budget / CIP
@@ -1015,8 +1016,10 @@ DESCRIPTION:Agenda: Budget Committee Meeting Notice (November 19\, 2026)\nh
  : here. · The Salem Municipal Budget Committee will hold a public hearing
   on Thursday\, November 19\, 20\nhttps://salemnh.gov/DocumentCenter/View/7
  556/Budget-Committee---Public-Hearing-Notice----2027-Budget---November-19-
- 2026-published-November-6-2026\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
+ 2026-published-November-6-2026\n\nMinutes: Nov 19\, 2026 Budget Committee 
+ Meeting Notice (November 19\, 2026)\nhttps://salemnh.gov/AgendaCenter/View
+ File/Minutes/_11192026-1838\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1036,7 +1039,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:267ca041f911633efcfa@granite-docket
-DTSTAMP:20261116T083517Z
+DTSTAMP:20261201T110728Z
 DTSTART;TZID=America/New_York:20261124T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Planning board
@@ -1098,7 +1101,7 @@ DESCRIPTION:Agenda: PDF\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_
 END:VEVENT
 BEGIN:VEVENT
 UID:2ffe755aa9451f92b6d8@granite-docket
-DTSTAMP:20261130T074339Z
+DTSTAMP:20261201T110808Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Budget / CIP
@@ -1106,10 +1109,11 @@ LOCATION:Salem\, NH
 URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1845
 DESCRIPTION:Agenda: Budget Committee Meeting Notice (December)\nhttps://sal
  emnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1845\n\nAgenda: PDF\nhttps
- ://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1844\n\nAgenda: Pack
- et\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1844?packet
- =true\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ ://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-1844\n\nAgenda: Budg
+ et Committee Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12022026-1847\n\nAgenda: Packet\nhttps://salemnh.gov/AgendaCenter/Vie
+ wFile/Agenda/_12022026-1844?packet=true\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1129,6 +1133,18 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 2\, 2026 12/2/26 Con
  own's posted records via Granite Docket. Check the town's site for changes
  .
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f42a605f7de5ccc68e2a@granite-docket
+DTSTAMP:20261201T110758Z
+DTSTART;TZID=America/New_York:20261203T190000
+DURATION:PT2H
+SUMMARY:Salem Budget / CIP
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-1848
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda (if necessary)\nhttps:/
+ /salemnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-1848\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5ff5475f9da06f9814@granite-docket

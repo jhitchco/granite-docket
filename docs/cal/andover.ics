@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cb60d71c22530416307f@granite-docket
-DTSTAMP:20261130T044005Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Andover Select board / council
-LOCATION:Andover\, NH
-URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_10012026-414
-DESCRIPTION:Agenda: Select Board Agenda Oct 1\, 2026 Select Board Meeting A
- genda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_10012026-4
- 14\n\nMinutes: Select Board Minutes Oct 1\, 2026 Select Board Meeting Agen
- da\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Minutes/_10012026-414
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9d225f91c6bc0b6092d9@granite-docket
 DTSTAMP:20261103T113659Z
 DTSTART;TZID=America/New_York:20261005T180000

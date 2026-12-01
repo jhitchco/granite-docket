@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b3fad006a8b2f71c5455@granite-docket
-DTSTAMP:20261103T120445Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Fitzwilliam Budget / CIP
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/CIP_Minutes_10-01-26.pdf
-DESCRIPTION:Minutes: CIP Minutes 10-01-26.pdf\nhttps://fitzwilliam-nh.gov/v
- ertical/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/CIP_Minut
- es_10-01-26.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ef5e4e24194855e64ead@granite-docket
 DTSTAMP:20261103T120445Z
 DTSTART;VALUE=DATE:20261008

@@ -27,31 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:14dbc08aa43972b0467f@granite-docket
-DTSTAMP:20261103T094639Z
-DTSTART;TZID=America/New_York:20261001T163000
-DURATION:PT2H
-SUMMARY:Concord Planning board
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=57&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=57&Type=Recent\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a8b3537a1b8de9e0e1da@granite-docket
-DTSTAMP:20261103T094645Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=58&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=58&Type=Recent\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:516490ba0fe13e297ef5@granite-docket
 DTSTAMP:20261109T083502Z
 DTSTART;VALUE=DATE:20261005
@@ -370,6 +345,21 @@ DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
  Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:50f398b0da0fba6a2c6f@granite-docket
+DTSTAMP:20261201T112418Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Concord Concord Community Programs and Social Services
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/DocumentCenter/View/20907/Concord-Community-P
+ rograms-and-Social-Services_2027
+DESCRIPTION:Other: Concord Community Programs and Social Services\nhttps://
+ www.concordnh.gov/DocumentCenter/View/20907/Concord-Community-Programs-and
+ -Social-Services_2027\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6e94e406087d09b00e99@granite-docket
 DTSTAMP:20261130T080658Z
 DTSTART;TZID=America/New_York:20261124T170000
@@ -380,6 +370,18 @@ URL:https://concordnh.gov/Archive.aspx?AMID=216&Type=Recent
 DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
  AMID=216&Type=Recent\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9a312de1d8899a160fd6@granite-docket
+DTSTAMP:20261201T114018Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Concord December 2026 Library Trustees Agenda
+LOCATION:Concord\, NH
+URL:https://concordnh.gov/Archive.aspx?ADID=9772
+DESCRIPTION:Agenda: December 2026 Library Trustees Agenda\nhttps://concordn
+ h.gov/Archive.aspx?ADID=9772\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:8eef9f3220ba3e325116@granite-docket

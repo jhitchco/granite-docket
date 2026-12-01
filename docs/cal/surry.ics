@@ -255,19 +255,19 @@ DESCRIPTION:Agenda: 11232026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
 END:VEVENT
 BEGIN:VEVENT
 UID:3fc5babade7b6ec3ed1f@granite-docket
-DTSTAMP:20261123T100122Z
-DTSTART;VALUE=DATE:20261130
-DTEND;VALUE=DATE:20261201
-TRANSP:TRANSPARENT
+DTSTAMP:20261201T115250Z
+DTSTART;TZID=America/New_York:20261130T190000
+DURATION:PT2H
 SUMMARY:Public hearing: Surry Select board / council
 LOCATION:Surry\, NH
-URL:https://surry.nh.gov/wp-content/uploads/2026/11/Surry_HMP_Public_Commen
- t_Notice_Flyer.pdf
-DESCRIPTION:Notice: The following link will take you to a flyer explaining 
- how to comment: Public Comment Notice Flyer\nhttps://surry.nh.gov/wp-conte
- nt/uploads/2026/11/Surry_HMP_Public_Comment_Notice_Flyer.pdf\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
+URL:https://surry.nh.gov/wp-content/uploads/2026/11/11302026-Meeting-Agenda
+ -PDF.pdf
+DESCRIPTION:Agenda: 11302026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
+ ntent/uploads/2026/11/11302026-Meeting-Agenda-PDF.pdf\n\nNotice: The follo
+ wing link will take you to a flyer explaining how to comment: Public Comme
+ nt Notice Flyer\nhttps://surry.nh.gov/wp-content/uploads/2026/11/Surry_HMP
+ _Public_Comment_Notice_Flyer.pdf\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

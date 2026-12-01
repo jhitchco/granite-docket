@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Orford Conservation commission
-X-WR-CALDESC:Conservation commission meetings in Orford\, NH.
+X-WR-CALNAME:Orford Budget / CIP
+X-WR-CALDESC:Budget / CIP meetings in Orford\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:187421a9b71f2ecd6ea6@granite-docket
-DTSTAMP:20261123T095534Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
+UID:7bca78fca7a725281a58@granite-docket
+DTSTAMP:20261201T114815Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
 TRANSP:TRANSPARENT
-SUMMARY:Orford Conservation commission
+SUMMARY:Orford Budget / CIP
 LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/conservation/2026/10-01-2026%20OCC%
- 20minutes.pdf
-DESCRIPTION:Minutes: 10-01-2026 OCC minutes.pdf\nhttps://orfordnh.us/wp-con
- tent/docs/conservation/2026/10-01-2026%20OCC%20minutes.pdf\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
+URL:https://orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20A
+ dvisory%20Committee%20Minutes.pdf
+DESCRIPTION:Minutes: 11-02-2026 Budget Advisory Committee Minutes\nhttps://
+ orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20Advisory%20C
+ ommittee%20Minutes.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

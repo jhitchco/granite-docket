@@ -172,7 +172,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c64c6d526e9697577280@granite-docket
-DTSTAMP:20261109T110029Z
+DTSTAMP:20261201T104230Z
 DTSTART;TZID=America/New_York:20261104T190000
 DURATION:PT2H
 SUMMARY:Salisbury Select board / council
@@ -181,8 +181,12 @@ URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_11042026-187
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 4\, 2026 BOS Meeting Agen
  da\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_11042026-187
  \n\nAgenda: BOS Meeting Agenda\nhttps://www.salisburynh.org/AgendaCenter/V
- iewFile/ArchivedAgenda/_11042026-233\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ iewFile/ArchivedAgenda/_11042026-233\n\nMinutes: Board of Selectmen Minute
+ s Nov 4\, 2026 BOS Meeting Agenda and Approved Minutes\nhttps://www.salisb
+ urynh.org/AgendaCenter/ViewFile/Minutes/_11042026-187\n\nMinutes: Nov 4\, 
+ 2026 BOS Meeting Agenda and Draft Minutes\nhttps://www.salisburynh.org/Age
+ ndaCenter/ViewFile/ArchivedMinutes/_11042026-249\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:978cee5cd4979d22f5c2@granite-docket
@@ -198,8 +202,21 @@ DESCRIPTION:Agenda: Library Trustees Agendas Agenda Nov 5\, 2026 Library Tr
  e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5e955ac545565f7d63f3@granite-docket
+DTSTAMP:20261201T105351Z
+DTSTART;TZID=America/New_York:20261106T183000
+DURATION:PT2H
+SUMMARY:Salisbury Planning board
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11062
+ 026-236
+DESCRIPTION:Agenda: SPB Meeting Agenda\nhttps://www.salisburynh.org/AgendaC
+ enter/ViewFile/ArchivedAgenda/_11062026-236\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:116f064f7c3d830083c6@granite-docket
-DTSTAMP:20261109T105929Z
+DTSTAMP:20261201T103938Z
 DTSTART;TZID=America/New_York:20261109T190000
 DURATION:PT2H
 SUMMARY:Salisbury Budget / CIP
@@ -207,7 +224,41 @@ LOCATION:Salisbury\, NH
 URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_11092026-189
 DESCRIPTION:Agenda: Budget Committee Agendas Agenda Nov 9\, 2026 Budget Com
  mittee Meeting Agenda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/A
- genda/_11092026-189\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ genda/_11092026-189\n\nMinutes: Budget Committee Agendas Minutes Nov 9\, 2
+ 026 Budget Committee Meeting Agenda and Draft Minutes\nhttps://www.salisbu
+ rynh.org/AgendaCenter/ViewFile/Minutes/_11092026-189\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:262fb9ef13a6703a364e@granite-docket
+DTSTAMP:20261201T104110Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Salisbury Planning board
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_11162026-190
+DESCRIPTION:Minutes: Planning Board Agendas Agenda Nov 16\, 2026 SPB Meetin
+ g Agenda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewF
+ ile/Agenda/_11162026-190\n\nMinutes: Planning Board Agendas Minutes Nov 16
+ \, 2026 SPB Meeting Agenda and Draft Minutes\nhttps://www.salisburynh.org/
+ AgendaCenter/ViewFile/Minutes/_11162026-190\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb42dd288da654d2abd5@granite-docket
+DTSTAMP:20261201T103918Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Salisbury Select board / council
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_11182026-192
+DESCRIPTION:Minutes: Board of Selectmen Agenda Nov 18\, 2026 BOS Meeting Ag
+ enda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/
+ Agenda/_11182026-192\n\nMinutes: Board of Selectmen Minutes Nov 18\, 2026 
+ BOS Meeting Agenda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCe
+ nter/ViewFile/Minutes/_11182026-192\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

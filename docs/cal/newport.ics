@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e4c71178d108fe957158@granite-docket
-DTSTAMP:20261103T105744Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Newport Select board / council
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/DocumentCenter/View/2832/Request-for-Police-Repor
- t
-DESCRIPTION:Other: Request for Police Report\nhttps://newportnh.gov/Documen
- tCenter/View/2832/Request-for-Police-Report\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a734b675f67109660d10@granite-docket
 DTSTAMP:20261103T105750Z
 DTSTART;TZID=America/New_York:20261002T080000

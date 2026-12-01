@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad6a82ab0cb0e6847289@granite-docket
-DTSTAMP:20261103T131252Z
-DTSTART;TZID=America/New_York:20261001T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Croydon Planning board
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/279/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 279/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/croydon-nh/agendas/279/pdf_packet/get_agenda_document_link\n\nMinute
- s: Minutes PDF\nhttps://towncloud.io/go/croydon-nh/agendas/279/minutes/get
- _agenda_document_link\n\nMinutes: Minutes PDF\nhttps://towncloud.io/go/cro
- ydon-nh/agendas/277/minutes/get_agenda_document_link\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:95fbe22376200e27fb43@granite-docket
 DTSTAMP:20261123T100109Z
 DTSTART;TZID=America/New_York:20261015T183000

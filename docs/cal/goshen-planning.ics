@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e93bbd632c51aeac5b8a@granite-docket
-DTSTAMP:20261103T124103Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Goshen Planning board
-LOCATION:Goshen\, NH
-URL:https://goshennh.org/wp-content/uploads/2026/10/PB-Minutes-10-1-26-Draf
- t.pdf
-DESCRIPTION:Minutes: PB Minutes 10-1-26 Draft\nhttps://goshennh.org/wp-cont
- ent/uploads/2026/10/PB-Minutes-10-1-26-Draft.pdf\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:570e71d3aac41d3dc4a8@granite-docket
 DTSTAMP:20261103T124103Z
 DTSTART;TZID=America/New_York:20261017T090000

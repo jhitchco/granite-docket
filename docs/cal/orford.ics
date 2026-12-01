@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:187421a9b71f2ecd6ea6@granite-docket
-DTSTAMP:20261123T095534Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Orford Conservation commission
-LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/conservation/2026/10-01-2026%20OCC%
- 20minutes.pdf
-DESCRIPTION:Minutes: 10-01-2026 OCC minutes.pdf\nhttps://orfordnh.us/wp-con
- tent/docs/conservation/2026/10-01-2026%20OCC%20minutes.pdf\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:be01841fff7209a083eb@granite-docket
 DTSTAMP:20261103T121922Z
 DTSTART;VALUE=DATE:20261003
@@ -115,5 +101,52 @@ DESCRIPTION:Minutes: Selectboard Minutes 10-21-2026 Work Session.pdf\nhttps
  ://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2010
  -21-2026%20Work%20Session.pdf\n\nFrom the town's posted records via Granit
  e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7bca78fca7a725281a58@granite-docket
+DTSTAMP:20261201T114815Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Orford Budget / CIP
+LOCATION:Orford\, NH
+URL:https://orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20A
+ dvisory%20Committee%20Minutes.pdf
+DESCRIPTION:Minutes: 11-02-2026 Budget Advisory Committee Minutes\nhttps://
+ orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20Advisory%20C
+ ommittee%20Minutes.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e487072ec8eea9a716ba@granite-docket
+DTSTAMP:20261201T114803Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Orford Select board / council
+LOCATION:Orford\, NH
+URL:https://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minu
+ tes%2011-02-2026%20Work%20Session.pdf
+DESCRIPTION:Minutes: Selectboard Minutes 11-02-2026 Work Session.pdf\nhttps
+ ://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2011
+ -02-2026%20Work%20Session.pdf\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:86d08a7536af91a5c065@granite-docket
+DTSTAMP:20261201T114803Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Orford Select board / council
+LOCATION:Orford\, NH
+URL:https://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minu
+ tes%2011-09-2026.pdf
+DESCRIPTION:Minutes: Selectboard Minutes 11-09-2026.pdf\nhttps://orfordnh.u
+ s/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2011-09-2026.pdf\
+ n\nMinutes: Selectboard Minutes 11-09-2026 Work Session.pdf\nhttps://orfor
+ dnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2011-09-2026
+ %20Work%20Session.pdf\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce08567f0fadffa5e0d1@granite-docket
-DTSTAMP:20261103T124045Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Hill Select board / council
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2026/10/Lead-Education-Pamp
- hlet-Hill-Water-Works20261001.pdf
-DESCRIPTION:Notice: 10/01/2026: Lead Public Education Notice. To view the n
- otice\, please select the following link: Lead\nhttps://townofhillnh.org/w
- p-content/uploads/2026/10/Lead-Education-Pamphlet-Hill-Water-Works20261001
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6da071ee32971cfe4d95@granite-docket
 DTSTAMP:20261103T124022Z
 DTSTART;TZID=America/New_York:20261005T180000
@@ -255,6 +238,22 @@ DESCRIPTION:Notice: Town of Hill NH FLOODPLAIN DEVELOPMENT ORDINANCE – Pe
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:62d1831db953a9bcea21@granite-docket
+DTSTAMP:20261201T115124Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Hill Town meeting / warrant
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/11/Hill-Public-Library
+ -Trustee-Minutes20261118.pdf
+DESCRIPTION:Minutes: November 18\, 2026 October 21\, 2026 August 19\, 2026 
+ July 15\, 2026 June 17\, 2026 May 19\, 2026 April 21\nhttps://townofhillnh
+ .org/wp-content/uploads/2026/11/Hill-Public-Library-Trustee-Minutes2026111
+ 8.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:865b8da4a1cafebe3371@granite-docket
 DTSTAMP:20261123T095830Z
 DTSTART;TZID=America/New_York:20261118T093000
@@ -297,5 +296,36 @@ DESCRIPTION:Notice: Public Notice Posting PUBLIC Notices – Bootjack\, LLC
  /PUBLIC-Notices-Bootjack-LLC-sub-division-of-land.pdf\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e0a9a1c46ff0ad0a7e9f@granite-docket
+DTSTAMP:20261201T115253Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hill Full Job Description: Highway Maintainer Job P
+ osting
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/11/Highway-Maintainer-
+ job-description-2026-NOV.pdf
+DESCRIPTION:Notice: Full Job Description: Highway Maintainer Job Posting\nh
+ ttps://townofhillnh.org/wp-content/uploads/2026/11/Highway-Maintainer-job-
+ description-2026-NOV.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:71fd9305c98cece977fb@granite-docket
+DTSTAMP:20261201T115113Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Hill Select board / council
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectme
+ ns-mtg-agenda.pdf
+DESCRIPTION:Agenda: Selectmen’s meeting agenda – December 1 2026\nhttps
+ ://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectmens-mtg-a
+ genda.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 END:VCALENDAR

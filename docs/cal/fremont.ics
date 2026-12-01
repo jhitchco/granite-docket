@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f57015b1e963de2a133@granite-docket
-DTSTAMP:20261103T104737Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Fremont Select board / council
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10012026-277
-DESCRIPTION:Minutes: Select Board Agenda Oct 1\, 2026 Select Board minutes\
- nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10012026-277\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f9bf46dae7a4055df98d@granite-docket
 DTSTAMP:20261103T104455Z
 DTSTART;TZID=America/New_York:20261005T183000

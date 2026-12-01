@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d48266057b96c75e8997@granite-docket
-DTSTAMP:20261109T105512Z
-DTSTART;TZID=America/New_York:20261001T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Francestown Budget / CIP
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_10012026-36
- 2
-DESCRIPTION:Agenda: Budget & Advisory Committee Meeting 10.01.2026\nhttps:/
- /www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_10012026-362\n\nMinut
- es: Oct 1\, 2026 Budget & Advisory Committee Meeting 10.01.2026\nhttps://w
- ww.francestownnh.org/AgendaCenter/ViewFile/Minutes/_10012026-362\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:464e72e41f8a4b6ec66e@granite-docket
 DTSTAMP:20261123T095437Z
 DTSTART;VALUE=DATE:20261005
@@ -259,5 +242,20 @@ DESCRIPTION:Agenda: PDF\nhttps://www.francestownnh.org/AgendaCenter/ViewFil
  e/Agenda/_12012026-394\n\nAgenda: Packet\nhttps://www.francestownnh.org/Ag
  endaCenter/ViewFile/Agenda/_12012026-394?packet=true\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e461ce6eacc150d22fc8@granite-docket
+DTSTAMP:20261201T115814Z
+DTSTART;TZID=America/New_York:20261203T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Francestown Budget / CIP
+LOCATION:Francestown\, NH
+URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_12032026-39
+ 8
+DESCRIPTION:Agenda: Budget & Advisory Committee Meeting 12.03.2026\nhttps:/
+ /www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_12032026-398\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

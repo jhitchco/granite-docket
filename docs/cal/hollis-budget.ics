@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad78b9aec60dd8f76a10@granite-docket
-DTSTAMP:20261103T095801Z
-DTSTART;TZID=America/New_York:20261002T170000
-DURATION:PT2H
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10022026-360
-DESCRIPTION:Agenda: Cemetery Trustees Meeting (PDF)\nhttps://hollisnh.gov/A
- gendaCenter/ViewFile/Agenda/_10022026-360\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bab3a39d58c44361381b@granite-docket
 DTSTAMP:20261103T095954Z
 DTSTART;VALUE=DATE:20261005

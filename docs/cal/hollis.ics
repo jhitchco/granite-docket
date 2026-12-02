@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad78b9aec60dd8f76a10@granite-docket
-DTSTAMP:20261103T095801Z
-DTSTART;TZID=America/New_York:20261002T170000
-DURATION:PT2H
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10022026-360
-DESCRIPTION:Agenda: Cemetery Trustees Meeting (PDF)\nhttps://hollisnh.gov/A
- gendaCenter/ViewFile/Agenda/_10022026-360\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bab3a39d58c44361381b@granite-docket
 DTSTAMP:20261103T095954Z
 DTSTART;VALUE=DATE:20261005
@@ -427,15 +415,17 @@ DESCRIPTION:Agenda: Recreation Commission Meeting (PDF)\nhttps://hollisnh.g
 END:VEVENT
 BEGIN:VEVENT
 UID:593d1c61aff3d73eb4a6@granite-docket
-DTSTAMP:20261109T083034Z
+DTSTAMP:20261202T115811Z
 DTSTART;TZID=America/New_York:20261119T190000
 DURATION:PT2H
 SUMMARY:Hollis Zoning / ZBA
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-377
 DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting (PDF)\nhttps://holli
- snh.gov/AgendaCenter/ViewFile/Agenda/_11192026-377\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ snh.gov/AgendaCenter/ViewFile/Agenda/_11192026-377\n\nMinutes: Nov 19\, 20
+ 26 Zoning Board of Adjustment Meeting (PDF)\nhttps://hollisnh.gov/AgendaCe
+ nter/ViewFile/Minutes/_11192026-377\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:709457feb345aaefc51a@granite-docket
@@ -544,6 +534,18 @@ DESCRIPTION:Agenda: Planning Board Meeting (PDF)\nhttps://hollisnh.gov/Agen
  daCenter/ViewFile/Agenda/_12152026-388\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:312014bd0e1d21d027fe@granite-docket
+DTSTAMP:20261202T115801Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Hollis Zoning / ZBA
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-390
+DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting CANCELED (PDF)\nhttp
+ s://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-390\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c9583eb393c75fa61c6d@granite-docket

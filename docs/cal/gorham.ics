@@ -464,4 +464,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  62/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:ed4e1a805a4dd4dbf168@granite-docket
+DTSTAMP:20261103T112556Z
+DTSTART;TZID=America/New_York:20270401T180000
+DURATION:PT2H
+SUMMARY:Gorham Select board / council
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/147/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/1
+ 47/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/147/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
 END:VCALENDAR

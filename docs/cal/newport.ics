@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a734b675f67109660d10@granite-docket
-DTSTAMP:20261103T105750Z
-DTSTART;TZID=America/New_York:20261002T080000
-DURATION:PT2H
-SUMMARY:Public hearing: Newport Public Notice - Starting Inventory for Elec
- tion Day Ballots
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/DocumentCenter/View/2930/Public-Notice--Ballot-Co
- unt-Verification-State-General-
-DESCRIPTION:Notice: Public Notice - Starting Inventory for Election Day Bal
- lots\nhttps://newportnh.gov/DocumentCenter/View/2930/Public-Notice--Ballot
- -Count-Verification-State-General-\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:809a277cd6ea62e570b2@granite-docket
 DTSTAMP:20261103T102834Z
 DTSTART;TZID=America/New_York:20261005T183000

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9695855adc308c7721be@granite-docket
-DTSTAMP:20261103T102201Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-TRANSP:TRANSPARENT
-SUMMARY:Plaistow Planning board
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/DocumentCenter/View/4410/34-Plaistow-Rd-Plan
-DESCRIPTION:Other: 34 Plaistow Rd Plan\nhttps://www.plaistow.com/DocumentCe
- nter/View/4410/34-Plaistow-Rd-Plan\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3398b2d8d975dc32f497@granite-docket
 DTSTAMP:20261103T104513Z
 DTSTART;TZID=America/New_York:20261007T183000

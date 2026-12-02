@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f77e0df6b82105a08978@granite-docket
-DTSTAMP:20261103T102543Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Stratham Zoning / ZBA
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Zoning Board
-  of Adjustment/2026.10.02 ZBA 685 plans.pdf?t=202610201501430
-DESCRIPTION:Notice: Case 695 Plans\nhttps://www.strathamnh.gov/Documents/Bo
- ards and Committees/Zoning Board of Adjustment/2026.10.02 ZBA 685 plans.pd
- f?t=202610201501430\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5075b168657d37716f8a@granite-docket
 DTSTAMP:20261103T101025Z
 DTSTART;VALUE=DATE:20261005
@@ -900,6 +884,23 @@ DESCRIPTION:Minutes: 12/01/2026 Regular Meeting Agenda\nhttps://www.stratha
   and Minutes/2026/Agenda/2026.12.01 ZBA Agenda.pdf?t=202611241127500\n\nFr
  om the town's posted records via Granite Docket. Check the town's site for
   changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a05472126ba4997fe63b@granite-docket
+DTSTAMP:20261130T082611Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Stratham Planning board
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
+ rd/Agendas and Minutes/2026/Agenda/2026.12.02 PB Agenda.pdf?t=202611241304
+ 450
+DESCRIPTION:Minutes: 12/02/2026 Regular Meeting Agenda\nhttps://www.stratha
+ mnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes
+ /2026/Agenda/2026.12.02 PB Agenda.pdf?t=202611241304450\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

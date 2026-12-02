@@ -26,4 +26,18 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:cc5b1b9e1e32fdf1215d@granite-docket
+DTSTAMP:20261202T114642Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Conway Download
+LOCATION:Conway\, NH
+URL:https://conwaynh.gov/uploads/conway-nh-rental-certificate-application-p
+ acket-12-1-26.pdf
+DESCRIPTION:Agenda: Download\nhttps://conwaynh.gov/uploads/conway-nh-rental
+ -certificate-application-packet-12-1-26.pdf\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

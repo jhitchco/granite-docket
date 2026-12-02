@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0ed363faabd0373e778c@granite-docket
-DTSTAMP:20261103T122225Z
-DTSTART;TZID=America/New_York:20261002T180000
-DURATION:PT2H
-SUMMARY:Center Harbor Planning board
-LOCATION:Center Harbor\, NH
-URL:https://towncloud.io/go/center-harbor-nh/agendas/311/PDF/get_agenda_doc
- ument_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
- endas/311/PDF/get_agenda_document_link\n\nAgenda: Agenda PDF\nhttps://town
- cloud.io/go/center-harbor-nh/agendas/310/PDF/get_agenda_document_link\n\nA
- genda: Packet PDF\nhttps://towncloud.io/go/center-harbor-nh/agendas/311/pd
- f_packet/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/center-harbor-nh/agendas/310/pdf_packet/get_agenda_document_link\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c194feb2db3c443c397a@granite-docket
 DTSTAMP:20261123T095657Z
 DTSTART;TZID=America/New_York:20261006T180000

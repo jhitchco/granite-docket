@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:12c8b51c29fb096ab3b4@granite-docket
-DTSTAMP:20261103T135442Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Hampton Planning board
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/12988/Falcone-Cir-Amended-Sub
- division-Application-
-DESCRIPTION:Other: 26-028 Falcone Circle Revised Plan Drainage Analysis Rep
- ort Revised Plan 10.2.26 Response Comments 1\nhttps://hamptonnh.gov/Docume
- ntCenter/View/12988/Falcone-Cir-Amended-Subdivision-Application-\n\nOther:
-  26-028 Falcone Circle Revised Plan Drainage Analysis Report Revised Plan 
- 10.2.26 Response Comments 1\nhttps://hamptonnh.gov/DocumentCenter/View/131
- 07/Falcone-Cir-47583-01-Response-to-Comments-10226\n\nOther: 26-028 Falcon
- e Circle Revised Plan Drainage Analysis Report Revised Plan 10.2.26 Respon
- se Comments 1\nhttps://hamptonnh.gov/DocumentCenter/View/12986/Falcone-Cir
- cle-03_47583-01_Drainage-Analysis-Report\n\nOther: 26-028 Falcone Circle R
- evised Plan Drainage Analysis Report Revised Plan 10.2.26 Response Comment
- s 1\nhttps://hamptonnh.gov/DocumentCenter/View/12987/Falcone-Circle-07_Rev
- ised-Infiltration-Basin-Site-Plan\n\nOther: 26-028 Falcone Circle Revised 
- Plan Drainage Analysis Report Revised Plan 10.2.26 Response Comments 1\nht
- tps://hamptonnh.gov/DocumentCenter/View/13108/Falcone-Cir-47583-01_Drainag
- e-Analysis-Report_Stamped-Revised-10226\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d6c4414fa60d82f6fa01@granite-docket
 DTSTAMP:20261103T140221Z
 DTSTART;TZID=America/New_York:20261005T190000
@@ -672,7 +644,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:18e2db9fc8259314ba78@granite-docket
-DTSTAMP:20261123T070419Z
+DTSTAMP:20261202T114853Z
 DTSTART;TZID=America/New_York:20261124T183000
 DURATION:PT2H
 SUMMARY:Hampton Conservation commission
@@ -680,8 +652,10 @@ LOCATION:Hampton\, NH
 URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-2108
 DESCRIPTION:Agenda: Conservation Commission Agenda Nov 24\, 2026 HCC Novemb
  er 24\, 2026 Meeting Agenda\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFi
- le/Agenda/_11242026-2108\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ le/Agenda/_11242026-2108\n\nMinutes: Conservation Commission Minutes Nov 2
+ 4\, 2026 HCC November 24\, 2026 Meeting Agenda\nhttps://www.hamptonnh.gov/
+ AgendaCenter/ViewFile/Minutes/_11242026-2108\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:af9245cf81cf411e6161@granite-docket
@@ -694,6 +668,20 @@ URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-2108
 DESCRIPTION:Agenda: HCC November 24\, 2026 Meeting Agenda\nhttps://hamptonn
  h.gov/AgendaCenter/ViewFile/Agenda/_11242026-2108\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7d441d77aecb5d4f0eab@granite-docket
+DTSTAMP:20261202T115034Z
+DTSTART;TZID=America/New_York:20261201T180000
+DURATION:PT2H
+SUMMARY:Hampton Budget / CIP
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-2113
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 1\, 2026 Budget Committee\n
+ https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-2113\n\nA
+ genda: Budget Committee\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/A
+ rchivedAgenda/_12012026-2823\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:86d769338ce35f2b70e6@granite-docket
@@ -739,6 +727,45 @@ DESCRIPTION:Notice: December 2\, 2026 Public Hearing Notice\nhttps://hampto
  e town's posted records via Granite Docket. Check the town's site for chan
  ges.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:17ee5854e1e9c1eed02d@granite-docket
+DTSTAMP:20261202T114832Z
+DTSTART;TZID=America/New_York:20261203T180000
+DURATION:PT2H
+SUMMARY:Hampton Budget / CIP
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-2114
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 3\, 2026 Budget Committee\n
+ https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-2114\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dcd6cb0d48d0e49d9ed6@granite-docket
+DTSTAMP:20261202T114822Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Hampton Budget / CIP
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 8\, 2026 Budget Committee\n
+ https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aef7b73d444f849d490a@granite-docket
+DTSTAMP:20261202T114812Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Hampton Budget / CIP
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-2116
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 10\, 2026 Budget Committee\
+ nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-2116\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:44f20dc4fb08a042eded@granite-docket

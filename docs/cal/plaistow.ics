@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9695855adc308c7721be@granite-docket
-DTSTAMP:20261103T102201Z
-DTSTART;VALUE=DATE:20261002
-DTEND;VALUE=DATE:20261003
-TRANSP:TRANSPARENT
-SUMMARY:Plaistow Planning board
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/DocumentCenter/View/4410/34-Plaistow-Rd-Plan
-DESCRIPTION:Other: 34 Plaistow Rd Plan\nhttps://www.plaistow.com/DocumentCe
- nter/View/4410/34-Plaistow-Rd-Plan\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f35999be529c031c7398@granite-docket
 DTSTAMP:20261103T100033Z
 DTSTART;TZID=America/New_York:20261005T180000
@@ -429,6 +416,18 @@ DESCRIPTION:Agenda: CIP Committee\nhttps://www.plaistow.com/AgendaCenter/Vi
  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2195340453d2ea569a20@granite-docket
+DTSTAMP:20261202T113443Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Plaistow Select board / council
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12012026-320
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.plaistow.com/Agen
+ daCenter/ViewFile/Agenda/_12012026-320\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:114caa603c9bc28af74a@granite-docket
 DTSTAMP:20261130T082529Z
 DTSTART;TZID=America/New_York:20261202T183000
@@ -466,5 +465,17 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://www.plaisto
  w.com/AgendaCenter/ViewFile/Agenda/_12032026-317\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b3d88fc668bd66c6af@granite-docket
+DTSTAMP:20261202T113453Z
+DTSTART;TZID=America/New_York:20261208T173000
+DURATION:PT2H
+SUMMARY:Plaistow Select board / council
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12082026-321
+DESCRIPTION:Agenda: CIP Committee\nhttps://www.plaistow.com/AgendaCenter/Vi
+ ewFile/Agenda/_12082026-321\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -535,6 +535,20 @@ DESCRIPTION:Agenda: Special Events Review Committee Agenda Dec 2\, 2026 **C
  ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:db4808cd571f329e4a2d@granite-docket
+DTSTAMP:20261203T103158Z
+DTSTART;TZID=America/New_York:20261203T163000
+DURATION:PT2H
+SUMMARY:Public hearing: Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12032026-3289?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
+ /Agenda/_12032026-3289?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:33e7370b0104202d67ac@granite-docket
 DTSTAMP:20261123T070628Z
 DTSTART;TZID=America/New_York:20261209T150000

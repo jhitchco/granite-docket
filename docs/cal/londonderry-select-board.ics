@@ -309,6 +309,20 @@ DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
  ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:bc5d321b32aa5172138f@granite-docket
+DTSTAMP:20261203T103335Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20261129
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11282026-13
+ 56?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
+ File/Agenda/_11282026-1356?packet=true\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dac5c6ff4172f0a9ec9f@granite-docket
 DTSTAMP:20261130T013016Z
 DTSTART;TZID=America/New_York:20261130T180000

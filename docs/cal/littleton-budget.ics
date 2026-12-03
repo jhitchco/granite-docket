@@ -117,19 +117,37 @@ DESCRIPTION:Agenda: Packet\nhttps://www.townoflittleton.org/AgendaCenter/Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:1b52a19fdd0d325dbd5f@granite-docket
-DTSTAMP:20261130T024612Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-TRANSP:TRANSPARENT
+DTSTAMP:20261203T103048Z
+DTSTART;TZID=America/New_York:20261112T190000
+DURATION:PT2H
 SUMMARY:Littleton Budget / CIP
 LOCATION:Littleton\, NH
 URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11122026-
- 224?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.townoflittleton.org/AgendaCenter/Vi
- ewFile/Agenda/_11122026-224?packet=true\n\nMinutes: Budget Committee Agend
- a Nov 12\, 2026 11-12-26 Budget Committee Minutes\nhttps://www.townoflittl
- eton.org/AgendaCenter/ViewFile/Agenda/_11122026-224\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
+ 231
+DESCRIPTION:Agenda: Budget Committee Agenda Nov 12\, 2026 11-12-2026 Budget
+  Committee Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/
+ Agenda/_11122026-231\n\nAgenda: Packet\nhttps://www.townoflittleton.org/Ag
+ endaCenter/ViewFile/Agenda/_11122026-224?packet=true\n\nMinutes: Budget Co
+ mmittee Agenda Nov 12\, 2026 11-12-26 Budget Committee Minutes\nhttps://ww
+ w.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11122026-224\n\nMinute
+ s: Budget Committee Minutes Nov 12\, 2026 11-12-2026 Budget Committee Meet
+ ing\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Minutes/_111220
+ 26-231\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec07bafd1ef277a266e3@granite-docket
+DTSTAMP:20261203T103028Z
+DTSTART;TZID=America/New_York:20261118T190000
+DURATION:PT2H
+SUMMARY:Littleton Budget / CIP
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11182026-
+ 232
+DESCRIPTION:Agenda: Budget Committee Agenda Nov 18\, 2026 11-18/2026 Budget
+  Committee Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/
+ Agenda/_11182026-232\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c9769922c94fe686aba9@granite-docket
@@ -145,5 +163,19 @@ DESCRIPTION:Agenda: Parks and Recreation Agenda Nov 19\, 2026 Parks and Rec
  ter/ViewFile/Agenda/_11192026-228\n\nFrom the town's posted records via Gr
  anite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:92432f5ad150dc202599@granite-docket
+DTSTAMP:20261203T103018Z
+DTSTART;TZID=America/New_York:20261130T190000
+DURATION:PT2H
+SUMMARY:Littleton Budget / CIP
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11302026-
+ 230
+DESCRIPTION:Agenda: Budget Committee Agenda Nov 30\, 2026 Budget Committee 
+ Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_113
+ 02026-230\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -86,6 +86,20 @@ DESCRIPTION:Agenda: Selectboard Agenda Nov 5\, 2026 Selectboard Meeting Age
  e for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e6be445bc153394a9a6b@granite-docket
+DTSTAMP:20261203T115301Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Chester Select board / council
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_11162026-382
+DESCRIPTION:Minutes: Spring Hill Farm Advisory Committee Minutes Nov 16\, 2
+ 026 Spring Hill Farm Advisory Committee Meeting\nhttps://www.chesternh.org
+ /AgendaCenter/ViewFile/Minutes/_11162026-382\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:93ffc65bfbefdb6588af@granite-docket
 DTSTAMP:20261130T024323Z
 DTSTART;TZID=America/New_York:20261119T180000
@@ -97,5 +111,18 @@ DESCRIPTION:Agenda: Selectboard Agenda Nov 19\, 2026 Selectboard Meeting Ag
  enda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_11192026-383
  \n\nFrom the town's posted records via Granite Docket. Check the town's si
  te for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b61d547ab9a9a161def@granite-docket
+DTSTAMP:20261203T115251Z
+DTSTART;TZID=America/New_York:20261203T180000
+DURATION:PT2H
+SUMMARY:Chester Select board / council
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12032026-388
+DESCRIPTION:Agenda: Selectboard Agenda Dec 3\, 2026 Selectboard Meeting Age
+ nda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12032026-388\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 END:VCALENDAR

@@ -264,4 +264,31 @@ DESCRIPTION:Agenda: PDF\nhttps://townofjaffrey.com/AgendaCenter/ViewFile/Ag
  er/ViewFile/Agenda/_12032026-300?packet=true\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:c29fb000e76cabf0139d@granite-docket
+DTSTAMP:20261203T115339Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Jaffrey Planning board
+LOCATION:Jaffrey\, NH
+URL:https://townofjaffrey.com/AgendaCenter/ViewFile/Agenda/_12082026-307
+DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026\nhttps://townofjaffr
+ ey.com/AgendaCenter/ViewFile/Agenda/_12082026-307\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:0c3f0a77fce75b8fdd39@granite-docket
+DTSTAMP:20261203T115309Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Jaffrey Budget / CIP
+LOCATION:Jaffrey\, NH
+URL:https://townofjaffrey.com/AgendaCenter/ViewFile/Agenda/_12102026-309
+DESCRIPTION:Agenda: PDF\nhttps://townofjaffrey.com/AgendaCenter/ViewFile/Ag
+ enda/_12102026-309\n\nAgenda: Packet\nhttps://townofjaffrey.com/AgendaCent
+ er/ViewFile/Agenda/_12102026-309?packet=true\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

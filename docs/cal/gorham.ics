@@ -439,6 +439,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:1139ecdd3bcf53641855@granite-docket
+DTSTAMP:20261203T115344Z
+DTSTART;TZID=America/New_York:20261201T180000
+DURATION:PT2H
+SUMMARY:Gorham Town meeting / warrant
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/299/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
+ 99/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/299/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
 UID:ca6403128b4694446e8d@granite-docket
 DTSTAMP:20261123T090111Z
 DTSTART;TZID=America/New_York:20261207T150000

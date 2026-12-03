@@ -65,4 +65,18 @@ DESCRIPTION:Agenda: Economic Development Agenda 2026-11-16 RLF 111626 Agend
  e for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:63a4233440cfae358f48@granite-docket
+DTSTAMP:20261203T115059Z
+DTSTART;TZID=America/New_York:20261207T120000
+DURATION:PT2H
+SUMMARY:Nashua Economic development
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15188,plainText=false)
+DESCRIPTION:Agenda: Economic Development Agenda 2026-12-07 RLF 120726 Agend
+ a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15188\,plainText=false)\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

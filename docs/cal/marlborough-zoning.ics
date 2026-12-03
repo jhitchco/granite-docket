@@ -1,0 +1,59 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Marlborough Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Marlborough\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:b59445c3520c57b78534@granite-docket
+DTSTAMP:20261203T115849Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Marlborough Zoning / ZBA
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/Documents/Board Committees/Planning/PB Mi
+ nutes 9.16.26 FINAL.pdf?t=202611041411310
+DESCRIPTION:Minutes: PB Minutes 9.16.26 FINAL.pdf document date 11-04-2026\
+ nhttps://www.marlboroughnh.gov/Documents/Board Committees/Planning/PB Minu
+ tes 9.16.26 FINAL.pdf?t=202611041411310\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ae04528c133078dc7425@granite-docket
+DTSTAMP:20261203T115849Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Marlborough Zoning / ZBA
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/Documents/Board Committees/Planning/PB ZB
+ A Minutes 10.21.26 FINAL.pdf?t=202611240808040
+DESCRIPTION:Minutes: PB ZBA Minutes 10.21.26 FINAL.pdf document date 11-24-
+ 2026\nhttps://www.marlboroughnh.gov/Documents/Board Committees/Planning/PB
+  ZBA Minutes 10.21.26 FINAL.pdf?t=202611240808040\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

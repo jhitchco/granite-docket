@@ -214,7 +214,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:45adb650e6424de318a2@granite-docket
-DTSTAMP:20261202T115040Z
+DTSTAMP:20261204T115122Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Budget / CIP
@@ -228,8 +228,11 @@ DESCRIPTION:Agenda: Finance Committee Agenda 2026-12-02 Finance Committee-1
  .api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15168\,plainTe
  xt=false)\n\nNotice: Finance Committee Notice 2026-12-02 Finance Committee
   - 12/2/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeet
- ingFileStream(fileId=15135\,plainText=false)\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ ingFileStream(fileId=15135\,plainText=false)\n\nMinutes: Finance Committee
+  Minutes 2026-12-02 Finance Committee - 12/2/26 minutes\nhttps://nashuanh.
+ api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15192\,plainTex
+ t=false)\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

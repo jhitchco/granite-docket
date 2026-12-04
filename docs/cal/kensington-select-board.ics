@@ -230,6 +230,20 @@ DESCRIPTION:Agenda: Sawyer Kensington Park Trust Meeting @ Town Hall\nhttps
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:f79c679d58fd3b794b50@granite-docket
+DTSTAMP:20261204T115701Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-340
+DESCRIPTION:Agenda: PDF\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Age
+ nda/_11122026-340\n\nAgenda: Packet\nhttps://kensingtonnh.gov/AgendaCenter
+ /ViewFile/Agenda/_11122026-340?packet=true\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f686b57ac9918d0205b7@granite-docket
 DTSTAMP:20261130T103012Z
 DTSTART;TZID=America/New_York:20261117T193000
@@ -301,16 +315,81 @@ DESCRIPTION:Agenda: Cemetery Trustees Meeting\nhttps://kensingtonnh.gov/Age
  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4d7b7ae3d5c0fae17480@granite-docket
+DTSTAMP:20261204T115631Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-341
+DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://kensingtonnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12072026-341\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:740c6954ad2ddea90c97@granite-docket
+DTSTAMP:20261204T115711Z
+DTSTART;TZID=America/New_York:20261208T193000
+DURATION:PT2H
+SUMMARY:Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-343
+DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://kensingtonnh.g
+ ov/AgendaCenter/ViewFile/Agenda/_12082026-343\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:fd01b5d6d42ef6eeddb8@granite-docket
-DTSTAMP:20261103T120013Z
+DTSTAMP:20261204T115741Z
 DTSTART;TZID=America/New_York:20261209T173000
 DURATION:PT2H
 SUMMARY:Kensington Select board / council
 LOCATION:Kensington\, NH
 URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-233
 DESCRIPTION:Agenda: Sawyer Kensington Park Trust Meeting @ Town Hall\nhttps
- ://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-233\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
+ ://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-233\n\nAgenda: 
+ Kensington Library Trustees Meeting @ KPL\nhttps://kensingtonnh.gov/Agenda
+ Center/ViewFile/Agenda/_12092026-339\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6788e7fb64ac6f8514dc@granite-docket
+DTSTAMP:20261204T115731Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-345
+DESCRIPTION:Agenda: Kensington Recreation and Social Committee Meeting @ KP
+ L\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-345\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d5ac8d99fe8cb3abac19@granite-docket
+DTSTAMP:20261204T115621Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-342
+DESCRIPTION:Agenda: PDF\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12142026-342\n\nAgenda: Packet\nhttps://kensingtonnh.gov/AgendaCenter
+ /ViewFile/Agenda/_12142026-342?packet=true\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:be3fb52f2cfa53788d6f@granite-docket
+DTSTAMP:20261204T115721Z
+DTSTART;TZID=America/New_York:20270121T163000
+DURATION:PT2H
+SUMMARY:Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01212027-344
+DESCRIPTION:Agenda: Cemetery Trustees Meeting\nhttps://kensingtonnh.gov/Age
+ ndaCenter/ViewFile/Agenda/_01212027-344\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

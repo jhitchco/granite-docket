@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Webster Planning board
+X-WR-CALDESC:Planning board meetings in Webster\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d1e8ae92b12a0833b1df@granite-docket
+DTSTAMP:20261204T114935Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Webster Planning board
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Agendas/2026/PB 
+ Agenda 120126.pdf?t=202611181533000
+DESCRIPTION:Agenda: Planning Board Agenda 12/1/26 document seq 0.00\nhttps:
+ //webster-nh.gov/Documents/Boards/Planning Board/Agendas/2026/PB Agenda 12
+ 0126.pdf?t=202611181533000\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f7f98ca481e7f73dfe@granite-docket
+DTSTAMP:20261204T114940Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Webster Planning board
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026
+ /Draft Driveway Regs 120226.pdf?t=202612020941220
+DESCRIPTION:Other: Draft Driveway Regulation 12/2/26 document seq 0.00\nhtt
+ ps://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026/Draft
+  Driveway Regs 120226.pdf?t=202612020941220\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

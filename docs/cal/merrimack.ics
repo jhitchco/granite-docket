@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:745e14b431bdaa6180d2@granite-docket
-DTSTAMP:20261103T092357Z
-DTSTART;TZID=America/New_York:20261004T100000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10042026-368
-DESCRIPTION:Agenda: Fields Farm Subcommittee Site Walk\nhttps://www.merrima
- cknh.gov/AgendaCenter/ViewFile/Agenda/_10042026-368\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:037510d37bf6b7efaa5e@granite-docket
 DTSTAMP:20261103T092357Z
 DTSTART;TZID=America/New_York:20261005T180000
@@ -655,5 +643,18 @@ DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
  imacknh.gov/AgendaCenter/ViewFile/Agenda/_12152026-405\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:84a9b4b197391aea0bdb@granite-docket
+DTSTAMP:20261204T103058Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Merrimack Select board / council
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12162026-407
+DESCRIPTION:Agenda: Invasive Species Committee Regular Meeting Agenda\nhttp
+ s://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12162026-407\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 END:VEVENT
 END:VCALENDAR

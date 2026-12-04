@@ -405,7 +405,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0fd0b690dc6b46b8653b@granite-docket
-DTSTAMP:20261116T071035Z
+DTSTAMP:20261204T103327Z
 DTSTART;TZID=America/New_York:20261118T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Derry Planning board
@@ -414,8 +414,10 @@ URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_11182026-390
 DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.derr
  ynh.gov/AgendaCenter/ViewFile/Agenda/_11182026-390\n\nNotice: 11.18.2026 P
  B legal notice\nhttps://www.derrynh.gov/DocumentCenter/View/7324/11182026-
- PB-legal-notice\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+ PB-legal-notice\n\nMinutes: Nov 18\, 2026 Planning Board Regular Meeting A
+ genda\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Minutes/_11182026-390
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -547,6 +549,21 @@ DESCRIPTION:Agenda: Zoning Board Regular Meeting Agenda\nhttps://www.derryn
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:b1c2a86b54115838dcf8@granite-docket
+DTSTAMP:20261204T103836Z
+DTSTART;TZID=America/New_York:20261209T133000
+DURATION:PT2H
+SUMMARY:Public hearing: Derry Zoning / ZBA
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/DocumentCenter/View/7406/2026-Zoning-Committee-
+ Meeting-1292026
+DESCRIPTION:Notice: 2026 Zoning Committee Meeting 12.9.2026\nhttps://www.de
+ rrynh.gov/DocumentCenter/View/7406/2026-Zoning-Committee-Meeting-1292026\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:36a0ec689a13fe853cbd@granite-docket
 DTSTAMP:20261203T114749Z
 DTSTART;TZID=America/New_York:20261216T190000
@@ -589,5 +606,26 @@ DESCRIPTION:Other: 2021-046_transfer_funds_from_recovery_expendable_trust_f
  und.pdf\nhttps://www.derrynh.gov/DocumentCenter/View/1113/2021-046_transfe
  r_funds_from_recovery_expendable_trust_fundpdf\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:34435a288996da69213c@granite-docket
+DTSTAMP:20261204T104418Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Derry Select board / council
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/DocumentCenter/View/7400/2026-066-Adjust-Elderl
+ y-Exemptions
+DESCRIPTION:Other: 2026-066 Adjust Elderly Exemptions\nhttps://www.derrynh.
+ gov/DocumentCenter/View/7400/2026-066-Adjust-Elderly-Exemptions\n\nOther: 
+ 2026-067 Adjust the Blind Exemption\nhttps://www.derrynh.gov/DocumentCente
+ r/View/7401/2026-067-Adjust-the-Blind-Exemption\n\nOther: 2026-064 Increas
+ e Standard Veterans' Tax Credit\nhttps://www.derrynh.gov/DocumentCenter/Vi
+ ew/7398/2026-064-Increase-Standard-Veterans-Tax-Credit\n\nOther: 2026-065 
+ Adjust Veterans Service Connected Total Disability Credit\nhttps://www.der
+ rynh.gov/DocumentCenter/View/7399/2026-065-Adjust-Veterans-Service-Connect
+ ed-Total-Disability-Credit\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

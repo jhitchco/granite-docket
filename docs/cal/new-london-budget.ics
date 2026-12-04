@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9a49fd4d8e64f70e3e8f@granite-docket
-DTSTAMP:20261103T114725Z
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: New London Budget / CIP
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BC_Meeting_Schedule_FY28_-_FINAL.pdf
-DESCRIPTION:Other: Budget Committee Meeting Schedule FY28\nhttps://newlondo
- n.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads
- /BC_Meeting_Schedule_FY28_-_FINAL.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c7cf283188f418eddc9f@granite-docket
 DTSTAMP:20261103T112412Z
 DTSTART;TZID=America/New_York:20261005T173000

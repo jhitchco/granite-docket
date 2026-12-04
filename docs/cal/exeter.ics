@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8952f0f30d1bf7818936@granite-docket
-DTSTAMP:20261103T092945Z
-DTSTART;VALUE=DATE:20261004
-DTEND;VALUE=DATE:20261005
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Select board / council
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/B
- oard of Selectman/2010/Minutes/SEL100426.pdf
-DESCRIPTION:Minutes: SEL100426.pdf\nhttps://www.exeternh.gov/sites/default/
- files/archives/Meeting Minutes/Board of Selectman/2010/Minutes/SEL100426.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9eae9b72796a342d02c6@granite-docket
 DTSTAMP:20261103T093644Z
 DTSTART;TZID=America/New_York:20261005T090000
@@ -1617,6 +1602,21 @@ DESCRIPTION:Minutes: SEL120326.pdf\nhttps://www.exeternh.gov/sites/default/
  site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4295b1105ec03977af66@granite-docket
+DTSTAMP:20261103T092937Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Exeter EACAG120426.pdf
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/A
+ rts/2012/agenda/EACAG120426.pdf
+DESCRIPTION:Minutes: EACAG120426.pdf\nhttps://www.exeternh.gov/sites/defaul
+ t/files/archives/Meeting Minutes/Arts/2012/agenda/EACAG120426.pdf\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
 UID:595b38a38129d0b9c665@granite-docket
 DTSTAMP:20261202T115700Z
 DTSTART;VALUE=DATE:20261204
@@ -1628,6 +1628,21 @@ URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12042026-615
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  nda/_12042026-615\n\nFrom the town's posted records via Granite Docket. Ch
  eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6b59e398dd98b7cf3a49@granite-docket
+DTSTAMP:20261103T093347Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Exeter RIVAG120426.pdf
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/R
+ iver Study/2012/agenda/RIVAG120426.pdf
+DESCRIPTION:Minutes: RIVAG120426.pdf\nhttps://www.exeternh.gov/sites/defaul
+ t/files/archives/Meeting Minutes/River Study/2012/agenda/RIVAG120426.pdf\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:aca3d124f4aa7cc672b7@granite-docket
@@ -1642,6 +1657,41 @@ URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12042026-615?pac
 DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  Agenda/_12042026-615?packet=true\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc3215d5b95d8f0643f4@granite-docket
+DTSTAMP:20261103T093350Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Exeter Planning board
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/R
+ iver Study/2012/minutes/RIVMD120426.pdf
+DESCRIPTION:Minutes: RIVMD120426.pdf\nhttps://www.exeternh.gov/sites/defaul
+ t/files/archives/Meeting Minutes/River Study/2012/minutes/RIVMD120426.pdf\
+ n\nMinutes: PLNAG120426.pdf\nhttps://www.exeternh.gov/sites/default/files/
+ archives/Meeting Minutes/Planning Board/2012/agenda/PLNAG120426.pdf\n\nMin
+ utes: PLNMD120426.pdf\nhttps://www.exeternh.gov/sites/default/files/archiv
+ es/Meeting Minutes/Planning Board/2012/minutes/PLNMD120426.pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e6061efe6a20b435905c@granite-docket
+DTSTAMP:20261103T092940Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Exeter EACMD120426.pdf
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/A
+ rts/2012/minutes/EACMD120426.pdf
+DESCRIPTION:Minutes: EACMD120426.pdf\nhttps://www.exeternh.gov/sites/defaul
+ t/files/archives/Meeting Minutes/Arts/2012/minutes/EACMD120426.pdf\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2d4f69f2b230b97e19@granite-docket

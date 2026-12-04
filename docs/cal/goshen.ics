@@ -158,7 +158,7 @@ DESCRIPTION:Warrant: Election Warrant 11-3-2026\nhttps://goshennh.org/wp-co
 END:VEVENT
 BEGIN:VEVENT
 UID:2ebdb6dcaf773e0c524b@granite-docket
-DTSTAMP:20261123T100125Z
+DTSTAMP:20261204T103009Z
 DTSTART;TZID=America/New_York:20261105T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Goshen Planning board
@@ -169,8 +169,9 @@ DESCRIPTION:Notice: PB – Public Hearing Notification (1164 Washington Rd)
  \nhttps://goshennh.org/wp-content/uploads/2026/10/PB-Public-Hearing-Notifi
  cation-1164-Washington-Rd.pdf\n\nMinutes: PB Minutes 11-5-26 Draft\nhttps:
  //goshennh.org/wp-content/uploads/2026/11/PB-Minutes-11-5-26-Draft.pdf\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
+ Minutes: PB Minutes 11-5-26 Final\nhttps://goshennh.org/wp-content/uploads
+ /2026/12/PB-Minutes-11-5-26-Final.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -232,6 +233,21 @@ DESCRIPTION:Agenda: BOS Agenda 11-23-26\nhttps://goshennh.org/wp-content/up
  ft with attachment\nhttps://goshennh.org/wp-content/uploads/2026/11/BOS-Mi
  nutes-11-23-26-Draft-with-attachment.pdf\n\nFrom the town's posted records
   via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:905b667c839b18cb11d9@granite-docket
+DTSTAMP:20261204T103009Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Goshen Planning board
+LOCATION:Goshen\, NH
+URL:https://goshennh.org/wp-content/uploads/2026/12/PB-Minutes-12-3-26-Draf
+ t.pdf
+DESCRIPTION:Minutes: PB Minutes 12-3-26 Draft\nhttps://goshennh.org/wp-cont
+ ent/uploads/2026/12/PB-Minutes-12-3-26-Draft.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5e15e84f2d2efb86b63d@granite-docket

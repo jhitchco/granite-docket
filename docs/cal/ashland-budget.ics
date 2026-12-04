@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ashland Budget / CIP
+X-WR-CALDESC:Budget / CIP meetings in Ashland\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:fdeae03602adb67af26c@granite-docket
+DTSTAMP:20261204T114524Z
+DTSTART;TZID=America/New_York:20261203T153000
+DURATION:PT2H
+SUMMARY:Ashland Budget / CIP
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/374/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 374/PDF/get_agenda_document_link\n\nAgenda: Agenda PDF\nhttps://towncloud.
+ io/go/ashland-nh/agendas/373/PDF/get_agenda_document_link\n\nAgenda: Agend
+ a PDF\nhttps://towncloud.io/go/ashland-nh/agendas/372/PDF/get_agenda_docum
+ ent_link\n\nAgenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas
+ /368/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/ashland-nh/agendas/374/pdf_packet/get_agenda_document_link\n\nAgend
+ a: Packet PDF\nhttps://towncloud.io/go/ashland-nh/agendas/373/pdf_packet/g
+ et_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.io/go/ash
+ land-nh/agendas/372/pdf_packet/get_agenda_document_link\n\nAgenda: Packet 
+ PDF\nhttps://towncloud.io/go/ashland-nh/agendas/368/pdf_packet/get_agenda_
+ document_link\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+END:VCALENDAR

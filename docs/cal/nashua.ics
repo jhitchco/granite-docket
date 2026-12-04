@@ -2911,6 +2911,21 @@ DESCRIPTION:Notice: 201 Main Street Financing Corp. Notice 2026-12-01 201 M
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:b1cdae3265fef7a9046f@granite-docket
+DTSTAMP:20261204T115132Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Boards & Committees Minutes 2026-12-01 Minutes
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15189,plainText=false)
+DESCRIPTION:Minutes: Boards & Committees Minutes 2026-12-01 Minutes\nhttps:
+ //nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1518
+ 9\,plainText=false)\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f0581863c35e6f18f47f@granite-docket
 DTSTAMP:20261130T082805Z
 DTSTART;TZID=America/New_York:20261201T153000
@@ -2927,7 +2942,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:45adb650e6424de318a2@granite-docket
-DTSTAMP:20261202T115040Z
+DTSTAMP:20261204T115122Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Budget / CIP
@@ -2941,8 +2956,11 @@ DESCRIPTION:Agenda: Finance Committee Agenda 2026-12-02 Finance Committee-1
  .api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15168\,plainTe
  xt=false)\n\nNotice: Finance Committee Notice 2026-12-02 Finance Committee
   - 12/2/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeet
- ingFileStream(fileId=15135\,plainText=false)\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ ingFileStream(fileId=15135\,plainText=false)\n\nMinutes: Finance Committee
+  Minutes 2026-12-02 Finance Committee - 12/2/26 minutes\nhttps://nashuanh.
+ api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15192\,plainTex
+ t=false)\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3006,6 +3024,22 @@ DESCRIPTION:Notice: Keefe Auditorium Commission Notice 2026-12-03 Notice\nh
  =15117\,plainText=false)\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:33dbdf3b18c60a9efa8f@granite-docket
+DTSTAMP:20261204T115112Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Board of Assessors Minutes 2026-12-03 BOARD OF ASSESSORS MEE
+ TING MINUT
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15194,plainText=false)
+DESCRIPTION:Minutes: Board of Assessors Minutes 2026-12-03 BOARD OF ASSESSO
+ RS MEETING MINUTES DRAFT\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=15194\,plainText=false)\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:34d42dd77025bcae308e@granite-docket
@@ -3076,6 +3110,20 @@ DESCRIPTION:Agenda: Nashua Public Library Board of Trustees Agenda 2026-12-
  for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:84354976de9e8b63491c@granite-docket
+DTSTAMP:20261204T115102Z
+DTSTART;TZID=America/New_York:20261203T090000
+DURATION:PT2H
+SUMMARY:Nashua Board of Assessors Agenda 2026-12-03 Agenda
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15164,plainText=false)
+DESCRIPTION:Agenda: Board of Assessors Agenda 2026-12-03 Agenda\nhttps://na
+ shuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15164\,p
+ lainText=false)\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:5c18785f76ff37eaa5bc@granite-docket
 DTSTAMP:20261130T082545Z
 DTSTART;VALUE=DATE:20261207
@@ -3092,17 +3140,20 @@ DESCRIPTION:Agenda: Historic District Commission Agenda 2026-12-07 agenda\n
 END:VEVENT
 BEGIN:VEVENT
 UID:63a4233440cfae358f48@granite-docket
-DTSTAMP:20261203T115059Z
+DTSTAMP:20261204T115052Z
 DTSTART;TZID=America/New_York:20261207T120000
 DURATION:PT2H
-SUMMARY:Nashua Economic development
+SUMMARY:Public hearing: Nashua Economic development
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15188,plainText=false)
 DESCRIPTION:Agenda: Economic Development Agenda 2026-12-07 RLF 120726 Agend
  a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15188\,plainText=false)\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ leId=15188\,plainText=false)\n\nNotice: Economic Development Notice 2026-1
+ 2-07 RLF 120726 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
+ tMeetingFileStream(fileId=15190\,plainText=false)\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:70566f26cb731febe732@granite-docket
@@ -3165,6 +3216,22 @@ DESCRIPTION:Notice: Boards & Committees Notice 2026-12-07 Affidavit\nhttps:
  //nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1517
  4\,plainText=false)\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e6281a6b7f8885d4099e@granite-docket
+DTSTAMP:20261204T115032Z
+DTSTART;TZID=America/New_York:20261208T080000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Arts Commission Notice 2026-12-08 NAC meetin
+ g 120826 Notice
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15193,plainText=false)
+DESCRIPTION:Notice: Arts Commission Notice 2026-12-08 NAC meeting 120826 No
+ tice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=15193\,plainText=false)\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

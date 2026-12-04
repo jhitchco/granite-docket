@@ -26,4 +26,51 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:a07b602a58f8ad7f7e5d@granite-docket
+DTSTAMP:20261204T114937Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Webster Zoning / ZBA
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026
+ /Procedures for Subdivision, Lot Line Adjustment and Site Plan Review 1116
+ 26.pdf?t=202611161522090
+DESCRIPTION:Other: Subdivision Procedures document seq 0.00\nhttps://webste
+ r-nh.gov/Documents/Boards/Planning Board/Regulations/2026/Procedures for S
+ ubdivision\, Lot Line Adjustment and Site Plan Review 111626.pdf?t=2026111
+ 61522090\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d1e8ae92b12a0833b1df@granite-docket
+DTSTAMP:20261204T114935Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Webster Planning board
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Agendas/2026/PB 
+ Agenda 120126.pdf?t=202611181533000
+DESCRIPTION:Agenda: Planning Board Agenda 12/1/26 document seq 0.00\nhttps:
+ //webster-nh.gov/Documents/Boards/Planning Board/Agendas/2026/PB Agenda 12
+ 0126.pdf?t=202611181533000\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f7f98ca481e7f73dfe@granite-docket
+DTSTAMP:20261204T114940Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Webster Planning board
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026
+ /Draft Driveway Regs 120226.pdf?t=202612020941220
+DESCRIPTION:Other: Draft Driveway Regulation 12/2/26 document seq 0.00\nhtt
+ ps://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026/Draft
+  Driveway Regs 120226.pdf?t=202612020941220\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

@@ -116,4 +116,20 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
  es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
  Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:112bf9050bf4d67c8591@granite-docket
+DTSTAMP:20261204T114927Z
+DTSTART;TZID=America/New_York:20261130T183000
+DURATION:PT2H
+SUMMARY:Middleton Select board / council
+LOCATION:Middleton\, NH
+URL:https://towncloud.io/go/middleton-nh/agendas/460/PDF/get_agenda_documen
+ t_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
+ s/460/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
+ d.io/go/middleton-nh/agendas/460/pdf_packet/get_agenda_document_link\n\nMi
+ nutes: Minutes PDF\nhttps://towncloud.io/go/middleton-nh/agendas/460/minut
+ es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

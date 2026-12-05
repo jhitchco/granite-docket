@@ -27,63 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1340f3125e31117e290a@granite-docket
-DTSTAMP:20261103T112703Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Chichester Cemetery Trustees Agenda Oct 5\, 2026 Chiches
- ter Cemetery Tr
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10052026-267
-DESCRIPTION:Agenda: Chichester Cemetery Trustees Agenda Oct 5\, 2026 Chiche
- ster Cemetery Trustees\nhttps://www.chichesternh.org/AgendaCenter/ViewFile
- /Agenda/_10052026-267\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2d67d85cecee53134b4a@granite-docket
-DTSTAMP:20261103T112726Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Chichester Conservation commission
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10052026-262
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 5\, 2026 Conservatio
- n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
- 0052026-262\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:34db8f1cb532682c5e5b@granite-docket
-DTSTAMP:20261103T112703Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Historic district
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Minutes/_10052026-26
- 7
-DESCRIPTION:Minutes: Chichester Cemetery Trustees Minutes Oct 5\, 2026 Chic
- hester Cemetery Trustees\nhttps://www.chichesternh.org/AgendaCenter/ViewFi
- le/Minutes/_10052026-267\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3adeff8c3d0aa08e966d@granite-docket
-DTSTAMP:20261103T113110Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Zoning / ZBA
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10052026-267
- ?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
- ile/Agenda/_10052026-267?packet=true\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0f3824fbb70b85f0062d@granite-docket
 DTSTAMP:20261103T113233Z
 DTSTART;VALUE=DATE:20261006
@@ -399,6 +342,22 @@ DESCRIPTION:Agenda: Planning Board Agenda Nov 5\, 2026 Planning Board Regul
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:945ae548c6be5c7b77e8@granite-docket
+DTSTAMP:20261205T115418Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Road Advisory Committee Minutes Nov 9\, 2026 Road Adviso
+ ry Committee
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Minutes/_11092026-27
+ 2
+DESCRIPTION:Minutes: Road Advisory Committee Minutes Nov 9\, 2026 Road Advi
+ sory Committee\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Minutes
+ /_11092026-272\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:97049c871a7db70b9199@granite-docket
 DTSTAMP:20261103T112820Z
 DTSTART;VALUE=DATE:20261109
@@ -547,5 +506,60 @@ DESCRIPTION:Agenda: Selectmen's Office Agenda Nov 24\, 2026 Selectmen's Off
  ice Meeting - 91A Agenda\nhttps://www.chichesternh.org/AgendaCenter/ViewFi
  le/Agenda/_11242026-283\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a180de183fb9f3dafae@granite-docket
+DTSTAMP:20261205T115448Z
+DTSTART;TZID=America/New_York:20261201T180000
+DURATION:PT2H
+SUMMARY:Chichester Select board / council
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12012026-285
+DESCRIPTION:Agenda: Selectmen's Office Agenda Dec 1\, 2026 Selectmen's Offi
+ ce Regular Meeting Agenda\nhttps://www.chichesternh.org/AgendaCenter/ViewF
+ ile/Agenda/_12012026-285\n\nMinutes: Selectmen's Office Minutes Dec 1\, 20
+ 26 Selectmen's Office Regular Meeting Agenda\nhttps://www.chichesternh.org
+ /AgendaCenter/ViewFile/Minutes/_12012026-285\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:da82903c5a897da9cf1c@granite-docket
+DTSTAMP:20261205T115358Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Chichester Conservation commission
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12072026-287
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 7\, 2026 Conservatio
+ n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
+ 2072026-287\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:eb9d23c160dd402e8000@granite-docket
+DTSTAMP:20261205T115428Z
+DTSTART;TZID=America/New_York:20261209T150000
+DURATION:PT2H
+SUMMARY:Chichester Select board / council
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12092026-288
+DESCRIPTION:Agenda: Selectmen's Office Agenda Dec 9\, 2026 Selectmen's Offi
+ ce 91-A Meeting Agenda\nhttps://www.chichesternh.org/AgendaCenter/ViewFile
+ /Agenda/_12092026-288\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6c4e8db4959179a0d3db@granite-docket
+DTSTAMP:20261205T115408Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Select board / council
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12142026-286
+DESCRIPTION:Agenda: Road Advisory Committee Agenda Dec 14\, 2026 Road Advis
+ ory Committee\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_
+ 12142026-286\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
 END:VEVENT
 END:VCALENDAR

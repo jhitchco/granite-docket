@@ -161,4 +161,18 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
  he town's posted records via Granite Docket. Check the town's site for cha
  nges.
 END:VEVENT
+BEGIN:VEVENT
+UID:1e1499d17d52b1d2ac1c@granite-docket
+DTSTAMP:20261205T115947Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Croydon Select board / council
+LOCATION:Croydon\, NH
+URL:https://towncloud.io/go/croydon-nh/agendas/340/minutes/get_agenda_docum
+ ent_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/croydon-nh/agenda
+ s/340/minutes/get_agenda_document_link\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

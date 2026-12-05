@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b5a9a7808832feddedd@granite-docket
-DTSTAMP:20261103T152107Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5168
-DESCRIPTION:Minutes: CC-10-5-26 (Site Walk) - Draft Minutes.pdf\nhttps://ww
- w.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5168\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:61f5593b7d6ac0482186@granite-docket
 DTSTAMP:20261103T145142Z
 DTSTART;TZID=America/New_York:20261007T170000

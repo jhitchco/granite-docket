@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9c912d7ff7b821740872@granite-docket
-DTSTAMP:20261103T095447Z
-DTSTART;TZID=America/New_York:20261005T132200
-DURATION:PT2H
-SUMMARY:Public hearing: Berlin Select board / council
-LOCATION:Berlin\, NH
-URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-199
-DESCRIPTION:Agenda: City Council Meeting\nhttps://www.berlinnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10052026-199\n\nMinutes: Oct 5\, 2026 City Council M
- eeting\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-1
- 99\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:703b226764dd8416467a@granite-docket
 DTSTAMP:20261103T095446Z
 DTSTART;TZID=America/New_York:20261019T124400

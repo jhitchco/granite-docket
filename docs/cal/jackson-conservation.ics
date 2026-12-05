@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aa5f3125a6f47e9a2f8e@granite-docket
-DTSTAMP:20261103T122331Z
-DTSTART;TZID=America/New_York:20261005T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Conservation commission
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/09/Oct.-5-2026-CC-Ag
- enda.pdf
-DESCRIPTION:Agenda: CC Agenda\nhttps://www.jackson-nh.gov/wp-content/upload
- s/2026/09/Oct.-5-2026-CC-Agenda.pdf\n\nNotice: Jackson Falls Public Meetin
- g Notice\nhttps://www.jackson-nh.gov/wp-content/uploads/2026/09/Jackson-Fa
- lls-Public-Meeting-Notice.pdf\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:228df19c453e339274b6@granite-docket
 DTSTAMP:20261103T122250Z
 DTSTART;VALUE=DATE:20261010

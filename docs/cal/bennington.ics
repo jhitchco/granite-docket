@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0eb76c011289399fcae0@granite-docket
-DTSTAMP:20261103T121857Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Bennington Town meeting / warrant
-LOCATION:Bennington\, NH
-URL:https://townofbennington.com/wp-content/uploads/2026/10/TTF-10.05.26-mi
- nutes.pdf
-DESCRIPTION:Minutes: 2026 October 5\, 2026 August 4\, 2026 May 19\, 2026 Ma
- rch 24\, 2026\nhttps://townofbennington.com/wp-content/uploads/2026/10/TTF
- -10.05.26-minutes.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:358a24b4cdf9fc6996be@granite-docket
 DTSTAMP:20261103T121842Z
 DTSTART;VALUE=DATE:20261013

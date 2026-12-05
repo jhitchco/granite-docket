@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bbc61ff0049294c76d4b@granite-docket
-DTSTAMP:20261103T121901Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Francestown Select board / council
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_100
- 52026-135
-DESCRIPTION:Agenda: Select Board Meeting (No Agenda)\nhttps://www.francesto
- wnnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-135\n\nAgenda: Pac
- ket\nhttps://www.francestownnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0052026-135?packet=true\n\nMinutes: Oct 5\, 2026 Select Board Meeting 10.0
- 5.2026\nhttps://www.francestownnh.org/AgendaCenter/ViewFile/Minutes/_10052
- 026-374\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:dc8cc34a8297978ca6ba@granite-docket
 DTSTAMP:20261103T121709Z
 DTSTART;TZID=America/New_York:20261019T170000

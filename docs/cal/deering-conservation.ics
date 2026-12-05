@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e1b9609005d687e94732@granite-docket
-DTSTAMP:20261103T120149Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Deering Conservation commission
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_10052026-442
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 5\, 2026 Conservatio
- n Commission Meeting Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFi
- le/Agenda/_10052026-442\n\nAgenda: Conservation Commission Agenda Oct 5\, 
- 2026 Public Hearing Notice\nhttps://www.deering.nh.us/AgendaCenter/ViewFil
- e/Agenda/_10052026-443\n\nMinutes: Conservation Commission Minutes Oct 5\,
-  2026 Conservation Commission Meeting Agenda\nhttps://www.deering.nh.us/Ag
- endaCenter/ViewFile/Minutes/_10052026-442\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1672d138411ac1abf1e1@granite-docket
 DTSTAMP:20261130T104934Z
 DTSTART;TZID=America/New_York:20261109T180000

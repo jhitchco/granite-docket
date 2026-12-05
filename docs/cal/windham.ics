@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03f6d55274e2cd5bfb29@granite-docket
-DTSTAMP:20261103T095839Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Windham Budget / CIP
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3056
-DESCRIPTION:Agenda: Capital Improvement Program (CIP) Subcommittee Meeting\
- nhttps://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3056\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
-UID:e1e60d12fc30113cc7be@granite-docket
-DTSTAMP:20261103T135650Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Windham Select board / council
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3057
-DESCRIPTION:Agenda: Select Board Non-Public Meeting\nhttps://windhamnh.gov/
- AgendaCenter/ViewFile/Agenda/_10052026-3057\n\nMinutes: Oct 5\, 2026 Selec
- t Board Non-Public Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_10052026-3057\n\nMinutes: Oct 5\, 2026 Select Board Non-Public Meet
- ing\nhttps://windhamnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10052026
- -2707\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:dff30e76416a47b779fc@granite-docket
 DTSTAMP:20261103T135057Z
 DTSTART;TZID=America/New_York:20261006T110000
@@ -637,6 +608,30 @@ DESCRIPTION:Agenda: Planning Board Meeting\nhttps://windhamnh.gov/AgendaCen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:147b4cc6a4b23a94ef88@granite-docket
+DTSTAMP:20261205T115925Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Windham Zoning / ZBA
+LOCATION:Windham\, NH
+URL:https://windhamnh.gov/DocumentCenter/View/21886/26-12-03-STR-Clean
+DESCRIPTION:Warrant: Amendment #2: Short-Term Rentals - Short-Term Rentals 
+ (Markup) - 12/03/2026 - Short-Term Rentals (Cl\nhttps://windhamnh.gov/Docu
+ mentCenter/View/21886/26-12-03-STR-Clean\n\nWarrant: Amendment #2: Short-T
+ erm Rentals - Short-Term Rentals (Markup) - 12/03/2026 - Short-Term Rental
+ s (Cl\nhttps://windhamnh.gov/DocumentCenter/View/21885/26-12-03-STR-Mark-u
+ p\n\nWarrant: Amendment #1: Multifamily in Commercially Zoned Districts - 
+ Multifamily in Commercially Zoned Distri\nhttps://windhamnh.gov/DocumentCe
+ nter/View/21890/26-12-03-Multi-Fam-Clean\n\nWarrant: Amendment #1: Multifa
+ mily in Commercially Zoned Districts - Multifamily in Commercially Zoned D
+ istri\nhttps://windhamnh.gov/DocumentCenter/View/21891/26-12-03-Multi-Fam-
+ Markup\n\nWarrant: December 3\, 2026 - Draft\nhttps://windhamnh.gov/Docume
+ ntCenter/View/21892/26-12-03-Zoning-Amendments-Warrant-Language\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
 UID:86100481cca8ebe410a3@granite-docket
 DTSTAMP:20261204T113853Z
 DTSTART;TZID=America/New_York:20261207T190000
@@ -687,5 +682,20 @@ DESCRIPTION:Agenda: Economic Development Committee Agenda Dec 11\, 2026 WED
  C Meeting\nhttps://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_1211202
  6-3088\n\nFrom the town's posted records via Granite Docket. Check the tow
  n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:143e7a096c18be6ae3d3@granite-docket
+DTSTAMP:20261205T115935Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Windham Zoning / ZBA
+LOCATION:Windham\, NH
+URL:https://windhamnh.gov/DocumentCenter/View/21887/12-16-26-PB-Hearing-Not
+ ice
+DESCRIPTION:Notice: December 16\, 2026 Zoning Amendment Hearing Notice\nhtt
+ ps://windhamnh.gov/DocumentCenter/View/21887/12-16-26-PB-Hearing-Notice\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

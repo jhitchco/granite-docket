@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:407fd57acecfd5cf6f60@granite-docket
-DTSTAMP:20261103T092928Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Bedford Planning board
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3011
-DESCRIPTION:Agenda: October 5\, 2026 Planning Board Agenda\nhttps://bedford
- nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3011\n\nAgenda: October 5\, 
- 2026 Planning Board Agenda\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_10052026-3206\n\nMinutes: Oct 5\, 2026 — Amended Oct 2\, 2
- 026 1:57 PM October 5\, 2026 Planning Board Agenda\nhttps://bedfordnh.gov/
- AgendaCenter/ViewFile/Minutes/_10052026-3011\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0fcdf32bbc2c71691b4d@granite-docket
 DTSTAMP:20261103T092351Z
 DTSTART;VALUE=DATE:20261006
@@ -621,6 +605,19 @@ DESCRIPTION:Agenda: December 8\, 2026 Conservation Commission Agenda\nhttps
  ://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-3041\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+END:VEVENT
+BEGIN:VEVENT
+UID:82f5ce8406cb0f12da15@granite-docket
+DTSTAMP:20261205T103106Z
+DTSTART;TZID=America/New_York:20261209T163000
+DURATION:PT2H
+SUMMARY:Public hearing: Bedford Select board / council
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-3043
+DESCRIPTION:Agenda: Town Council Meeting\nhttps://bedfordnh.gov/AgendaCente
+ r/ViewFile/Agenda/_12092026-3043\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a94995c8c09e591acd82@granite-docket

@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03b26372efa4878af161@granite-docket
-DTSTAMP:20261103T092810Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hooksett Planning board
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/PB Notice Meeting Cancelled 10-5-26.pdf?t=2026
- 10050904510
-DESCRIPTION:Notice: Meeting Cancellation Notice 10/5/26 document date 10-05
- -2026\nhttps://www.hooksett.gov/PB Notice Meeting Cancelled 10-5-26.pdf?t=
- 202610050904510\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:1a381db65b1d7f2b3fdf@granite-docket
-DTSTAMP:20261116T070949Z
-DTSTART;TZID=America/New_York:20261005T163000
-DURATION:PT2H
-SUMMARY:Hooksett Conservation commission
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Conservation Commission Agenda 10.5.2026.pdf?t
- =202610020934230
-DESCRIPTION:Agenda: HCC Agenda document _recordid 5580 10/5/2026\nhttps://w
- ww.hooksett.gov/Conservation Commission Agenda 10.5.2026.pdf?t=20261002093
- 4230\n\nMinutes: 10/5/2026 document _recordid 5590 HCC Minutes\nhttps://ww
- w.hooksett.gov/Conservation Commission Minutes Draft 10.5.2026.pdf?t=20261
- 0060919440\n\nMinutes: 10/5/2026 document _recordid 5590 HCC Minutes\nhttp
- s://www.hooksett.gov/Conservation Commission Minutes Official 10.5.2026.pd
- f?t=202611130857430\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:da97f14b4e75961af6db@granite-docket
 DTSTAMP:20261103T094906Z
 DTSTART;VALUE=DATE:20261006
@@ -1074,6 +1041,21 @@ DESCRIPTION:Agenda: Town Council Agenda 12/9/2026 document seq 12.09\nhttps
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:f1b691744fc6fc0c2051@granite-docket
+DTSTAMP:20261205T103114Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Board of Assessors 12-09-2026 document date 12-09-2026 Boa
+ rd of Assess
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/BOAAgenda20261209.doc?t=202612041044470
+DESCRIPTION:Agenda: Board of Assessors 12-09-2026 document date 12-09-2026 
+ Board of Assessors 12-09-2026\nhttps://www.hooksett.gov/BOAAgenda20261209.
+ doc?t=202612041044470\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:76cd5f5834531ccba1cc@granite-docket
 DTSTAMP:20261130T012809Z
 DTSTART;TZID=America/New_York:20261210T183000
@@ -1113,5 +1095,18 @@ DESCRIPTION:Agenda: Budget Committee Agenda December 17\, 2026 document seq
   12.17\nhttps://www.hooksett.gov/Documents/Government/Board & Committees/B
  udget Committee/12.17.2026agenda.pdf?t=202611230825030\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:01a8bda560ec50995fe0@granite-docket
+DTSTAMP:20261205T103302Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Planning board
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/2027 OFFICIAL PDF.pdf?t=202612041036270
+DESCRIPTION:Other: 2027 Planning Board Schedule\nhttps://www.hooksett.gov/2
+ 027 OFFICIAL PDF.pdf?t=202612041036270\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

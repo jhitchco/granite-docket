@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6cb57b96357afbb37d59@granite-docket
-DTSTAMP:20261103T113711Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Plainfield Budget / CIP
-LOCATION:Plainfield\, NH
-URL:https://www.plainfieldnh.gov/docview.aspx?doctype=minuteDoc&docid=13388
-DESCRIPTION:Minutes: Minutes\nhttps://www.plainfieldnh.gov/docview.aspx?doc
- type=minuteDoc&docid=13388\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a4727bb282b86febada5@granite-docket
 DTSTAMP:20261103T113707Z
 DTSTART;VALUE=DATE:20261013

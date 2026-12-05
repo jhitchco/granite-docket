@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:516490ba0fe13e297ef5@granite-docket
-DTSTAMP:20261109T083502Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Concord November 2026 Library Trustee Meeting Minutes
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?ADID=9725
-DESCRIPTION:Minutes: November 2026 Library Trustee Meeting Minutes\nhttps:/
- /concordnh.gov/Archive.aspx?ADID=9725\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5c5d954bcc58cb3fdc1d@granite-docket
 DTSTAMP:20261103T094832Z
 DTSTART;VALUE=DATE:20261006
@@ -395,6 +382,18 @@ URL:https://concordnh.gov/Archive.aspx?ADID=9772
 DESCRIPTION:Agenda: December 2026 Library Trustees Agenda\nhttps://concordn
  h.gov/Archive.aspx?ADID=9772\n\nFrom the town's posted records via Granite
   Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9c31d51e34cfbc57a1e3@granite-docket
+DTSTAMP:20261205T110634Z
+DTSTART;TZID=America/New_York:20261208T170000
+DURATION:PT2H
+SUMMARY:Concord Planning board
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?AMID=238&Type=Recent
+DESCRIPTION:Agenda: Most Recent Agenda\nhttps://www.concordnh.gov/Archive.a
+ spx?AMID=238&Type=Recent\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:8eef9f3220ba3e325116@granite-docket

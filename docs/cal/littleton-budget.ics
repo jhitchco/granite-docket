@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:64735b899147df4c03dc@granite-docket
-DTSTAMP:20261103T104733Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Littleton Budget / CIP
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/DocumentCenter/View/1282
-DESCRIPTION:Minutes: 2026-2031 CIP Plan - Final Version\nhttps://www.townof
- littleton.org/DocumentCenter/View/1282\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4f1ed33316c289e49e48@granite-docket
 DTSTAMP:20261130T024352Z
 DTSTART;TZID=America/New_York:20261015T173000
@@ -166,7 +153,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:92432f5ad150dc202599@granite-docket
-DTSTAMP:20261203T103018Z
+DTSTAMP:20261205T103019Z
 DTSTART;TZID=America/New_York:20261130T190000
 DURATION:PT2H
 SUMMARY:Littleton Budget / CIP
@@ -175,7 +162,9 @@ URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_11302026-
  230
 DESCRIPTION:Agenda: Budget Committee Agenda Nov 30\, 2026 Budget Committee 
  Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_113
- 02026-230\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ 02026-230\n\nMinutes: Budget Committee Minutes Nov 30\, 2026 Budget Commit
+ tee Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Minutes
+ /_11302026-230\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 END:VCALENDAR

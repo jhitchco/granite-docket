@@ -27,6 +27,69 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:4d20c676787e57c3dc4e@granite-docket
+DTSTAMP:20261205T115530Z
+DTSTART;TZID=America/New_York:20261105T183000
+DURATION:PT2H
+SUMMARY:Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
+ nda 11-5-26.pdf?t=202611190936330
+DESCRIPTION:Agenda: PB Agenda 11-5-26 document _recordid 2018\nhttps://www.
+ plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 11-5-26.pdf
+ ?t=202611190936330\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0a8f1c99196a396996ea@granite-docket
+DTSTAMP:20261205T115534Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Plymouth Select board / council
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Select Board/Agenda & Minutes/202
+ 6/11-09-2026 BOS AGENDA.pdf?t=202611062203020
+DESCRIPTION:Minutes: 11-09-2026 BOS AGENDA document seq 0.00\nhttps://www.p
+ lymouthnh.gov/Government/Select Board/Agenda & Minutes/2026/11-09-2026 BOS
+  AGENDA.pdf?t=202611062203020\n\nMinutes: 11-09-2026 BOS Regular Meeting M
+ inutes document seq 23.00\nhttps://www.plymouthnh.gov/Government/Select Bo
+ ard/Agenda & Minutes/2026/11-09-2026 BOS Regular Meeting Minutes (1).docx?
+ t=202611241749580\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e08de9c2e3f1114ebeca@granite-docket
+DTSTAMP:20261205T115530Z
+DTSTART;TZID=America/New_York:20261119T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
+ nda 11-19-26.pdf?t=202611190937300
+DESCRIPTION:Agenda: PB Agenda 11-19-26 document _recordid 2019\nhttps://www
+ .plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 11-19-26.p
+ df?t=202611190937300\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b81c8dba54ce809b4790@granite-docket
+DTSTAMP:20261205T115534Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Plymouth Select board / council
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Select Board/Agenda & Minutes/202
+ 6/11-23-2026 BOS AGENDA.doc?t=202611202101540
+DESCRIPTION:Minutes: 11-23-2026 BOS AGENDA document seq 0.00\nhttps://www.p
+ lymouthnh.gov/Government/Select Board/Agenda & Minutes/2026/11-23-2026 BOS
+  AGENDA.doc?t=202611202101540\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:47a6deefcd501614dcfe@granite-docket
 DTSTAMP:20261116T083906Z
 DTSTART;VALUE=DATE:20261203
@@ -50,6 +113,21 @@ DESCRIPTION:Notice: *Click here to view proposed zoning amendment 2* · Ame
  /2027 TM/12-3-26/Proposed Zoning Amendment 3 - Multifamily in Commercial.p
  df?t=202611091539110\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:09a6abff5ff6353b21e6@granite-docket
+DTSTAMP:20261205T115657Z
+DTSTART;TZID=America/New_York:20270104T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Plymouth Economic development
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Economic Development Committee/20
+ 27 EDC Meetings Notice.pdf?t=202612031602450
+DESCRIPTION:Notice: 2027 EDC Meetings Notice document seq 0.00\nhttps://www
+ .plymouthnh.gov/Government/Economic Development Committee/2027 EDC Meeting
+ s Notice.pdf?t=202612031602450\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9215ffba2b5809c83e8b@granite-docket
-DTSTAMP:20261116T070928Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/11/2026_10_05_HRC_Minutes_A
- dopted.pdf
-DESCRIPTION:Minutes: Human Rights Committee Minutes for October 5\, 2026\nh
- ttps://keenenh.gov/wp-content/uploads/2026/11/2026_10_05_HRC_Minutes_Adopt
- ed.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f15445d5acdb9a559d37@granite-docket
 DTSTAMP:20261103T092248Z
 DTSTART;TZID=America/New_York:20261010T170000
@@ -159,7 +144,7 @@ DESCRIPTION:Agenda: City Council Agendas for November 5\, 2026\nhttps://kee
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f367f7529dc7333f92@granite-docket
-DTSTAMP:20261123T070415Z
+DTSTAMP:20261205T103009Z
 DTSTART;TZID=America/New_York:20261119T190000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
@@ -170,7 +155,9 @@ DESCRIPTION:Agenda: City Council Agendas for November 19\, 2026\nhttps://ke
  enenh.gov/wp-content/uploads/2026/11/2026_11_19_City_Council_Agenda_Revise
  d_optimized.pdf\n\nAgenda: City Council Actions for November 19\, 2026\nht
  tps://keenenh.gov/wp-content/uploads/2026/11/2026_11_19_City-Council-Refer
- ral-Packet-with-Signature-line-optimized.pdf\n\nFrom the town's posted rec
+ ral-Packet-with-Signature-line-optimized.pdf\n\nMinutes: City Council Minu
+ tes for November 19\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/12
+ /2026_11_19_City_Council_Minutes_Adopted.pdf\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
@@ -203,7 +190,7 @@ DESCRIPTION:Agenda: Airport Development and Marketing Committee Agendas for
 END:VEVENT
 BEGIN:VEVENT
 UID:a04e2edaa548675c0324@granite-docket
-DTSTAMP:20261203T103009Z
+DTSTAMP:20261205T103021Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Keene Select board / council
@@ -212,8 +199,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_03_City_Council_
  Agenda_optimized.pdf
 DESCRIPTION:Agenda: City Council Agendas for December 3\, 2026\nhttps://kee
  nenh.gov/wp-content/uploads/2026/12/2026_12_03_City_Council_Agenda_optimiz
- ed.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ ed.pdf\n\nAgenda: City Council Actions for December 3\, 2026\nhttps://keen
+ enh.gov/wp-content/uploads/2026/12/2026_12_03_City-Council-Referral-Packet
+ -with-Signature-line_optimized.pdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

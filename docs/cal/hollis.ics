@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bab3a39d58c44361381b@granite-docket
-DTSTAMP:20261103T095954Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-366
-DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
- _10052026-366\n\nAgenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10052026-366?packet=true\n\nMinutes: Oct 5\, 2026 Supervisors of
-  the Checklist Meeting Minutes (PDF)\nhttps://hollisnh.gov/AgendaCenter/Vi
- ewFile/Minutes/_10052026-366\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4ca5f771154190a697ac@granite-docket
 DTSTAMP:20261103T095913Z
 DTSTART;TZID=America/New_York:20261006T190000

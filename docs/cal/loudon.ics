@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:97c93f7863d329b09816@granite-docket
-DTSTAMP:20261130T024333Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Loudon Conservation commission
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10052026-227
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 5\, 2026 Conservatio
- n Commission Regular Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
- le/Agenda/_10052026-227\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ce09790f5ca42dddf8cb@granite-docket
 DTSTAMP:20261130T024312Z
 DTSTART;TZID=America/New_York:20261006T180000

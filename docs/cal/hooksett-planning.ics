@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03b26372efa4878af161@granite-docket
-DTSTAMP:20261103T092810Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hooksett Planning board
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/PB Notice Meeting Cancelled 10-5-26.pdf?t=2026
- 10050904510
-DESCRIPTION:Notice: Meeting Cancellation Notice 10/5/26 document date 10-05
- -2026\nhttps://www.hooksett.gov/PB Notice Meeting Cancelled 10-5-26.pdf?t=
- 202610050904510\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1f4e73675921a7dce838@granite-docket
 DTSTAMP:20261103T092817Z
 DTSTART;VALUE=DATE:20261015
@@ -127,5 +112,18 @@ DESCRIPTION:Agenda: Planning Board Agenda 12/7/2026 document date 12-07-202
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:01a8bda560ec50995fe0@granite-docket
+DTSTAMP:20261205T103302Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Planning board
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/2027 OFFICIAL PDF.pdf?t=202612041036270
+DESCRIPTION:Other: 2027 Planning Board Schedule\nhttps://www.hooksett.gov/2
+ 027 OFFICIAL PDF.pdf?t=202612041036270\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03f6d55274e2cd5bfb29@granite-docket
-DTSTAMP:20261103T095839Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Windham Budget / CIP
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3056
-DESCRIPTION:Agenda: Capital Improvement Program (CIP) Subcommittee Meeting\
- nhttps://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-3056\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:a1ab0b3848e72f6fecce@granite-docket
 DTSTAMP:20261103T140424Z
 DTSTART;VALUE=DATE:20261007

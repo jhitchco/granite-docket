@@ -95,4 +95,19 @@ DESCRIPTION:Agenda: Conservation Commission Agenda 2026-12-01 agenda\nhttps
   Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:9af9ff483c82b3405203@granite-docket
+DTSTAMP:20261205T115320Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Nashua Conservation commission
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15184,plainText=false)
+DESCRIPTION:Agenda: Personnel/Administrative Affairs Committee Agenda 2026-
+ 12-07 Personnel/Administrative Affairs Commit\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15184\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
 END:VCALENDAR

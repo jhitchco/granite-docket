@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d67d85cecee53134b4a@granite-docket
-DTSTAMP:20261103T112726Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Chichester Conservation commission
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10052026-262
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 5\, 2026 Conservatio
- n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
- 0052026-262\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cb3069e874d317ea59c0@granite-docket
 DTSTAMP:20261103T112725Z
 DTSTART;TZID=America/New_York:20261102T183000
@@ -49,6 +36,19 @@ URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_11022026-277
 DESCRIPTION:Agenda: Conservation Commission Agenda Nov 2\, 2026 Conservatio
  n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
  1022026-277\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:da82903c5a897da9cf1c@granite-docket
+DTSTAMP:20261205T115358Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Chichester Conservation commission
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12072026-287
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 7\, 2026 Conservatio
+ n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
+ 2072026-287\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
 END:VEVENT
 END:VCALENDAR

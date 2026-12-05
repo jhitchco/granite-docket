@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b0021d9c272a72a2aa18@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Rochester Planning board
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/Planning-Board__2026-10-05__Planning-Board-Minutes.pd
- f
-DESCRIPTION:Minutes: Planning-Board__2026-10-05__Planning-Board-Minutes\nin
- box://Rochester/Planning-Board__2026-10-05__Planning-Board-Minutes.pdf\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cba2a3cd8ace3710e4d2@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;VALUE=DATE:20261019

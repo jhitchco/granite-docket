@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d6c4414fa60d82f6fa01@granite-docket
-DTSTAMP:20261103T140221Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampton Select board / council
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-2082
-DESCRIPTION:Agenda: Select Board\nhttps://hamptonnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10052026-2082\n\nMinutes: Oct 5\, 2026 Select Board\nhttps://ha
- mptonnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-2082\n\nMinutes: Oct 5
- \, 2026 Select Board\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Archived
- Minutes/_10052026-2791\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b06dc6a453caeb3ba3d0@granite-docket
 DTSTAMP:20261103T140211Z
 DTSTART;TZID=America/New_York:20261019T180000

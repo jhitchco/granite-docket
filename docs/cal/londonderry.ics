@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:27fc7761775f6a0bab32@granite-docket
-DTSTAMP:20261103T095148Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10052026-13
- 04
-DESCRIPTION:Agenda: Town Council Agenda Oct 5\, 2026 — Amended Oct 2\, 20
- 26 10:05 AM Town Council Regular Meeting Material\nhttps://www.londonderry
- nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-1304\n\nAgenda: Traffic Safe
- ty Committee Agenda Oct 5\, 2026 — Amended Sep 25\, 2026 9:59 AM Traffic
-  Safety Committee \nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Ag
- enda/_10052026-1297\n\nAgenda: Town Council Regular Meeting Materials\nhtt
- ps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-
- 1169\n\nAgenda: Town Council Regular Meeting Materials\nhttps://www.london
- derrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-1166\n\nAgenda:
-  Packet\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10052
- 026-1304?packet=true\n\nAgenda: Packet\nhttps://www.londonderrynh.gov/Agen
- daCenter/ViewFile/ArchivedAgenda/_10052026-1169?packet=true\n\nAgenda: Pac
- ket\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0052026-1166?packet=true\n\nMinutes: Town Council Minutes Oct 5\, 2026 —
-  Amended Oct 2\, 2026 10:05 AM Town Council Regular Meeting Materia\nhttps
- ://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_10052026-1304\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2c4919955dd235f67c20@granite-docket
 DTSTAMP:20261103T094945Z
 DTSTART;VALUE=DATE:20261006
@@ -858,7 +829,7 @@ DESCRIPTION:Other: 2026-11-16 FY28 Library Budget Presentation\nhttps://www
 END:VEVENT
 BEGIN:VEVENT
 UID:dd1ec26fd675d511f0b5@granite-docket
-DTSTAMP:20261116T071851Z
+DTSTAMP:20261205T103039Z
 DTSTART;TZID=America/New_York:20261116T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Londonderry Select board / council
@@ -876,8 +847,10 @@ DESCRIPTION:Agenda: Town Council Agenda Nov 16\, 2026 — Amended Nov 14\,
  e\n\nAgenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/A
  rchivedAgenda/_11162026-1211?packet=true\n\nAgenda: Packet\nhttps://www.lo
  ndonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11162026-1210?packet
- =true\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ =true\n\nMinutes: Town Council Minutes Nov 16\, 2026 — Amended Nov 14\, 
+ 2026 6:28 PM Town Council Meeting and Budget Wor\nhttps://www.londonderryn
+ h.gov/AgendaCenter/ViewFile/Minutes/_11162026-1339\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1135,7 +1108,7 @@ DESCRIPTION:Agenda: Recreation Commission Agenda Nov 23\, 2026 Recreation C
 END:VEVENT
 BEGIN:VEVENT
 UID:d6fc11a0115800593aa4@granite-docket
-DTSTAMP:20261123T070419Z
+DTSTAMP:20261205T103029Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Londonderry Town meeting / warrant
@@ -1144,8 +1117,10 @@ URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11232026-13
  44
 DESCRIPTION:Agenda: Town Council Agenda Nov 23\, 2026 Town Council Special 
  Meeting Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Age
- nda/_11232026-1344\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
+ nda/_11232026-1344\n\nMinutes: Town Council Minutes Nov 23\, 2026 Town Cou
+ ncil Special Meeting Materials\nhttps://www.londonderrynh.gov/AgendaCenter
+ /ViewFile/Minutes/_11232026-1344\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3a7fd449f2ed1c7da845@granite-docket
@@ -1379,6 +1354,23 @@ DESCRIPTION:Agenda: Leach Library Trustees Agenda Dec 2\, 2026 Leach Librar
  )\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12022026-13
  55\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5585954161736a55394b@granite-docket
+DTSTAMP:20261205T103208Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-13
+ 57
+DESCRIPTION:Agenda: Town Council Agenda Dec 7\, 2026 Town Council Meeting a
+ nd Budget Workshop Materials\nhttps://www.londonderrynh.gov/AgendaCenter/V
+ iewFile/Agenda/_12072026-1357\n\nAgenda: Packet\nhttps://www.londonderrynh
+ .gov/AgendaCenter/ViewFile/Agenda/_12072026-1357?packet=true\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:229fba23b2a8e18db488@granite-docket

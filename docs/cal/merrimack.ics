@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:037510d37bf6b7efaa5e@granite-docket
-DTSTAMP:20261103T092357Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10052026-365
-DESCRIPTION:Agenda: Sklar Subcommittee Regular Meeting Agenda - CANCELLED\n
- https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10052026-365\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:81962153d0c747c435a2@granite-docket
-DTSTAMP:20261103T092844Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Merrimack Conservation commission
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052
- 026-219
-DESCRIPTION:Agenda: Sklar Subcommittee Regular Meeting Agenda - CANCELLED\n
- https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026
- -219\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6feb63fd1d1fcb47f7a6@granite-docket
 DTSTAMP:20261103T093001Z
 DTSTART;TZID=America/New_York:20261006T183000
@@ -630,6 +603,19 @@ DESCRIPTION:Agenda: Town Council Regular Meeting agenda\nhttps://www.merrim
  r/ViewFile/Agenda/_12032026-406\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d537fb45546a00d9b0eb@granite-docket
+DTSTAMP:20261205T103104Z
+DTSTART;TZID=America/New_York:20261204T120000
+DURATION:PT2H
+SUMMARY:Merrimack Select board / council
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12042026-408
+DESCRIPTION:Agenda: Town Center Committee Regular Meeting Agenda\nhttps://w
+ ww.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12042026-408\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:2126da24e9cfb7408922@granite-docket

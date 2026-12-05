@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:efe55a08679e793bdb88@granite-docket
-DTSTAMP:20261130T082825Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Newmarket Select board / council
-LOCATION:Newmarket\, NH
-URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
- (fileId=7856,plainText=false)
-DESCRIPTION:Agenda: General Agenda 2026-10-05 Arts\, Culture & Tourism Comm
- ission 10/06/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetM
- eetingFileStream(fileId=7856\,plainText=false)\n\nMinutes: General Minutes
-  2026-10-05 October 6\, 2026\nhttps://newmarketnh.api.civicclerk.com/v1/Me
- etings/GetMeetingFileStream(fileId=7870\,plainText=false)\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:01f318da245a68f8d263@granite-docket
 DTSTAMP:20261103T095350Z
 DTSTART;VALUE=DATE:20261007

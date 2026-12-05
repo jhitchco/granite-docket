@@ -27,54 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2f8566240c0eb6572864@granite-docket
-DTSTAMP:20261103T093029Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026
- -219
-DESCRIPTION:Agenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCe
- nter/ViewFile/ArchivedAgenda/_10052026-219\n\nAgenda: Packet\nhttps://www.
- durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-417?packet=true\n\nMin
- utes: Oct 5\, 2026 Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCe
- nter/ViewFile/Minutes/_10052026-417\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:3f6c3ccee6f905a7e9e3@granite-docket
-DTSTAMP:20261116T074432Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20903/Madbury-Road-Rezonin
- g---Council-Communication---October-5-2026
-DESCRIPTION:Agenda: Madbury Road Rezoning - Council Communication - October
-  5\, 2026\nhttps://www.durhamnh.gov/DocumentCenter/View/20903/Madbury-Road
- -Rezoning---Council-Communication---October-5-2026\n\nAgenda: Davis Court 
- Madbury Road - Council Communication October 5\, 2026\nhttps://www.durhamn
- h.gov/DocumentCenter/View/20592/Davis-Court-Madbury-Road---Council-Communi
- cation-October-5-2026\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e4844f64118b576645b3@granite-docket
-DTSTAMP:20261103T092538Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Durham PDF
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-417
-DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10052026-417\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:96dab1115751802898dd@granite-docket
 DTSTAMP:20261109T070437Z
 DTSTART;TZID=America/New_York:20261006T190000
@@ -900,7 +852,7 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
 END:VEVENT
 BEGIN:VEVENT
 UID:ef7bb086938650a6cd65@granite-docket
-DTSTAMP:20261204T104513Z
+DTSTAMP:20261205T104832Z
 DTSTART;TZID=America/New_York:20261207T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Select board / council
@@ -952,6 +904,18 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
  /ViewFile/Agenda/_12092026-449?packet=true\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c661ddedcaa902ec4baa@granite-docket
+DTSTAMP:20261205T103057Z
+DTSTART;TZID=America/New_York:20261209T083000
+DURATION:PT2H
+SUMMARY:Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-451
+DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
+ amnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-451\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:cb4c6d69f0ff4bde6ab4@granite-docket

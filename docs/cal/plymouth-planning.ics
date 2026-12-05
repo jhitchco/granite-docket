@@ -1,0 +1,57 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plymouth Planning board
+X-WR-CALDESC:Planning board meetings in Plymouth\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4d20c676787e57c3dc4e@granite-docket
+DTSTAMP:20261205T115530Z
+DTSTART;TZID=America/New_York:20261105T183000
+DURATION:PT2H
+SUMMARY:Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
+ nda 11-5-26.pdf?t=202611190936330
+DESCRIPTION:Agenda: PB Agenda 11-5-26 document _recordid 2018\nhttps://www.
+ plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 11-5-26.pdf
+ ?t=202611190936330\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e08de9c2e3f1114ebeca@granite-docket
+DTSTAMP:20261205T115530Z
+DTSTART;TZID=America/New_York:20261119T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
+ nda 11-19-26.pdf?t=202611190937300
+DESCRIPTION:Agenda: PB Agenda 11-19-26 document _recordid 2019\nhttps://www
+ .plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 11-19-26.p
+ df?t=202611190937300\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

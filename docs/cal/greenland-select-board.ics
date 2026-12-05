@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:161993bc7ab665d24526@granite-docket
-DTSTAMP:20261103T105724Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Greenland Select board / council
-LOCATION:Greenland\, NH
-URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-138
-DESCRIPTION:Agenda: Board of Selectmen\nhttps://greenland.nh.gov/AgendaCent
- er/ViewFile/Agenda/_10052026-138\n\nMinutes: Oct 5\, 2026 Board of Selectm
- en\nhttps://greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_10052026-138\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e98eebd8fc1c3166c99b@granite-docket
 DTSTAMP:20261103T105738Z
 DTSTART;TZID=America/New_York:20261014T183000
@@ -98,6 +83,20 @@ DESCRIPTION:Agenda: Conservation Commission\nhttps://greenland.nh.gov/Agend
  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:1af9b4ec48ddacedfd9e@granite-docket
+DTSTAMP:20261205T104610Z
+DTSTART;TZID=America/New_York:20261114T083000
+DURATION:PT2H
+SUMMARY:Greenland Select board / council
+LOCATION:Greenland\, NH
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_11142026-151
+DESCRIPTION:Agenda: Budget Committee - Town Budget Review\nhttps://greenlan
+ d.nh.gov/AgendaCenter/ViewFile/Agenda/_11142026-151\n\nMinutes: Nov 14\, 2
+ 026 Budget Committee - Town Budget Review\nhttps://greenland.nh.gov/Agenda
+ Center/ViewFile/Minutes/_11142026-151\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:67381475e7ada0b74162@granite-docket
 DTSTAMP:20261130T035634Z
 DTSTART;TZID=America/New_York:20261116T180000
@@ -124,5 +123,29 @@ DESCRIPTION:Agenda: Board of Selectmen\nhttps://greenland.nh.gov/AgendaCent
   3\, 2026 1:14 PM Board of Selectmen\nhttps://greenland.nh.gov/AgendaCente
  r/ViewFile/Minutes/_11302026-148\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f53ab6e49337871a1ad1@granite-docket
+DTSTAMP:20261205T104550Z
+DTSTART;TZID=America/New_York:20261205T083000
+DURATION:PT2H
+SUMMARY:Greenland Select board / council
+LOCATION:Greenland\, NH
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12052026-150
+DESCRIPTION:Agenda: Budget Committee - School Budget Review\nhttps://greenl
+ and.nh.gov/AgendaCenter/ViewFile/Agenda/_12052026-150\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3975e8e370cfcf9c2d2@granite-docket
+DTSTAMP:20261205T104620Z
+DTSTART;TZID=America/New_York:20261209T183000
+DURATION:PT2H
+SUMMARY:Greenland Select board / council
+LOCATION:Greenland\, NH
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12092026-152
+DESCRIPTION:Agenda: Conservation Commission\nhttps://greenland.nh.gov/Agend
+ aCenter/ViewFile/Agenda/_12092026-152\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

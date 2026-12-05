@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dfc32a1fc96466c60709@granite-docket
-DTSTAMP:20261103T112156Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Bartlett Planning board
-LOCATION:Bartlett\, NH
-URL:https://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Agenda/_1005202
- 6-203
-DESCRIPTION:Agenda: Planning Board Meeting\nhttps://www.townofbartlett.nh.g
- ov/AgendaCenter/ViewFile/Agenda/_10052026-203\n\nMinutes: Oct 5\, 2026 Pla
- nning Board Meeting\nhttps://www.townofbartlett.nh.gov/AgendaCenter/ViewFi
- le/Minutes/_10052026-203\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:9384e9ee804d2967a75d@granite-docket
 DTSTAMP:20261103T112121Z
 DTSTART;TZID=America/New_York:20261007T160000

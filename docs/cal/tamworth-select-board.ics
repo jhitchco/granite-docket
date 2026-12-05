@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2c3b2cb1df4634a01552@granite-docket
-DTSTAMP:20261103T112644Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Select board / council
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-305
-DESCRIPTION:Minutes: Library Trustees - Cook Memorial Library Minutes Oct 5
- \, 2026 Library Trustees Meeting - Minutes Draf\nhttps://www.tamworthnh.go
- v/AgendaCenter/ViewFile/Minutes/_10052026-305\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:44c23a1cd3d687f815a7@granite-docket
 DTSTAMP:20261116T102716Z
 DTSTART;VALUE=DATE:20261013
@@ -95,16 +81,23 @@ DESCRIPTION:Minutes: Library Trustees - Cook Memorial Library Minutes Nov 9
 END:VEVENT
 BEGIN:VEVENT
 UID:015975394f77a809366c@granite-docket
-DTSTAMP:20261116T101136Z
+DTSTAMP:20261205T115326Z
 DTSTART;TZID=America/New_York:20261110T170000
 DURATION:PT2H
-SUMMARY:Tamworth Select board / council
+SUMMARY:Public hearing: Tamworth Select board / council
 LOCATION:Tamworth\, NH
 URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-316
 DESCRIPTION:Agenda: Select Board Agenda Nov 10\, 2026 Select Board Meeting 
  Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-
- 316\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ 316\n\nMinutes: Select Board Agenda Nov 10\, 2026 Select Board Nonpublic M
+ eeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/A
+ genda/_11102026-327\n\nMinutes: Select Board Minutes Nov 10\, 2026 Select 
+ Board Meeting Agenda - Minutes Approved\nhttps://www.tamworthnh.gov/Agenda
+ Center/ViewFile/Minutes/_11102026-316\n\nMinutes: Select Board Minutes Nov
+  10\, 2026 Select Board Nonpublic Meeting - Minutes Draft\nhttps://www.tam
+ worthnh.gov/AgendaCenter/ViewFile/Minutes/_11102026-327\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b557409254230ab76b77@granite-docket

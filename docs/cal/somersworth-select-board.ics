@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d7c9491509195a6765fc@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Somersworth Select board / council
-LOCATION:Somersworth\, NH
-URL:inbox://Somersworth/City-Council__2026-10-05__Minutes.pdf
-DESCRIPTION:Minutes: City-Council__2026-10-05__Minutes\ninbox://Somersworth
- /City-Council__2026-10-05__Minutes.pdf\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8f53ce55ae5ddaba139a@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;VALUE=DATE:20261026

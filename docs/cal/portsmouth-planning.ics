@@ -327,8 +327,23 @@ DESCRIPTION:Agenda: Agenda & Zoom Registration\nhttps://files.portsmouthnh.
   for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:51f4f9ff53afd34af627@granite-docket
+DTSTAMP:20261205T103207Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Planning board
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Planning+Board/PB+Notice+of
+ +Quorum_12072026_CIP_Council-Public+Hearing.pdf
+DESCRIPTION:Agenda: Notice of Quorum\nhttps://files.portsmouthnh.gov/agenda
+ s/2026/Planning+Board/PB+Notice+of+Quorum_12072026_CIP_Council-Public+Hear
+ ing.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:26f4fca0bf9045a788e1@granite-docket
-DTSTAMP:20261204T103054Z
+DTSTAMP:20261205T103121Z
 DTSTART;TZID=America/New_York:20261209T183000
 DURATION:PT2H
 SUMMARY:Portsmouth Planning board
@@ -336,7 +351,23 @@ LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-
  09-26_ag_HDC_2.pdf
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/HDC
- /December+09%2C+2026/12-09-26_ag_HDC_2.pdf\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ /December+09%2C+2026/12-09-26_ag_HDC_2.pdf\n\nAgenda: Agenda\nhttps://file
+ s.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-09-26_ag_HDC_4.
+ pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:047e548b6ac3ac76237c@granite-docket
+DTSTAMP:20261205T103151Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Planning board
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+M
+ eeting/12-17-2026_pb_ln.pdf
+DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/Planning+Board/12-17-2026+Meeting/12-17-2026_pb_ln.pdf\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

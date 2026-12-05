@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6fedf17220fba3f06ac4@granite-docket
-DTSTAMP:20261103T094144Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-454
-DESCRIPTION:Agenda: BOS Meeting Agenda and Packet\nhttps://www.amherstnh.go
- v/AgendaCenter/ViewFile/Agenda/_10052026-454\n\nAgenda: BOS Meeting Agenda
-  and Packet\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_10052026-198\n\nAgenda: BOS Meeting Agenda\nhttps://www.amherstnh.gov/A
- gendaCenter/ViewFile/ArchivedAgenda/_10052026-196\n\nMinutes: Oct 5\, 2026
-  — Amended Oct 14\, 2026 2:59 PM BOS Meeting Agenda and Packet\nhttps://
- www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-454\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:9dea7e3ba90a9069967e@granite-docket
 DTSTAMP:20261103T093645Z
 DTSTART;TZID=America/New_York:20261006T180000
@@ -617,15 +599,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0b58c2865e88a9722f0d@granite-docket
-DTSTAMP:20261203T103053Z
+DTSTAMP:20261205T103043Z
 DTSTART;TZID=America/New_York:20261207T173000
 DURATION:PT2H
 SUMMARY:Amherst Select board / council
 LOCATION:Amherst\, NH
 URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-495
 DESCRIPTION:Agenda: Ways and Means Meeting Agenda\nhttps://www.amherstnh.go
- v/AgendaCenter/ViewFile/Agenda/_12072026-495\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12072026-495\n\nAgenda: Board of Selectmen
+  Meeting Agenda and Packet\nhttps://www.amherstnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_12072026-498\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:978599316c79fbb6638b@granite-docket

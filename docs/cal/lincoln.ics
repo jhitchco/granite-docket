@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:21afda3901e175d1ffa0@granite-docket
-DTSTAMP:20261103T120913Z
-DTSTART;TZID=America/New_York:20261005T173000
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-231
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/Agenda/_10052026-231\n\nMinutes: Oct 5\, 2026 Select Board Meet
- ing\nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-231\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:71835e0ce7d669e2e3de@granite-docket
-DTSTAMP:20261103T121741Z
-DTSTART;TZID=America/New_York:20261005T173000
-DURATION:PT2H
-SUMMARY:Lincoln Select board / council
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-20
- 0
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/ArchivedAgenda/_10052026-200\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5b544e695009fe0c1d26@granite-docket
 DTSTAMP:20261103T120954Z
 DTSTART;TZID=America/New_York:20261007T180000
@@ -230,28 +203,50 @@ DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
 END:VEVENT
 BEGIN:VEVENT
 UID:b13834e51f0ac9a4fc58@granite-docket
-DTSTAMP:20261116T110144Z
+DTSTAMP:20261205T115449Z
 DTSTART;TZID=America/New_York:20261116T173000
 DURATION:PT2H
 SUMMARY:Lincoln Planning board
 LOCATION:Lincoln\, NH
 URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-248
 DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/Agenda/_11162026-248\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
+ r/ViewFile/Agenda/_11162026-248\n\nMinutes: Nov 16\, 2026 Select Board Mee
+ ting\nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_11162026-248\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1ec70768f094d5d5f8fa@granite-docket
-DTSTAMP:20261116T110134Z
+DTSTAMP:20261205T115940Z
 DTSTART;TZID=America/New_York:20261118T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Lincoln Planning board
 LOCATION:Lincoln\, NH
 URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-247
 DESCRIPTION:Agenda: Planning Board\nhttps://lincolnnh.gov/AgendaCenter/View
- File/Agenda/_11182026-247\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ File/Agenda/_11182026-247\n\nAgenda: Planning Board\nhttps://lincolnnh.gov
+ /AgendaCenter/ViewFile/ArchivedAgenda/_11182026-264\n\nMinutes: Nov 18\, 2
+ 026 — Amended Nov 17\, 2026 8:41 AM Planning Board Meeting\nhttps://linc
+ olnnh.gov/AgendaCenter/ViewFile/Minutes/_11182026-247\n\nMinutes: Nov 18\,
+  2026 — Amended Dec 1\, 2026 2:54 PM Planning Board\nhttps://lincolnnh.g
+ ov/AgendaCenter/ViewFile/ArchivedMinutes/_11182026-242\n\nMinutes: Nov 18\
+ , 2026 — Amended Dec 1\, 2026 1:43 PM Planning Board\nhttps://lincolnnh.
+ gov/AgendaCenter/ViewFile/ArchivedMinutes/_11182026-240\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:32af2deddbb0527c818f@granite-docket
+DTSTAMP:20261205T115709Z
+DTSTART;TZID=America/New_York:20261123T160000
+DURATION:PT2H
+SUMMARY:Lincoln Zoning / ZBA
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11232026-25
+ 8
+DESCRIPTION:Agenda: Impact Fee Committee\nhttps://lincolnnh.gov/AgendaCente
+ r/ViewFile/ArchivedAgenda/_11232026-258\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b6af6c5e37b15322bb64@granite-docket
@@ -276,5 +271,54 @@ URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-249
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://lincolnnh.gov/AgendaCen
  ter/ViewFile/Agenda/_11242026-249\n\nFrom the town's posted records via Gr
  anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fcb4f30168fad280253d@granite-docket
+DTSTAMP:20261205T115439Z
+DTSTART;TZID=America/New_York:20261130T173000
+DURATION:PT2H
+SUMMARY:Lincoln Planning board
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-251
+DESCRIPTION:Agenda: Joint Select Board/Planning Board Meeting\nhttps://linc
+ olnnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-251\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f5fc9beeb43cc1f5a9e6@granite-docket
+DTSTAMP:20261205T115509Z
+DTSTART;TZID=America/New_York:20261202T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Lincoln Zoning / ZBA
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-252
+DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://lincolnnh.g
+ ov/AgendaCenter/ViewFile/Agenda/_12022026-252\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c13b29d6ab5b4c240a28@granite-docket
+DTSTAMP:20261205T115429Z
+DTSTART;TZID=America/New_York:20261207T173000
+DURATION:PT2H
+SUMMARY:Lincoln Planning board
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-253
+DESCRIPTION:Agenda: Lincoln-Woodstock Joint Select Board Meeting\nhttps://l
+ incolnnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-253\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:de5aa90490fc92f678ec@granite-docket
+DTSTAMP:20261205T115459Z
+DTSTART;TZID=America/New_York:20261210T090000
+DURATION:PT2H
+SUMMARY:Lincoln Planning board
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-254
+DESCRIPTION:Agenda: Trustees of the Trust Funds Meeting\nhttps://lincolnnh.
+ gov/AgendaCenter/ViewFile/Agenda/_12102026-254\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

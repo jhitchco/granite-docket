@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c7cf283188f418eddc9f@granite-docket
-DTSTAMP:20261103T112412Z
-DTSTART;TZID=America/New_York:20261005T173000
-DURATION:PT2H
-SUMMARY:New London Budget / CIP
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/Rec._Commission_Agenda_10-5-26.pdf
-DESCRIPTION:Agenda: Rec._Commission_Agenda_10-5-26.pdf\nhttps://newlondon.n
- h.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Re
- c._Commission_Agenda_10-5-26.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:52388deb352cb5b5d46e@granite-docket
 DTSTAMP:20261123T090109Z
 DTSTART;TZID=America/New_York:20261014T180000

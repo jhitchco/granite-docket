@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b0d7b1224de462110a22@granite-docket
-DTSTAMP:20261103T105319Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Newton October 5\, 2026 @ 10am
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/DocumentCenter/View/3995
-DESCRIPTION:Agenda: October 5\, 2026 @ 10am\nhttps://www.newton-nh.gov/Docu
- mentCenter/View/3995\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7d3f2400c6bddd25615b@granite-docket
 DTSTAMP:20261103T105900Z
 DTSTART;TZID=America/New_York:20261006T180000

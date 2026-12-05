@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:161c62a7800102ac50f5@granite-docket
-DTSTAMP:20261103T100424Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey Conservation commission
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/2026-10-05 Con Comm Draft Minutes.pdf?t=20261
- 0120748300
-DESCRIPTION:Minutes: 10/05/26 Conservation Commission Minutes\nhttps://www.
- swanzeynh.gov/2026-10-05 Con Comm Draft Minutes.pdf?t=202610120748300\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:224f38bd4d6d3e296563@granite-docket
 DTSTAMP:20261103T102824Z
 DTSTART;TZID=America/New_York:20261006T163000

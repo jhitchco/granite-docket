@@ -27,26 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3d99f0deada73e9f15d3@granite-docket
-DTSTAMP:20261103T103209Z
-DTSTART;TZID=America/New_York:20261005T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Farmington Select board / council
-LOCATION:Farmington\, NH
-URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_10052026-268
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 5\, 2026 Board of Selectm
- en Meeting Agenda (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFil
- e/Agenda/_10052026-268\n\nAgenda: Board of Selectmen Meeting Agenda (PDF)\
- nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/ArchivedAgenda/_100520
- 26-253\n\nAgenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.far
- mington.nh.us/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-252\n\nMinute
- s: Board of Selectmen Minutes Oct 5\, 2026 Board of Selectmen Meeting Agen
- da (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/Minutes/_1005
- 2026-268\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2471eaae34bc94d1cf26@granite-docket
 DTSTAMP:20261103T102844Z
 DTSTART;TZID=America/New_York:20261007T170000
@@ -396,6 +376,19 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 3\, 2026 Zoning B
  cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:96f62b451f1909bf8789@granite-docket
+DTSTAMP:20261205T103019Z
+DTSTART;TZID=America/New_York:20261207T170000
+DURATION:PT2H
+SUMMARY:Farmington Select board / council
+LOCATION:Farmington\, NH
+URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_12072026-294
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 7\, 2026 Board of Selectm
+ en Meeting Agenda (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFil
+ e/Agenda/_12072026-294\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1b47d34304ed3c714052@granite-docket
 DTSTAMP:20261130T024243Z
 DTSTART;TZID=America/New_York:20261214T180000
@@ -436,5 +429,48 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 21\, 2026 Board of Select
  men Public Hearing Agenda (PDF)\nhttps://www.farmington.nh.us/AgendaCenter
  /ViewFile/Agenda/_12212026-290\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:28f662226c96a59ce855@granite-docket
+DTSTAMP:20261205T103059Z
+DTSTART;TZID=America/New_York:20270112T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Farmington Select board / council
+LOCATION:Farmington\, NH
+URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_01122027-295
+DESCRIPTION:Agenda: Budget Committee Notice of Public Hearing Meeting Agend
+ a (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_011220
+ 27-295\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9520a52422129a0e9620@granite-docket
+DTSTAMP:20261205T103752Z
+DTSTART;TZID=America/New_York:20270112T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Farmington Budget / CIP
+LOCATION:Farmington\, NH
+URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/ArchivedAgenda/_0112
+ 2027-303
+DESCRIPTION:Agenda: Budget Committee Notice of Public Hearing Meeting Agend
+ a (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/ArchivedAgenda
+ /_01122027-303\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7db5f7c38e19b287ac50@granite-docket
+DTSTAMP:20261205T103049Z
+DTSTART;TZID=America/New_York:20270209T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Farmington Select board / council
+LOCATION:Farmington\, NH
+URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_02092027-296
+DESCRIPTION:Agenda: Budget Committee Notice of Public Hearing Meeting Agend
+ a (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_020920
+ 27-296\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b9d47d3a20312c7771a9@granite-docket
-DTSTAMP:20261109T102444Z
-DTSTART;TZID=America/New_York:20261005T173000
-DURATION:PT2H
-SUMMARY:Ashland Select board / council
-LOCATION:Ashland\, NH
-URL:https://towncloud.io/go/ashland-nh/agendas/323/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
- 323/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/ashland-nh/agendas/323/pdf_packet/get_agenda_document_link\n\nMinute
- s: Minutes PDF\nhttps://towncloud.io/go/ashland-nh/agendas/323/minutes/get
- _agenda_document_link\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ea703e1ab20212057eae@granite-docket
 DTSTAMP:20261109T102444Z
 DTSTART;VALUE=DATE:20261019

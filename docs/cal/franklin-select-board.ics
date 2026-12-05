@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6fe1a8370a227f5ba50a@granite-docket
-DTSTAMP:20261103T095814Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Franklin Select board / council
-LOCATION:Franklin\, NH
-URL:https://franklinnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-202
-DESCRIPTION:Agenda: Public Hearing: Stanley Mill\nhttps://franklinnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10052026-202\n\nMinutes: Oct 5\, 2026 Public H
- earing: Stanley Mill\nhttps://franklinnh.gov/AgendaCenter/ViewFile/Minutes
- /_10052026-202\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:cb408b91bf06c453ae33@granite-docket
 DTSTAMP:20261116T084335Z
 DTSTART;TZID=America/New_York:20261013T180000

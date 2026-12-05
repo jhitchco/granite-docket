@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:be827a290290c9c185ba@granite-docket
-DTSTAMP:20261103T124337Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Groton Planning board
-LOCATION:Groton\, NH
-URL:https://grotonnh.gov/planningboard/2010/100526pb.pdf
-DESCRIPTION:Minutes: May 26\, 2010\nhttps://grotonnh.gov/planningboard/2010
- /100526pb.pdf\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1176e97e1b5bc74ed1a1@granite-docket
 DTSTAMP:20261103T124220Z
 DTSTART;VALUE=DATE:20261006

@@ -27,78 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:185d7c134447051ac984@granite-docket
-DTSTAMP:20261130T041144Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Packet
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100520
- 26-168?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/ArchivedAgenda/_10052026-168?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2c3b2cb1df4634a01552@granite-docket
-DTSTAMP:20261103T112644Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Select board / council
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-305
-DESCRIPTION:Minutes: Library Trustees - Cook Memorial Library Minutes Oct 5
- \, 2026 Library Trustees Meeting - Minutes Draf\nhttps://www.tamworthnh.go
- v/AgendaCenter/ViewFile/Minutes/_10052026-305\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:37b003be642f7d747c43@granite-docket
-DTSTAMP:20261103T113403Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Budget / CIP
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-305?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10052026-305?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9227d259587c95f021de@granite-docket
-DTSTAMP:20261103T112645Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Library Trustees - Cook Memorial Library Agenda Oct 5\, 20
- 26 Library Tr
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-305
-DESCRIPTION:Minutes: Library Trustees - Cook Memorial Library Agenda Oct 5\
- , 2026 Library Trustees Meeting - Minutes Draft\nhttps://www.tamworthnh.go
- v/AgendaCenter/ViewFile/Agenda/_10052026-305\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ff77252da74a0fd46555@granite-docket
-DTSTAMP:20261130T041124Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Library Trustees Meeting - Minutes Draft
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100520
- 26-168
-DESCRIPTION:Minutes: Library Trustees Meeting - Minutes Draft\nhttps://www.
- tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-168\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
 UID:2bc6580839990a9afab4@granite-docket
 DTSTAMP:20261103T112737Z
 DTSTART;VALUE=DATE:20261007
@@ -421,16 +349,23 @@ DESCRIPTION:Minutes: Library Trustees - Cook Memorial Library Minutes Nov 9
 END:VEVENT
 BEGIN:VEVENT
 UID:015975394f77a809366c@granite-docket
-DTSTAMP:20261116T101136Z
+DTSTAMP:20261205T115326Z
 DTSTART;TZID=America/New_York:20261110T170000
 DURATION:PT2H
-SUMMARY:Tamworth Select board / council
+SUMMARY:Public hearing: Tamworth Select board / council
 LOCATION:Tamworth\, NH
 URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-316
 DESCRIPTION:Agenda: Select Board Agenda Nov 10\, 2026 Select Board Meeting 
  Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-
- 316\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ 316\n\nMinutes: Select Board Agenda Nov 10\, 2026 Select Board Nonpublic M
+ eeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/A
+ genda/_11102026-327\n\nMinutes: Select Board Minutes Nov 10\, 2026 Select 
+ Board Meeting Agenda - Minutes Approved\nhttps://www.tamworthnh.gov/Agenda
+ Center/ViewFile/Minutes/_11102026-316\n\nMinutes: Select Board Minutes Nov
+  10\, 2026 Select Board Nonpublic Meeting - Minutes Draft\nhttps://www.tam
+ worthnh.gov/AgendaCenter/ViewFile/Minutes/_11102026-327\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6141c8f63dee4826c3f3@granite-docket
@@ -451,7 +386,7 @@ DESCRIPTION:Minutes: Conservation Commission Agenda Nov 10\, 2026 Conservat
 END:VEVENT
 BEGIN:VEVENT
 UID:acb8964ce7666ae37f8f@granite-docket
-DTSTAMP:20261130T035954Z
+DTSTAMP:20261205T115506Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 TRANSP:TRANSPARENT
@@ -460,8 +395,10 @@ LOCATION:Tamworth\, NH
 URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-322?p
  acket=true
 DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/Agenda/_11102026-322?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ e/Agenda/_11102026-322?packet=true\n\nAgenda: Packet\nhttps://www.tamworth
+ nh.gov/AgendaCenter/ViewFile/Agenda/_11102026-327?packet=true\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:0633dc506f5340fb5654@granite-docket

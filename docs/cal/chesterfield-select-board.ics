@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4c8988ec23bb64d597bb@granite-docket
-DTSTAMP:20261103T113713Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-669
-DESCRIPTION:Agenda: PDF\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/
- Agenda/_10052026-669\n\nAgenda: Packet\nhttps://chesterfield.nh.gov/Agenda
- Center/ViewFile/Agenda/_10052026-669?packet=true\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:32ca583c5d0844fb392e@granite-docket
 DTSTAMP:20261103T140328Z
 DTSTART;VALUE=DATE:20261007
@@ -244,15 +230,18 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://chesterf
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1437f8734918407448@granite-docket
-DTSTAMP:20261116T102922Z
+DTSTAMP:20261205T114845Z
 DTSTART;TZID=America/New_York:20261118T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Select board / council
 LOCATION:Chesterfield\, NH
 URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-680
 DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://chesterfield.nh.gov/
- AgendaCenter/ViewFile/Agenda/_11182026-680\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ AgendaCenter/ViewFile/Agenda/_11182026-680\n\nMinutes: Board of Selectmen 
+ Minutes Nov 18\, 2026 Board of Selectmen Regular Meeting Agenda (PDF)\nhtt
+ ps://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-680\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

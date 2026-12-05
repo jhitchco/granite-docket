@@ -134,18 +134,20 @@ DESCRIPTION:Agenda: Site Walk Agenda\nhttps://files.portsmouthnh.gov/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:565437f49545156ad607@granite-docket
-DTSTAMP:20261116T071013Z
+DTSTAMP:20261205T103115Z
 DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 TRANSP:TRANSPARENT
 SUMMARY:Portsmouth Conservation commission
 LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Conservation Commission/Nov
- ember/Borthwick+%26+Coakley+Connector+WCUP.pdf
-DESCRIPTION:Agenda: Borthwick & Coakley Connector WCUP\nhttps://files.ports
- mouthnh.gov/agendas/2026/Conservation Commission/November/Borthwick+%26+Co
- akley+Connector+WCUP.pdf\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+URL:https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Dec
+ ember/150+Brackett+Road+WS.pdf
+DESCRIPTION:Agenda: 150 Brackett Road (Work Session)\nhttps://files.portsmo
+ uthnh.gov/agendas/2026/Conservation+Commission/December/150+Brackett+Road+
+ WS.pdf\n\nAgenda: Borthwick & Coakley Connector WCUP\nhttps://files.portsm
+ outhnh.gov/agendas/2026/Conservation Commission/November/Borthwick+%26+Coa
+ kley+Connector+WCUP.pdf\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a9c59fd76edd090ce47b@granite-docket
@@ -205,6 +207,21 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Art
  ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e1a9d62e0a2f83ea15ac@granite-docket
+DTSTAMP:20261205T103111Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Portsmouth Conservation commission
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Dec
+ ember/400+Little+Harbor+Road+NHDES.pdf
+DESCRIPTION:Agenda: 400 Little Harbor Road (NHDES)\nhttps://files.portsmout
+ hnh.gov/agendas/2026/Conservation+Commission/December/400+Little+Harbor+Ro
+ ad+NHDES.pdf\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:3af1c25ded1eb79368a7@granite-docket
 DTSTAMP:20261123T071312Z
 DTSTART;TZID=America/New_York:20261118T160000
@@ -248,5 +265,20 @@ URL:https://files.portsmouthnh.gov/agendas/2026/Conservation Commission/Sit
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Con
  servation Commission/Site Walks/12-2-26_CC_SiteWalk.pdf\n\nFrom the town's
   posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5efddddc852d3cf44123@granite-docket
+DTSTAMP:20261205T103120Z
+DTSTART;TZID=America/New_York:20261209T160000
+DURATION:PT2H
+SUMMARY:Portsmouth Conservation commission
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Dec
+ ember/12-9-26_CC_ag.pdf
+DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Con
+ servation+Commission/December/12-9-26_CC_ag.pdf\n\nAgenda: Meeting Packet\
+ nhttps://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Decem
+ ber/Packet_CC_120926.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

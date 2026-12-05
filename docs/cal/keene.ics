@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9215ffba2b5809c83e8b@granite-docket
-DTSTAMP:20261116T070928Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/11/2026_10_05_HRC_Minutes_A
- dopted.pdf
-DESCRIPTION:Minutes: Human Rights Committee Minutes for October 5\, 2026\nh
- ttps://keenenh.gov/wp-content/uploads/2026/11/2026_10_05_HRC_Minutes_Adopt
- ed.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dc0e4a11e3de21e250d8@granite-docket
-DTSTAMP:20261103T092249Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Keene Zoning / ZBA
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_05_ZBA_Meeting_N
- ot_Scheduled.pdf
-DESCRIPTION:Agenda: Zoning Board of Adjustment Not Scheduled Agendas for Oc
- tober 5\, 2026 - Not Scheduled\nhttps://keenenh.gov/wp-content/uploads/202
- 6/10/2026_10_05_ZBA_Meeting_Not_Scheduled.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:08990924cc53ba8fed37@granite-docket
 DTSTAMP:20261103T092239Z
 DTSTART;TZID=America/New_York:20261007T180000
@@ -741,7 +712,7 @@ DESCRIPTION:Agenda: Minor Project Review Committee Not Scheduled Agendas fo
 END:VEVENT
 BEGIN:VEVENT
 UID:c7f367f7529dc7333f92@granite-docket
-DTSTAMP:20261123T070415Z
+DTSTAMP:20261205T103009Z
 DTSTART;TZID=America/New_York:20261119T190000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
@@ -752,7 +723,9 @@ DESCRIPTION:Agenda: City Council Agendas for November 19\, 2026\nhttps://ke
  enenh.gov/wp-content/uploads/2026/11/2026_11_19_City_Council_Agenda_Revise
  d_optimized.pdf\n\nAgenda: City Council Actions for November 19\, 2026\nht
  tps://keenenh.gov/wp-content/uploads/2026/11/2026_11_19_City-Council-Refer
- ral-Packet-with-Signature-line-optimized.pdf\n\nFrom the town's posted rec
+ ral-Packet-with-Signature-line-optimized.pdf\n\nMinutes: City Council Minu
+ tes for November 19\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/12
+ /2026_11_19_City_Council_Minutes_Adopted.pdf\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
@@ -817,7 +790,7 @@ DESCRIPTION:Agenda: Congregate Living & Social Services Licensing Board Not
 END:VEVENT
 BEGIN:VEVENT
 UID:4271e14d5022b8da210c@granite-docket
-DTSTAMP:20261130T070004Z
+DTSTAMP:20261205T103008Z
 DTSTART;TZID=America/New_York:20261124T180000
 DURATION:PT2H
 SUMMARY:Keene Budget / CIP
@@ -826,8 +799,11 @@ URL:https://keenenh.gov/wp-content/uploads/2026/11/2026_11_24_FOP_Committee
  _Agenda_Packet_optimized.pdf
 DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Agendas 
  for November 24\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/11/202
- 6_11_24_FOP_Committee_Agenda_Packet_optimized.pdf\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ 6_11_24_FOP_Committee_Agenda_Packet_optimized.pdf\n\nMinutes: Finance\, Or
+ ganization and Personnel Committee Minutes for November 24\, 2026\nhttps:/
+ /keenenh.gov/wp-content/uploads/2026/12/2026_11_24_FOP_Minutes_Adopted.pdf
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e6709caf3cb5587d8b6b@granite-docket
@@ -895,7 +871,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a04e2edaa548675c0324@granite-docket
-DTSTAMP:20261203T103009Z
+DTSTAMP:20261205T103021Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Keene Select board / council
@@ -904,8 +880,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_03_City_Council_
  Agenda_optimized.pdf
 DESCRIPTION:Agenda: City Council Agendas for December 3\, 2026\nhttps://kee
  nenh.gov/wp-content/uploads/2026/12/2026_12_03_City_Council_Agenda_optimiz
- ed.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ ed.pdf\n\nAgenda: City Council Actions for December 3\, 2026\nhttps://keen
+ enh.gov/wp-content/uploads/2026/12/2026_12_03_City-Council-Referral-Packet
+ -with-Signature-line_optimized.pdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -962,6 +940,20 @@ DESCRIPTION:Agenda: Heritage Commission Agendas for December 9\, 2026\nhttp
  s://keenenh.gov/wp-content/uploads/2026/12/HC-Agenda-Packet_12-09-26.pdf\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a73721ff74f37399d076@granite-docket
+DTSTAMP:20261205T103910Z
+DTSTART;TZID=America/New_York:20261215T170000
+DURATION:PT2H
+SUMMARY:Keene Planning board
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/Agenda-Reconsideration-P
+ acket-2026-1215.pdf
+DESCRIPTION:Agenda: KPL Board Special Agenda December 15\, 2026\nhttps://ke
+ enenh.gov/wp-content/uploads/2026/12/Agenda-Reconsideration-Packet-2026-12
+ 15.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d7286f04ede2df5fbb6f@granite-docket

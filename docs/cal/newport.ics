@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:809a277cd6ea62e570b2@granite-docket
-DTSTAMP:20261103T102834Z
-DTSTART;TZID=America/New_York:20261005T183000
-DURATION:PT2H
-SUMMARY:Newport Select board / council
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-224
-DESCRIPTION:Agenda: Town of Newport Board of Selectmen Meeting Agenda\nhttp
- s://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-224\n\nMinutes: O
- ct 5\, 2026 Town of Newport Board of Selectmen Meeting Agenda\nhttps://new
- portnh.gov/AgendaCenter/ViewFile/Minutes/_10052026-224\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:81015c93d81f2143ddad@granite-docket
 DTSTAMP:20261103T103042Z
 DTSTART;TZID=America/New_York:20261014T183000

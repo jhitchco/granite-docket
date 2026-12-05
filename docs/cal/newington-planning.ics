@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8c06527092c885725b56@granite-docket
-DTSTAMP:20261103T131342Z
-DTSTART;TZID=America/New_York:20261005T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Newington Planning board
-LOCATION:Newington\, NH
-URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10052026-228
-DESCRIPTION:Agenda: Planning Board Agenda Oct 5\, 2026 Planning Board Meeti
- ng at Town Hall\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/
- _10052026-228\n\nMinutes: Planning Board Minutes Oct 5\, 2026 Planning Boa
- rd Meeting at Town Hall\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile
- /Minutes/_10052026-228\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1af23c6ce03fe698e33e@granite-docket
 DTSTAMP:20261103T131342Z
 DTSTART;TZID=America/New_York:20261009T180000

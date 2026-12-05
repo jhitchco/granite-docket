@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:94f01a6daae1b4b3157c@granite-docket
-DTSTAMP:20261103T100409Z
-DTSTART;TZID=America/New_York:20261005T163000
-DURATION:PT2H
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10052026-403
-DESCRIPTION:Agenda: Economic Development Committee Agenda\nhttps://www.pemb
- roke-nh.com/AgendaCenter/ViewFile/Agenda/_10052026-403\n\nMinutes: Oct 5\,
-  2026 Economic Development Committee Agenda\nhttps://www.pembroke-nh.com/A
- gendaCenter/ViewFile/Minutes/_10052026-403\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fb8e937140a2dead3572@granite-docket
 DTSTAMP:20261116T083927Z
 DTSTART;VALUE=DATE:20261006
@@ -334,5 +320,18 @@ DESCRIPTION:Agenda: Economic Development Committee Agenda\nhttps://www.pemb
  mmittee Meeting\nhttps://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/
  _12072026-446\n\nFrom the town's posted records via Granite Docket. Check 
  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d924ea27a0f22454c252@granite-docket
+DTSTAMP:20261205T103043Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Pembroke Select board / council
+LOCATION:Pembroke\, NH
+URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_12092026-447
+DESCRIPTION:Agenda: Water Works- 12-9-2026- Agenda\nhttps://www.pembroke-nh
+ .com/AgendaCenter/ViewFile/Agenda/_12092026-447\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

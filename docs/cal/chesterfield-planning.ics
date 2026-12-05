@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2f1704815d9078903fd5@granite-docket
-DTSTAMP:20261103T140808Z
-DTSTART;TZID=America/New_York:20261005T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Chesterfield Planning board
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-654
-DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
- ld.nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-654\n\nAgenda: Planning B
- oard Meeting Agenda Oct 5\, 2026 Planning Board Meeting NP (PDF)\nhttps://
- www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10052026-669\n\nAgen
- da: Planning Board Meeting NP\nhttps://chesterfield.nh.gov/AgendaCenter/Vi
- ewFile/ArchivedAgenda/_10052026-578\n\nAgenda: Packet\nhttps://chesterfiel
- d.nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10052026-578?packet=true\n\
- nMinutes: Oct 5\, 2026 Planning Board Meeting NP (PDF)\nhttps://chesterfie
- ld.nh.gov/AgendaCenter/ViewFile/Minutes/_10052026-669\n\nMinutes: Oct 5\, 
- 2026 Planning Board Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
- daCenter/ViewFile/Minutes/_10052026-654\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7dfa513a6e0fa0d4b0da@granite-docket
 DTSTAMP:20261109T101941Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -87,5 +65,19 @@ URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_11162026-674
 DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
  ld.nh.gov/AgendaCenter/ViewFile/Agenda/_11162026-674\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3631b2d11a487aa9e876@granite-docket
+DTSTAMP:20261205T114925Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Chesterfield Planning board
+LOCATION:Chesterfield\, NH
+URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-
+ 686
+DESCRIPTION:Agenda: Planning Board Meeting Agenda Dec 7\, 2026 Planning Boa
+ rd Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCenter/View
+ File/Agenda/_12072026-686\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

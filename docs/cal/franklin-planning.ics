@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:871254db221d28ec0493@granite-docket
-DTSTAMP:20261116T084415Z
-DTSTART;VALUE=DATE:20261005
-DTEND;VALUE=DATE:20261006
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Franklin Planning board
-LOCATION:Franklin\, NH
-URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
- fileId=352,plainText=false)
-DESCRIPTION:Agenda: Planning Board Agenda 2026-10-05 202a-2026-10-05 Public
-  Meeting RAP Stanley Mill Clean\nhttps://franklinnh.api.civicclerk.com/v1/
- Meetings/GetMeetingFileStream(fileId=352\,plainText=false)\n\nMinutes: Pla
- nning Board Minutes 2026-10-05 202m-10-5-2026 Minutes from Stanley Mill Pu
- blic Hearing\nhttps://franklinnh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=353\,plainText=false)\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6a76801bd5541e99f9c5@granite-docket
 DTSTAMP:20261130T083826Z
 DTSTART;TZID=America/New_York:20261007T180000

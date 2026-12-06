@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fb8e937140a2dead3572@granite-docket
-DTSTAMP:20261116T083927Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10062026-438
-DESCRIPTION:Agenda: PDF\nhttps://www.pembroke-nh.com/AgendaCenter/ViewFile/
- Agenda/_10062026-438\n\nAgenda: Packet\nhttps://www.pembroke-nh.com/Agenda
- Center/ViewFile/Agenda/_10062026-438?packet=true\n\nMinutes: Oct 6\, 2026 
- Meet Me In Suncook Meeting (No Agenda)\nhttps://www.pembroke-nh.com/Agenda
- Center/ViewFile/Minutes/_10062026-438\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4bf0bd49ad34f3a0b170@granite-docket
 DTSTAMP:20261116T083757Z
 DTSTART;TZID=America/New_York:20261007T180000

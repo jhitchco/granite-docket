@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9dea7e3ba90a9069967e@granite-docket
-DTSTAMP:20261103T093645Z
-DTSTART;TZID=America/New_York:20261006T180000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-453
-DESCRIPTION:Agenda: BOS Meeting Agenda\nhttps://www.amherstnh.gov/AgendaCen
- ter/ViewFile/Agenda/_10062026-453\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:05d24eb22d36d7bf41a6@granite-docket
 DTSTAMP:20261103T095223Z
 DTSTART;VALUE=DATE:20261007

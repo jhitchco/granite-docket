@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ca5f771154190a697ac@granite-docket
-DTSTAMP:20261103T095913Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Hollis Planning board
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-349
-DESCRIPTION:Agenda: Planning Board Meeting (PDF)\nhttps://hollisnh.gov/Agen
- daCenter/ViewFile/Agenda/_10062026-349\n\nMinutes: Oct 6\, 2026 Planning B
- oard Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10
- 062026-349\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9b3d20422b9650e58c63@granite-docket
 DTSTAMP:20261130T083410Z
 DTSTART;TZID=America/New_York:20261020T190000

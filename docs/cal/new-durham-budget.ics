@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:71e6842ef633458e1bcc@granite-docket
-DTSTAMP:20261103T112813Z
-DTSTART;TZID=America/New_York:20261006T183000
-DURATION:PT2H
-SUMMARY:New Durham Budget / CIP
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/708/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/708/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/708/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7d3d6ad9a60a7a6b8fe6@granite-docket
 DTSTAMP:20261103T112756Z
 DTSTART;TZID=America/New_York:20261013T183000

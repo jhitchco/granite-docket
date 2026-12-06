@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dc38b94703c883e089ec@granite-docket
-DTSTAMP:20261103T094527Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Hanover Planning board
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10062026-1342
-DESCRIPTION:Agenda: Planning Board Agenda 10/06/26 (PDF)\nhttps://hanovernh
- .org/AgendaCenter/ViewFile/Agenda/_10062026-1342\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b73cc39bb14f75b51aca@granite-docket
 DTSTAMP:20261103T094526Z
 DTSTART;TZID=America/New_York:20261103T190000

@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:53b9ae392eebe63ad766@granite-docket
-DTSTAMP:20261103T140507Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Goffstown Select board / council
-LOCATION:Goffstown\, NH
-URL:https://www.goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-1588
-DESCRIPTION:Agenda: PDF\nhttps://www.goffstownnh.gov/AgendaCenter/ViewFile/
- Agenda/_10062026-1588\n\nAgenda: Packet\nhttps://goffstownnh.gov/AgendaCen
- ter/ViewFile/Agenda/_10062026-1588?packet=true\n\nMinutes: Oct 6\, 2026 Vi
- llage Pedestrian Bridge Ad Hoc Committee Meeting 09/01/26 Agenda (PDF)\nht
- tps://goffstownnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10062026-1481
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:518b586d565ca8d4f7b3@granite-docket
 DTSTAMP:20261103T140418Z
 DTSTART;TZID=America/New_York:20261007T180000

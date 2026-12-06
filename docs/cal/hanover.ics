@@ -27,30 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6e9266612ee01bdd9a3f@granite-docket
-DTSTAMP:20261103T094524Z
-DTSTART;TZID=America/New_York:20261006T133000
-DURATION:PT2H
-SUMMARY:Hanover Zoning / ZBA
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10062026-1343
-DESCRIPTION:Agenda: MPRC agenda 10/06/26 (PDF)\nhttps://hanovernh.org/Agend
- aCenter/ViewFile/Agenda/_10062026-1343\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dc38b94703c883e089ec@granite-docket
-DTSTAMP:20261103T094527Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Hanover Planning board
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10062026-1342
-DESCRIPTION:Agenda: Planning Board Agenda 10/06/26 (PDF)\nhttps://hanovernh
- .org/AgendaCenter/ViewFile/Agenda/_10062026-1342\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:181645eb3b9cbb24a202@granite-docket
 DTSTAMP:20261123T072718Z
 DTSTART;VALUE=DATE:20261019

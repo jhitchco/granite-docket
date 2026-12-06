@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:46d18f2ca350ddfcd265@granite-docket
-DTSTAMP:20261103T112851Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Dunbarton Oct 6\, 2026 Cemetery Trustees Meeting
-LOCATION:Dunbarton\, NH
-URL:https://www.dunbartonnh.org/AgendaCenter/ViewFile/ArchivedMinutes/_1006
- 2026-184
-DESCRIPTION:Minutes: Oct 6\, 2026 Cemetery Trustees Meeting\nhttps://www.du
- nbartonnh.org/AgendaCenter/ViewFile/ArchivedMinutes/_10062026-184\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:6a4f899cebd84b219c40@granite-docket
-DTSTAMP:20261109T100332Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Dunbarton Budget / CIP
-LOCATION:Dunbarton\, NH
-URL:https://www.dunbartonnh.org/AgendaCenter/ViewFile/Agenda/_10062026-170
-DESCRIPTION:Agenda: Cemetery Trustees Meeting\nhttps://www.dunbartonnh.org/
- AgendaCenter/ViewFile/Agenda/_10062026-170\n\nMinutes: Oct 6\, 2026 Cemete
- ry Trustees Meeting\nhttps://www.dunbartonnh.org/AgendaCenter/ViewFile/Min
- utes/_10062026-170\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9de5b6a6230bfda07798@granite-docket
 DTSTAMP:20261103T112630Z
 DTSTART;TZID=America/New_York:20261008T190000

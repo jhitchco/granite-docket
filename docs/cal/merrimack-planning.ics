@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6feb63fd1d1fcb47f7a6@granite-docket
-DTSTAMP:20261103T093001Z
-DTSTART;TZID=America/New_York:20261006T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Merrimack Planning board
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10062026-358
-DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
- imacknh.gov/AgendaCenter/ViewFile/Agenda/_10062026-358\n\nAgenda: Planning
-  Board Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/Vi
- ewFile/ArchivedAgenda/_10062026-222\n\nMinutes: Oct 6\, 2026 Planning Boar
- d Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFil
- e/Minutes/_10062026-358\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3a66d779fb3fde3ef49a@granite-docket
 DTSTAMP:20261123T070605Z
 DTSTART;TZID=America/New_York:20261020T183000

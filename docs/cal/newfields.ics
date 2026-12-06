@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c09006ffb41ef94bc575@granite-docket
-DTSTAMP:20261130T105639Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Newfields Water & Sewer Minutes Oct 6\, 2026 Water & Sewer Agenda
-LOCATION:Newfields\, NH
-URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Minutes/_10062026-202
-DESCRIPTION:Minutes: Water & Sewer Minutes Oct 6\, 2026 Water & Sewer Agend
- a\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Minutes/_10062026-202
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ca3dda7230ef880f1f30@granite-docket
-DTSTAMP:20261103T121143Z
-DTSTART;TZID=America/New_York:20261006T173000
-DURATION:PT2H
-SUMMARY:Newfields Newfields Village Water & Sewer District Agenda
-LOCATION:Newfields\, NH
-URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10062
- 026-204
-DESCRIPTION:Agenda: Newfields Village Water & Sewer District Agenda\nhttps:
- //www.newfieldsnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10062026-204\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:efe9ac3a980d9dc03c5c@granite-docket
-DTSTAMP:20261103T120512Z
-DTSTART;TZID=America/New_York:20261006T173000
-DURATION:PT2H
-SUMMARY:Newfields Water & Sewer Agenda Oct 6\, 2026 Water & Sewer Agenda
-LOCATION:Newfields\, NH
-URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-202
-DESCRIPTION:Agenda: Water & Sewer Agenda Oct 6\, 2026 Water & Sewer Agenda\
- nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-202\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:601dae152a02887ecbf4@granite-docket
 DTSTAMP:20261103T120824Z
 DTSTART;TZID=America/New_York:20261008T190000

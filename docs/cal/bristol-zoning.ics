@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9a8e03b30e2bd51f1f05@granite-docket
-DTSTAMP:20261103T112746Z
-DTSTART;TZID=America/New_York:20261006T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Bristol Zoning / ZBA
-LOCATION:Bristol\, NH
-URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-241
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://bristolnh.g
- ov/AgendaCenter/ViewFile/Agenda/_10062026-241\n\nAgenda: Zoning Board of A
- djustment Meeting\nhttps://bristolnh.gov/AgendaCenter/ViewFile/ArchivedAge
- nda/_10062026-132\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0a2af554a947c9d9d8bd@granite-docket
 DTSTAMP:20261103T112741Z
 DTSTART;TZID=America/New_York:20261103T180000

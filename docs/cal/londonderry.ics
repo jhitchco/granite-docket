@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2c4919955dd235f67c20@granite-docket
-DTSTAMP:20261103T094945Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10062026-13
- 11?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
- File/Agenda/_10062026-1311?packet=true\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3f8b972a297e6e6885fd@granite-docket
-DTSTAMP:20261103T093945Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Londonderry Utilities Committee Agenda Oct 6\, 2026 Utilities Commi
- ttee Regular Mee
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10062026-13
- 11
-DESCRIPTION:Agenda: Utilities Committee Agenda Oct 6\, 2026 Utilities Commi
- ttee Regular Meeting (No Agenda)\nhttps://www.londonderrynh.gov/AgendaCent
- er/ViewFile/Agenda/_10062026-1311\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:02805df466bf72c27115@granite-docket
 DTSTAMP:20261123T070559Z
 DTSTART;TZID=America/New_York:20261007T190000

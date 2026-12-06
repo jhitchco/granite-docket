@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3324a60a36dfcb7f8dc2@granite-docket
-DTSTAMP:20261103T112824Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Public hearing: New Durham Planning board
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/703/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/703/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/703/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:57aacdb689c43376d046@granite-docket
 DTSTAMP:20261103T112754Z
 DTSTART;TZID=America/New_York:20261020T190000

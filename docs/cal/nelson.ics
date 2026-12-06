@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:181e7ed37a93cde197a3@granite-docket
-DTSTAMP:20261103T124241Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Nelson Town meeting / warrant
-LOCATION:Nelson\, NH
-URL:http://minutes.townofnelson.org/documents/10-6-2026-Selectmens-Minutes-
- Lead-Mine-Road.pdf
-DESCRIPTION:Minutes: 10-6-2026 Selectmen’s Minutes-Lead Mine Road\nhttp:/
- /minutes.townofnelson.org/documents/10-6-2026-Selectmens-Minutes-Lead-Mine
- -Road.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4301539a6c2e51597bf2@granite-docket
 DTSTAMP:20261103T124241Z
 DTSTART;VALUE=DATE:20261007
@@ -272,5 +257,19 @@ URL:http://minutes.townofnelson.org/documents/11-18-2026-Selectmens-Minutes
 DESCRIPTION:Minutes: 11-18-2026 Selectmen’s Minutes\nhttp://minutes.towno
  fnelson.org/documents/11-18-2026-Selectmens-Minutes.pdf\n\nFrom the town's
   posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:995a0c5f3c63c109d264@granite-docket
+DTSTAMP:20261206T115126Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Nelson Select board / council
+LOCATION:Nelson\, NH
+URL:http://minutes.townofnelson.org/documents/12-2-2026-SELECTMENS-AGENDA.p
+ df
+DESCRIPTION:Minutes: 12-2-2026 SELECTMEN’S AGENDA\nhttp://minutes.townofn
+ elson.org/documents/12-2-2026-SELECTMENS-AGENDA.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

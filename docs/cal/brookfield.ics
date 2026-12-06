@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e0faa8d01513ac27e59f@granite-docket
-DTSTAMP:20261123T100314Z
-DTSTART;TZID=America/New_York:20261006T180000
-DURATION:PT2H
-SUMMARY:Brookfield Select board / council
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-152
-DESCRIPTION:Agenda: Select Board Agenda - 10-06-2026\nhttps://www.brookfiel
- dnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-152\n\nMinutes: Oct 6\, 202
- 6 Select Board Agenda - 10-06-2026\nhttps://www.brookfieldnh.gov/AgendaCen
- ter/ViewFile/Minutes/_10062026-152\n\nOther: Rules of Procedure\nhttps://w
- ww.brookfieldnh.gov/DocumentCenter/View/1795/ROP---FINAL--DRAFT-10-6-26\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9aa4b88e6861f04fb452@granite-docket
 DTSTAMP:20261103T124130Z
 DTSTART;TZID=America/New_York:20261007T100000
@@ -303,17 +287,33 @@ DESCRIPTION:Agenda: Planning Board Agenda 11-9-2026\nhttps://www.brookfield
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:eee6237890aef962f915@granite-docket
+DTSTAMP:20261206T115548Z
+DTSTART;TZID=America/New_York:20261110T100000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-178
+DESCRIPTION:Agenda: Select Board Meeting 11-10-26\nhttps://www.brookfieldnh
+ .gov/AgendaCenter/ViewFile/Agenda/_11102026-178\n\nMinutes: Nov 10\, 2026 
+ Select Board Meeting 11-10-26\nhttps://www.brookfieldnh.gov/AgendaCenter/V
+ iewFile/Minutes/_11102026-178\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dc8f44bc2431db05b40f@granite-docket
-DTSTAMP:20261123T100224Z
+DTSTAMP:20261206T115528Z
 DTSTART;TZID=America/New_York:20261112T140000
 DURATION:PT2H
 SUMMARY:Brookfield Select board / council
 LOCATION:Brookfield\, NH
 URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-172
 DESCRIPTION:Agenda: Elected Officials Work Session November 12\, 2026\nhttp
- s://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-172\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
+ s://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-172\n\nMin
+ utes: Nov 12\, 2026 Elected Officials Work Session November 12\, 2026\nhtt
+ ps://www.brookfieldnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-172\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ec692e43d488f8107e53@granite-docket
@@ -343,6 +343,21 @@ DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.brookfieldnh.gov/Agend
  a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:aa0f6928c3fcd087c252@granite-docket
+DTSTAMP:20261206T115518Z
+DTSTART;TZID=America/New_York:20261123T130000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-177
+DESCRIPTION:Agenda: Select Board Special Public Meeting with Bridge Enginee
+ rs 11-23-26\nhttps://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11
+ 232026-177\n\nMinutes: Nov 23\, 2026 Select Board Special Public Meeting w
+ ith Bridge Engineers 11-23-26\nhttps://www.brookfieldnh.gov/AgendaCenter/V
+ iewFile/Minutes/_11232026-177\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1f41517621b731a9bd4f@granite-docket
 DTSTAMP:20261201T115822Z
 DTSTART;TZID=America/New_York:20261201T180000
@@ -353,6 +368,19 @@ URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-175
 DESCRIPTION:Agenda: Select Board Agenda for 12/01/2026\nhttps://www.brookfi
  eldnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-175\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f5950d23b60f70446b02@granite-docket
+DTSTAMP:20261206T115558Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Brookfield Conservation commission
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-176
+DESCRIPTION:Agenda: Conservation Commission Agenda 12-2-2026\nhttps://www.b
+ rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-176\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f47d2634800f91653156@granite-docket

@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:716963f494026ff316dd@granite-docket
-DTSTAMP:20261130T102344Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Fitzwilliam Planning board
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/PB_Agenda_2026-10-06.pdf
-DESCRIPTION:Agenda: PB Agenda - 10/06/26\nhttps://fitzwilliam-nh.gov/vertic
- al/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/PB_Agenda_2026
- -10-06.pdf\n\nMinutes: PB Minutes - 10/06/26\nhttps://fitzwilliam-nh.gov/v
- ertical/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/2026-10-0
- 6_PB_Minutes.pdf\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:57ccddadcea5f3402595@granite-docket
 DTSTAMP:20261103T115941Z
 DTSTART;TZID=America/New_York:20261007T180000

@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2784e4da3003728e554a@granite-docket
-DTSTAMP:20261103T122340Z
-DTSTART;TZID=America/New_York:20261006T090000
-DURATION:PT2H
-SUMMARY:Jackson Planning board
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Jackson-PB-79-E-W
- S-Agenda-10_6_26.pdf
-DESCRIPTION:Agenda: Planning Board 79E Work Session\nhttps://www.jackson-nh
- .gov/wp-content/uploads/2026/10/Jackson-PB-79-E-WS-Agenda-10_6_26.pdf\n\nM
- inutes: Planning Board RSA 79-E subcommittee Minutes\nhttps://www.jackson-
- nh.gov/wp-content/uploads/2026/10/2026-10-Town-of-Jackson-Planning-Board-R
- SA-79-E-subcommittee-Minutes.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:77f42502dff2ae88b388@granite-docket
 DTSTAMP:20261103T122340Z
 DTSTART;TZID=America/New_York:20261007T203000
@@ -285,6 +269,34 @@ URL:https://www.jackson-nh.gov/wp-content/uploads/2026/11/White_Subdivison-
 DESCRIPTION:Notice: Abutter Notice\nhttps://www.jackson-nh.gov/wp-content/u
  ploads/2026/11/White_Subdivison-Abutter-Notice.pdf\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bcd80174c29c52ae6eca@granite-docket
+DTSTAMP:20261206T115149Z
+DTSTART;TZID=America/New_York:20261207T170000
+DURATION:PT2H
+SUMMARY:Jackson Conservation commission
+LOCATION:Jackson\, NH
+URL:https://www.jackson-nh.gov/wp-content/uploads/2026/12/Dec.-7-2026-CC-Ag
+ enda.pdf
+DESCRIPTION:Agenda: CC Agenda\nhttps://www.jackson-nh.gov/wp-content/upload
+ s/2026/12/Dec.-7-2026-CC-Agenda.pdf\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f9d0b843c92a58ca7cf7@granite-docket
+DTSTAMP:20261206T115149Z
+DTSTART;TZID=America/New_York:20261210T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Jackson Planning board
+LOCATION:Jackson\, NH
+URL:https://www.jackson-nh.gov/wp-content/uploads/2026/12/Agenda-12.10.26-R
+ egular-meeting-and-Public-Hearing.pdf
+DESCRIPTION:Agenda: PB meeting agenda & Public Hearing\nhttps://www.jackson
+ -nh.gov/wp-content/uploads/2026/12/Agenda-12.10.26-Regular-meeting-and-Pub
+ lic-Hearing.pdf\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

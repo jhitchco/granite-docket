@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5ab9f7771839f976fb86@granite-docket
-DTSTAMP:20261103T141409Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Bow Select board / council
-LOCATION:Bow\, NH
-URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10062026-2790
-DESCRIPTION:Agenda: PDF\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_100
- 62026-2790\n\nAgenda: Packet\nhttp://bownh.gov/AgendaCenter/ViewFile/Agend
- a/_10062026-2790?packet=true\n\nMinutes: Oct 6\, 2026 Recycling and Solid 
- Waste Committee\nhttp://bownh.gov/AgendaCenter/ViewFile/Minutes/_10062026-
- 2790\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2d65ad2a4195520e9dec@granite-docket
 DTSTAMP:20261103T141314Z
 DTSTART;TZID=America/New_York:20261007T073000

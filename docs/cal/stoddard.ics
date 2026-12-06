@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:65586b75adc02f06468a@granite-docket
-DTSTAMP:20261103T131526Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Stoddard Planning board
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10062026-352
-DESCRIPTION:Agenda: Planning Board Agenda 10/6/2026\nhttps://stoddardnh.org
- /AgendaCenter/ViewFile/Agenda/_10062026-352\n\nAgenda: Planning Board Agen
- da 10/6/2026\nhttps://stoddardnh.org/AgendaCenter/ViewFile/ArchivedAgenda/
- _10062026-227\n\nMinutes: Oct 6\, 2026 — Amended Oct 1\, 2026 8:08 AM Pl
- anning Board Agenda 10/6/2026\nhttps://stoddardnh.org/AgendaCenter/ViewFil
- e/Minutes/_10062026-352\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:74c06b39f576cb896225@granite-docket
 DTSTAMP:20261103T131646Z
 DTSTART;VALUE=DATE:20261013
@@ -381,5 +365,33 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 1\, 2026 Planning Board Agend
  \nAgenda: Planning Board Agenda\nhttps://www.stoddardnh.org/AgendaCenter/V
  iewFile/ArchivedAgenda/_12012026-250\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:31ccb20ae52a80e17057@granite-docket
+DTSTAMP:20261206T115619Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Stoddard School
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12072026-381
+DESCRIPTION:Agenda: Stoddard School Board and SAU 24 Agenda Dec 7\, 2026 St
+ oddard School Board Meeting Agenda 12/7/26\nhttps://www.stoddardnh.org/Age
+ ndaCenter/ViewFile/Agenda/_12072026-381\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:64da869a5dab75040037@granite-docket
+DTSTAMP:20261206T115609Z
+DTSTART;TZID=America/New_York:20261214T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Stoddard Budget / CIP
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-382
+DESCRIPTION:Agenda: Stoddard School Board and SAU 24 Agenda Dec 14\, 2026 S
+ AU 24 Board Meeting and Public Hearing (SAU 24\nhttps://www.stoddardnh.org
+ /AgendaCenter/ViewFile/Agenda/_12142026-382\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

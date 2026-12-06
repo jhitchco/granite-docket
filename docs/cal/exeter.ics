@@ -27,41 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9e6b6adb2bab1fde7348@granite-docket
-DTSTAMP:20261103T093643Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Pairpoint Park Stakeholders Advisory Committee Draft Minutes
-  10-6-26
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/pairpoint_
- park_stakeholders_advisory_committee/meeting/63945/pairpoint_park_stakehol
- ders_advisory_committee_draft_minutes_10-6-26.pdf
-DESCRIPTION:Minutes: Pairpoint Park Stakeholders Advisory Committee Draft M
- inutes 10-6-26\nhttps://www.exeternh.gov/sites/default/files/fileattachmen
- ts/pairpoint_park_stakeholders_advisory_committee/meeting/63945/pairpoint_
- park_stakeholders_advisory_committee_draft_minutes_10-6-26.pdf\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:b13518f17a9f0ef6d104@granite-docket
-DTSTAMP:20261103T093643Z
-DTSTART;TZID=America/New_York:20261006T170000
-DURATION:PT2H
-SUMMARY:Exeter Agenda
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/pairpoint_
- park_stakeholders_advisory_committee/meeting/63945/pairpoint_park_stakehol
- ders_advisory_committee_agenda_10-6-26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/pairpoint_park_stakeholders_advisory_committee/meeting/63945
- /pairpoint_park_stakeholders_advisory_committee_agenda_10-6-26.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:d0879cf86d063d5ec771@granite-docket
 DTSTAMP:20261103T092951Z
 DTSTART;VALUE=DATE:20261007
@@ -1674,6 +1639,21 @@ DESCRIPTION:Minutes: EACMD120426.pdf\nhttps://www.exeternh.gov/sites/defaul
  t/files/archives/Meeting Minutes/Arts/2012/minutes/EACMD120426.pdf\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:310480ce7c6c1da5f713@granite-docket
+DTSTAMP:20261103T093424Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Zoning / ZBA
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/Z
+ ORC/2012/agenda/ZRCAG120626.pdf
+DESCRIPTION:Minutes: ZRCAG120626.pdf\nhttps://www.exeternh.gov/sites/defaul
+ t/files/archives/Meeting Minutes/ZORC/2012/agenda/ZRCAG120626.pdf\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:5c2d4f69f2b230b97e19@granite-docket

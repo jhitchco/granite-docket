@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7d76e042f3e60ce8442b@granite-docket
-DTSTAMP:20261103T095517Z
-DTSTART;TZID=America/New_York:20261006T183000
-DURATION:PT2H
-SUMMARY:Berlin Planning board
-LOCATION:Berlin\, NH
-URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-198
-DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.berlinnh.gov
- /AgendaCenter/ViewFile/Agenda/_10062026-198\n\nMinutes: Oct 6\, 2026 Plann
- ing Board Meeting Agenda\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/M
- inutes/_10062026-198\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0408a49adda9b6704ab0@granite-docket
 DTSTAMP:20261103T095420Z
 DTSTART;TZID=America/New_York:20261014T173000

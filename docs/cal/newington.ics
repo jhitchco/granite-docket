@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a734fca3eb33c58956ee@granite-docket
-DTSTAMP:20261103T131249Z
-DTSTART;TZID=America/New_York:20261006T174500
-DURATION:PT2H
-SUMMARY:Newington Select board / council
-LOCATION:Newington\, NH
-URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-229
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 6\, 2026 BOS Meeting 10-6
- -26\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-22
- 9\n\nMinutes: Board of Selectmen Minutes Oct 6\, 2026 BOS Meeting 10-6-26\
- nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Minutes/_10062026-229\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:995271a1e38bdb79eb0b@granite-docket
 DTSTAMP:20261103T131223Z
 DTSTART;TZID=America/New_York:20261007T163000
@@ -189,7 +174,7 @@ DESCRIPTION:Agenda: Board of Adjustment Agenda Nov 4\, 2026 Board of Fire E
 END:VEVENT
 BEGIN:VEVENT
 UID:302a5f6a07020b6d6566@granite-docket
-DTSTAMP:20261103T131341Z
+DTSTAMP:20261206T115508Z
 DTSTART;TZID=America/New_York:20261109T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Newington Planning board
@@ -198,9 +183,11 @@ URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-238
 DESCRIPTION:Agenda: Planning Board Agenda Nov 9\, 2026 Planning Board Agend
  a\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-238\
  n\nAgenda: Planning Board Agenda Nov 9\, 2026 Planning Board Agenda\nhttps
- ://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-239\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
+ ://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-239\n\nMinut
+ es: Planning Board Minutes Nov 9\, 2026 Planning Board Agenda\nhttps://www
+ .newingtonnh.gov/AgendaCenter/ViewFile/Minutes/_11092026-239\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

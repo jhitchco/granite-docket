@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0df0331aca9b18d99aa6@granite-docket
-DTSTAMP:20261103T114712Z
-DTSTART;TZID=America/New_York:20261006T183000
-DURATION:PT2H
-SUMMARY:Public hearing: New London Zoning / ZBA
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/ZBA_Meeting_Agenda_-_10-06-2026.pdf
-DESCRIPTION:Agenda: Zoning Board of Adjustments Meeting Agenda 10-06-2026\n
- https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB
- 7F549%7D/uploads/ZBA_Meeting_Agenda_-_10-06-2026.pdf\n\nNotice: 10-06-2026
-  ZBA Public Hearing Notice\nhttps://newlondon.nh.gov/vertical/sites/%7B26F
- 9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/10-06-2026_Bar_Harbor_Bank__T
- rust_-_26-05_-_PHN.pdf\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0520e140f471519a67cd@granite-docket
 DTSTAMP:20261103T105452Z
 DTSTART;TZID=America/New_York:20261007T190000

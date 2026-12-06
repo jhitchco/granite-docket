@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e2d369b3e0a836aee93a@granite-docket
-DTSTAMP:20261103T104419Z
-DTSTART;TZID=America/New_York:20261006T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Jaffrey Zoning / ZBA
-LOCATION:Jaffrey\, NH
-URL:https://townofjaffrey.com/AgendaCenter/ViewFile/Agenda/_10062026-289
-DESCRIPTION:Agenda: ZBA Agenda October 6\, 2026\nhttps://townofjaffrey.com/
- AgendaCenter/ViewFile/Agenda/_10062026-289\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:be8d47f62709497357eb@granite-docket
 DTSTAMP:20261130T024423Z
 DTSTART;TZID=America/New_York:20261201T180000

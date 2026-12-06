@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0fcdf32bbc2c71691b4d@granite-docket
-DTSTAMP:20261103T092351Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Packet
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-3003?packe
- t=true
-DESCRIPTION:Agenda: Packet\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Age
- nda/_10062026-3003?packet=true\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2c79cbf75b2a61fe82a2@granite-docket
-DTSTAMP:20261103T092350Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Bedford PDF
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10062026-3003
-DESCRIPTION:Agenda: PDF\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Agenda
- /_10062026-3003\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6a27fc00e7515bad2252@granite-docket
 DTSTAMP:20261116T071125Z
 DTSTART;VALUE=DATE:20261008

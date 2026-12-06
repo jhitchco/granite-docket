@@ -27,40 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8143e091f4efe5b6e8f3@granite-docket
-DTSTAMP:20261103T143838Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Public Comment
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/TAC/10-6-2026+meeting/10-6-
- 2026_tac_pub_comment_2.pdf
-DESCRIPTION:Agenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/
- 2026/TAC/10-6-2026+meeting/10-6-2026_tac_pub_comment_2.pdf\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fa04c813879b098890ce@granite-docket
-DTSTAMP:20261103T143838Z
-DTSTART;TZID=America/New_York:20261006T140000
-DURATION:PT2H
-SUMMARY:Portsmouth Planning board
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/TAC/10-6-2026+meeting/10-6-
- 2026_tac_as.pdf
-DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
- 26/TAC/10-6-2026+meeting/10-6-2026_tac_as.pdf\n\nAgenda: Revised Agenda\nh
- ttps://files.portsmouthnh.gov/agendas/2026/TAC/10-6-2026+meeting/10-6-2026
- _tac_ag_REV.pdf\n\nOther: 140 West Road\nhttps://files.portsmouthnh.gov/fi
- les/planning/apps/WestRd_140/WestRd_140_TAC_10062026.pdf\n\nOther: 64 Brid
- ge Street\nhttps://files.portsmouthnh.gov/files/planning/apps/BridgeSt_64/
- BridgeSt_64_TAC_10062026.pdf\n\nOther: 0 Ledgewood Drive\nhttps://files.po
- rtsmouthnh.gov/files/planning/apps/LedgewoodDr_0/LedgewoodDr_0_TAC_1006202
- 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:62266a660a0dabda6f47@granite-docket
 DTSTAMP:20261123T071719Z
 DTSTART;TZID=America/New_York:20261007T183000

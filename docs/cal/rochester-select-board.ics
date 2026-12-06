@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ca1dfa594f29c2506b20@granite-docket
-DTSTAMP:20261130T214321Z
-DTSTART;VALUE=DATE:20261006
-DTEND;VALUE=DATE:20261007
-TRANSP:TRANSPARENT
-SUMMARY:Rochester Select board / council
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/City-Council__2026-10-06__Regular-City-Council-Meetin
- g.pdf
-DESCRIPTION:Other: City-Council__2026-10-06__Regular-City-Council-Meeting\n
- inbox://Rochester/City-Council__2026-10-06__Regular-City-Council-Meeting.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5a18e2adb769d7c932c5@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;VALUE=DATE:20261007

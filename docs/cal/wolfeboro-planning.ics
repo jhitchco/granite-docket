@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03539c9385508f86787d@granite-docket
-DTSTAMP:20261103T103016Z
-DTSTART;TZID=America/New_York:20261006T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Planning board
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10062026-404
-DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.wolfeboronh.
- us/AgendaCenter/ViewFile/Agenda/_10062026-404\n\nMinutes: Oct 6\, 2026 Pla
- nning Board Meeting Agenda\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFi
- le/Minutes/_10062026-404\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e862c0e8b2b23fd60cb4@granite-docket
 DTSTAMP:20261116T084329Z
 DTSTART;TZID=America/New_York:20261110T190000

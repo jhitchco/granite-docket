@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4a10ed944d75aec49376@granite-docket
-DTSTAMP:20261103T100322Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Epping Select board / council
-LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-162
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.eppingnh.gov/Agend
- aCenter/ViewFile/Agenda/_10072026-162\n\nMinutes: Oct 7\, 2026 Budget Comm
- ittee Agenda\nhttps://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_1007
- 2026-162\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:706e0c7323bb6f61c4e7@granite-docket
 DTSTAMP:20261103T100346Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -201,7 +187,7 @@ DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
 END:VEVENT
 BEGIN:VEVENT
 UID:b311ee16ef69a48e1859@granite-docket
-DTSTAMP:20261116T083907Z
+DTSTAMP:20261207T070200Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20261111
 TRANSP:TRANSPARENT
@@ -209,8 +195,10 @@ SUMMARY:Epping Select board / council
 LOCATION:Epping\, NH
 URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-173
 DESCRIPTION:Agenda: Water & Sewer Meeting\nhttps://www.eppingnh.gov/AgendaC
- enter/ViewFile/Agenda/_11102026-173\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ enter/ViewFile/Agenda/_11102026-173\n\nMinutes: Nov 10\, 2026 Water & Sewe
+ r Meeting\nhttps://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_1110202
+ 6-173\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:36326bf57370e5d1aa35@granite-docket
@@ -320,30 +308,45 @@ DESCRIPTION:Agenda: Water & Sewer Meeting\nhttps://www.eppingnh.gov/AgendaC
 END:VEVENT
 BEGIN:VEVENT
 UID:4b1bfdc57a9aa3542d62@granite-docket
-DTSTAMP:20261130T083336Z
-DTSTART;TZID=America/New_York:20261207T193000
+DTSTAMP:20261207T070140Z
+DTSTART;TZID=America/New_York:20261207T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Epping Select board / council
 LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/DocumentCenter/View/1159/Public-Hearing-12-7-2
- 026
-DESCRIPTION:Notice: CLICK HERE FOR PUBLIC HEARING NOTICE\nhttps://www.eppin
- gnh.gov/DocumentCenter/View/1159/Public-Hearing-12-7-2026\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-181
+DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12072026-181\n\nNotice: CLICK HERE FOR PUBLIC HEARING
+  NOTICE\nhttps://www.eppingnh.gov/DocumentCenter/View/1159/Public-Hearing-
+ 12-7-2026\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:6d865b5c1fc4013d83b7@granite-docket
+DTSTAMP:20261207T070150Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Epping Planning board
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-178
+DESCRIPTION:Agenda: Planning Board Meeting\nhttps://www.eppingnh.gov/Agenda
+ Center/ViewFile/Agenda/_12102026-178\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9a3238cfca7d454166@granite-docket
-DTSTAMP:20261103T100857Z
+DTSTAMP:20261207T070129Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Epping Select board / council
 LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/DocumentCenter/View/1143/Special-Assessment-Di
- strict
-DESCRIPTION:Notice: Additional Info...\nhttps://www.eppingnh.gov/DocumentCe
- nter/View/1143/Special-Assessment-District\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-180
+DESCRIPTION:Agenda: Select Board Public Hearing\nhttps://www.eppingnh.gov/A
+ gendaCenter/ViewFile/Agenda/_12142026-180\n\nNotice: Additional Info...\nh
+ ttps://www.eppingnh.gov/DocumentCenter/View/1143/Special-Assessment-Distri
+ ct\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

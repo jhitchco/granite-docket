@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d3867bcd02f0a1a70d63@granite-docket
-DTSTAMP:20261103T121714Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Select board / council
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10072026-
- 212
-DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
- ile/Agenda/_10072026-212\n\nAgenda: Packet\nhttps://www.townofgraftonnh.co
- m/AgendaCenter/ViewFile/Agenda/_10072026-212?packet=true\n\nMinutes: Oct 7
- \, 2026 Selectmen's Meeting Material (No Agenda)\nhttps://www.townofgrafto
- nnh.com/AgendaCenter/ViewFile/Minutes/_10072026-212\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:12148c8f4b3e2d9c950e@granite-docket
 DTSTAMP:20261103T121932Z
 DTSTART;VALUE=DATE:20261008
@@ -96,6 +79,21 @@ DESCRIPTION:Agenda: Cemetery Trustee Meeting\nhttps://www.townofgraftonnh.c
   Meeting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCente
  r/ViewFile/Minutes/_10142026-218\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:af9ff6980aab31d2b57c@granite-docket
+DTSTAMP:20261207T103525Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:Grafton Select board / council
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_10152026
+ -232
+DESCRIPTION:Minutes: Oct 15\, 2026 Library Trustees Meeting Material (No Ag
+ enda)\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_1015
+ 2026-232\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e7afe383610538eb776c@granite-docket

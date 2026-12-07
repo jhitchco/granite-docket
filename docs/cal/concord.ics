@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:417462e3a94a5ef32591@granite-docket
-DTSTAMP:20261103T092610Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Concord Most Recent Minutes
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=62&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=62&Type=Recent\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:11046d2d766f14bbc5f7@granite-docket
 DTSTAMP:20261103T095211Z
 DTSTART;TZID=America/New_York:20261014T153000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d5f6864b739b403ca8c@granite-docket
-DTSTAMP:20261123T075938Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Windham Planning board
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-3060
-DESCRIPTION:Agenda: Planning Board Meeting / Workshop\nhttps://windhamnh.go
- v/AgendaCenter/ViewFile/Agenda/_10072026-3060\n\nMinutes: Oct 7\, 2026 Pla
- nning Board Meeting / Workshop\nhttps://windhamnh.gov/AgendaCenter/ViewFil
- e/Minutes/_10072026-3060\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f9b368cce2b070dfde82@granite-docket
 DTSTAMP:20261103T135057Z
 DTSTART;TZID=America/New_York:20261021T190000

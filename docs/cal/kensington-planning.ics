@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b2dc969f4a372457657@granite-docket
-DTSTAMP:20261103T120000Z
-DTSTART;TZID=America/New_York:20261007T183000
-DURATION:PT2H
-SUMMARY:Kensington Planning board
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-315
-DESCRIPTION:Agenda: Planning Board Workshop\nhttps://kensingtonnh.gov/Agend
- aCenter/ViewFile/Agenda/_10072026-315\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:be8503c250066d5173d0@granite-docket
 DTSTAMP:20261103T120618Z
 DTSTART;TZID=America/New_York:20261021T183000
@@ -80,7 +68,7 @@ DESCRIPTION:Agenda: Informational Meeting about the Library held at KES at
 END:VEVENT
 BEGIN:VEVENT
 UID:6b20bedfec7ac7eccd0e@granite-docket
-DTSTAMP:20261204T115751Z
+DTSTAMP:20261207T083540Z
 DTSTART;TZID=America/New_York:20261118T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Kensington Planning board
@@ -89,10 +77,12 @@ URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-317
 DESCRIPTION:Agenda: Planning Board Monthly Meeting 2 applications added\nht
  tps://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-317\n\nAgend
  a: Planning Board Monthly Meeting\nhttps://kensingtonnh.gov/AgendaCenter/V
- iewFile/ArchivedAgenda/_11182026-360\n\nMinutes: Nov 18\, 2026 Planning Bo
- ard Monthly Meeting 2 applications added\nhttps://kensingtonnh.gov/AgendaC
- enter/ViewFile/Minutes/_11182026-317\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ iewFile/ArchivedAgenda/_11182026-360\n\nAgenda: Planning Board Monthly Mee
+ ting 2 applications added\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/
+ ArchivedAgenda/_11182026-379\n\nMinutes: Nov 18\, 2026 Planning Board Mont
+ hly Meeting 2 applications added\nhttps://kensingtonnh.gov/AgendaCenter/Vi
+ ewFile/Minutes/_11182026-317\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

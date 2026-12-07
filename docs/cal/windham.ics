@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d5f6864b739b403ca8c@granite-docket
-DTSTAMP:20261123T075938Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Windham Planning board
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-3060
-DESCRIPTION:Agenda: Planning Board Meeting / Workshop\nhttps://windhamnh.go
- v/AgendaCenter/ViewFile/Agenda/_10072026-3060\n\nMinutes: Oct 7\, 2026 Pla
- nning Board Meeting / Workshop\nhttps://windhamnh.gov/AgendaCenter/ViewFil
- e/Minutes/_10072026-3060\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:a1ab0b3848e72f6fecce@granite-docket
-DTSTAMP:20261103T140424Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Windham Budget / CIP
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/DocumentCenter/View/21623/2027-2032-Capital-Impro
- vements-Plan-
-DESCRIPTION:Minutes: 2027-2032 Capital Improvements Plan\nhttps://windhamnh
- .gov/DocumentCenter/View/21623/2027-2032-Capital-Improvements-Plan-\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:76d24818fd29ae1c5e63@granite-docket
 DTSTAMP:20261123T075848Z
 DTSTART;TZID=America/New_York:20261008T190000

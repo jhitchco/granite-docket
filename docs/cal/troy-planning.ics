@@ -26,18 +26,52 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a29ded3fcf4beca51ef7@granite-docket
-DTSTAMP:20261103T121711Z
-DTSTART;TZID=America/New_York:20261007T190000
+UID:5d34f0e9448149997280@granite-docket
+DTSTAMP:20261207T100603Z
+DTSTART;TZID=America/New_York:20261021T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Troy Planning board
 LOCATION:Troy\, NH
 URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
- 5B4%7D/uploads/PB_Meeting_Agenda_10.07.2026.pdf
-DESCRIPTION:Agenda: Planning Board Meeting Agenda 10.07.2026\nhttps://troy.
+ 5B4%7D/uploads/PB_Meeting_Agenda_10.21.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 10.21.2026\nhttps://troy.
  nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
- B_Meeting_Agenda_10.07.2026.pdf\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
+ B_Meeting_Agenda_10.21.2026.pdf\n\nMinutes: Planning Board Meeting Minutes
+  10.21.2026\nhttps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA
+ -1A7C616335B4%7D/uploads/PB_Minutes_10.21.2026_DRAFT_jg.pdf\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d585205f130e601c1549@granite-docket
+DTSTAMP:20261207T100613Z
+DTSTART;TZID=America/New_York:20261104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_11.04.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 11.04.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_11.04.2026.pdf\n\nMinutes: Planning Board Meeting Minutes
+  11.04.2026\nhttps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA
+ -1A7C616335B4%7D/uploads/PB_Minutes_11.4.2026_DRAFT_AI_jg.pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcbc8eaf5d5dd0e51f0@granite-docket
+DTSTAMP:20261207T100533Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_12.02.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 12.02.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_12.02.2026.pdf\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

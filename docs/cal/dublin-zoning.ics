@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a63cfa900cb070456487@granite-docket
+DTSTAMP:20261207T093758Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+TRANSP:TRANSPARENT
+SUMMARY:Dublin Zoning / ZBA
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10212026-261
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 21\, 2026 ZBA Age
+ nda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10212026-2
+ 61\n\nMinutes: Zoning Board of Adjustment Minutes Oct 21\, 2026 ZBA Agenda
+ \nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_10212026-261
+ \n\nMinutes: Oct 21\, 2026 ZBA Agenda\nhttps://www.townofdublin.org/Agenda
+ Center/ViewFile/ArchivedMinutes/_10212026-77\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:411101c8ee0cd564b787@granite-docket
 DTSTAMP:20261201T104907Z
 DTSTART;TZID=America/New_York:20261111T180000

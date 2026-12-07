@@ -26,6 +26,91 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3b51943cc485c1fe04f4@granite-docket
+DTSTAMP:20261207T071043Z
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+TRANSP:TRANSPARENT
+SUMMARY:Marlborough Select board / council
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/BOS meeting minutes/2026-9-30 BOS Meeting
+  Minutes.pdf?t=202610090630220
+DESCRIPTION:Minutes: 2026-9-30 BOS Meeting Minutes.pdf document date 10-09-
+ 2026\nhttps://www.marlboroughnh.gov/BOS meeting minutes/2026-9-30 BOS Meet
+ ing Minutes.pdf?t=202610090630220\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b0e2cee724ce3257c4f2@granite-docket
+DTSTAMP:20261207T071043Z
+DTSTART;TZID=America/New_York:20261014T100000
+DURATION:PT2H
+SUMMARY:Public hearing: Marlborough Select board / council
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-14 BOS Meetin
+ g Agenda.pdf?t=202610131430500
+DESCRIPTION:Agenda: 2026-10-14 BOS Meeting Agenda.pdf document date 10-13-2
+ 026\nhttps://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-14 BOS Meet
+ ing Agenda.pdf?t=202610131430500\n\nMinutes: 2026-10-6 BOS Meeting Minutes
+ .pdf document date 10-14-2026\nhttps://www.marlboroughnh.gov/BOS meeting m
+ inutes/2026-10-6 BOS Meeting Minutes.pdf?t=202610141335500\n\nMinutes: 202
+ 6-10-14 BOS Meeting Minutes.pdf document date 10-21-2026\nhttps://www.marl
+ boroughnh.gov/BOS meeting minutes/2026-10-14 BOS Meeting Minutes.pdf?t=202
+ 610211429520\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b2fdd6343e62524e7bc7@granite-docket
+DTSTAMP:20261207T071042Z
+DTSTART;TZID=America/New_York:20261021T100000
+DURATION:PT2H
+SUMMARY:Marlborough Select board / council
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-21 BOS Meetin
+ g Agenda.pdf?t=202610201241320
+DESCRIPTION:Agenda: 2026-10-21 BOS Meeting Agenda.pdf document date 10-20-2
+ 026\nhttps://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-21 BOS Meet
+ ing Agenda.pdf?t=202610201241320\n\nMinutes: 2026-9-1 BOS Meeting Minutes.
+ pdf document date 10-21-2026\nhttps://www.marlboroughnh.gov/BOS meeting mi
+ nutes/2026-9-1 BOS Meeting Minutes.pdf?t=202610210921550\n\nMinutes: 2026-
+ 10-21 BOS Meeting Minutes.pdf document date 10-28-2026\nhttps://www.marlbo
+ roughnh.gov/BOS meeting minutes/2026-10-21 BOS Meeting Minutes.pdf?t=20261
+ 0281246330\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5f79b60e451545a6701e@granite-docket
+DTSTAMP:20261207T071041Z
+DTSTART;TZID=America/New_York:20261028T100000
+DURATION:PT2H
+SUMMARY:Marlborough Select board / council
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-28 BOS Meetin
+ g Agenda.pdf?t=202610271421110
+DESCRIPTION:Agenda: 2026-10-28 BOS Meeting Agenda.pdf document date 10-27-2
+ 026\nhttps://www.marlboroughnh.gov/BOS Meeting Agendas/2026-10-28 BOS Meet
+ ing Agenda.pdf?t=202610271421110\n\nMinutes: 2026-10-28 BOS Meeting Minute
+ s.pdf document date 11-04-2026\nhttps://www.marlboroughnh.gov/BOS meeting 
+ minutes/2026-10-28 BOS Meeting Minutes.pdf?t=202611041343220\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:588b0f2513ffcda46eab@granite-docket
+DTSTAMP:20261207T071035Z
+DTSTART;TZID=America/New_York:20261102T080000
+DURATION:PT2H
+SUMMARY:Marlborough Select board / council
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/BOS Meeting Agendas/2026-11-3 BOS Meeting
+  Agenda.pdf?t=202611021317560
+DESCRIPTION:Agenda: 2026-11-3 BOS Meeting Agenda.pdf document date 11-02-20
+ 26\nhttps://www.marlboroughnh.gov/BOS Meeting Agendas/2026-11-3 BOS Meetin
+ g Agenda.pdf?t=202611021317560\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:214e38db8bc887cd2978@granite-docket
 DTSTAMP:20261203T115846Z
 DTSTART;TZID=America/New_York:20261110T100000
@@ -46,17 +131,21 @@ DESCRIPTION:Agenda: 2026-11-10 BOS Meeting Agenda document date 11-09-2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:941acccfb421f35c89c5@granite-docket
-DTSTAMP:20261203T115845Z
+DTSTAMP:20261207T071040Z
 DTSTART;TZID=America/New_York:20261118T100000
 DURATION:PT2H
-SUMMARY:Marlborough Select board / council
+SUMMARY:Public hearing: Marlborough Select board / council
 LOCATION:Marlborough\, NH
 URL:https://www.marlboroughnh.gov/BOS Meeting Agendas/2026-11-18 BOS Meetin
  g Agenda.pdf?t=202611171413150
 DESCRIPTION:Agenda: 2026-11-18 BOS Meeting Agenda.pdf document date 11-17-2
  026\nhttps://www.marlboroughnh.gov/BOS Meeting Agendas/2026-11-18 BOS Meet
- ing Agenda.pdf?t=202611171413150\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ ing Agenda.pdf?t=202611171413150\n\nMinutes: 2026-11-18 BOS Meeting Minute
+ s.pdf document date 12-04-2026\nhttps://www.marlboroughnh.gov/BOS meeting 
+ minutes/2026-11-18 BOS Meeting Minutes.pdf?t=202612040722510\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:671899522ab5c54d93d8@granite-docket

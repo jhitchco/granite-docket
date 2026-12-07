@@ -26,8 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2ba450a59a355eecc76b@granite-docket
+DTSTAMP:20261207T090546Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Historic district
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/HDC mins 10.20.26.docx?t=202610291233130
+DESCRIPTION:Minutes: 10/20/26 Regular Meeting Agenda Minutes\nhttps://sandw
+ ichnh.org/HDC mins 10.20.26.docx?t=202610291233130\n\nMinutes: 10/20/26 Re
+ gular Meeting Agenda Minutes\nhttps://sandwichnh.org/2026-10-20 HDC agenda
+ .docx?t=202610280844030\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dc522b26a9ba644d0efd@granite-docket
-DTSTAMP:20261201T115011Z
+DTSTAMP:20261207T090545Z
 DTSTART;VALUE=DATE:20261117
 DTEND;VALUE=DATE:20261118
 TRANSP:TRANSPARENT
@@ -35,7 +50,9 @@ SUMMARY:Sandwich Historic district
 LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/2026-11-17 HDC agenda.pdf?t=202611161539270
 DESCRIPTION:Agenda: 11/17/26 Regular Meeting Agenda\nhttps://sandwichnh.org
- /2026-11-17 HDC agenda.pdf?t=202611161539270\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ /2026-11-17 HDC agenda.pdf?t=202611161539270\n\nMinutes: 11/17/26 Regular 
+ Meeting Agenda Minutes\nhttps://sandwichnh.org/HDC mins 11.17.2026.pdf?t=2
+ 02612011449340\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 END:VCALENDAR

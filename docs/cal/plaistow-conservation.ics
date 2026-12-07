@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Loudon Budget / CIP
-X-WR-CALDESC:Budget / CIP meetings in Loudon\, NH.
+X-WR-CALNAME:Plaistow Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Plaistow\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,16 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:94ff46fbfc97858b3d45@granite-docket
-DTSTAMP:20261103T125723Z
-DTSTART;TZID=America/New_York:20261007T174500
+UID:b23c064230b552034268@granite-docket
+DTSTAMP:20261207T074059Z
+DTSTART;TZID=America/New_York:20261210T180000
 DURATION:PT2H
-SUMMARY:Loudon Budget / CIP
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10072026-209
-DESCRIPTION:Agenda: Maxfield Public Library Agenda Oct 7\, 2026 Board of Tr
- ustees Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_100
- 72026-209\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+SUMMARY:Plaistow Conservation commission
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12102026-322
+DESCRIPTION:Agenda: ConCom Meeting Agenda\nhttps://www.plaistow.com/AgendaC
+ enter/ViewFile/Agenda/_12102026-322\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

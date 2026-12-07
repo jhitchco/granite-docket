@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:787b821c55736d32286e@granite-docket
+DTSTAMP:20261207T084302Z
+DTSTART;TZID=America/New_York:20261015T183000
+DURATION:PT2H
+SUMMARY:Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
+ nda 10-15-26.pdf?t=202610151321060
+DESCRIPTION:Agenda: PB Agenda 10-15-26 document _recordid 2000\nhttps://www
+ .plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 10-15-26.p
+ df?t=202610151321060\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4d20c676787e57c3dc4e@granite-docket
 DTSTAMP:20261205T115530Z
 DTSTART;TZID=America/New_York:20261105T183000

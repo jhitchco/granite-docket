@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9aa4b88e6861f04fb452@granite-docket
-DTSTAMP:20261103T124130Z
-DTSTART;TZID=America/New_York:20261007T100000
-DURATION:PT2H
-SUMMARY:Brookfield Select board / council
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-154
-DESCRIPTION:Agenda: Conservation Commission Agenda 10-7-2026\nhttps://www.b
- rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-154\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c1a1b8ad2960e27dbc1c@granite-docket
 DTSTAMP:20261123T100424Z
 DTSTART;TZID=America/New_York:20261012T180000
@@ -87,6 +75,19 @@ DESCRIPTION:Agenda: Heritage Commission Agenda\nhttps://www.brookfieldnh.go
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:a290451d0ce85670d0ca@granite-docket
+DTSTAMP:20261207T111316Z
+DTSTART;TZID=America/New_York:20261014T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1014
+ 2026-65
+DESCRIPTION:Agenda: Heritage Commission Agenda\nhttps://www.brookfieldnh.go
+ v/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-65\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1e0e36a0154cdcd6aa56@granite-docket
 DTSTAMP:20261123T100404Z
 DTSTART;TZID=America/New_York:20261019T100000
@@ -117,7 +118,7 @@ DESCRIPTION:Agenda: Agenda SB for 10-20-2026\nhttps://www.brookfieldnh.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c08fd859f31fbc74b8f@granite-docket
-DTSTAMP:20261123T100254Z
+DTSTAMP:20261207T110725Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 TRANSP:TRANSPARENT
@@ -127,9 +128,24 @@ URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-174
 DESCRIPTION:Agenda: Select Board Meeting 10-22-2026\nhttps://www.brookfield
  nh.gov/AgendaCenter/ViewFile/Agenda/_10222026-174\n\nMinutes: Oct 22\, 202
  6 Select Board Meeting 10-22-2026\nhttps://www.brookfieldnh.gov/AgendaCent
- er/ViewFile/Minutes/_10222026-174\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+ er/ViewFile/Minutes/_10222026-174\n\nMinutes: Oct 22\, 2026 Cemetery Trust
+ ees Meeting 10-22-2026\nhttps://www.brookfieldnh.gov/AgendaCenter/ViewFile
+ /Minutes/_10222026-179\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d29c2e463ff7f0a5dbb0@granite-docket
+DTSTAMP:20261207T110715Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+TRANSP:TRANSPARENT
+SUMMARY:Brookfield Cemetery Trustees Meeting 10-22-2026
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-179
+DESCRIPTION:Agenda: Cemetery Trustees Meeting 10-22-2026\nhttps://www.brook
+ fieldnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-179\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:308008724ed58a5bd6a7@granite-docket
@@ -242,6 +258,20 @@ DESCRIPTION:Agenda: Brookfield Heritage Commission Meeting November 4\, 202
  026-159\n\nAgenda: Conservation Commission Agenda 11-4-2026\nhttps://www.b
  rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-167\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:56e3e469cf8e630fe81a@granite-docket
+DTSTAMP:20261207T111246Z
+DTSTART;TZID=America/New_York:20261104T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1104
+ 2026-64
+DESCRIPTION:Agenda: Brookfield Heritage Commission Meeting 11-4-2026\nhttps
+ ://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-64\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c4db23033e8bb41617da@granite-docket
@@ -381,6 +411,18 @@ URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-176
 DESCRIPTION:Agenda: Conservation Commission Agenda 12-2-2026\nhttps://www.b
  rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-176\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:62c601a0744f5d3d37ce@granite-docket
+DTSTAMP:20261207T110735Z
+DTSTART;TZID=America/New_York:20261209T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-180
+DESCRIPTION:Agenda: Heritage Commission Meeting 12-9-2026\nhttps://www.broo
+ kfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-180\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f47d2634800f91653156@granite-docket

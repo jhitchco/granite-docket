@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:7caff5c28652b92bd867@granite-docket
+DTSTAMP:20261207T080722Z
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hancock Planning board
+LOCATION:Hancock\, NH
+URL:https://www.hancocknh.org/Documents/Boards Committees/N to Z/Planning B
+ oard/Applications/2026/SUBDIVISION PLANS 10-30-26.pdf?t=202611231220400
+DESCRIPTION:Notice: Davis Application for Subdivision Approval - Subdivisio
+ n Plans document seq 12.02 Public Hearing - D\nhttps://www.hancocknh.org/D
+ ocuments/Boards Committees/N to Z/Planning Board/Applications/2026/SUBDIVI
+ SION PLANS 10-30-26.pdf?t=202611231220400\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:374cbe92fc02f9f678c3@granite-docket
 DTSTAMP:20261204T115335Z
 DTSTART;VALUE=DATE:20261104

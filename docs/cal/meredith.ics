@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d7065f534434b17efded@granite-docket
-DTSTAMP:20261103T101424Z
-DTSTART;TZID=America/New_York:20261007T160000
-DURATION:PT2H
-SUMMARY:Meredith Budget / CIP
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1421
-DESCRIPTION:Agenda: CIP Advisory Committee Agenda Oct 7\, 2026 Fall deliber
- ations for upcoming capital projects and purch\nhttps://www.meredithnh.gov
- /AgendaCenter/ViewFile/Agenda/_10072026-1421\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f053228c139144535b2e@granite-docket
 DTSTAMP:20261103T102114Z
 DTSTART;TZID=America/New_York:20261008T183000
@@ -398,6 +385,20 @@ DESCRIPTION:Minutes: Waukewan Watershed Advisory Committee Minutes Dec 1\,
  s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:6a10a0226bb5930d20c7@granite-docket
+DTSTAMP:20261207T071051Z
+DTSTART;TZID=America/New_York:20261201T090000
+DURATION:PT2H
+SUMMARY:Meredith Waukewan Watershed Advisory Committee
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_120120
+ 26-590
+DESCRIPTION:Agenda: Waukewan Watershed Advisory Committee\nhttps://www.mere
+ dithnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12012026-590\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
 UID:8c81e67e32f13b02d517@granite-docket
 DTSTAMP:20261130T024323Z
 DTSTART;TZID=America/New_York:20261201T090000
@@ -425,6 +426,19 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 1\, 2026 Zoning A
  k the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4bed60561ead92189d42@granite-docket
+DTSTAMP:20261207T070016Z
+DTSTART;TZID=America/New_York:20261203T190000
+DURATION:PT2H
+SUMMARY:Meredith Conservation commission
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-1450
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 3\, 2026 Conservatio
+ n Commission Agenda\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agen
+ da/_12032026-1450\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:20ca1988a31a39fba922@granite-docket
 DTSTAMP:20261130T025103Z
 DTSTART;TZID=America/New_York:20261208T190000
@@ -437,6 +451,35 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026 Meredith Planning Bo
  6\n\nAgenda: Meredith Planning Board\nhttps://www.meredithnh.gov/AgendaCen
  ter/ViewFile/ArchivedAgenda/_12082026-588\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bbc5d35d5fcee13183a8@granite-docket
+DTSTAMP:20261207T070026Z
+DTSTART;TZID=America/New_York:20261208T090000
+DURATION:PT2H
+SUMMARY:Meredith Village Pathway Committee Agenda Dec 8\, 2026 Meredith Vil
+ lage Pathways
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1449
+DESCRIPTION:Agenda: Village Pathway Committee Agenda Dec 8\, 2026 Meredith 
+ Village Pathways Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile
+ /Agenda/_12082026-1449\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef8f3c6c8902ece3f0d8@granite-docket
+DTSTAMP:20261207T071431Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Meredith Zoning / ZBA
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/DocumentCenter/View/2484/Proposed-Zoning-Ame
+ ndments
+DESCRIPTION:Other: The Planning Board will be reviewing proposed zoning ame
+ ndments. Click here to review\nhttps://www.meredithnh.gov/DocumentCenter/V
+ iew/2484/Proposed-Zoning-Amendments\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d990f60dfda2d7a0c873@granite-docket

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d9bfb1ee33eb3c701600@granite-docket
-DTSTAMP:20261103T120702Z
-DTSTART;TZID=America/New_York:20261007T170000
-DURATION:PT2H
-SUMMARY:Bradford Energy committee
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/413/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /413/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/bradford-nh/agendas/413/pdf_packet/get_agenda_document_link\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:aaf537a61d26bc536ac8@granite-docket
 DTSTAMP:20261103T120702Z
 DTSTART;VALUE=DATE:20261013

@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:83d216824884e735fdd5@granite-docket
+DTSTAMP:20261207T080751Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Hancock Conservation commission
+LOCATION:Hancock\, NH
+URL:https://www.hancocknh.org/Documents/Boards Committees/A to M/Conservati
+ on Commission/Minutes/2026/Hancock Conservation Commission Minutes – Oct
+ . 20, 2026(1).pdf?t=202611180804460
+DESCRIPTION:Minutes: Regular Meeting document seq 0.00 October 20\, 2026\nh
+ ttps://www.hancocknh.org/Documents/Boards Committees/A to M/Conservation C
+ ommission/Minutes/2026/Hancock Conservation Commission Minutes – Oct. 20
+ \, 2026(1).pdf?t=202611180804460\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:e9191c71878ebbc395ba@granite-docket
 DTSTAMP:20261204T115407Z
 DTSTART;VALUE=DATE:20261117

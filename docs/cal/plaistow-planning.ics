@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3398b2d8d975dc32f497@granite-docket
-DTSTAMP:20261103T104513Z
-DTSTART;TZID=America/New_York:20261007T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Plaistow Planning board
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10072026-292
-DESCRIPTION:Agenda: Planning Board Meeting\nhttps://www.plaistow.com/Agenda
- Center/ViewFile/Agenda/_10072026-292\n\nNotice: October 7\nhttps://www.pla
- istow.com/DocumentCenter/View/4541/October-7\n\nMinutes: Oct 7\, 2026 Plan
- ning Board Meeting\nhttps://www.plaistow.com/AgendaCenter/ViewFile/Minutes
- /_10072026-292\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c3451bb51a4ea0efbe9b@granite-docket
 DTSTAMP:20261103T102303Z
 DTSTART;TZID=America/New_York:20261021T183000

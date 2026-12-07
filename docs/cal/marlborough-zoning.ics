@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:2ca3fe9956be0c6ef906@granite-docket
+DTSTAMP:20261207T071106Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Marlborough Zoning / ZBA
+LOCATION:Marlborough\, NH
+URL:https://www.marlboroughnh.gov/Documents/Departments/Recycling Transfer 
+ Center/2026-10-22 Current Fee Schedule.pdf?t=202610220740080
+DESCRIPTION:Notice: Land Use Fees\nhttps://www.marlboroughnh.gov/Documents/
+ Departments/Recycling Transfer Center/2026-10-22 Current Fee Schedule.pdf?
+ t=202610220740080\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:b59445c3520c57b78534@granite-docket
 DTSTAMP:20261203T115849Z
 DTSTART;VALUE=DATE:20261104

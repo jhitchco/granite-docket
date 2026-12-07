@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5809c205f036f13cf6d9@granite-docket
-DTSTAMP:20261109T084356Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Brookline 10/07/26 Regular Meeting Agenda Minutes
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Community Residents/Recreation Co
- mmission/October_6_2026_rec_comm_minutes.docx?t=202611051257230
-DESCRIPTION:Minutes: 10/07/26 Regular Meeting Agenda Minutes\nhttps://www.b
- rooklinenh.gov/Documents/Community Residents/Recreation Commission/October
- _6_2026_rec_comm_minutes.docx?t=202611051257230\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:85711dae84fae02ac35c@granite-docket
-DTSTAMP:20261103T125805Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Brookline 10/07/26 Regular Meeting Agenda
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Community Residents/Recreation Co
- mmission/Oct 7,2026 agenda.docx?t=202610082305420
-DESCRIPTION:Agenda: 10/07/26 Regular Meeting Agenda\nhttps://www.brooklinen
- h.gov/Documents/Community Residents/Recreation Commission/Oct 7\,2026 agen
- da.docx?t=202610082305420\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7691fe8c075de1fcf8c0@granite-docket
 DTSTAMP:20261109T084544Z
 DTSTART;VALUE=DATE:20261008
@@ -178,6 +149,23 @@ DESCRIPTION:Agenda: 10/14/26 Agenda\nhttps://www.brooklinenh.gov/Documents/
  Government/Boards and Committees/Zoning Board of Adjustment/2026.10.14 ZBA
   Agenda Case 472.pdf?t=202610281515590\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc88f3bc426e06116d99@granite-docket
+DTSTAMP:20261207T070357Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Brookline 10/14/26 MPMC Meeting Agenda Minutes
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Melendy Pond Management Committee/Agenda and Minutes/2026/October 14 2026 
+ MPMC Minutes.pdf?t=202611301129030
+DESCRIPTION:Minutes: 10/14/26 MPMC Meeting Agenda Minutes\nhttps://www.broo
+ klinenh.gov/Documents/Government/Boards and Committees/Melendy Pond Manage
+ ment Committee/Agenda and Minutes/2026/October 14 2026 MPMC Minutes.pdf?t=
+ 202611301129030\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ede4de120b1c68b3df30@granite-docket
@@ -608,6 +596,64 @@ DESCRIPTION:Agenda: 11/24/26 MPMC Meeting Agenda\nhttps://www.brooklinenh.g
  d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0a7ec635a3d88a360ce7@granite-docket
+DTSTAMP:20261207T070248Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Planning board
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Planning Board/Other Docs/2027 ZO/Definitions.2026.11.30.pdf?t=20261203153
+ 7170
+DESCRIPTION:Other: Proposed changes to Section 200.00 - for Dec 3\, 2026\nh
+ ttps://www.brooklinenh.gov/Documents/Government/Boards and Committees/Plan
+ ning Board/Other Docs/2027 ZO/Definitions.2026.11.30.pdf?t=202612031537170
+ \n\nOther: Model Ordinance alternative\nhttps://www.brooklinenh.gov/Docume
+ nts/Government/Boards and Committees/Planning Board/Other Docs/2027 ZO/Chi
+ ld Care Ordinance.11.30.2026 - from model.pdf?t=202612031557120\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
+UID:7206200f2f32191f0bfa@granite-docket
+DTSTAMP:20261207T070246Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Brookline Planning board
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Planning Board/Other Docs/2027 ZO/Section 1100.2026.12.01.pdf?t=2026120315
+ 40080
+DESCRIPTION:Other: Proposed changes to Section 1100.00 - updated\nhttps://w
+ ww.brooklinenh.gov/Documents/Government/Boards and Committees/Planning Boa
+ rd/Other Docs/2027 ZO/Section 1100.2026.12.01.pdf?t=202612031540080\n\nOth
+ er: Proposed changes to Section 1500.00 - updated\nhttps://www.brooklinenh
+ .gov/Documents/Government/Boards and Committees/Planning Board/Other Docs/
+ 2027 ZO/Section 1500 - Open Space SD.2026.12.01.pdf?t=202612031543170\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8e09f0239a87b8ef7ec9@granite-docket
+DTSTAMP:20261207T070248Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Zoning / ZBA
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Planning Board/Other Docs/Child Care Changes.2026.12.02 - updates only.pdf
+ ?t=202612031549350
+DESCRIPTION:Other: Changes to child care businesses across multiple Zoning 
+ Ordinance Section - updated\nhttps://www.brooklinenh.gov/Documents/Governm
+ ent/Boards and Committees/Planning Board/Other Docs/Child Care Changes.202
+ 6.12.02 - updates only.pdf?t=202612031549350\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f1556615123daf3ff741@granite-docket
 DTSTAMP:20261109T084355Z
 DTSTART;TZID=America/New_York:20261202T180000
@@ -636,6 +682,38 @@ DESCRIPTION:Minutes: 12/03/26 Agenda\nhttps://www.brooklinenh.gov/Documents
  /Government/Boards and Committees/Planning Board/Agenda and Minutes/2026/2
  026.12.03 Agenda.docx.pdf?t=202611301247190\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3251a9c745a4cdf8d0a@granite-docket
+DTSTAMP:20261207T070340Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Zoning / ZBA
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Cemetery Trustees/Agenda and Minutes/2026/Agendas/Cemetery Trustees Agenda
+  2026 12 04.pdf?t=202612022102260
+DESCRIPTION:Minutes: 12/04/26 Agenda\nhttps://www.brooklinenh.gov/Documents
+ /Government/Boards and Committees/Cemetery Trustees/Agenda and Minutes/202
+ 6/Agendas/Cemetery Trustees Agenda 2026 12 04.pdf?t=202612022102260\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fd6db27abada0622c5a7@granite-docket
+DTSTAMP:20261207T070655Z
+DTSTART;TZID=America/New_York:20261204T170000
+DURATION:PT2H
+SUMMARY:Brookline Budget / CIP
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Departments/Public Wor
+ ks Department/SRLD/Agendas/2026/121026 Agenda.pdf?t=202612041016150
+DESCRIPTION:Agenda: SRLD Meeting Agenda document date 12-04-2026 December 1
+ 0\, 2026\nhttps://www.brooklinenh.gov/Documents/Government/Departments/Pub
+ lic Works Department/SRLD/Agendas/2026/121026 Agenda.pdf?t=202612041016150
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9764521d85668c7ed804@granite-docket

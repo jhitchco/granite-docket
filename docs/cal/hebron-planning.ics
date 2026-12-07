@@ -26,40 +26,30 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b32d33fc78771864c1d@granite-docket
-DTSTAMP:20261103T124845Z
-DTSTART;TZID=America/New_York:20261007T170000
-DURATION:PT2H
-SUMMARY:Hebron Planning board
-LOCATION:Hebron\, NH
-URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-153
-DESCRIPTION:Agenda: Planning Board Meting Agenda\nhttps://hebronnh.gov/Agen
- daCenter/ViewFile/Agenda/_10072026-153\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c4656b64c3b8d1cb45aa@granite-docket
-DTSTAMP:20261103T124845Z
+DTSTAMP:20261207T114526Z
 DTSTART;TZID=America/New_York:20261104T170000
 DURATION:PT2H
-SUMMARY:Hebron Planning board
+SUMMARY:Public hearing: Hebron Planning board
 LOCATION:Hebron\, NH
 URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-161
 DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://hebronnh.gov/Age
- ndaCenter/ViewFile/Agenda/_11042026-161\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+ ndaCenter/ViewFile/Agenda/_11042026-161\n\nNotice: HPB Decision Camp Wicos
+ uta (11-4-2026)\nhttps://hebronnh.gov/DocumentCenter/View/1703/HPB_NOD_Wic
+ osuta-11-4-2026\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:d04c527905a82901c8a7@granite-docket
-DTSTAMP:20261201T115604Z
+DTSTAMP:20261207T112456Z
 DTSTART;TZID=America/New_York:20261202T170000
 DURATION:PT2H
 SUMMARY:Hebron Planning board
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-169
-DESCRIPTION:Agenda: Planning Board Agenda Dec 2\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12022026
- -169\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-169
+DESCRIPTION:Agenda: Planning Board Meeting Agenda-CANCELED\nhttps://hebronn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12022026-169\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,64 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2bc6580839990a9afab4@granite-docket
-DTSTAMP:20261103T112737Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Road Study Committee Agenda Oct 7\, 2026 Road Study Commit
- tee Meeting -
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-310
-DESCRIPTION:Minutes: Road Study Committee Agenda Oct 7\, 2026 Road Study Co
- mmittee Meeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/V
- iewFile/Agenda/_10072026-310\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:4cdaa2d961de2129786f@granite-docket
-DTSTAMP:20261103T113419Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Budget / CIP
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-310?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10072026-310?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:643834f32a40d836990a@granite-docket
-DTSTAMP:20261130T041614Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Packet
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100720
- 26-164?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/ArchivedAgenda/_10072026-164?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7739ff0fc35ee3092e90@granite-docket
-DTSTAMP:20261130T041604Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Road Study Committee Meeting - Minutes Draft
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100720
- 26-164
-DESCRIPTION:Minutes: Road Study Committee Meeting - Minutes Draft\nhttps://
- www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-164\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:396205f3a3edf973eb86@granite-docket
 DTSTAMP:20261130T040804Z
 DTSTART;VALUE=DATE:20261013
@@ -195,8 +137,22 @@ DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
  ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:7442db5bbfc1925f9167@granite-docket
+DTSTAMP:20261207T084904Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Packet
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-326?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_10272026-326?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:998c56ac8e224272b30d@granite-docket
-DTSTAMP:20261116T101146Z
+DTSTAMP:20261207T084434Z
 DTSTART;TZID=America/New_York:20261027T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Tamworth Select board / council
@@ -204,10 +160,14 @@ LOCATION:Tamworth\, NH
 URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-308
 DESCRIPTION:Agenda: Select Board Agenda Oct 27\, 2026 Select Board Meeting 
  Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-
- 308\n\nMinutes: Select Board Minutes Oct 27\, 2026 Select Board Meeting Ag
- enda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Minutes/_10272026-3
- 08\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 308\n\nMinutes: Select Board Agenda Oct 27\, 2026 Select Board Nonpublic M
+ eeting - Minutes Approved\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_10272026-326\n\nMinutes: Select Board Minutes Oct 27\, 2026 Sele
+ ct Board Meeting Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/
+ Minutes/_10272026-308\n\nMinutes: Select Board Minutes Oct 27\, 2026 Selec
+ t Board Nonpublic Meeting - Minutes Approved\nhttps://www.tamworthnh.gov/A
+ gendaCenter/ViewFile/Minutes/_10272026-326\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

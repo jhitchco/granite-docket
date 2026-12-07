@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dd17525b12277779f0ee@granite-docket
-DTSTAMP:20261103T111950Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Select board / council
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1007202
- 6-488
-DESCRIPTION:Minutes: Oct 7\, 2026 Cemetery Trustee Committee Regular Meetin
- g Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10072026-488\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:10acc36a5b36d498140a@granite-docket
 DTSTAMP:20261123T085619Z
 DTSTART;VALUE=DATE:20261019
@@ -73,7 +58,7 @@ DESCRIPTION:Agenda: Selectboard Regular Meeting Agenda\nhttps://www.canaann
 END:VEVENT
 BEGIN:VEVENT
 UID:b3bc8c3097a69082d0f4@granite-docket
-DTSTAMP:20261204T115312Z
+DTSTAMP:20261207T084206Z
 DTSTART;TZID=America/New_York:20261117T163000
 DURATION:PT2H
 SUMMARY:Canaan Select board / council
@@ -84,8 +69,10 @@ DESCRIPTION:Agenda: Special Selectboard Meeting Agenda\nhttps://www.canaann
  board Meeting Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Archi
  vedAgenda/_11172026-517\n\nMinutes: Nov 17\, 2026 Special Selectboard Meet
  ing Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Minutes/_111720
- 26-500\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ 26-500\n\nMinutes: Nov 17\, 2026 Special Selectboard Meeting Agenda\nhttps
+ ://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11172026-523\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:97a60c78a6ba144e3010@granite-docket
@@ -100,5 +87,17 @@ DESCRIPTION:Agenda: Selectboard Regular Meeting Agenda\nhttps://www.canaann
  Selectboard Regular Meeting Agenda\nhttps://www.canaannh.gov/AgendaCenter/
  ViewFile/Minutes/_12012026-508\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9ada4c8ed13afb4598c6@granite-docket
+DTSTAMP:20261207T082805Z
+DTSTART;TZID=America/New_York:20261208T170000
+DURATION:PT2H
+SUMMARY:Canaan Select board / council
+LOCATION:Canaan\, NH
+URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_12082026-512
+DESCRIPTION:Agenda: Selectboard Non-Public Meeting Agenda\nhttps://www.cana
+ annh.gov/AgendaCenter/ViewFile/Agenda/_12082026-512\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

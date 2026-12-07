@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:506fc56c3dcb2392a279@granite-docket
-DTSTAMP:20261103T113538Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Plainfield Select board / council
-LOCATION:Plainfield\, NH
-URL:https://www.plainfieldnh.gov/docview.aspx?doctype=minuteDoc&docid=13393
-DESCRIPTION:Minutes: Minutes\nhttps://www.plainfieldnh.gov/docview.aspx?doc
- type=minuteDoc&docid=13393\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a3e527ec16425991f098@granite-docket
 DTSTAMP:20261103T113725Z
 DTSTART;TZID=America/New_York:20261012T180000
@@ -102,6 +89,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
  pe=agendaDoc&docid=13399\n\nMinutes: Minutes\nhttps://www.plainfieldnh.gov
  /docview.aspx?doctype=minuteDoc&docid=13399\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:94bd5d7e05301aeb0bba@granite-docket
+DTSTAMP:20261207T071142Z
+DTSTART;TZID=America/New_York:20261021T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Plainfield Conservation commission
+LOCATION:Plainfield\, NH
+URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13428
+DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
+ pe=agendaDoc&docid=13428\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:d45bd5731f9b0e25cd1b@granite-docket

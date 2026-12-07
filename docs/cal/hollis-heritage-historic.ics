@@ -26,8 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:70eac6b34bd00016c2e4@granite-docket
+DTSTAMP:20261207T070216Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392
+DESCRIPTION:Minutes: Oct 8\, 2026 Agricultural Commission Meeting No Agenda
+ \nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
 UID:fd1aea7d7edabd06bebc@granite-docket
-DTSTAMP:20261123T083211Z
+DTSTAMP:20261207T071250Z
 DTSTART;TZID=America/New_York:20261105T190000
 DURATION:PT2H
 SUMMARY:Hollis Historic district
@@ -36,7 +50,36 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-198
 DESCRIPTION:Agenda: Historic District Commission Meeting (PDF)\nhttps://hol
  lisnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-198\n\nMinutes: N
  ov 5\, 2026 Historic District Commission Meeting (PDF)\nhttps://hollisnh.g
- ov/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-198\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-198\n\nMinutes: Nov 5\,
+  2026 Historic District Commission Meeting (PDF)\nhttps://hollisnh.gov/Age
+ ndaCenter/ViewFile/ArchivedMinutes/_11052026-206\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bd592d8e69c9aaa62cff@granite-docket
+DTSTAMP:20261207T070447Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-395
+DESCRIPTION:Minutes: Nov 24\, 2026 Heritage Commission Meeting (PDF)\nhttps
+ ://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-395\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6c66dc153c3c0a5380d7@granite-docket
+DTSTAMP:20261207T070538Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-384
+DESCRIPTION:Minutes: Dec 3\, 2026 Historic District Commission Meeting (PDF
+ )\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-384\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 END:VCALENDAR

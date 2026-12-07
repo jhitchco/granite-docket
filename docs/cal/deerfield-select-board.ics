@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5aaeb3842e16a2f5202d@granite-docket
-DTSTAMP:20261103T104716Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Deerfield Select board / council
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-410
-DESCRIPTION:Agenda: Solid Waste Committee Agenda\nhttps://deerfieldnh.gov/A
- gendaCenter/ViewFile/Agenda/_10072026-410\n\nMinutes: Oct 7\, 2026 Solid W
- aste Committee Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Minut
- es/_10072026-410\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fed4cab243b6bdc2cbda@granite-docket
 DTSTAMP:20261103T105136Z
 DTSTART;TZID=America/New_York:20261013T173000
@@ -212,7 +198,7 @@ DESCRIPTION:Agenda: Municipal Budget Committee Meeting\nhttps://deerfieldnh
 END:VEVENT
 BEGIN:VEVENT
 UID:23b2b2c809317a07def2@granite-docket
-DTSTAMP:20261116T085304Z
+DTSTAMP:20261207T070844Z
 DTSTART;TZID=America/New_York:20261116T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Deerfield Select board / council
@@ -221,8 +207,11 @@ URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11162026-439
 DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://deerfieldnh.gov/Agen
  daCenter/ViewFile/Agenda/_11162026-439\n\nAgenda: Board of Selectmen Publi
  c Hearing: Cable Franchise Agreement\nhttps://deerfieldnh.gov/AgendaCenter
- /ViewFile/Agenda/_11162026-432\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
+ /ViewFile/Agenda/_11162026-432\n\nMinutes: Nov 16\, 2026 Board of Selectme
+ n Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Minutes/_11162026-
+ 439\n\nMinutes: Nov 16\, 2026 Board of Selectmen Agenda\nhttps://deerfield
+ nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11162026-212\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -251,16 +240,43 @@ DESCRIPTION:Agenda: Heritage Commission: A Gift From Past Generations - Tow
  te for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:9aa45a04fd6e65d767e7@granite-docket
+DTSTAMP:20261207T070101Z
+DTSTART;TZID=America/New_York:20261130T173000
+DURATION:PT2H
+SUMMARY:Deerfield Select board / council
+LOCATION:Deerfield\, NH
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-446
+DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://deerfieldnh.gov/Agen
+ daCenter/ViewFile/Agenda/_11302026-446\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:04120801d835fbb11f34@granite-docket
+DTSTAMP:20261207T070331Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Deerfield Select board / council
+LOCATION:Deerfield\, NH
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12022026-444
+DESCRIPTION:Minutes: Dec 2\, 2026 Solid Waste Committee Agenda\nhttps://dee
+ rfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12022026-444\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:38547af70074ccd226bd@granite-docket
-DTSTAMP:20261116T085244Z
+DTSTAMP:20261207T070050Z
 DTSTART;TZID=America/New_York:20261207T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Deerfield Select board / council
 LOCATION:Deerfield\, NH
 URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-436
 DESCRIPTION:Agenda: Board of Selectmen Public Hearing: 287(g)\nhttps://deer
- fieldnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-436\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ fieldnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-436\n\nAgenda: Board of
+  Selectmen Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_1
+ 2072026-452\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

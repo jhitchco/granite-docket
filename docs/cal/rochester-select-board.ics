@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5a18e2adb769d7c932c5@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Rochester Select board / council
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/Data-Center-Ad-hoc-Committee__2026-10-07__Data-Center
- -Committee.pdf
-DESCRIPTION:Minutes: Data-Center-Ad-hoc-Committee__2026-10-07__Data-Center-
- Committee\ninbox://Rochester/Data-Center-Ad-hoc-Committee__2026-10-07__Dat
- a-Center-Committee.pdf\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5e0b9181fdeb56830afb@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;TZID=America/New_York:20261020T185000

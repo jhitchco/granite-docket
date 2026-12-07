@@ -27,6 +27,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3b8e047249a4d1961eb3@granite-docket
+DTSTAMP:20261207T080259Z
+DTSTART;TZID=America/New_York:20261019T173000
+DURATION:PT2H
+SUMMARY:Webster Select board / council
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Select Board Office/2026/Agenda
+ s/SB AGENDA 101926.pdf?t=202610160959410
+DESCRIPTION:Agenda: Select Board Agenda 10/19/26 document seq 0.00\nhttps:/
+ /webster-nh.gov/Documents/Boards/Select Board Office/2026/Agendas/SB AGEND
+ A 101926.pdf?t=202610160959410\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a07b602a58f8ad7f7e5d@granite-docket
 DTSTAMP:20261204T114937Z
 DTSTART;VALUE=DATE:20261116
@@ -72,5 +86,19 @@ DESCRIPTION:Other: Draft Driveway Regulation 12/2/26 document seq 0.00\nhtt
  ps://webster-nh.gov/Documents/Boards/Planning Board/Regulations/2026/Draft
   Driveway Regs 120226.pdf?t=202612020941220\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9f2f3d5797892f3a67ba@granite-docket
+DTSTAMP:20261207T080259Z
+DTSTART;TZID=America/New_York:20261207T173000
+DURATION:PT2H
+SUMMARY:Webster Select board / council
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/SB AGENDA 120726.pdf?t=20261204
+ 1148430
+DESCRIPTION:Agenda: Select Board Agenda 12/7/26 document seq 0.00\nhttps://
+ webster-nh.gov/Documents/Boards/SB AGENDA 120726.pdf?t=202612041148430\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:61f5593b7d6ac0482186@granite-docket
-DTSTAMP:20261103T145142Z
-DTSTART;TZID=America/New_York:20261007T170000
-DURATION:PT2H
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1811
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 7\, 2026 10/7/26 Con
- servation Commission Agenda & Meeting Material\nhttps://www.salemnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10072026-1811\n\nAgenda: 10/7/26 Conservation 
- Commission Agenda & Meeting Materials\nhttps://salemnh.gov/AgendaCenter/Vi
- ewFile/ArchivedAgenda/_10072026-2681\n\nAgenda: Packet\nhttps://salemnh.go
- v/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-2681?packet=true\n\nMinut
- es: Oct 7\, 2026 10/7/26 Conservation Commission Agenda & Meeting Material
- s\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10072026-1811\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:eb1b142df29c59a00eb4@granite-docket
 DTSTAMP:20261103T152111Z
 DTSTART;VALUE=DATE:20261014
@@ -172,7 +153,7 @@ DESCRIPTION:Agenda: ENH Town Forest Visit.pdf\nhttps://www.salemnh.gov/Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:c7fc51bc94151c6411f4@granite-docket
-DTSTAMP:20261130T083946Z
+DTSTAMP:20261207T074013Z
 DTSTART;TZID=America/New_York:20261202T170000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Conservation commission
@@ -183,9 +164,11 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 2\, 2026 12/2/26 Con
  endaCenter/ViewFile/Agenda/_12022026-1844\n\nAgenda: 12/2/26 Conservation 
  Commission Agenda & Meeting Materials\nhttps://www.salemnh.gov/AgendaCente
  r/ViewFile/Agenda/1844?html=true\n\nAgenda: CC 12-2-26 Agenda.pdf\nhttps:/
- /www.salemnh.gov/AgendaCenter/ViewFile/Item/1193?fileID=5216\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
+ /www.salemnh.gov/AgendaCenter/ViewFile/Item/1193?fileID=5216\n\nMinutes: D
+ ec 2\, 2026 12/2/26 Conservation Commission Agenda & Meeting Materials\nht
+ tps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_12022026-1844\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -439,6 +439,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:07d84e9da69a16df2427@granite-docket
+DTSTAMP:20261207T070257Z
+DTSTART;TZID=America/New_York:20261204T180000
+DURATION:PT2H
+SUMMARY:Gorham Select board / council
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/301/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 01/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/301/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
 UID:ca6403128b4694446e8d@granite-docket
 DTSTAMP:20261123T090111Z
 DTSTART;TZID=America/New_York:20261207T150000
@@ -463,6 +478,20 @@ URL:https://towncloud.io/go/gorham-nh/agendas/262/PDF/get_agenda_document_l
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  62/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa2920af18e78f46e43e@granite-docket
+DTSTAMP:20261123T090110Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Gorham Minutes PDF
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/262/minutes/get_agenda_docume
+ nt_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
+ /262/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ed4e1a805a4dd4dbf168@granite-docket

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b123fdb34e7214430cce@granite-docket
-DTSTAMP:20261109T103014Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Alstead Conservation commission
-LOCATION:Alstead\, NH
-URL:https://www.alsteadnh.org/_files/ugd/5c506e_5494b13f2b11421c915605cf93d
- 65ec5.pdf
-DESCRIPTION:Minutes: Wed Oct 7\nhttps://www.alsteadnh.org/_files/ugd/5c506e
- _5494b13f2b11421c915605cf93d65ec5.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:02f660c62867bfa870da@granite-docket
 DTSTAMP:20261103T120121Z
 DTSTART;VALUE=DATE:20261014
@@ -104,7 +90,7 @@ DESCRIPTION:Minutes: 7-22-2026 8-5-2026 8-19-2026 9-2-2026 ​ 9-9-2026 10-
 END:VEVENT
 BEGIN:VEVENT
 UID:12c1a5af81f666fa6be6@granite-docket
-DTSTAMP:20261103T115852Z
+DTSTAMP:20261207T081059Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
@@ -122,8 +108,10 @@ DESCRIPTION:Minutes: 8-6-2026 8-20-2026 9-3-2026 10-1-2026 10-15-2026 10-29
  6 10-15-2026 10-29-2026\nhttps://www.alsteadnh.org/_files/ugd/5c506e_b45f9
  a73e150468e9b70f7c194177aa9.pdf\n\nMinutes: 8-6-2026 8-20-2026 9-3-2026 10
  -1-2026 10-15-2026 10-29-2026\nhttps://www.alsteadnh.org/_files/ugd/5c506e
- _00120dffaf154ef0b593d0a32a9baace.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
+ _00120dffaf154ef0b593d0a32a9baace.pdf\n\nMinutes: 8-6-2026 8-20-2026 9-3-2
+ 026 10-1-2026 10-15-2026 10-29-2026\nhttps://www.alsteadnh.org/_files/ugd/
+ 5c506e_f360469079ff40ea9c200aadc60007ac.pdf\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e98d92cd61febe3aced7@granite-docket
@@ -154,6 +142,36 @@ DESCRIPTION:Minutes: Tue Oct 27\nhttps://www.alsteadnh.org/_files/ugd/5b6eb
  .alsteadnh.org/_files/ugd/5b6ebe_bf584a1a2a9349ce91dffb561ce37c6f.pdf\n\nF
  rom the town's posted records via Granite Docket. Check the town's site fo
  r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2d099852e125a2694fb0@granite-docket
+DTSTAMP:20261207T081058Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Alstead 6-3-2026 7-2-2026 8-5-2026 9-2-2026 10-28-2026 Nov - No mee
+ ting 12-2-2
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5c506e_705960397e0143a8922ab4b673e
+ a4c48.pdf
+DESCRIPTION:Minutes: 6-3-2026 7-2-2026 8-5-2026 9-2-2026 10-28-2026 Nov - N
+ o meeting 12-2-2026\nhttps://www.alsteadnh.org/_files/ugd/5c506e_705960397
+ e0143a8922ab4b673ea4c48.pdf\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d7841627987c468fe90d@granite-docket
+DTSTAMP:20261207T081354Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Alstead Conservation commission
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5c506e_a5054554bd1d46c3aee10a492e2
+ 31b20.pdf
+DESCRIPTION:Minutes: Wed Nov 4\nhttps://www.alsteadnh.org/_files/ugd/5c506e
+ _a5054554bd1d46c3aee10a492e231b20.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5aad019e4f3f6d696960@granite-docket

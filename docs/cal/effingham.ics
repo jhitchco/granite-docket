@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:491f83272cbfcd54aecf@granite-docket
-DTSTAMP:20261103T120543Z
-DTSTART;TZID=America/New_York:20261007T160000
-DURATION:PT2H
-SUMMARY:Effingham Select board / council
-LOCATION:Effingham\, NH
-URL:https://towncloud.io/go/effingham-nh/agendas/676/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
- s/676/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/effingham-nh/agendas/676/pdf_packet/get_agenda_document_link\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:037a24612f28cf4e3b8f@granite-docket
 DTSTAMP:20261103T120543Z
 DTSTART;TZID=America/New_York:20261012T180000
@@ -355,5 +340,20 @@ DESCRIPTION:Agenda: 'BCM' Agenda Show Home Agenda Read the full agenda Agen
  da PDF Packet Town of Effingham\, NH Budget Co\nhttps://towncloud.io/go/ef
  fingham-nh/agendas/730/PDF/get_agenda_document_link\n\nFrom the town's pos
  ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cf63dbb3e178752168f1@granite-docket
+DTSTAMP:20261207T080611Z
+DTSTART;TZID=America/New_York:20261208T163000
+DURATION:PT2H
+SUMMARY:Effingham Zoning / ZBA
+LOCATION:Effingham\, NH
+URL:https://towncloud.io/go/effingham-nh/agendas/731/PDF/get_agenda_documen
+ t_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
+ s/731/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
+ d.io/go/effingham-nh/agendas/731/pdf_packet/get_agenda_document_link\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
 END:VEVENT
 END:VCALENDAR

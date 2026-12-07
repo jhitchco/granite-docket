@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6f619b22eb896f0f6070@granite-docket
-DTSTAMP:20261103T100128Z
-DTSTART;TZID=America/New_York:20261007T170000
-DURATION:PT2H
-SUMMARY:Plaistow Select board / council
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10072026-293
-DESCRIPTION:Agenda: Energy Committee/Community Power Committee - Canceled\n
- https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_10072026-293\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8303c329386b6f09d73d@granite-docket
 DTSTAMP:20261109T083345Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -132,7 +119,7 @@ DESCRIPTION:Agenda: ConCom Agenda\nhttps://www.plaistow.com/AgendaCenter/Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:6c4bee13d87a575d2095@granite-docket
-DTSTAMP:20261109T083425Z
+DTSTAMP:20261207T074027Z
 DTSTART;TZID=America/New_York:20261109T180000
 DURATION:PT2H
 SUMMARY:Plaistow Select board / council
@@ -140,9 +127,10 @@ LOCATION:Plaistow\, NH
 URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_11092026-309
 DESCRIPTION:Agenda: BOS Agenda\nhttps://www.plaistow.com/AgendaCenter/ViewF
  ile/Agenda/_11092026-309\n\nAgenda: Town Report Committee Meeting\nhttps:/
- /www.plaistow.com/AgendaCenter/ViewFile/Agenda/_11092026-308\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
+ /www.plaistow.com/AgendaCenter/ViewFile/Agenda/_11092026-308\n\nMinutes: N
+ ov 9\, 2026 BOS Agenda\nhttps://www.plaistow.com/AgendaCenter/ViewFile/Min
+ utes/_11092026-309\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:94f3d3517171e80ec9b0@granite-docket
@@ -240,6 +228,18 @@ URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12022026-318
 DESCRIPTION:Agenda: Energy Committee/Community Power Committee\nhttps://www
  .plaistow.com/AgendaCenter/ViewFile/Agenda/_12022026-318\n\nFrom the town'
  s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e8b5ff261b65b51c912f@granite-docket
+DTSTAMP:20261207T074007Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Plaistow Select board / council
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12072026-323
+DESCRIPTION:Agenda: BOS Agenda\nhttps://www.plaistow.com/AgendaCenter/ViewF
+ ile/Agenda/_12072026-323\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c9b3d88fc668bd66c6af@granite-docket

@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:32ca583c5d0844fb392e@granite-docket
-DTSTAMP:20261103T140328Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-664
-DESCRIPTION:Agenda: PDF\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/
- Agenda/_10072026-664\n\nAgenda: Packet\nhttps://chesterfield.nh.gov/Agenda
- Center/ViewFile/Agenda/_10072026-664?packet=true\n\nAgenda: Packet\nhttps:
- //chesterfield.nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-573?p
- acket=true\n\nMinutes: Board of Selectmen Working Meeting Minutes (PDF)\nh
- ttps://chesterfield.nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-
- 573\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:943f84d8c68ab0760338@granite-docket
 DTSTAMP:20261130T042235Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -95,7 +77,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:d26107a38f89dbebfdd1@granite-docket
-DTSTAMP:20261109T102011Z
+DTSTAMP:20261207T090958Z
 DTSTART;TZID=America/New_York:20261015T180000
 DURATION:PT2H
 SUMMARY:Chesterfield Select board / council
@@ -103,8 +85,10 @@ LOCATION:Chesterfield\, NH
 URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-677
 DESCRIPTION:Agenda: Spofford Fire and Rescue Commissioners Meeting Agenda\n
  https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-677\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
+ Minutes: Oct 15\, 2026 Spofford Fire & Rescue Commissioners Regular Meetin
+ g Agenda (PDF)\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/
+ _10152026-677\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e435d7bbebb7ce3721bb@granite-docket
@@ -230,18 +214,17 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://chesterf
 END:VEVENT
 BEGIN:VEVENT
 UID:3a1437f8734918407448@granite-docket
-DTSTAMP:20261205T114845Z
+DTSTAMP:20261207T090728Z
 DTSTART;TZID=America/New_York:20261118T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Select board / council
 LOCATION:Chesterfield\, NH
 URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-680
 DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://chesterfield.nh.gov/
- AgendaCenter/ViewFile/Agenda/_11182026-680\n\nMinutes: Board of Selectmen 
- Minutes Nov 18\, 2026 Board of Selectmen Regular Meeting Agenda (PDF)\nhtt
- ps://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-680\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ AgendaCenter/ViewFile/Agenda/_11182026-680\n\nMinutes: Nov 18\, 2026 Board
+  of Selectmen Regular Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Ag
+ endaCenter/ViewFile/Minutes/_11182026-680\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -272,5 +255,18 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://chesterfield.nh.gov
  /AgendaCenter/ViewFile/Agenda/_12022026-685\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:54f640c1f0970fc76349@granite-docket
+DTSTAMP:20261207T090948Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Chesterfield Select board / council
+LOCATION:Chesterfield\, NH
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-690
+DESCRIPTION:Agenda: Spofford Fire & Rescue Commissioners Meeting Agenda (PD
+ F)\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-690
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:42327b2cfd1c81a27edf@granite-docket
-DTSTAMP:20261103T121748Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Danbury Select board / council
-LOCATION:Danbury\, NH
-URL:https://www.townofdanburynh.com/site/assets/files/1756/10-7-2026_approv
- ed_meeting_minutes.pdf
-DESCRIPTION:Minutes: October 7\, 2026\nhttps://www.townofdanburynh.com/site
- /assets/files/1756/10-7-2026_approved_meeting_minutes.pdf\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2da07afbf2f5bd2193d2@granite-docket
 DTSTAMP:20261123T095502Z
 DTSTART;VALUE=DATE:20261021
@@ -56,7 +42,7 @@ DESCRIPTION:Minutes: October 21\, 2026\nhttps://www.townofdanburynh.com/sit
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6e82e35557b22f01f9@granite-docket
-DTSTAMP:20261123T095519Z
+DTSTAMP:20261207T083913Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 TRANSP:TRANSPARENT
@@ -65,8 +51,10 @@ LOCATION:Danbury\, NH
 URL:https://www.townofdanburynh.com/site/assets/files/1097/bc_minutes_octob
  er_29_2026.docx
 DESCRIPTION:Minutes: October 29\,2026\nhttps://www.townofdanburynh.com/site
- /assets/files/1097/bc_minutes_october_29_2026.docx\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ /assets/files/1097/bc_minutes_october_29_2026.docx\n\nMinutes: October 29.
+  2026\nhttps://www.townofdanburynh.com/site/assets/files/1097/bc_minutes_o
+ ctober_29_2026_corr.pdf\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:98b48591550602fa8504@granite-docket

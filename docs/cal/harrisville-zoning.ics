@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Harrisville Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Harrisville\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:d7cadaf2cd5e63e116d0@granite-docket
+DTSTAMP:20261207T102405Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Harrisville Zoning / ZBA
+LOCATION:Harrisville\, NH
+URL:https://harrisvillenh.org/wp-content/uploads/2026/11/Harrisville_result
+ s-1.pdf
+DESCRIPTION:Other: 2026 State General Election Results 2026 Democratic Prim
+ ary Results 2026 Republican Primary Results \nhttps://harrisvillenh.org/wp
+ -content/uploads/2026/11/Harrisville_results-1.pdf\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

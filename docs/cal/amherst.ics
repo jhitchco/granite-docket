@@ -27,41 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05d24eb22d36d7bf41a6@granite-docket
-DTSTAMP:20261103T095223Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Amherst Budget / CIP
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/DocumentCenter/View/5652/FY28-Budget-Timeline
- -Revised-10072026
-DESCRIPTION:Minutes: FY28 Budget Timeline\, Revised 10.07.2026\nhttps://www
- .amherstnh.gov/DocumentCenter/View/5652/FY28-Budget-Timeline-Revised-10072
- 026\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fe3104805cfa5d2fbd3e@granite-docket
-DTSTAMP:20261103T094451Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Amherst Planning board
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-448
-DESCRIPTION:Agenda: Planning Board meeting agenda October 7\, 2026\nhttps:/
- /www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-448\n\nAgenda: P
- lanning Board meeting agenda October 7\, 2026\nhttps://www.amherstnh.gov/A
- gendaCenter/ViewFile/ArchivedAgenda/_10072026-191\n\nAgenda: Planning Boar
- d meeting agenda October 7\, 2026\nhttps://www.amherstnh.gov/AgendaCenter/
- ViewFile/ArchivedAgenda/_10072026-183\n\nMinutes: Oct 7\, 2026 — Amended
-  Oct 1\, 2026 8:51 AM Planning Board meeting agenda October 7\, 2026\nhttp
- s://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10072026-448\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:272746b157fd78e046e3@granite-docket
 DTSTAMP:20261116T072356Z
 DTSTART;TZID=America/New_York:20261008T170000

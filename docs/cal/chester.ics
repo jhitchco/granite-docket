@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8f2ed500f272b2361dc7@granite-docket
-DTSTAMP:20261103T105148Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Chester Planning board
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_10072026-359
-DESCRIPTION:Agenda: Planning Board Agenda Oct 7\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_1007202
- 6-359\n\nMinutes: Planning Board Minutes Oct 7\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_100720
- 26-359\n\nMinutes: Oct 7\, 2026 Planning Board Meeting Agenda\nhttps://www
- .chesternh.org/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-387\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:31fc182efdaff770072f@granite-docket
 DTSTAMP:20261103T104359Z
 DTSTART;TZID=America/New_York:20261013T180000
@@ -272,6 +254,42 @@ DESCRIPTION:Agenda: Selectboard Agenda Nov 5\, 2026 Selectboard Meeting Age
  e for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:9c37f4f170d1f0f9ff00@granite-docket
+DTSTAMP:20261207T072539Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Chester Historic district
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_11092026-389
+DESCRIPTION:Agenda: Heritage Commission Agenda Nov 9\, 2026 Heritage Commis
+ sion Meeting\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_1109
+ 2026-389\n\nAgenda: Heritage Commission Meeting Agenda\nhttps://www.cheste
+ rnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-416\n\nMinutes: Her
+ itage Commission Minutes Nov 9\, 2026 Heritage Commission Meeting\nhttps:/
+ /www.chesternh.org/AgendaCenter/ViewFile/Minutes/_11092026-389\n\nMinutes:
+  Heritage Commission Meeting Minutes\nhttps://www.chesternh.org/AgendaCent
+ er/ViewFile/ArchivedAgenda/_11092026-417\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cfda9cc60b24f00c4573@granite-docket
+DTSTAMP:20261207T072559Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Chester Packet
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_11092026-389?pa
+ cket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.chesternh.org/AgendaCenter/ViewFile
+ /Agenda/_11092026-389?packet=true\n\nAgenda: Packet\nhttps://www.chesternh
+ .org/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-417?packet=true\n\nAge
+ nda: Packet\nhttps://www.chesternh.org/AgendaCenter/ViewFile/ArchivedAgend
+ a/_11092026-416?packet=true\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:e200f3680c284834d556@granite-docket
 DTSTAMP:20261130T024233Z
 DTSTART;TZID=America/New_York:20261109T190000
@@ -476,5 +494,18 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 9\, 2026 Planning Board Meeti
  ng Agenda (Public Hearing)\nhttps://www.chesternh.org/AgendaCenter/ViewFil
  e/Agenda/_12092026-385\n\nFrom the town's posted records via Granite Docke
  t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:70d40663daa227b3405e@granite-docket
+DTSTAMP:20261207T071908Z
+DTSTART;TZID=America/New_York:20270106T190500
+DURATION:PT2H
+SUMMARY:Chester Planning board
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_01062027-390
+DESCRIPTION:Agenda: Planning Board Meeting Agenda (Public Hearing)\nhttps:/
+ /www.chesternh.org/AgendaCenter/ViewFile/Agenda/_01062027-390\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 END:VCALENDAR

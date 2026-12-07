@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9aa4b88e6861f04fb452@granite-docket
-DTSTAMP:20261103T124130Z
-DTSTART;TZID=America/New_York:20261007T100000
-DURATION:PT2H
-SUMMARY:Brookfield Select board / council
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-154
-DESCRIPTION:Agenda: Conservation Commission Agenda 10-7-2026\nhttps://www.b
- rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-154\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:43401c65e65a83e527cf@granite-docket
 DTSTAMP:20261123T101804Z
 DTSTART;TZID=America/New_York:20261014T170000
@@ -68,7 +56,7 @@ DESCRIPTION:Agenda: Agenda SB for 10-20-2026\nhttps://www.brookfieldnh.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:9c08fd859f31fbc74b8f@granite-docket
-DTSTAMP:20261123T100254Z
+DTSTAMP:20261207T110725Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 TRANSP:TRANSPARENT
@@ -78,8 +66,10 @@ URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-174
 DESCRIPTION:Agenda: Select Board Meeting 10-22-2026\nhttps://www.brookfield
  nh.gov/AgendaCenter/ViewFile/Agenda/_10222026-174\n\nMinutes: Oct 22\, 202
  6 Select Board Meeting 10-22-2026\nhttps://www.brookfieldnh.gov/AgendaCent
- er/ViewFile/Minutes/_10222026-174\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+ er/ViewFile/Minutes/_10222026-174\n\nMinutes: Oct 22\, 2026 Cemetery Trust
+ ees Meeting 10-22-2026\nhttps://www.brookfieldnh.gov/AgendaCenter/ViewFile
+ /Minutes/_10222026-179\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

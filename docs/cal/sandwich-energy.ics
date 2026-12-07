@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:6654f8fbe15f1df625e8@granite-docket
+DTSTAMP:20261207T090543Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Energy committee
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/AGENDA Oct 26 (1).pdf?t=202610061219590
+DESCRIPTION:Minutes: 10/13/26 Regular Meeting Agenda Minutes\nhttps://sandw
+ ichnh.org/AGENDA Oct 26 (1).pdf?t=202610061219590\n\nMinutes: 10/13/26 Reg
+ ular Meeting Agenda Minutes\nhttps://sandwichnh.org/Sandwich EC 10.13.26 A
+ pproved Minutes.pdf?t=202611151239420\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:82659e46370e9daf5a86@granite-docket
 DTSTAMP:20261201T115009Z
 DTSTART;TZID=America/New_York:20261110T170000
@@ -51,5 +66,17 @@ DESCRIPTION:Agenda: 2027 Town Facilities Review\nhttps://sandwichnh.org/Tow
  n Facilities Overview 2027 rev 11.19.26.docx?t=202611200739230\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
+END:VEVENT
+BEGIN:VEVENT
+UID:3a0bd58d75f59c7c3039@granite-docket
+DTSTAMP:20261207T090542Z
+DTSTART;TZID=America/New_York:20261208T170000
+DURATION:PT2H
+SUMMARY:Sandwich Energy committee
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/AGENDA December 2026.docx?t=202612021231160
+DESCRIPTION:Agenda: 12/08/26 Agenda\nhttps://sandwichnh.org/AGENDA December
+  2026.docx?t=202612021231160\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

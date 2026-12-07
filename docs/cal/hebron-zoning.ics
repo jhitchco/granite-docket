@@ -26,30 +26,45 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:37d30d76359659e50bf5@granite-docket
+DTSTAMP:20261207T114536Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hebron Zoning / ZBA
+LOCATION:Hebron\, NH
+URL:https://hebronnh.gov/DocumentCenter/View/1702/HPB_NOD_Giller-11-4-2026
+DESCRIPTION:Notice: HPB Decision Giller (11-04/2026)\nhttps://hebronnh.gov/
+ DocumentCenter/View/1702/HPB_NOD_Giller-11-4-2026\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:4b1998a48bf343a7dbd3@granite-docket
-DTSTAMP:20261201T115554Z
+DTSTAMP:20261207T112446Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 TRANSP:TRANSPARENT
 SUMMARY:Hebron Zoning / ZBA
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Minutes/_11092026-164
-DESCRIPTION:Minutes: Library Trustees Minutes Nov 9\, 2026 Library Trustees
-  Meeting Agenda\nhttps://www.hebronnh.gov/AgendaCenter/ViewFile/Minutes/_1
- 1092026-164\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Minutes/_11092026-164
+DESCRIPTION:Minutes: Nov 9\, 2026 Library Trustees Meeting Agenda\nhttps://
+ hebronnh.gov/AgendaCenter/ViewFile/Minutes/_11092026-164\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:17473bea31f0a98e4169@granite-docket
-DTSTAMP:20261201T115644Z
+DTSTAMP:20261207T114626Z
 DTSTART;TZID=America/New_York:20261201T180000
 DURATION:PT2H
-SUMMARY:Hebron Zoning / ZBA
+SUMMARY:Public hearing: Hebron Zoning / ZBA
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-166
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 1\, 2026 Zoning B
- oard of Adjustment Meeting & Hearing Agenda (p\nhttps://www.hebronnh.gov/A
- gendaCenter/ViewFile/Agenda/_12012026-166\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-166
+DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting & Hearing Agenda (pd
+ f)\nhttps://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-166\n\nNot
+ ice: ZBA Decision - Wicosuta (12-01-2026) PDF\nhttps://hebronnh.gov/Docume
+ ntCenter/View/1706/ZBA_Decision_Wicosuta_12-01-2026\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -27,24 +27,33 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d176b8b3cbc53e00763d@granite-docket
-DTSTAMP:20261103T121927Z
-DTSTART;TZID=America/New_York:20261007T190000
+UID:dc273d112e692c0770b7@granite-docket
+DTSTAMP:20261207T092939Z
+DTSTART;TZID=America/New_York:20261013T191500
 DURATION:PT2H
-SUMMARY:Salisbury Select board / council
+SUMMARY:Salisbury Old Home Day Agendas Agenda Oct 13\, 2026 Old Home Day Co
+ mmittee
 LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10072
- 026-213
-DESCRIPTION:Agenda: BOS Meeting Agenda\nhttps://www.salisburynh.org/AgendaC
- enter/ViewFile/ArchivedAgenda/_10072026-213\n\nMinutes: Board of Selectmen
-  Agenda Oct 7\, 2026 BOS Meeting Agenda and Approved Minutes\nhttps://www.
- salisburynh.org/AgendaCenter/ViewFile/Agenda/_10072026-179\n\nMinutes: Boa
- rd of Selectmen Minutes Oct 7\, 2026 BOS Meeting Agenda and Approved Minut
- es\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10072026-17
- 9\n\nMinutes: Oct 7\, 2026 BOS Meeting Agenda and Draft Minutes\nhttps://w
- ww.salisburynh.org/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-230\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10132026-191
+DESCRIPTION:Agenda: Old Home Day Agendas Agenda Oct 13\, 2026 Old Home Day 
+ Committee\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10132
+ 026-191\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e3126b0bef6447f901f3@granite-docket
+DTSTAMP:20261207T092949Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+TRANSP:TRANSPARENT
+SUMMARY:Salisbury Old Home Day Agendas Minutes Oct 13\, 2026 Old Home Day C
+ ommittee
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10132026-191
+DESCRIPTION:Minutes: Old Home Day Agendas Minutes Oct 13\, 2026 Old Home Da
+ y Committee\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10
+ 132026-191\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1bdac3bb97a06bd3ee5b@granite-docket
@@ -78,6 +87,20 @@ DESCRIPTION:Minutes: Budget Committee Agendas Agenda Oct 19\, 2026 Budget C
  \nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10192026-182\
  n\nFrom the town's posted records via Granite Docket. Check the town's sit
  e for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:757f254038602a9c19ec@granite-docket
+DTSTAMP:20261207T092849Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Salisbury Town meeting / warrant
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10202026-183
+DESCRIPTION:Minutes: Library Trustees Agendas Minutes Oct 20\, 2026 Library
+  Trustees Agenda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minute
+ s/_10202026-183\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9e34a557428f4aeca521@granite-docket

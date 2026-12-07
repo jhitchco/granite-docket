@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c2e363a16e07be74c9ef@granite-docket
-DTSTAMP:20261116T090607Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:North Hampton Budget / CIP
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-
- 534
-DESCRIPTION:Agenda: Recreation Commission Meeting Agenda\nhttps://www.north
- hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-534\n\nMinutes: Oct 
- 7\, 2026 Recreation Commission Meeting Agenda\nhttps://www.northhampton-nh
- .gov/AgendaCenter/ViewFile/Minutes/_10072026-534\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3a3d65b19f5945b8500a@granite-docket
 DTSTAMP:20261103T105255Z
 DTSTART;TZID=America/New_York:20261013T173000
@@ -314,18 +299,19 @@ DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
 END:VEVENT
 BEGIN:VEVENT
 UID:c2db0f96d02122d98ba2@granite-docket
-DTSTAMP:20261103T104946Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T072849Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
 SUMMARY:North Hampton Budget / CIP
 LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-
  529
 DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
- ile/Agenda/_12072026-529\n\nAgenda: Packet\nhttps://www.northhampton-nh.go
- v/AgendaCenter/ViewFile/Agenda/_12072026-529?packet=true\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
+ ile/Agenda/_12072026-529\n\nAgenda: Budget Committee Meeting Agenda\nhttps
+ ://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-608\n\nA
+ genda: Packet\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agend
+ a/_12072026-529?packet=true\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a369fdc0ec01f0fd0c90@granite-docket

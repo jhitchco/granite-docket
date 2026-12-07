@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:51d2b7310e18301a5802@granite-docket
-DTSTAMP:20261123T090815Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Haverhill Parks & Rec Meeting Minutes Final 10-7-26-revised
-LOCATION:Haverhill\, NH
-URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
- 81AAD9EE8E62%7D/uploads/Parks_and_Recreation_Meeting_Minutes_FINAL_10-7-26
- _as_revised.pdf
-DESCRIPTION:Minutes: Parks & Rec Meeting Minutes Final 10-7-26-revised\nhtt
- ps://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9
- EE8E62%7D/uploads/Parks_and_Recreation_Meeting_Minutes_FINAL_10-7-26_as_re
- vised.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d5f7745e1e80f1694ba8@granite-docket
 DTSTAMP:20261103T105149Z
 DTSTART;TZID=America/New_York:20261013T180000
@@ -230,6 +213,23 @@ DESCRIPTION:Notice: Haverhill RSA 79E Public Hearing Notice 11-09-2026\nhtt
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:8b3f486f37a97db791e1@granite-docket
+DTSTAMP:20261207T082354Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:Haverhill Parks and Recreation Meeting Minutes FINAL 11-11-26
+LOCATION:Haverhill\, NH
+URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
+ 81AAD9EE8E62%7D/uploads/Parks_and_Recreation_Meeting_Minutes_FINAL_11-11-2
+ 6.pdf
+DESCRIPTION:Minutes: Parks and Recreation Meeting Minutes FINAL 11-11-26\nh
+ ttps://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AA
+ D9EE8E62%7D/uploads/Parks_and_Recreation_Meeting_Minutes_FINAL_11-11-26.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f5a6a62295539217e2f8@granite-docket
 DTSTAMP:20261116T093907Z
 DTSTART;TZID=America/New_York:20261113T180000
@@ -273,8 +273,23 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 11-19-26\nhttps://www
  s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:ec3aed653c7c01cea877@granite-docket
+DTSTAMP:20261207T083354Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Haverhill Budget / CIP
+LOCATION:Haverhill\, NH
+URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
+ 81AAD9EE8E62%7D/uploads/Haverhill_ABC_Approved_Minutes_11-19-2026.pdf
+DESCRIPTION:Minutes: Haverhill ABC Approved Minutes 11-19-2026\nhttps://www
+ .haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7
+ D/uploads/Haverhill_ABC_Approved_Minutes_11-19-2026.pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0b32a0ef1d7ddfab6ef4@granite-docket
-DTSTAMP:20261123T085015Z
+DTSTAMP:20261207T081634Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Haverhill Select board / council
@@ -283,9 +298,27 @@ URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
  81AAD9EE8E62%7D/uploads/Haverhill_Selectboard_Agenda_11-23-2026_(2).docx
 DESCRIPTION:Agenda: Selectboard Meeting Agenda 11-23-2026\nhttps://www.have
  rhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7D/upl
- oads/Haverhill_Selectboard_Agenda_11-23-2026_(2).docx\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ oads/Haverhill_Selectboard_Agenda_11-23-2026_(2).docx\n\nMinutes: Haverhil
+ l Select Board Draft Minutes 11-23-26 revised\nhttps://www.haverhill-nh.co
+ m/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7D/uploads/Haverh
+ ill_Select_Board_Draft_Minutes_11-23-26_revised.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:af537f63721cfdf7495b@granite-docket
+DTSTAMP:20261207T083344Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Haverhill Budget / CIP
+LOCATION:Haverhill\, NH
+URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
+ 81AAD9EE8E62%7D/uploads/Haverhill_ABC_Approved_Minutes_11-24-2026.pdf
+DESCRIPTION:Minutes: Haverhill ABC Approved Minutes 11-24-2026\nhttps://www
+ .haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7
+ D/uploads/Haverhill_ABC_Approved_Minutes_11-24-2026.pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0a6ac7ba4c36c1e211e5@granite-docket
@@ -300,5 +333,19 @@ DESCRIPTION:Agenda: Selectboard Agenda Work Session 11-30-2026\nhttps://www
  .haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7
  D/uploads/BP-70C55_20261127_101709.pdf\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c3374ed638a9e40296dd@granite-docket
+DTSTAMP:20261207T080603Z
+DTSTART;TZID=America/New_York:20261204T173000
+DURATION:PT2H
+SUMMARY:Haverhill Select board / council
+LOCATION:Haverhill\, NH
+URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
+ 81AAD9EE8E62%7D/uploads/BP-70C55_20261204_100128.pdf
+DESCRIPTION:Agenda: Selectboard Meeting Agenda 12-7-2026\nhttps://www.haver
+ hill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7D/uplo
+ ads/BP-70C55_20261204_100128.pdf\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

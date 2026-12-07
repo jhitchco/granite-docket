@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e5ff1ac25ba9d11583ee@granite-docket
-DTSTAMP:20261116T071922Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Exeter Energy committee
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10072026-549
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10072026-549\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter
- /ViewFile/Agenda/_10072026-549?packet=true\n\nAgenda: Agenda\nhttps://www.
- exeternh.gov/sites/default/files/fileattachments/sustainability_advisory/m
- eeting/64218/10-7-26_sac_mtg.pdf\n\nMinutes: Oct 7\, 2026 Sustainability A
- dvisory Committee\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/
- _10072026-549\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cc8e3011d00bd2ac9901@granite-docket
 DTSTAMP:20261116T071345Z
 DTSTART;TZID=America/New_York:20261014T153000
@@ -118,5 +101,38 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  terials\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_11162026-
  554\n\nFrom the town's posted records via Granite Docket. Check the town's
   site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0eb5fcd96a31db8ed4a3@granite-docket
+DTSTAMP:20261207T075954Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Energy committee
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12022026-612
+DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
+ nda/_12022026-612\n\nAgenda: Sustainability Advisory Committee Meeting\nht
+ tps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12022026-429\
+ n\nMinutes: Dec 2\, 2026 — Amended Dec 1\, 2026 4:10 PM Sustainability A
+ dvisory Committee Meeting\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
+ Minutes/_12022026-612\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:544aaf019b88207db543@granite-docket
+DTSTAMP:20261207T074454Z
+DTSTART;TZID=America/New_York:20261209T153000
+DURATION:PT2H
+SUMMARY:Exeter Energy committee
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12092026-676
+DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
+ nda/_12092026-676\n\nAgenda: Energy Committee Agenda\nhttps://www.exeternh
+ .gov/AgendaCenter/ViewFile/ArchivedAgenda/_12092026-435\n\nAgenda: Packet\
+ nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12092026-676?packe
+ t=true\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/A
+ rchivedAgenda/_12092026-435?packet=true\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

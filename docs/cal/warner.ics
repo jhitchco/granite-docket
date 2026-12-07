@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3fc67f2ad39a7ea1e515@granite-docket
-DTSTAMP:20261103T112717Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Warner Conservation commission
-LOCATION:Warner\, NH
-URL:https://warnernh.gov/tow/meetings/agendas/concom/agenda-concom-20261007
- .pdf
-DESCRIPTION:Agenda: 10/07/2026: agenda-concom-20261007.pdf\nhttps://warnern
- h.gov/tow/meetings/agendas/concom/agenda-concom-20261007.pdf\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:ec4a940609e15aed98c2@granite-docket
 DTSTAMP:20261103T112653Z
 DTSTART;TZID=America/New_York:20261008T190000
@@ -70,7 +56,7 @@ DESCRIPTION:Agenda: 10/13/2026: agenda-sel-20261013.pdf\nhttps://warnernh.g
 END:VEVENT
 BEGIN:VEVENT
 UID:ef150c2b6d5b2578e6b5@granite-docket
-DTSTAMP:20261109T100531Z
+DTSTAMP:20261207T092826Z
 DTSTART;TZID=America/New_York:20261014T190000
 DURATION:PT2H
 SUMMARY:Warner Zoning / ZBA
@@ -78,10 +64,11 @@ LOCATION:Warner\, NH
 URL:https://warnernh.gov/tow/meetings/agendas/zone/agenda-zone-20261014.pdf
 DESCRIPTION:Agenda: 10/14/2026: agenda-zone-20261014.pdf\nhttps://warnernh.
  gov/tow/meetings/agendas/zone/agenda-zone-20261014.pdf\n\nMinutes: 10/14/2
- 026: ZBA 2026-02 Rehearing Request Boyer Variance Frontage\nhttps://warner
- nh.gov/meetings/minutes/zbanod/zbanod-20261014-ZBA_2026-02_Rehearing_Reque
- st_Boyer_Variance_Frontage.pdf\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
+ 026: Minutes\nhttps://warnernh.gov/meetings/minutes/zoning/zone-20261014.p
+ df\n\nMinutes: 10/14/2026: ZBA 2026-02 Rehearing Request Boyer Variance Fr
+ ontage\nhttps://warnernh.gov/meetings/minutes/zbanod/zbanod-20261014-ZBA_2
+ 026-02_Rehearing_Request_Boyer_Variance_Frontage.pdf\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1fcaa516bfe67aa3ccff@granite-docket

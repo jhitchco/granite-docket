@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d65ad2a4195520e9dec@granite-docket
-DTSTAMP:20261103T141314Z
-DTSTART;TZID=America/New_York:20261007T073000
-DURATION:PT2H
-SUMMARY:Bow Select board / council
-LOCATION:Bow\, NH
-URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2782
-DESCRIPTION:Agenda: 10/7/2026 Business Development Commission Agenda\nhttp:
- //bownh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2782\n\nMinutes: Oct 7\
- , 2026 10/7/2026 Business Development Commission Agenda\nhttp://bownh.gov/
- AgendaCenter/ViewFile/Minutes/_10072026-2782\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:31a9cfa5e81bf15f7453@granite-docket
 DTSTAMP:20261103T141330Z
 DTSTART;TZID=America/New_York:20261012T190000
@@ -123,16 +109,21 @@ DESCRIPTION:Agenda: Buildings and Facilities Meeting\nhttp://bownh.gov/Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:81398573b399e0c14d5c@granite-docket
-DTSTAMP:20261103T141230Z
+DTSTAMP:20261207T111301Z
 DTSTART;TZID=America/New_York:20261027T170000
 DURATION:PT2H
 SUMMARY:Bow Select board / council
 LOCATION:Bow\, NH
 URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10272026-2794
 DESCRIPTION:Agenda: PDF\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_102
- 72026-2794\n\nAgenda: Packet\nhttp://bownh.gov/AgendaCenter/ViewFile/Agend
- a/_10272026-2794?packet=true\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ 72026-2794\n\nAgenda: Board of Selectmen Meeting\, Tuesday\, October 27\, 
+ 2026\nhttp://bownh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-2698
+ \n\nAgenda: Packet\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_1027202
+ 6-2794?packet=true\n\nAgenda: Packet\nhttp://bownh.gov/AgendaCenter/ViewFi
+ le/ArchivedAgenda/_10272026-2698?packet=true\n\nMinutes: Oct 27\, 2026 Boa
+ rd of Selectmen Meeting\, Tuesday\, October 27\, 2026\nhttp://bownh.gov/Ag
+ endaCenter/ViewFile/Minutes/_10272026-2794\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5e2a643de71ad8afba9a@granite-docket

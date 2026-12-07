@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4c11bdaf1277e22c88b9@granite-docket
-DTSTAMP:20261103T092355Z
-DTSTART;TZID=America/New_York:20261007T080000
-DURATION:PT2H
-SUMMARY:Durham Planning board
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-418
-DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10072026-418\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8d0fa4df89e67409be72@granite-docket
 DTSTAMP:20261103T092926Z
 DTSTART;TZID=America/New_York:20261014T190000

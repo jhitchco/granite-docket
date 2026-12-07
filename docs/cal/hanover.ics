@@ -27,6 +27,78 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:041170a52aa0b243a305@granite-docket
+DTSTAMP:20261207T072119Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover PDF
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10082026-1371
+DESCRIPTION:Agenda: PDF\nhttps://hanovernh.org/AgendaCenter/ViewFile/Agenda
+ /_10082026-1371\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2a9c199e3b79d8aaf70c@granite-docket
+DTSTAMP:20261207T072659Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover 10/09/2026 HFC Minutes
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-63
+ 8
+DESCRIPTION:Minutes: 10/09/2026 HFC Minutes\nhttps://hanovernh.org/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_10082026-638\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:65affd9ae9ca6436538b@granite-docket
+DTSTAMP:20261207T070101Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Budget / CIP
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_10082026-1371
+DESCRIPTION:Minutes: Hanover Finance Committee Agenda Oct 8\, 2026 10/08/20
+ 26 HFC Minutes\nhttps://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_10
+ 082026-1371\n\nMinutes: Hanover Finance Committee Minutes Oct 8\, 2026 10/
+ 08/2026 HFC Minutes\nhttps://www.hanovernh.org/AgendaCenter/ViewFile/Minut
+ es/_10082026-1371\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8cadaa0bb9c7931a9e57@granite-docket
+DTSTAMP:20261207T072109Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Select board / council
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10082026-1371
+DESCRIPTION:Minutes: Oct 8\, 2026 10/08/2026 HFC Minutes\nhttps://hanovernh
+ .org/AgendaCenter/ViewFile/Minutes/_10082026-1371\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa9951e6691b48b7e6d5@granite-docket
+DTSTAMP:20261207T072719Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Packet
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10082026-1371?packe
+ t=true
+DESCRIPTION:Agenda: Packet\nhttps://hanovernh.org/AgendaCenter/ViewFile/Age
+ nda/_10082026-1371?packet=true\n\nAgenda: Packet\nhttps://hanovernh.org/Ag
+ endaCenter/ViewFile/ArchivedAgenda/_10082026-638?packet=true\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
 UID:181645eb3b9cbb24a202@granite-docket
 DTSTAMP:20261123T072718Z
 DTSTART;VALUE=DATE:20261019
@@ -213,6 +285,20 @@ DESCRIPTION:Agenda: Trustees of the Trust Funds Regular Meeting\nhttps://ha
   posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:bece951a65fa600564a4@granite-docket
+DTSTAMP:20261207T072209Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Select board / council
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10282026-1367
+DESCRIPTION:Minutes: Oct 28\, 2026 Trustees of the Trust Funds Regular Meet
+ ing\nhttps://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10282026-1367\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d4e880f14a934b32fe16@granite-docket
 DTSTAMP:20261123T070649Z
 DTSTART;TZID=America/New_York:20261028T083000
@@ -283,15 +369,17 @@ DESCRIPTION:Agenda: Workforce Housing Taskforce Agenda Nov 2\, 2026 11-02-2
 END:VEVENT
 BEGIN:VEVENT
 UID:b73cc39bb14f75b51aca@granite-docket
-DTSTAMP:20261103T094526Z
+DTSTAMP:20261207T072149Z
 DTSTART;TZID=America/New_York:20261103T190000
 DURATION:PT2H
 SUMMARY:Hanover Planning board
 LOCATION:Hanover\, NH
 URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_11032026-1351
 DESCRIPTION:Agenda: Planning Board Agenda 11/03/26 (PDF)\nhttps://hanovernh
- .org/AgendaCenter/ViewFile/Agenda/_11032026-1351\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
+ .org/AgendaCenter/ViewFile/Agenda/_11032026-1351\n\nMinutes: Nov 3\, 2026 
+ Planning Board Agenda 11/03/26 (PDF)\nhttps://hanovernh.org/AgendaCenter/V
+ iewFile/Minutes/_11032026-1351\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:23188e63ec0f6323ccf6@granite-docket
@@ -440,7 +528,7 @@ DESCRIPTION:Agenda: 2026-11-18 SH Agenda\nhttps://hanovernh.org/AgendaCente
 END:VEVENT
 BEGIN:VEVENT
 UID:26a92d37f1bf2c595a3d@granite-docket
-DTSTAMP:20261130T071900Z
+DTSTAMP:20261207T073539Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
@@ -449,8 +537,10 @@ LOCATION:Hanover\, NH
 URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_11192026-1369
 DESCRIPTION:Agenda: ZBA Hearings\nhttps://hanovernh.org/AgendaCenter/ViewFi
  le/Agenda/_11192026-1369\n\nMinutes: Nov 19\, 2026 ZBA Hearings\nhttps://h
- anovernh.org/AgendaCenter/ViewFile/Minutes/_11192026-1369\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ anovernh.org/AgendaCenter/ViewFile/Minutes/_11192026-1369\n\nMinutes: Nov 
+ 19\, 2026 ZBA Hearings\nhttps://hanovernh.org/AgendaCenter/ViewFile/Archiv
+ edMinutes/_11192026-642\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -504,5 +594,19 @@ URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_12012026-1366
 DESCRIPTION:Agenda: 12/01/2026 Joint Loss Management Committee\nhttps://han
  overnh.org/AgendaCenter/ViewFile/Agenda/_12012026-1366\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:553ae7c0bdc2beb34324@granite-docket
+DTSTAMP:20261207T072219Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hanover Zoning / ZBA
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_12172026-1372
+DESCRIPTION:Agenda: ZBA Hearings\nhttps://hanovernh.org/AgendaCenter/ViewFi
+ le/Agenda/_12172026-1372\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

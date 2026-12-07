@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a2110c63b4e1c0755bd2@granite-docket
-DTSTAMP:20261103T104433Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:New Ipswich Budget / CIP
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/415/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/415/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/415/pdf_packet/get_agenda_document_link\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8eb166cbd1ac8bab38ef@granite-docket
 DTSTAMP:20261103T104430Z
 DTSTART;TZID=America/New_York:20261015T180000

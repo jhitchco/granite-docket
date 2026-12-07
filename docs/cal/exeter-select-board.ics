@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d0879cf86d063d5ec771@granite-docket
-DTSTAMP:20261103T092951Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Select board / council
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/B
- oard of Selectman/2010/Minutes/SEL100726.pdf
-DESCRIPTION:Minutes: SEL100726.pdf\nhttps://www.exeternh.gov/sites/default/
- files/archives/Meeting Minutes/Board of Selectman/2010/Minutes/SEL100726.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6d8e8e62f0dd0f9c1864@granite-docket
 DTSTAMP:20261109T072022Z
 DTSTART;TZID=America/New_York:20261013T185000
@@ -58,37 +43,36 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:bdacbf801d2aaad3340c@granite-docket
-DTSTAMP:20261103T093557Z
+DTSTAMP:20261207T073254Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
 SUMMARY:Exeter Select board / council
 LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/train_stat
- ion_committee/meeting/63980/train_station_committee_draft_minutes_10-15-26
- .pdf
-DESCRIPTION:Minutes: Train Station Committee Draft Minutes 10-15-26\nhttps:
- //www.exeternh.gov/sites/default/files/fileattachments/train_station_commi
- ttee/meeting/63980/train_station_committee_draft_minutes_10-15-26.pdf\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10152026-621
+DESCRIPTION:Minutes: Oct 15\, 2026 Train Station Committee\nhttps://www.exe
+ ternh.gov/AgendaCenter/ViewFile/Minutes/_10152026-621\n\nMinutes: Train St
+ ation Committee Draft Minutes 10-15-26\nhttps://www.exeternh.gov/sites/def
+ ault/files/fileattachments/train_station_committee/meeting/63980/train_sta
+ tion_committee_draft_minutes_10-15-26.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0641bef8080f3468e7b8@granite-docket
-DTSTAMP:20261103T092247Z
+DTSTAMP:20261207T070153Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 TRANSP:TRANSPARENT
 SUMMARY:Exeter Select board / council
 LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/exeter_250
- _celebration_commission/meeting/63928/250_celebration_commission_draft_min
- utes_10-20-26.pdf
-DESCRIPTION:Minutes: 250 Celebration Commission Draft Minutes 10-20-26\nhtt
- ps://www.exeternh.gov/sites/default/files/fileattachments/exeter_250_celeb
- ration_commission/meeting/63928/250_celebration_commission_draft_minutes_1
- 0-20-26.pdf\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10202026-629
+DESCRIPTION:Minutes: Oct 20\, 2026 250 Celebration Commission\nhttps://www.
+ exeternh.gov/AgendaCenter/ViewFile/Minutes/_10202026-629\n\nMinutes: 250 C
+ elebration Commission Draft Minutes 10-20-26\nhttps://www.exeternh.gov/sit
+ es/default/files/fileattachments/exeter_250_celebration_commission/meeting
+ /63928/250_celebration_commission_draft_minutes_10-20-26.pdf\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:ad21233866938cdc5f4a@granite-docket
@@ -204,6 +188,21 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  town's posted records via Granite Docket. Check the town's site for change
  s.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:19cb795838db1a7cbc96@granite-docket
+DTSTAMP:20261207T080004Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Exeter Select board / council
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12022026-612?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
+ Agenda/_12022026-612?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_12022026-429?packet=true\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:dfbb60bfe12422db586e@granite-docket

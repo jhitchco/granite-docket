@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce5c86336feb46a1dbe7@granite-docket
-DTSTAMP:20261130T090616Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Budget / CIP
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14720,plainText=false)
-DESCRIPTION:Agenda: Finance Committee Agenda 2026-10-07 Finance Committee -
-  10/7/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
- gFileStream(fileId=14720\,plainText=false)\n\nNotice: Finance Committee No
- tice 2026-10-07 Finance Committee-10/07/26-Notice\nhttps://nashuanh.api.ci
- vicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14732\,plainText=fals
- e)\n\nMinutes: Finance Committee Minutes 2026-10-07 Finance Committee - 10
- /07/26 minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=14768\,plainText=false)\n\nMinutes: Board of Fire Commis
- sion Minutes 2026-10-07 BoFC 10072026 Minutes\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14798\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ae41012e08ff60bb28b2@granite-docket
 DTSTAMP:20261130T085606Z
 DTSTART;TZID=America/New_York:20261021T190000

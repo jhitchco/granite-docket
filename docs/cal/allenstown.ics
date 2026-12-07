@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2ed494b7f3b530e414de@granite-docket
-DTSTAMP:20261109T085515Z
-DTSTART;TZID=America/New_York:20261007T183000
-DURATION:PT2H
-SUMMARY:Allenstown Planning board
-LOCATION:Allenstown\, NH
-URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-372
-DESCRIPTION:Agenda: Planning Board Agenda Oct 7\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_1007
- 2026-372\n\nMinutes: Planning Board Minutes Oct 7\, 2026 Planning Board Me
- eting Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Minutes/_
- 10072026-372\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:654a2dcfa8b6b2131acb@granite-docket
 DTSTAMP:20261109T085505Z
 DTSTART;TZID=America/New_York:20261014T183000
@@ -319,7 +304,7 @@ DESCRIPTION:Agenda: Sewer Commission Agenda Nov 17\, 2026 Meeting Agenda\nh
 END:VEVENT
 BEGIN:VEVENT
 UID:9c0ff8907cd6d3e453d7@granite-docket
-DTSTAMP:20261130T032839Z
+DTSTAMP:20261207T071638Z
 DTSTART;TZID=America/New_York:20261118T183000
 DURATION:PT2H
 SUMMARY:Allenstown Planning board
@@ -327,8 +312,10 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11182026-383
 DESCRIPTION:Agenda: Planning Board Agenda Nov 18\, 2026 Planning Board Meet
  ing Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_111
- 82026-383\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ 82026-383\n\nMinutes: Planning Board Minutes Nov 18\, 2026 Planning Board 
+ Meeting Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Minutes
+ /_11182026-383\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:431262073e7843b1bb27@granite-docket
@@ -405,7 +392,7 @@ DESCRIPTION:Agenda: Board Of Selectmen Agenda Nov 30\, 2026 Board of Select
 END:VEVENT
 BEGIN:VEVENT
 UID:43df0bbdc21984ae23db@granite-docket
-DTSTAMP:20261203T115427Z
+DTSTAMP:20261207T072438Z
 DTSTART;TZID=America/New_York:20261202T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Allenstown Planning board
@@ -413,8 +400,10 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-387
 DESCRIPTION:Agenda: Planning Board Agenda Dec 2\, 2026 — Amended Dec 1\, 
  2026 12:30 PM Planning Board Meeting Agenda\nhttps://www.allenstownnh.gov/
- AgendaCenter/ViewFile/Agenda/_12022026-387\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ AgendaCenter/ViewFile/Agenda/_12022026-387\n\nAgenda: Planning Board Meeti
+ ng Agenda\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/ArchivedAgen
+ da/_12022026-325\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -429,5 +418,32 @@ DESCRIPTION:Agenda: Board Of Selectmen Agenda Dec 7\, 2026 Board of Selectm
  en Agenda 12.7.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agen
  da/_12072026-388\n\nFrom the town's posted records via Granite Docket. Che
  ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a15f3266bbdc63f374fd@granite-docket
+DTSTAMP:20261207T071648Z
+DTSTART;TZID=America/New_York:20261208T100000
+DURATION:PT2H
+SUMMARY:Allenstown Zoning / ZBA
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-390
+DESCRIPTION:Agenda: Sewer Commission Agenda Dec 8\, 2026 Meeting Agenda\nht
+ tps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-390\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a8102248d015a7ed825a@granite-docket
+DTSTAMP:20261207T071628Z
+DTSTART;TZID=America/New_York:20261212T090000
+DURATION:PT2H
+SUMMARY:Public hearing: Allenstown Budget / CIP
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12122026-389
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 12\, 2026 Municipal Budget 
+ Committee Agenda 12.12.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12122026-389\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

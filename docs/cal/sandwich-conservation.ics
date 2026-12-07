@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:7a5836a95cf7294d9f24@granite-docket
+DTSTAMP:20261207T090538Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Conservation commission
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/10.28.26 SCC Agenda  .docx?t=202610271121400
+DESCRIPTION:Minutes: 10/28/26 Regular Meeting Agenda Minutes\nhttps://sandw
+ ichnh.org/10.28.26 SCC Agenda  .docx?t=202610271121400\n\nMinutes: 10/28/2
+ 6 Regular Meeting Agenda Minutes\nhttps://sandwichnh.org/2026-10-28 SCC Me
+ eting Minutes final.docx?t=202611030952040\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:e40faba46efb1bfa872d@granite-docket
 DTSTAMP:20261201T115041Z
 DTSTART;VALUE=DATE:20261103

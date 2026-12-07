@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4cdaa2d961de2129786f@granite-docket
-DTSTAMP:20261103T113419Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Budget / CIP
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-310?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10072026-310?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:95ba99433885c2459e36@granite-docket
 DTSTAMP:20261103T113504Z
 DTSTART;VALUE=DATE:20261013

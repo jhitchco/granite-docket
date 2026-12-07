@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:410af84269c6b7b2670e@granite-docket
-DTSTAMP:20261123T100348Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Sullivan Planning board
-LOCATION:Sullivan\, NH
-URL:https://townofsullivannh.com/vertical/sites/%7B55112C42-38E1-4306-9104-
- 21AA508BD373%7D/uploads/10.07.2026_Planning_Board_Agenda.pdf
-DESCRIPTION:Agenda: 10.07.2026 Agenda\nhttps://townofsullivannh.com/vertica
- l/sites/%7B55112C42-38E1-4306-9104-21AA508BD373%7D/uploads/10.07.2026_Plan
- ning_Board_Agenda.pdf\n\nMinutes: 10.07.2026\nhttps://townofsullivannh.com
- /vertical/sites/%7B55112C42-38E1-4306-9104-21AA508BD373%7D/uploads/10.07.2
- 026_Planning_Board_Minutes_Final_signed.pdf\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b441a1a8bd974e5be93c@granite-docket
 DTSTAMP:20261123T100358Z
 DTSTART;TZID=America/New_York:20261104T190000

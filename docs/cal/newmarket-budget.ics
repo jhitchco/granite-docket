@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:f23255e2f228ed3b50e3@granite-docket
+DTSTAMP:20261207T081905Z
+DTSTART;TZID=America/New_York:20261026T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Newmarket Budget / CIP
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7892,plainText=false)
+DESCRIPTION:Agenda: Budget Committee Agenda 2026-10-26 Budget Committee 10/
+ 26/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=7892\,plainText=false)\n\nMinutes: Budget Committee Minutes 
+ 2026-10-26 Budget Committee 10/26/2026\nhttps://newmarketnh.api.civicclerk
+ .com/v1/Meetings/GetMeetingFileStream(fileId=7894\,plainText=false)\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:44696ab6640dc5121b4b@granite-docket
 DTSTAMP:20261130T082645Z
 DTSTART;TZID=America/New_York:20261113T183000
@@ -38,5 +56,37 @@ DESCRIPTION:Agenda: Budget Committee Agenda 2026-11-13 Budget Committee 11/
  17/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
  Stream(fileId=7876\,plainText=false)\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6ef26dd83204abe05e1b@granite-docket
+DTSTAMP:20261207T081815Z
+DTSTART;TZID=America/New_York:20261117T183000
+DURATION:PT2H
+SUMMARY:Newmarket Budget / CIP
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7897,plainText=false)
+DESCRIPTION:Agenda: Budget Committee Agenda 2026-11-17 Budget Committee 11/
+ 17/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=7897\,plainText=false)\n\nMinutes: Budget Committee Minutes 
+ 2026-11-17 Budget Committee 11/17/2026\nhttps://newmarketnh.api.civicclerk
+ .com/v1/Meetings/GetMeetingFileStream(fileId=7891\,plainText=false)\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e7caced305f75b1fba7e@granite-docket
+DTSTAMP:20261207T081715Z
+DTSTART;TZID=America/New_York:20261201T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Newmarket Budget / CIP
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7889,plainText=false)
+DESCRIPTION:Agenda: Budget Committee Agenda 2026-12-01 Budget Committee 11/
+ 30/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=7889\,plainText=false)\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

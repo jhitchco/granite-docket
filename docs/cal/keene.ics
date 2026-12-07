@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:08990924cc53ba8fed37@granite-docket
-DTSTAMP:20261103T092239Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Keene Planning board
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_07_PLD_Committee
- _Agenda_Packet_optimized.pdf
-DESCRIPTION:Agenda: Planning\, Licenses\, and Development Committee Agendas
-  for October 7\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026
- _10_07_PLD_Committee_Agenda_Packet_optimized.pdf\n\nMinutes: Planning\, Li
- censes\, and Development Committee Minutes for October 7\, 2026\nhttps://k
- eenenh.gov/wp-content/uploads/2026/10/2026_10_07_PLD_Minutes_Adopted.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:47e9aa4fa4225d157b04@granite-docket
 DTSTAMP:20261103T092239Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -393,7 +376,7 @@ DESCRIPTION:Minutes: Library Board of Trustees Minutes for October 27\, 202
 END:VEVENT
 BEGIN:VEVENT
 UID:08492a5f03a4020b8c02@granite-docket
-DTSTAMP:20261103T092218Z
+DTSTAMP:20261207T091448Z
 DTSTART;TZID=America/New_York:20261028T163000
 DURATION:PT2H
 SUMMARY:Keene Energy committee
@@ -402,8 +385,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/10/Agenda-Packet_10-28-26.p
  df
 DESCRIPTION:Agenda: Energy and Climate Committee Agendas for October 28\, 2
  026\nhttps://keenenh.gov/wp-content/uploads/2026/10/Agenda-Packet_10-28-26
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
+ .pdf\n\nMinutes: Energy and Climate Committee Minutes for October 28\, 202
+ 6\nhttps://keenenh.gov/wp-content/uploads/2026/12/2026_10_28_ECC_Minutes_A
+ dopted.pdf\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:db825a7d42f3d69829f6@granite-docket

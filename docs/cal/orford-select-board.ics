@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:efc866f323382ed58471@granite-docket
-DTSTAMP:20261103T121823Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Orford Select board / council
-LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minu
- tes%2010-07-2026%20Work%20Session.pdf
-DESCRIPTION:Minutes: Selectboard Minutes 10-07-2026 Work Session.pdf\nhttps
- ://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2010
- -07-2026%20Work%20Session.pdf\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0aa886d14eebc6f2d1b8@granite-docket
 DTSTAMP:20261103T121922Z
 DTSTART;VALUE=DATE:20261014
@@ -69,6 +54,21 @@ DESCRIPTION:Minutes: Selectboard Minutes 10-21-2026 Work Session.pdf\nhttps
  ://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2010
  -21-2026%20Work%20Session.pdf\n\nFrom the town's posted records via Granit
  e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:02bf534bdd550dab50ed@granite-docket
+DTSTAMP:20261207T084102Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Orford Select board / council
+LOCATION:Orford\, NH
+URL:https://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minu
+ tes%2010-26-2026.pdf
+DESCRIPTION:Minutes: Selectboard Minutes 10-26-2026.pdf\nhttps://orfordnh.u
+ s/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2010-26-2026.pdf\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e487072ec8eea9a716ba@granite-docket

@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c2e363a16e07be74c9ef@granite-docket
-DTSTAMP:20261116T090607Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:North Hampton Budget / CIP
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-
- 534
-DESCRIPTION:Agenda: Recreation Commission Meeting Agenda\nhttps://www.north
- hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-534\n\nMinutes: Oct 
- 7\, 2026 Recreation Commission Meeting Agenda\nhttps://www.northhampton-nh
- .gov/AgendaCenter/ViewFile/Minutes/_10072026-534\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3a3d65b19f5945b8500a@granite-docket
 DTSTAMP:20261103T105255Z
 DTSTART;TZID=America/New_York:20261013T173000
@@ -126,6 +111,21 @@ DESCRIPTION:Minutes: LBH Commissioners Meeting (Draft Minutes)\nhttps://www
  thhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10152026-553\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+END:VEVENT
+BEGIN:VEVENT
+UID:b1056afab6aad934f1c4@granite-docket
+DTSTAMP:20261207T073007Z
+DTSTART;TZID=America/New_York:20261015T093000
+DURATION:PT2H
+SUMMARY:North Hampton Historic district
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-
+ 603
+DESCRIPTION:Agenda: Heritage Commission Meeting Agenda\nhttps://www.northha
+ mpton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-603\n\nMinutes: Oct 15
+ \, 2026 Heritage Commission Meeting Agenda\nhttps://www.northhampton-nh.go
+ v/AgendaCenter/ViewFile/Minutes/_10152026-603\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c25b263656ea28635649@granite-docket
@@ -263,7 +263,7 @@ DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
 END:VEVENT
 BEGIN:VEVENT
 UID:0f5fc3566389bd092d29@granite-docket
-DTSTAMP:20261103T110059Z
+DTSTAMP:20261207T073313Z
 DTSTART;TZID=America/New_York:20261102T170000
 DURATION:PT2H
 SUMMARY:North Hampton Historic district
@@ -271,9 +271,11 @@ LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
  1022026-408
 DESCRIPTION:Agenda: Little Boar's Head Heritage Meeting\nhttps://www.northh
- ampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11022026-408\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
+ ampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11022026-408\n\nMinute
+ s: Nov 2\, 2026 — Amended Dec 3\, 2026 11:39 PM Little Boar's Head Herit
+ age Commission Meeting\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
+ ile/Minutes/_11022026-560\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4bef89c8e664fb38f4c1@granite-docket
@@ -543,7 +545,7 @@ DESCRIPTION:Agenda: LBH Zoning Board of Adjustment Meeting Agenda\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:a1eae4e299cc0ca41d09@granite-docket
-DTSTAMP:20261109T091519Z
+DTSTAMP:20261207T073130Z
 DTSTART;TZID=America/New_York:20261112T111500
 DURATION:PT2H
 SUMMARY:North Hampton Planning board
@@ -551,8 +553,10 @@ LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-
  571
 DESCRIPTION:Agenda: Long Range Planning Committee Agenda\nhttps://www.north
- hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-571\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-571\n\nMinutes: Nov 
+ 12\, 2026 Long Range Planning Committee Agenda\nhttps://www.northhampton-n
+ h.gov/AgendaCenter/ViewFile/Minutes/_11122026-571\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b4e571f2096edced2e28@granite-docket
@@ -806,18 +810,32 @@ DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
 END:VEVENT
 BEGIN:VEVENT
 UID:c2db0f96d02122d98ba2@granite-docket
-DTSTAMP:20261103T104946Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T072849Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
 SUMMARY:North Hampton Budget / CIP
 LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-
  529
 DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
- ile/Agenda/_12072026-529\n\nAgenda: Packet\nhttps://www.northhampton-nh.go
- v/AgendaCenter/ViewFile/Agenda/_12072026-529?packet=true\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
+ ile/Agenda/_12072026-529\n\nAgenda: Budget Committee Meeting Agenda\nhttps
+ ://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-608\n\nA
+ genda: Packet\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agend
+ a/_12072026-529?packet=true\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b3087f27a7e8e848a8@granite-docket
+DTSTAMP:20261207T072908Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:North Hampton Historic district
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-
+ 609
+DESCRIPTION:Agenda: Notice of Quorum\nhttps://www.northhampton-nh.gov/Agend
+ aCenter/ViewFile/Agenda/_12072026-609\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a369fdc0ec01f0fd0c90@granite-docket

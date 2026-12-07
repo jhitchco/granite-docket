@@ -26,6 +26,24 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5409db13b5ccc03da118@granite-docket
+DTSTAMP:20261207T080753Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Hancock Historic district
+LOCATION:Hancock\, NH
+URL:https://www.hancocknh.org/Documents/Boards Committees/A to M/Historic D
+ istrict Commission/Minutes/2026/10.27.26 Meeting Minutes (Draft).pdf?t=202
+ 611021139150
+DESCRIPTION:Minutes: Regular Meeting document seq 0.00 October 27\, 2026\nh
+ ttps://www.hancocknh.org/Documents/Boards Committees/A to M/Historic Distr
+ ict Commission/Minutes/2026/10.27.26 Meeting Minutes (Draft).pdf?t=2026110
+ 21139150\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:a1ee3ee377372b044d32@granite-docket
 DTSTAMP:20261204T115410Z
 DTSTART;VALUE=DATE:20261110

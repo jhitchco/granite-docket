@@ -27,38 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7655dec7db4d9fefd817@granite-docket
-DTSTAMP:20261103T094337Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Budget / CIP
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026
- -450
-DESCRIPTION:Agenda: Budget Committee Meeting Agenda and Packet\nhttps://www
- .hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-450\n\nAgenda
- : Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0072026-450?packet=true\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d6c4e04cda3fa5b8a55c@granite-docket
-DTSTAMP:20261103T093413Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-372
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10072026-372\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter
- /ViewFile/Agenda/_10072026-372?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:78dbe4eb6bbaed6bea97@granite-docket
-DTSTAMP:20261103T094334Z
+DTSTAMP:20261207T100422Z
 DTSTART;TZID=America/New_York:20261008T190000
 DURATION:PT2H
 SUMMARY:Hudson Budget / CIP
@@ -66,8 +36,12 @@ LOCATION:Hudson\, NH
 URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026
  -436
 DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/ArchivedAgenda/_10082026-436\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ aCenter/ViewFile/ArchivedAgenda/_10082026-436\n\nAgenda: Budget Committee 
+ Agenda\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100
+ 82026-523\n\nMinutes: Oct 8\, 2026 Budget Committee Agenda and Packet\nhtt
+ ps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-373\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:af3197bad51149ccbddd@granite-docket
@@ -187,6 +161,19 @@ DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
  ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0fac8bb803fdf3c5790d@granite-docket
+DTSTAMP:20261207T095441Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Hudson October 20\, 2026 Minutes
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-405
+DESCRIPTION:Minutes: October 20\, 2026 Minutes\nhttps://www.hudsonnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_10202026-405\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:3ad42589b13ffb8e8472@granite-docket
 DTSTAMP:20261116T073742Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -197,6 +184,19 @@ URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-398
 DESCRIPTION:Agenda: Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCenter/
  ViewFile/Agenda/_10202026-398\n\nFrom the town's posted records via Granit
  e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8af4bfd3ec88085bc7bb@granite-docket
+DTSTAMP:20261207T095451Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Oct 20\, 2026 October 20\, 2026 Minutes
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-405
+DESCRIPTION:Minutes: Oct 20\, 2026 October 20\, 2026 Minutes\nhttps://www.h
+ udsonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-405\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2795bd6d96938da7d8d8@granite-docket

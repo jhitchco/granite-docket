@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f0d9e84647b48a0f5850@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Somersworth Zoning / ZBA
-LOCATION:Somersworth\, NH
-URL:inbox://Somersworth/ZBA__2026-10-07__Minutes.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-07__Minutes\ninbox://Somersworth/ZBA__202
- 6-10-07__Minutes.pdf\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:9d72be32c2c4fdb3a2fa@granite-docket
 DTSTAMP:20261130T214325Z
 DTSTART;VALUE=DATE:20261014

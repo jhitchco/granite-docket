@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1d1740f9d55987505c89@granite-docket
-DTSTAMP:20261103T143827Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1810
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_10072026-1810\n\nMinutes: Oct 7\, 2026 Town Counci
- l Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10072
- 026-1810\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:59409a3926e004c7af49@granite-docket
 DTSTAMP:20261103T145345Z
 DTSTART;TZID=America/New_York:20261014T180000
@@ -75,6 +61,20 @@ DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
  vedMinutes/_10192026-2740\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:503d0d4070360ec97a86@granite-docket
+DTSTAMP:20261207T074103Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Salem Select board / council
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827
+DESCRIPTION:Minutes: Oct 26\, 2026 Transfer Station Study Committee Agenda\
+ nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:6d47ddd9c8e4b1898839@granite-docket
@@ -137,18 +137,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5ff5475f9da06f9814@granite-docket
-DTSTAMP:20261130T083156Z
-DTSTART;TZID=America/New_York:20261207T190000
+DTSTAMP:20261207T074053Z
+DTSTART;TZID=America/New_York:20261207T181500
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Select board / council
 LOCATION:Salem\, NH
-URL:https://salemnh.gov/DocumentCenter/View/7643/Town-Council---Charter-Ame
- ndments---December-7-2026
-DESCRIPTION:Notice: here. · The Salem\, NH Town Council will hold a public
-  hearing on Monday\, December 7\, 2026 at 7:00 p.\nhttps://salemnh.gov/Doc
- umentCenter/View/7643/Town-Council---Charter-Amendments---December-7-2026\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1850
+DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
+ Center/ViewFile/Agenda/_12072026-1850\n\nNotice: here. · The Salem\, NH T
+ own Council will hold a public hearing on Monday\, December 7\, 2026 at 7:
+ 00 p.\nhttps://salemnh.gov/DocumentCenter/View/7643/Town-Council---Charter
+ -Amendments---December-7-2026\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

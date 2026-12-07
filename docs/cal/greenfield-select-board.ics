@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:124fbfb2d34b4214cf89@granite-docket
-DTSTAMP:20261103T120541Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Greenfield Select board / council
-LOCATION:Greenfield\, NH
-URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-17
- 8
-DESCRIPTION:Agenda: Select Board Agenda Oct 7\, 2026 10/7/2026 No Meeting S
- cheduled\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_1007
- 2026-178\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:99e59c5c603ec0987c0a@granite-docket
 DTSTAMP:20261103T120540Z
 DTSTART;VALUE=DATE:20261014
@@ -76,7 +61,7 @@ DESCRIPTION:Minutes: Select Board Agenda Oct 21\, 2026 10/21/2026 Meeting A
 END:VEVENT
 BEGIN:VEVENT
 UID:0082128ed47b12b6fc72@granite-docket
-DTSTAMP:20261103T120539Z
+DTSTAMP:20261207T090901Z
 DTSTART;TZID=America/New_York:20261028T173000
 DURATION:PT2H
 SUMMARY:Greenfield Select board / council
@@ -85,8 +70,10 @@ URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10282026-18
  9
 DESCRIPTION:Agenda: Select Board Agenda Oct 28\, 2026 10/28/2026 Agenda\nht
  tps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10282026-189\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
+ Minutes: Select Board Minutes Oct 28\, 2026 10/28/2026 Agenda & Minutes\nh
+ ttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Minutes/_10282026-189\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e84077419126d1bc4a05@granite-docket

@@ -56,16 +56,17 @@ DESCRIPTION:Agenda: Conservation Commission Site Walk Hart Town Forest Insp
 END:VEVENT
 BEGIN:VEVENT
 UID:70fbf7569d24f34d1f9f@granite-docket
-DTSTAMP:20261130T214318Z
-DTSTART;VALUE=DATE:20261109
-DTEND;VALUE=DATE:20261110
-TRANSP:TRANSPARENT
+DTSTAMP:20261207T071538Z
+DTSTART;TZID=America/New_York:20261109T190000
+DURATION:PT2H
 SUMMARY:Deerfield Conservation commission
 LOCATION:Deerfield\, NH
-URL:inbox://Deerfield/Conservation-Commission__2026-11-09__minutes__15.pdf
-DESCRIPTION:Minutes: Conservation-Commission__2026-11-09__minutes__15\ninbo
- x://Deerfield/Conservation-Commission__2026-11-09__minutes__15.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-
+ 192
+DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://deerfieldnh.gov
+ /AgendaCenter/ViewFile/ArchivedAgenda/_11092026-192\n\nMinutes: Nov 9\, 20
+ 26 Conservation Commission Agenda\nhttps://deerfieldnh.gov/AgendaCenter/Vi
+ ewFile/Minutes/_11092026-429\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

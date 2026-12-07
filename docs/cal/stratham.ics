@@ -27,27 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8180a97b788af9e01b40@granite-docket
-DTSTAMP:20261103T100309Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Stratham Planning board
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
- rd/Agendas and Minutes/2026/Agenda/2026.10.07 Agenda.pdf?t=202610021259420
-DESCRIPTION:Minutes: 10/07/2026 Regular Meeting Agenda Minutes\nhttps://www
- .strathamnh.gov/Documents/Boards and Committees/Planning Board/Agendas and
-  Minutes/2026/Agenda/2026.10.07 Agenda.pdf?t=202610021259420\n\nMinutes: 1
- 0/07/2026 Regular Meeting Agenda Minutes\nhttps://www.strathamnh.gov/Docum
- ents/Boards and Committees/Planning Board/Agendas and Minutes/2026/Minutes
- /2026.10.07 approved minutes.pdf?t=202610221044270\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:534f05f3fdf2763536de@granite-docket
-DTSTAMP:20261109T083328Z
+DTSTAMP:20261207T092244Z
 DTSTART;VALUE=DATE:20261013
 DTEND;VALUE=DATE:20261014
 TRANSP:TRANSPARENT
@@ -61,8 +42,11 @@ DESCRIPTION:Minutes: 10/13/2026 Agenda\nhttps://www.strathamnh.gov/Document
  /SEC Agenda 10.13.26.pdf?t=202610090819090\n\nMinutes: 10/13/2026 Agenda M
  inutes\nhttps://www.strathamnh.gov/Documents/Boards and Committees/Energy 
  Commission/Agendas and Minutes/2026/minutes/Draft SEC Minutes Oct 13 2026.
- pdf?t=202611050938280\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
+ pdf?t=202611050938280\n\nMinutes: 10/13/2026 Agenda Minutes\nhttps://www.s
+ trathamnh.gov/Documents/Boards and Committees/Energy Commission/Agendas an
+ d Minutes/2026/minutes/Accepted SEC Minutes Oct 13 2026.pdf?t=202611301459
+ 420\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6277cff95484a697eaa4@granite-docket
@@ -863,6 +847,41 @@ DESCRIPTION:Minutes: 12/04/2026 Select Board Special Non-public Meeting Age
  rd/Agendas and Minutes/2026/Agendas/Meeting Notice Non-Public RSA 91A Dec 
  4 2026.pdf?t=202612021125270\n\nFrom the town's posted records via Granite
   Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:34b580622e1112bb6d86@granite-docket
+DTSTAMP:20261205T105530Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Stratham Select board / council
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Select Board
+ /Agendas and Minutes/2026/Agendas/SB Agenda 12 7 2026.pdf?t=20261204145547
+ 0
+DESCRIPTION:Minutes: 12/07/2026 Agenda Packet\nhttps://www.strathamnh.gov/D
+ ocuments/Boards and Committees/Select Board/Agendas and Minutes/2026/Agend
+ as/SB Agenda 12 7 2026.pdf?t=202612041455470\n\nMinutes: 12/07/2026 Agenda
+  Packet\nhttps://www.strathamnh.gov/Documents/Boards and Committees/Select
+  Board/Agendas and Minutes/2026/Packets/sb packet 12 7 2026-reduced.pdf?t=
+ 202612041519540\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:646b30d1327f76f21388@granite-docket
+DTSTAMP:20261202T105238Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Stratham 12/07/2026 Agenda
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Trustees of 
+ the Trust Funds/Agendas and Minutes/2026/Meeting Notice - Dec 7 2026.pdf?t
+ =202612011512310
+DESCRIPTION:Minutes: 12/07/2026 Agenda\nhttps://www.strathamnh.gov/Document
+ s/Boards and Committees/Trustees of the Trust Funds/Agendas and Minutes/20
+ 26/Meeting Notice - Dec 7 2026.pdf?t=202612011512310\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1ea0a05189a4e27c9c9a@granite-docket

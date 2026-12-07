@@ -40,4 +40,17 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:c4f31159201b108259d9@granite-docket
+DTSTAMP:20261207T070014Z
+DTSTART;TZID=America/New_York:20261208T170000
+DURATION:PT2H
+SUMMARY:New Ipswich Town meeting / warrant
+LOCATION:New Ipswich\, NH
+URL:https://towncloud.io/go/new-ipswich-nh/agendas/482/pdf_packet/get_agend
+ a_document_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
+ das/482/pdf_packet/get_agenda_document_link\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

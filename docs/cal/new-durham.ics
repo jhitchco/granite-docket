@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:27f15907ac2d8e55ac18@granite-docket
-DTSTAMP:20261103T112811Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:New Durham Packet PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/710/pdf_packet/get_agenda
- _document_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/710/pdf_packet/get_agenda_document_link\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3e3991427e09315871e7@granite-docket
-DTSTAMP:20261103T112642Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:New Durham Agenda PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/710/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/710/PDF/get_agenda_document_link\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:269c4b6b969adecec3ab@granite-docket
 DTSTAMP:20261103T112811Z
 DTSTART;TZID=America/New_York:20261008T170000
@@ -221,6 +195,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  ud.io/go/new-durham-nh/agendas/725/pdf_packet/get_agenda_document_link\n\n
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:67c9360402a54ad312c5@granite-docket
+DTSTAMP:20261207T070500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+TRANSP:TRANSPARENT
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://newdurhamnh.gov/uploads/2026-cip-20261025-final.pdf
+DESCRIPTION:Other: Download\nhttps://newdurhamnh.gov/uploads/2026-cip-20261
+ 025-final.pdf\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:12294f10475cf1dca5d0@granite-docket
@@ -611,6 +598,62 @@ DESCRIPTION:Notice: Click here to view the end-of-season notice for 2026 fr
  /season-closing-notice.pdf\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7ef5e1712d58587eb4@granite-docket
+DTSTAMP:20261207T070342Z
+DTSTART;TZID=America/New_York:20261203T090000
+DURATION:PT2H
+SUMMARY:New Durham Town meeting / warrant
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/787/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/787/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/787/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4babf4221ba0332b22a4@granite-docket
+DTSTAMP:20261207T070341Z
+DTSTART;TZID=America/New_York:20261203T170000
+DURATION:PT2H
+SUMMARY:New Durham Select board / council
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/784/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/784/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/784/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4fa1e73e35164adfabf8@granite-docket
+DTSTAMP:20261207T070332Z
+DTSTART;TZID=America/New_York:20261203T100000
+DURATION:PT2H
+SUMMARY:New Durham Agenda PDF
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/786/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/786/PDF/get_agenda_document_link\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a3fbce9d7d87c4d39c3d@granite-docket
+DTSTAMP:20261207T070341Z
+DTSTART;TZID=America/New_York:20261203T100000
+DURATION:PT2H
+SUMMARY:New Durham Packet PDF
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/786/pdf_packet/get_agenda
+ _document_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/786/pdf_packet/get_agenda_document_link\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:100900c22680aec0fb90@granite-docket

@@ -100,7 +100,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3f4efd32b55af55dd786@granite-docket
-DTSTAMP:20261204T115849Z
+DTSTAMP:20261207T082122Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Sanbornton Planning board
@@ -108,8 +108,39 @@ LOCATION:Sanbornton\, NH
 URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12032026-481
 DESCRIPTION:Agenda: Planning Board Agenda Dec 3\, 2026 Planning Board Meeti
  ng Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda
- /_12032026-481\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ /_12032026-481\n\nMinutes: Planning Board Minutes Dec 3\, 2026 Planning Bo
+ ard Meeting Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFi
+ le/Minutes/_12032026-481\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9a650476e81d17b161f5@granite-docket
+DTSTAMP:20261207T082113Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Sanbornton Planning board
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12172026-482
+DESCRIPTION:Agenda: Planning Board Agenda Dec 17\, 2026 Planning Board Meet
+ ing Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/Agend
+ a/_12172026-482\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e3ccb075ce7d875e83ad@granite-docket
+DTSTAMP:20261207T084423Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:Sanbornton Planning board
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/DocumentCenter/View/1570/PB-meeting-dates-
+ and-deadlines-2027
+DESCRIPTION:Other: Planning Board Business Meeting Dates & Application Dead
+ lines (PDF)\nhttps://www.sanborntonnh.org/DocumentCenter/View/1570/PB-meet
+ ing-dates-and-deadlines-2027\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

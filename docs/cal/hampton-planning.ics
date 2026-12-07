@@ -26,31 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0aaf90231170aa305472@granite-docket
-DTSTAMP:20261103T135603Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Hampton Planning board
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2081
-DESCRIPTION:Agenda: Planning Board - October 7\, 2026 Agenda\nhttps://hampt
- onnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2081\n\nMinutes: Oct 7\, 2
- 026 Planning Board - October 7\, 2026 Agenda\nhttps://hamptonnh.gov/Agenda
- Center/ViewFile/Minutes/_10072026-2081\n\nMinutes: Oct 7\, 2026 Planning B
- oard - October 7\, 2026 Agenda\nhttps://hamptonnh.gov/AgendaCenter/ViewFil
- e/ArchivedMinutes/_10072026-2792\n\nOther: 44 Sweetbriar Lane and Expressw
- ay Land - Request for one-year extension of Planning Board conditiona\nhtt
- ps://hamptonnh.gov/DocumentCenter/View/13016/44-Sweetbriar-Extension-Reque
- st-91426\n\nOther: 169 Ocean Boulevard - Request for one-year extension of
-  Planning Board conditional Site Plan approva\nhttps://hamptonnh.gov/Docum
- entCenter/View/13098/169-Ocean-Boulevard-Extension-Request-93026\n\nOther:
-  Town Planner's Memorandum · 26-028 Falcone Circle Revised Plan Drainage 
- Analysis Report Revised Plan\nhttps://hamptonnh.gov/DocumentCenter/View/13
- 105/Planners-Memo--Falcone-Circle-Amended-Subdivision-Application-10-07-20
- 26\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:57137e58b0b37a45b7f7@granite-docket
 DTSTAMP:20261103T135601Z
 DTSTART;TZID=America/New_York:20261021T190000
@@ -86,6 +61,23 @@ DESCRIPTION:Other: 26-031 960 Ocean Boulevard Map: 152 Lot: 23 Applicant: B
  sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:933f07ebbe3c706f2455@granite-docket
+DTSTAMP:20261207T073715Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Planning board
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-2
+ 824
+DESCRIPTION:Minutes: Oct 27\, 2026 HCC October 27\, 2026 Meeting Agenda\nht
+ tps://hamptonnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-2824\n
+ \nOther: Conservation Commission Letter · 26-031 960 Ocean Boulevard Map:
+  152 Lot: 23 Applicant: Beach Haven\,\nhttps://hamptonnh.gov/DocumentCente
+ r/View/13471/960-Ocean-Blvd-2026-TWP-HCC-PB-rec-\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:80a251842fd7498997a2@granite-docket
 DTSTAMP:20261109T073714Z
 DTSTART;VALUE=DATE:20261102
@@ -102,7 +94,7 @@ DESCRIPTION:Other: 26-033 5 Great Boars Head Avenue Plans Map: 266 Lot: 55
 END:VEVENT
 BEGIN:VEVENT
 UID:0eff792e2a71889c6822@granite-docket
-DTSTAMP:20261109T073735Z
+DTSTAMP:20261207T073145Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -112,8 +104,11 @@ URL:https://hamptonnh.gov/DocumentCenter/View/13368/595-Ocean-Blvd-Drainage
  -Analysis-
 DESCRIPTION:Other: 26-032 595 Ocean Boulevard Drainage Analysis Plan Set Ma
  p: 235 Lot: 21 Applicant: Ted Roy Owners of \nhttps://hamptonnh.gov/Docume
- ntCenter/View/13368/595-Ocean-Blvd-Drainage-Analysis-\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ ntCenter/View/13368/595-Ocean-Blvd-Drainage-Analysis-\n\nOther: Conservati
+ on Commission Letter · 26-032 595 Ocean Boulevard Drainage Analysis Plan 
+ Set Map: 235 Lot:\nhttps://hamptonnh.gov/DocumentCenter/View/13470/595-Oce
+ an-Blvd-2026-TWP-HCC-PB-rec-\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:46d5ccdadba59eddc3cc@granite-docket
@@ -173,16 +168,33 @@ DESCRIPTION:Agenda: Planning Board - November 18\, 2026 Agenda\nhttps://ham
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:3380ad196eb34e4d09b6@granite-docket
+DTSTAMP:20261207T073125Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Planning board
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13468/2-Chase-St-2026-TWP-HCC
+ -PB-rec
+DESCRIPTION:Other: Conservation Commission Letter · 26-034 2 Chase Street 
+ Map: 274 Lot: 56 Applicant: Karen P Flickinge\nhttps://hamptonnh.gov/Docum
+ entCenter/View/13468/2-Chase-St-2026-TWP-HCC-PB-rec\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:576f1840ea0bd814cda9@granite-docket
-DTSTAMP:20261130T072301Z
+DTSTAMP:20261207T072225Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Planning board
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112
 DESCRIPTION:Agenda: Planning Board - December 2\, 2026 Agenda\nhttps://hamp
- tonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ tonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112\n\nMinutes: Dec 2\, 
+ 2026 Planning Board - December 2\, 2026 Agenda\nhttps://hamptonnh.gov/Agen
+ daCenter/ViewFile/Minutes/_12022026-2112\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

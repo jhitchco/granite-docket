@@ -27,6 +27,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a7e3b993555db8d4d010@granite-docket
+DTSTAMP:20261207T070125Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+TRANSP:TRANSPARENT
+SUMMARY:Pelham MS-9 Current (PDF)
+LOCATION:Pelham\, NH
+URL:https://www.pelhamweb.com/DocumentCenter/View/6590/MS-9-Current-PDF
+DESCRIPTION:Minutes: MS-9 Current (PDF)\nhttps://www.pelhamweb.com/Document
+ Center/View/6590/MS-9-Current-PDF\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:253dbae715248b08b1b7@granite-docket
 DTSTAMP:20261123T071037Z
 DTSTART;VALUE=DATE:20261117

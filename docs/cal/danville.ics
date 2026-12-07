@@ -234,6 +234,19 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e883ee3b0d61233a9e23@granite-docket
+DTSTAMP:20261207T071819Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Danville Select board / council
+LOCATION:Danville\, NH
+URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_12072026-2
+ 23
+DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
+ org/AgendaCenter/ViewFile/Agenda/_12072026-223\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ad2134c70e69ff744ca5@granite-docket
 DTSTAMP:20261123T084706Z
 DTSTART;TZID=America/New_York:20270105T193000
@@ -247,5 +260,20 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Public Hearing\nhttps://www.
  town's posted records via Granite Docket. Check the town's site for change
  s.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:485252242e4268c7d085@granite-docket
+DTSTAMP:20261207T074030Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+TRANSP:TRANSPARENT
+SUMMARY:Danville Town meeting / warrant
+LOCATION:Danville\, NH
+URL:https://www.townofdanville.org/DocumentCenter/View/2772/Information-on-
+ Submitting-a-Citizen-Petition
+DESCRIPTION:Warrant: Information on Submitting a Citizen Petition (PDF)\nht
+ tps://www.townofdanville.org/DocumentCenter/View/2772/Information-on-Submi
+ tting-a-Citizen-Petition\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

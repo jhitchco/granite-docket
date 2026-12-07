@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0bc9f79b0616ad2357c1@granite-docket
+DTSTAMP:20261207T110952Z
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15171,plainText=false)
+DESCRIPTION:Minutes: Nashua Housing and Redevelopment Authority Minutes 202
+ 6-10-16 NHRA-Minutes-10.16.2026-Approved\nhttps://nashuanh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=15171\,plainText=false)\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:9950f05ae2001af9085e@granite-docket
 DTSTAMP:20261130T083656Z
 DTSTART;TZID=America/New_York:20261118T190000

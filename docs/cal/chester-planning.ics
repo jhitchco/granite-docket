@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8f2ed500f272b2361dc7@granite-docket
-DTSTAMP:20261103T105148Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Chester Planning board
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_10072026-359
-DESCRIPTION:Agenda: Planning Board Agenda Oct 7\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_1007202
- 6-359\n\nMinutes: Planning Board Minutes Oct 7\, 2026 Planning Board Meeti
- ng Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_100720
- 26-359\n\nMinutes: Oct 7\, 2026 Planning Board Meeting Agenda\nhttps://www
- .chesternh.org/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-387\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d834384edc0be4e84269@granite-docket
 DTSTAMP:20261103T105145Z
 DTSTART;TZID=America/New_York:20261014T190000
@@ -141,5 +123,18 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 9\, 2026 Planning Board Meeti
  ng Agenda (Public Hearing)\nhttps://www.chesternh.org/AgendaCenter/ViewFil
  e/Agenda/_12092026-385\n\nFrom the town's posted records via Granite Docke
  t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:70d40663daa227b3405e@granite-docket
+DTSTAMP:20261207T071908Z
+DTSTART;TZID=America/New_York:20270106T190500
+DURATION:PT2H
+SUMMARY:Chester Planning board
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_01062027-390
+DESCRIPTION:Agenda: Planning Board Meeting Agenda (Public Hearing)\nhttps:/
+ /www.chesternh.org/AgendaCenter/ViewFile/Agenda/_01062027-390\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 END:VCALENDAR

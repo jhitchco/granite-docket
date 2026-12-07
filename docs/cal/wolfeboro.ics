@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fc10f1a2f840883fbf0c@granite-docket
-DTSTAMP:20261103T103104Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10072026-407
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://www.wolfeboronh.us/Agenda
- Center/ViewFile/Agenda/_10072026-407\n\nMinutes: Oct 7\, 2026 Select Board
-  Meeting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_100720
- 26-407\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8f94250bbad78e64b3c8@granite-docket
 DTSTAMP:20261103T103039Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -525,7 +510,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:e862c0e8b2b23fd60cb4@granite-docket
-DTSTAMP:20261116T084329Z
+DTSTAMP:20261207T085216Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Planning board
@@ -534,8 +519,10 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11102026-427
 DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.wolfeboronh.
  us/AgendaCenter/ViewFile/Agenda/_11102026-427\n\nMinutes: Nov 10\, 2026 Pl
  anning Board Meeting Agenda\nhttps://www.wolfeboronh.us/AgendaCenter/ViewF
- ile/Minutes/_11102026-427\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ ile/Minutes/_11102026-427\n\nOther: 2027 to 2036 Planning Board Adopted CI
+ P (PDF)\nhttps://www.wolfeboronh.us/515/2027-to-2036-Planning-Board-Adopte
+ d-CIP-\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -741,15 +728,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a4134982c4064b4d8d80@granite-docket
-DTSTAMP:20261130T083355Z
+DTSTAMP:20261207T075140Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Planning board
 LOCATION:Wolfeboro\, NH
 URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12012026-456
 DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.wolfeboronh.
- us/AgendaCenter/ViewFile/Agenda/_12012026-456\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ us/AgendaCenter/ViewFile/Agenda/_12012026-456\n\nMinutes: Dec 1\, 2026 Pla
+ nning Board Meeting Agenda\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFi
+ le/Minutes/_12012026-456\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -835,6 +824,31 @@ DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:b8c070b973dfe759630c@granite-docket
+DTSTAMP:20261207T075231Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Wolfeboro Town meeting / warrant
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12082026-463
+DESCRIPTION:Agenda: Special Meeting of the Board\nhttps://www.wolfeboronh.u
+ s/AgendaCenter/ViewFile/Agenda/_12082026-463\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8214a01efd24e21dfd@granite-docket
+DTSTAMP:20261207T075131Z
+DTSTART;TZID=America/New_York:20261211T130000
+DURATION:PT2H
+SUMMARY:Wolfeboro Energy committee
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12112026-462
+DESCRIPTION:Agenda: Energy Committee Meeting\nhttps://www.wolfeboronh.us/Ag
+ endaCenter/ViewFile/Agenda/_12112026-462\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:725a06eabe8be3db7e1f@granite-docket
 DTSTAMP:20261103T102842Z
 DTSTART;TZID=America/New_York:20261214T180000
@@ -859,6 +873,30 @@ DESCRIPTION:Agenda: Planning Board Hearing on Amendments to Zoning and Floo
  dplain Management Ordinances\nhttps://www.wolfeboronh.us/AgendaCenter/View
  File/Agenda/_12152026-461\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c44dcd4e8eeb82308888@granite-docket
+DTSTAMP:20261207T083616Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Wolfeboro Planning board
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/DocumentCenter/View/1820/Ch-65-Floodplain-Ma
+ nagement-PB-PH-Version-121526pdf
+DESCRIPTION:Notice: Ch 65 Floodplain Management (PB PH Version\, 12.15.26).
+ pdf\nhttps://www.wolfeboronh.us/DocumentCenter/View/1820/Ch-65-Floodplain-
+ Management-PB-PH-Version-121526pdf\n\nNotice: Demolition Review Ordinance 
+ (PB PH Version\, Revised 12.15.26).pdf\nhttps://www.wolfeboronh.us/Documen
+ tCenter/View/1819/Demolition-Review-Ordinance-PB-PH-Version-Revised-121526
+ pdf\n\nNotice: Secs. 175-83 Amendments Water Hook Up (PB PH Version\, 12.1
+ 5.26).pdf\nhttps://www.wolfeboronh.us/DocumentCenter/View/1818/Secs-175-83
+ -Amendments-Water-Hook-Up-PB-PH-Version-121526pdf\n\nNotice: Secs. 175-186
+  D Amendments posting permits (PB PH Version\, 12.15.26).pdf\nhttps://www.
+ wolfeboronh.us/DocumentCenter/View/1821/Secs-175-186-D-Amendments-posting-
+ permits-PB-PH-Version-121526pdf\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

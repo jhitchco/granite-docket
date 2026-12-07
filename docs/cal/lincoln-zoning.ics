@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b544e695009fe0c1d26@granite-docket
-DTSTAMP:20261103T120954Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Lincoln Zoning / ZBA
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-232
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting 10.07.2026\nhttps://
- lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-232\n\nAgenda: Zoning
-  Board of Adjustment Meeting Agenda - Updated\nhttps://lincolnnh.gov/Agend
- aCenter/ViewFile/Agenda/_10072026-235\n\nMinutes: Oct 7\, 2026 Zoning Boar
- d of Adjustment Meeting 10.07.2026\nhttps://lincolnnh.gov/AgendaCenter/Vie
- wFile/Minutes/_10072026-232\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b42610daa5171da178e2@granite-docket
 DTSTAMP:20261103T120952Z
 DTSTART;TZID=America/New_York:20261021T180000
@@ -56,29 +39,44 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://lincolnnh.g
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:6f84b9688ae8475b952b@granite-docket
+DTSTAMP:20261207T091234Z
+DTSTART;TZID=America/New_York:20261026T171500
+DURATION:PT2H
+SUMMARY:Lincoln Zoning / ZBA
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-25
+ 7
+DESCRIPTION:Agenda: Impact Fee Committee\nhttps://lincolnnh.gov/AgendaCente
+ r/ViewFile/ArchivedAgenda/_10262026-257\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:32af2deddbb0527c818f@granite-docket
-DTSTAMP:20261205T115709Z
+DTSTAMP:20261207T100521Z
 DTSTART;TZID=America/New_York:20261123T160000
 DURATION:PT2H
 SUMMARY:Lincoln Zoning / ZBA
 LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11232026-25
- 8
-DESCRIPTION:Agenda: Impact Fee Committee\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/ArchivedAgenda/_11232026-258\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+URL:https://www.lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-250
+DESCRIPTION:Agenda: Impact Fee Committee Meeting\nhttps://www.lincolnnh.gov
+ /AgendaCenter/ViewFile/Agenda/_11232026-250\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f5fc9beeb43cc1f5a9e6@granite-docket
-DTSTAMP:20261205T115509Z
+DTSTAMP:20261207T093116Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Lincoln Zoning / ZBA
 LOCATION:Lincoln\, NH
 URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-252
 DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://lincolnnh.g
- ov/AgendaCenter/ViewFile/Agenda/_12022026-252\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/Agenda/_12022026-252\n\nNotice: Scott Mitchell Re
+ al Estate Case 2026-03 - 12.2.26.pdf\nhttps://lincolnnh.gov/DocumentCenter
+ /View/3481/Scott-Mitchell-Real-Estate-Case-2026-03---12226pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

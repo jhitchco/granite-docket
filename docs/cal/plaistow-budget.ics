@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3d7cc6c98f21748c3282@granite-docket
+DTSTAMP:20261207T075038Z
+DTSTART;TZID=America/New_York:20261028T173000
+DURATION:PT2H
+SUMMARY:Plaistow Budget / CIP
+LOCATION:Plaistow\, NH
+URL:https://www.plaistow.com/AgendaCenter/ViewFile/ArchivedAgenda/_10282026
+ -219
+DESCRIPTION:Agenda: CIP Committee\nhttps://www.plaistow.com/AgendaCenter/Vi
+ ewFile/ArchivedAgenda/_10282026-219\n\nMinutes: Oct 28\, 2026 CIP Committe
+ e\nhttps://www.plaistow.com/AgendaCenter/ViewFile/Minutes/_10282026-302\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7f2c0fef59c2ce13fa1e@granite-docket
 DTSTAMP:20261109T083916Z
 DTSTART;TZID=America/New_York:20261104T183000

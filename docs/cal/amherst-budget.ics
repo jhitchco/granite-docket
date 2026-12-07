@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05d24eb22d36d7bf41a6@granite-docket
-DTSTAMP:20261103T095223Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Amherst Budget / CIP
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/DocumentCenter/View/5652/FY28-Budget-Timeline
- -Revised-10072026
-DESCRIPTION:Minutes: FY28 Budget Timeline\, Revised 10.07.2026\nhttps://www
- .amherstnh.gov/DocumentCenter/View/5652/FY28-Budget-Timeline-Revised-10072
- 026\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d65cc9a8eb7d2037e70f@granite-docket
 DTSTAMP:20261116T082430Z
 DTSTART;TZID=America/New_York:20261210T170000

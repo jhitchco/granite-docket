@@ -27,95 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:192a02d356c887cbc592@granite-docket
-DTSTAMP:20261103T112221Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Town meeting / warrant
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026
- -485
-DESCRIPTION:Agenda: Historic District Commission Special Meeting Agenda\nht
- tps://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-485\
- n\nAgenda: Historic District Commission Special Meeting\nhttps://www.canaa
- nnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-473\n\nAgenda: Hist
- oric District Commission Special Meeting\nhttps://www.canaannh.gov/AgendaC
- enter/ViewFile/ArchivedAgenda/_10072026-472\n\nMinutes: Oct 7\, 2026 Histo
- ric District Commission Special Meeting Agenda\nhttps://www.canaannh.gov/A
- gendaCenter/ViewFile/Minutes/_10072026-478\n\nMinutes: Oct 7\, 2026 Histor
- ic District Commission Special Meeting Agenda\nhttps://www.canaannh.gov/Ag
- endaCenter/ViewFile/ArchivedMinutes/_10072026-485\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:38368b7a24282f10a044@granite-docket
-DTSTAMP:20261103T111948Z
-DTSTART;TZID=America/New_York:20261007T150000
-DURATION:PT2H
-SUMMARY:Canaan Cemetery Trustee Committee Regular Meeting Agenda
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026
- -488
-DESCRIPTION:Agenda: Cemetery Trustee Committee Regular Meeting Agenda\nhttp
- s://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-488\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:497f474d53ff82f89c5a@granite-docket
-DTSTAMP:20261103T112221Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Historic district
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026
- -485?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_10072026-485?packet=true\n\nAgenda: Packet\nhttps://www.ca
- naannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-473?packet=true\
- n\nAgenda: Packet\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Archived
- Agenda/_10072026-472?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7be4ba3b688c5ac655dc@granite-docket
-DTSTAMP:20261103T111437Z
-DTSTART;TZID=America/New_York:20261007T160000
-DURATION:PT2H
-SUMMARY:Canaan Budget / CIP
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10072026-480
-DESCRIPTION:Agenda: Capital Improvement Committee Regular Meeting Agenda\nh
- ttps://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10072026-480\n\nAgen
- da: Cemetery Trustee Committee Regular Meeting Agenda\nhttps://www.canaann
- h.gov/AgendaCenter/ViewFile/Agenda/_10072026-482\n\nAgenda: PDF\nhttps://w
- ww.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10072026-478\n\nAgenda: Pack
- et\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10072026-478?pa
- cket=true\n\nMinutes: Oct 7\, 2026 Capital Improvement Committee Regular M
- eeting Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Minutes/_100
- 72026-480\n\nMinutes: Oct 7\, 2026 Cemetery Trustee Committee Regular Meet
- ing Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Minutes/_100720
- 26-482\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dd17525b12277779f0ee@granite-docket
-DTSTAMP:20261103T111950Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Select board / council
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1007202
- 6-488
-DESCRIPTION:Minutes: Oct 7\, 2026 Cemetery Trustee Committee Regular Meetin
- g Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10072026-488\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5cd834f3f7bddb2bc461@granite-docket
 DTSTAMP:20261103T112327Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -457,7 +368,7 @@ DESCRIPTION:Agenda: Historic District Commission Regular Meeting Agenda\nht
 END:VEVENT
 BEGIN:VEVENT
 UID:b3bc8c3097a69082d0f4@granite-docket
-DTSTAMP:20261204T115312Z
+DTSTAMP:20261207T084206Z
 DTSTART;TZID=America/New_York:20261117T163000
 DURATION:PT2H
 SUMMARY:Canaan Select board / council
@@ -468,8 +379,10 @@ DESCRIPTION:Agenda: Special Selectboard Meeting Agenda\nhttps://www.canaann
  board Meeting Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Archi
  vedAgenda/_11172026-517\n\nMinutes: Nov 17\, 2026 Special Selectboard Meet
  ing Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Minutes/_111720
- 26-500\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ 26-500\n\nMinutes: Nov 17\, 2026 Special Selectboard Meeting Agenda\nhttps
+ ://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11172026-523\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d27f7b10e01348bec105@granite-docket
@@ -500,6 +413,21 @@ DESCRIPTION:Agenda: Budget Committee Regular Meeting Agenda\nhttps://www.ca
   2026 Budget Committee Regular Meeting Agenda\nhttps://www.canaannh.gov/Ag
  endaCenter/ViewFile/Minutes/_11242026-502\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:eaf272d6ff382f9cbb05@granite-docket
+DTSTAMP:20261207T085046Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Canaan Planning board
+LOCATION:Canaan\, NH
+URL:https://www.canaannh.gov/DocumentCenter/View/958/Canaan-Excavation-Regu
+ lations-PDF
+DESCRIPTION:Minutes: Canaan Excavation Regulations (PDF)\nhttps://www.canaa
+ nnh.gov/DocumentCenter/View/958/Canaan-Excavation-Regulations-PDF\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:97a60c78a6ba144e3010@granite-docket
@@ -557,6 +485,18 @@ DESCRIPTION:Agenda: Cemetery Trustees Committee Meeting (No Agenda)\nhttps:
  //www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12022026-522\n\nF
  rom the town's posted records via Granite Docket. Check the town's site fo
  r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9ada4c8ed13afb4598c6@granite-docket
+DTSTAMP:20261207T082805Z
+DTSTART;TZID=America/New_York:20261208T170000
+DURATION:PT2H
+SUMMARY:Canaan Select board / council
+LOCATION:Canaan\, NH
+URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_12082026-512
+DESCRIPTION:Agenda: Selectboard Non-Public Meeting Agenda\nhttps://www.cana
+ annh.gov/AgendaCenter/ViewFile/Agenda/_12082026-512\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:db28ad16a3735b4391eb@granite-docket

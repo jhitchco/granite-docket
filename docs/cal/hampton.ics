@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0aaf90231170aa305472@granite-docket
-DTSTAMP:20261103T135603Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Hampton Planning board
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2081
-DESCRIPTION:Agenda: Planning Board - October 7\, 2026 Agenda\nhttps://hampt
- onnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-2081\n\nMinutes: Oct 7\, 2
- 026 Planning Board - October 7\, 2026 Agenda\nhttps://hamptonnh.gov/Agenda
- Center/ViewFile/Minutes/_10072026-2081\n\nMinutes: Oct 7\, 2026 Planning B
- oard - October 7\, 2026 Agenda\nhttps://hamptonnh.gov/AgendaCenter/ViewFil
- e/ArchivedMinutes/_10072026-2792\n\nOther: 44 Sweetbriar Lane and Expressw
- ay Land - Request for one-year extension of Planning Board conditiona\nhtt
- ps://hamptonnh.gov/DocumentCenter/View/13016/44-Sweetbriar-Extension-Reque
- st-91426\n\nOther: 169 Ocean Boulevard - Request for one-year extension of
-  Planning Board conditional Site Plan approva\nhttps://hamptonnh.gov/Docum
- entCenter/View/13098/169-Ocean-Boulevard-Extension-Request-93026\n\nOther:
-  Town Planner's Memorandum · 26-028 Falcone Circle Revised Plan Drainage 
- Analysis Report Revised Plan\nhttps://hamptonnh.gov/DocumentCenter/View/13
- 105/Planners-Memo--Falcone-Circle-Amended-Subdivision-Application-10-07-20
- 26\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8faad21b96cb0e22beff@granite-docket
-DTSTAMP:20261103T135445Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hampton Zoning / ZBA
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/13080/Planners-Memo---138-and
- -142-Little-River-Road-LLA
-DESCRIPTION:Other: Town Planner's Memorandum · 26-027 138 & 142 Little Riv
- er Road Map: 147 Lots: 29-1 and 32 Applicant:\nhttps://hamptonnh.gov/Docum
- entCenter/View/13080/Planners-Memo---138-and-142-Little-River-Road-LLA\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2276c037f64d13598d94@granite-docket
 DTSTAMP:20261103T135245Z
 DTSTART;TZID=America/New_York:20261008T180000
@@ -338,6 +297,19 @@ DESCRIPTION:Other: 26-031 960 Ocean Boulevard Map: 152 Lot: 23 Applicant: B
  sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0180d7b5c980f93a3608@granite-docket
+DTSTAMP:20261207T073705Z
+DTSTART;TZID=America/New_York:20261027T183000
+DURATION:PT2H
+SUMMARY:Hampton Select board / council
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-28
+ 24
+DESCRIPTION:Agenda: HCC October 27\, 2026 Meeting Agenda\nhttps://hamptonnh
+ .gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-2824\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4ae3c8cede4ef154730f@granite-docket
 DTSTAMP:20261109T070346Z
 DTSTART;TZID=America/New_York:20261027T183000
@@ -351,6 +323,23 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Oct 27\, 2026 HCC Octobe
  \, 2026 HCC October 27\, 2026 Meeting Agenda\nhttps://www.hamptonnh.gov/Ag
  endaCenter/ViewFile/Minutes/_10272026-2093\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:933f07ebbe3c706f2455@granite-docket
+DTSTAMP:20261207T073715Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Planning board
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-2
+ 824
+DESCRIPTION:Minutes: Oct 27\, 2026 HCC October 27\, 2026 Meeting Agenda\nht
+ tps://hamptonnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-2824\n
+ \nOther: Conservation Commission Letter · 26-031 960 Ocean Boulevard Map:
+  152 Lot: 23 Applicant: Beach Haven\,\nhttps://hamptonnh.gov/DocumentCente
+ r/View/13471/960-Ocean-Blvd-2026-TWP-HCC-PB-rec-\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ec9e1c156e2c2da70a99@granite-docket
@@ -412,7 +401,7 @@ DESCRIPTION:Agenda: Select Board agenda\nhttps://hamptonnh.gov/AgendaCenter
 END:VEVENT
 BEGIN:VEVENT
 UID:0eff792e2a71889c6822@granite-docket
-DTSTAMP:20261109T073735Z
+DTSTAMP:20261207T073145Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -422,8 +411,11 @@ URL:https://hamptonnh.gov/DocumentCenter/View/13368/595-Ocean-Blvd-Drainage
  -Analysis-
 DESCRIPTION:Other: 26-032 595 Ocean Boulevard Drainage Analysis Plan Set Ma
  p: 235 Lot: 21 Applicant: Ted Roy Owners of \nhttps://hamptonnh.gov/Docume
- ntCenter/View/13368/595-Ocean-Blvd-Drainage-Analysis-\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ ntCenter/View/13368/595-Ocean-Blvd-Drainage-Analysis-\n\nOther: Conservati
+ on Commission Letter · 26-032 595 Ocean Boulevard Drainage Analysis Plan 
+ Set Map: 235 Lot:\nhttps://hamptonnh.gov/DocumentCenter/View/13470/595-Oce
+ an-Blvd-2026-TWP-HCC-PB-rec-\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:46d5ccdadba59eddc3cc@granite-docket
@@ -642,6 +634,20 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 24\, 2026 HCC Novemb
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:7bd33d4abd0ee7e34030@granite-docket
+DTSTAMP:20261207T073055Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Select board / council
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-2108
+DESCRIPTION:Minutes: Nov 24\, 2026 HCC November 24\, 2026 Meeting Agenda\nh
+ ttps://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-2108\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
 UID:af9245cf81cf411e6161@granite-docket
 DTSTAMP:20261123T074038Z
 DTSTART;TZID=America/New_York:20261124T183000
@@ -654,18 +660,62 @@ DESCRIPTION:Agenda: HCC November 24\, 2026 Meeting Agenda\nhttps://hamptonn
  d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e1e60ab079d858e1a9f1@granite-docket
+DTSTAMP:20261207T080306Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13486/35-26-237-Mill-Rd-Suppl
+ ement-document
+DESCRIPTION:Other: 35-26 237 Mill Rd Supplement document\nhttps://hamptonnh
+ .gov/DocumentCenter/View/13486/35-26-237-Mill-Rd-Supplement-document\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3380ad196eb34e4d09b6@granite-docket
+DTSTAMP:20261207T073125Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Planning board
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13468/2-Chase-St-2026-TWP-HCC
+ -PB-rec
+DESCRIPTION:Other: Conservation Commission Letter · 26-034 2 Chase Street 
+ Map: 274 Lot: 56 Applicant: Karen P Flickinge\nhttps://hamptonnh.gov/Docum
+ entCenter/View/13468/2-Chase-St-2026-TWP-HCC-PB-rec\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea27c47c29bceaf54e28@granite-docket
+DTSTAMP:20261207T080256Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13487/30-26-112-Ashworth-Ave-
+ Supplement-Document
+DESCRIPTION:Other: 30-26 112 Ashworth Ave Supplement Document\nhttps://hamp
+ tonnh.gov/DocumentCenter/View/13487/30-26-112-Ashworth-Ave-Supplement-Docu
+ ment\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7d441d77aecb5d4f0eab@granite-docket
-DTSTAMP:20261202T115034Z
+DTSTAMP:20261207T080046Z
 DTSTART;TZID=America/New_York:20261201T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-2113
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 1\, 2026 Budget Committee\n
- https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-2113\n\nA
- genda: Budget Committee\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_12012026-2823\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-2113
+DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12012026-2113\n\nAgenda: Budget Committee\nhttps://hamptonn
+ h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12012026-2823\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:86d769338ce35f2b70e6@granite-docket
@@ -681,15 +731,17 @@ DESCRIPTION:Agenda: Economic Development Advisory Committee\nhttps://hampto
 END:VEVENT
 BEGIN:VEVENT
 UID:576f1840ea0bd814cda9@granite-docket
-DTSTAMP:20261130T072301Z
+DTSTAMP:20261207T072225Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Planning board
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112
 DESCRIPTION:Agenda: Planning Board - December 2\, 2026 Agenda\nhttps://hamp
- tonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ tonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-2112\n\nMinutes: Dec 2\, 
+ 2026 Planning Board - December 2\, 2026 Agenda\nhttps://hamptonnh.gov/Agen
+ daCenter/ViewFile/Minutes/_12022026-2112\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -714,42 +766,39 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:17ee5854e1e9c1eed02d@granite-docket
-DTSTAMP:20261202T114832Z
+DTSTAMP:20261207T073035Z
 DTSTART;TZID=America/New_York:20261203T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-2114
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 3\, 2026 Budget Committee\n
- https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-2114\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-2114
+DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12032026-2114\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:dcd6cb0d48d0e49d9ed6@granite-docket
-DTSTAMP:20261202T114822Z
+DTSTAMP:20261207T073025Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 8\, 2026 Budget Committee\n
- https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115
+DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12082026-2115\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:aef7b73d444f849d490a@granite-docket
-DTSTAMP:20261202T114812Z
+DTSTAMP:20261207T073015Z
 DTSTART;TZID=America/New_York:20261210T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-2116
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 10\, 2026 Budget Committee\
- nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-2116\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-2116
+DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12102026-2116\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:44f20dc4fb08a042eded@granite-docket

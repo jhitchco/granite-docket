@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:d926855651337f7366b0@granite-docket
+DTSTAMP:20261207T103625Z
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+TRANSP:TRANSPARENT
+SUMMARY:Grafton Planning board
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_10222026
+ -228
+DESCRIPTION:Minutes: Oct 22\, 2026 Capital Improvement Planning Committee M
+ eeting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCenter/
+ ViewFile/Minutes/_10222026-228\n\nMinutes: Oct 22\, 2026 Planning Board Me
+ eting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCenter/V
+ iewFile/Minutes/_10222026-229\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:5f3d6d6f6774edcbde4c@granite-docket
 DTSTAMP:20261123T100455Z
 DTSTART;VALUE=DATE:20261127

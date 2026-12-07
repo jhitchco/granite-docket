@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2fae179467cc77daacaf@granite-docket
-DTSTAMP:20261103T133315Z
-DTSTART;TZID=America/New_York:20261007T160000
-DURATION:PT2H
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/10.07.26 TIF Agenda.pdf?t=202610050929240
-DESCRIPTION:Agenda: TIF Agenda document date 09-30-2026 10/07/2026\nhttps:/
- /www.hooksett.gov/10.07.26 TIF Agenda.pdf?t=202610050929240\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:bdfd7d886d502aaa4092@granite-docket
-DTSTAMP:20261103T133317Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett TIF Meeting Minutes document date 10-08-2026 10/07/2026
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/TIF Committee 10.07.26 minutes Draft.pdf?t=202
- 610081235470
-DESCRIPTION:Minutes: TIF Meeting Minutes document date 10-08-2026 10/07/202
- 6\nhttps://www.hooksett.gov/TIF Committee 10.07.26 minutes Draft.pdf?t=202
- 610081235470\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ac5ff276d560ec3fad5b@granite-docket
 DTSTAMP:20261103T093443Z
 DTSTART;VALUE=DATE:20261008
@@ -372,6 +345,25 @@ DESCRIPTION:Minutes: 10/28/2026 document date 11-12-2026 Supervisor of the
  heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:24bbbf7f778971ab1bf9@granite-docket
+DTSTAMP:20261207T091839Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Zoning / ZBA
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/Amendment 1- RSA Alignment PH 12-7.pdf?t=20261
+ 2011153300
+DESCRIPTION:Other: Amendment 1- RSA Alignment document seq 0.00\nhttps://ww
+ w.hooksett.gov/Amendment 1- RSA Alignment PH 12-7.pdf?t=202612011153300\n\
+ nOther: Amendment 3- Elderly Housing document seq 0.00\nhttps://www.hookse
+ tt.gov/Amendment 3- Elderly Housing PH 12-7.pdf?t=202612011157000\n\nOther
+ : Amendment 2- Residential in Commercial document seq 0.00\nhttps://www.ho
+ oksett.gov/Amendment 2- Residential in Commercial.pdf?t=202612011156010\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:5f45ab138634c60e6b17@granite-docket
 DTSTAMP:20261103T133337Z
 DTSTART;VALUE=DATE:20261028
@@ -510,7 +502,7 @@ DESCRIPTION:Minutes: 2026 State General Election Results\nhttps://www.hooks
 END:VEVENT
 BEGIN:VEVENT
 UID:4b53ac5fed5ff8bdccb9@granite-docket
-DTSTAMP:20261109T070459Z
+DTSTAMP:20261207T091835Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 TRANSP:TRANSPARENT
@@ -527,17 +519,17 @@ DESCRIPTION:Warrant: DPW Plow Truck 264\,000 0.08\nhttps://www.hooksett.gov
  r-End Reports/CR IT.pdf?t=202611031157430\n\nWarrant: Two Police Cruisers 
  from Fund Balance 150\,000 N/A\nhttps://www.hooksett.gov/Documents/Departm
  ents/Finance/Budgets & Year-End Reports/PD Cruisers.pdf?t=202611031122030\
- n\nWarrant: CR Fund - Drainage Upgrades 30\,000 0.01\nhttps://www.hooksett
- .gov/Documents/Departments/Finance/Budgets & Year-End Reports/CR DPW Drain
- age.pdf?t=202611031204590\n\nWarrant: Election Poll Pads 14\,200 0.004\nht
- tps://www.hooksett.gov/Documents/Departments/Finance/Budgets & Year-End Re
- ports/Poll Pads Warrant.pdf?t=202611031353050\n\nWarrant: CR Fund - Fire R
- adio 150\,000 0.05\nhttps://www.hooksett.gov/Documents/Departments/Finance
- /Budgets & Year-End Reports/CR Fire Radio 27-28.pdf?t=202611031114150\n\nW
- arrant: CR Fund - Police ($75K Emergency Radio & $75K Equipment) 150\,000 
- 0.05\nhttps://www.hooksett.gov/Documents/Departments/Finance/Budgets & Yea
- r-End Reports/Police EQ Warrant 26-27.pdf?t=202611031150230\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
+ n\nWarrant: CR Fund - Revaluation from Fund Balance 220\,000 N/A\nhttps://
+ www.hooksett.gov/Documents/Departments/Finance/Budgets & Year-End Reports/
+ CR Revaluation.pdf?t=202612031757140\n\nWarrant: CR Fund - Drainage Upgrad
+ es 30\,000 0.01\nhttps://www.hooksett.gov/Documents/Departments/Finance/Bu
+ dgets & Year-End Reports/CR DPW Drainage.pdf?t=202611031204590\n\nWarrant:
+  Election Poll Pads 14\,200 0.004\nhttps://www.hooksett.gov/Documents/Depa
+ rtments/Finance/Budgets & Year-End Reports/Poll Pads Warrant.pdf?t=2026110
+ 31353050\n\nWarrant: CR Fund - Fire Radio 150\,000 0.05\nhttps://www.hooks
+ ett.gov/Documents/Departments/Finance/Budgets & Year-End Reports/CR Fire R
+ adio 27-28.pdf?t=202611031114150\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:afd548cd2e950cfe00e1@granite-docket

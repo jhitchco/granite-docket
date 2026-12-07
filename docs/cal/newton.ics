@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8f2760ee47f3bab806f3@granite-docket
-DTSTAMP:20261130T033245Z
-DTSTART;TZID=America/New_York:20261007T183000
-DURATION:PT2H
-SUMMARY:Newton Zoning / ZBA
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10072026-245
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 7\, 2026 ZBA Publ
- ic Meeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_100720
- 26-245\n\nMinutes: Zoning Board of Adjustment Minutes Oct 7\, 2026 ZBA Pub
- lic Meeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Minutes/_1007
- 2026-245\n\nMinutes: Oct 7\, 2026 ZBA Public Meeting\nhttps://www.newton-n
- h.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10072026-145\n\nMinutes: Oct 
- 7\, 2026 ZBA Public Meeting\nhttps://www.newton-nh.gov/AgendaCenter/ViewFi
- le/ArchivedMinutes/_10072026-152\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:11a4c12d77b238a46642@granite-docket
 DTSTAMP:20261103T104442Z
 DTSTART;VALUE=DATE:20261009
@@ -288,7 +270,7 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 11\, 2026 public mee
 END:VEVENT
 BEGIN:VEVENT
 UID:ea95d1b3b667ac4c3fe5@granite-docket
-DTSTAMP:20261116T085645Z
+DTSTAMP:20261207T071012Z
 DTSTART;TZID=America/New_York:20261117T180000
 DURATION:PT2H
 SUMMARY:Newton Select board / council
@@ -296,12 +278,14 @@ LOCATION:Newton\, NH
 URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-258
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 17\, 2026 BOS Agenda 11--
  17-26\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-25
- 8\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ 8\n\nMinutes: Board of Selectmen Minutes Nov 17\, 2026 BOS Agenda 11--17-2
+ 6\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Minutes/_11172026-258\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ce5882b528fcad9e2216@granite-docket
-DTSTAMP:20261130T032215Z
+DTSTAMP:20261207T071002Z
 DTSTART;TZID=America/New_York:20261119T150000
 DURATION:PT2H
 SUMMARY:Newton Select board / council
@@ -309,8 +293,10 @@ LOCATION:Newton\, NH
 URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_11192026-261
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 19\, 2026 BOS Agenda -Tow
  n Tax Rate\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_111920
- 26-261\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ 26-261\n\nMinutes: Board of Selectmen Minutes Nov 19\, 2026 BOS Agenda -To
+ wn Tax Rate\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Minutes/_1119
+ 2026-261\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:8ad76d2e24feff6e7967@granite-docket
@@ -379,6 +365,20 @@ URL:https://www.newton-nh.gov/DocumentCenter/View/4054
 DESCRIPTION:Agenda: December 4\, 2026 @ 10:00am\nhttps://www.newton-nh.gov/
  DocumentCenter/View/4054\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:20c9813d3c9184a9798a@granite-docket
+DTSTAMP:20261207T071027Z
+DTSTART;TZID=America/New_York:20261208T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Newton Planning board
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12082026-266
+DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026 Planning Board Agend
+ a\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12082026-266\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:71d5c96a90d983ca16ed@granite-docket

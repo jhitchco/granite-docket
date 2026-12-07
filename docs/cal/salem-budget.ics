@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c2f65b77120e2f6a9fcb@granite-docket
-DTSTAMP:20261103T143914Z
-DTSTART;TZID=America/New_York:20261007T150000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1811
-DESCRIPTION:Agenda: PDF\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_
- 10072026-1811\n\nAgenda: Cancelled - October 7\, 2026 Trustee of Trust Fun
- s Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1815\
- n\nAgenda: Packet\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072
- 026-1811?packet=true\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b812c97c408d5d16f474@granite-docket
 DTSTAMP:20261103T143815Z
 DTSTART;TZID=America/New_York:20261008T150000

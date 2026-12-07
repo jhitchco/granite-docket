@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a29ded3fcf4beca51ef7@granite-docket
-DTSTAMP:20261103T121711Z
-DTSTART;TZID=America/New_York:20261007T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Troy Planning board
-LOCATION:Troy\, NH
-URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
- 5B4%7D/uploads/PB_Meeting_Agenda_10.07.2026.pdf
-DESCRIPTION:Agenda: Planning Board Meeting Agenda 10.07.2026\nhttps://troy.
- nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
- B_Meeting_Agenda_10.07.2026.pdf\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:889200c202de5cc6c011@granite-docket
 DTSTAMP:20261103T121816Z
 DTSTART;TZID=America/New_York:20261013T180000
@@ -86,6 +71,41 @@ DESCRIPTION:Agenda: BOS_Agenda_10.15.2026.pdf\nhttps://troy.nh.gov/vertical
  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5d34f0e9448149997280@granite-docket
+DTSTAMP:20261207T100603Z
+DTSTART;TZID=America/New_York:20261021T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_10.21.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 10.21.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_10.21.2026.pdf\n\nMinutes: Planning Board Meeting Minutes
+  10.21.2026\nhttps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA
+ -1A7C616335B4%7D/uploads/PB_Minutes_10.21.2026_DRAFT_jg.pdf\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d585205f130e601c1549@granite-docket
+DTSTAMP:20261207T100613Z
+DTSTART;TZID=America/New_York:20261104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_11.04.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 11.04.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_11.04.2026.pdf\n\nMinutes: Planning Board Meeting Minutes
+  11.04.2026\nhttps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA
+ -1A7C616335B4%7D/uploads/PB_Minutes_11.4.2026_DRAFT_AI_jg.pdf\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:45bacbdb8d7644980753@granite-docket
 DTSTAMP:20261109T101738Z
 DTSTART;TZID=America/New_York:20261105T173000
@@ -128,6 +148,34 @@ DESCRIPTION:Agenda: BOS_Agenda_11.19.2026.pdf\nhttps://troy.nh.gov/vertical
  /sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/BOS_Agenda_11.19
  .2026(1).pdf\n\nFrom the town's posted records via Granite Docket. Check t
  he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ab29b09432713c89e9fe@granite-docket
+DTSTAMP:20261207T101243Z
+DTSTART;TZID=America/New_York:20261123T183000
+DURATION:PT2H
+SUMMARY:Troy Budget / CIP
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/11.23.26_Meeting_Agenda.pdf
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda November 23\, 2026\nhtt
+ ps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D
+ /uploads/11.23.26_Meeting_Agenda.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcbc8eaf5d5dd0e51f0@granite-docket
+DTSTAMP:20261207T100533Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_12.02.2026.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 12.02.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_12.02.2026.pdf\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:fde279f809e9d28483d5@granite-docket

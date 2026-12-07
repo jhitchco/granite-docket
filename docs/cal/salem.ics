@@ -27,81 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1d1740f9d55987505c89@granite-docket
-DTSTAMP:20261103T143827Z
-DTSTART;TZID=America/New_York:20261007T180000
-DURATION:PT2H
-SUMMARY:Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1810
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_10072026-1810\n\nMinutes: Oct 7\, 2026 Town Counci
- l Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10072
- 026-1810\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2c46840ceb7c6891a183@granite-docket
-DTSTAMP:20261103T094100Z
-DTSTART;TZID=America/New_York:20261007T150000
-DURATION:PT2H
-SUMMARY:Salem Trustees of Trust Funds Agenda Oct 7\, 2026 — Amended Oct 7
- \, 2026 2:53 
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1815
-DESCRIPTION:Agenda: Trustees of Trust Funds Agenda Oct 7\, 2026 — Amended
-  Oct 7\, 2026 2:53 PM Cancelled - October 7\, 2026\nhttps://www.salemnh.go
- v/AgendaCenter/ViewFile/Agenda/_10072026-1815\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:39ff15a9953c8abd99b6@granite-docket
-DTSTAMP:20261103T145625Z
-DTSTART;TZID=America/New_York:20261007T150000
-DURATION:PT2H
-SUMMARY:Salem October 7\, 2026 Trustee of Trust Funs Agenda
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-2628
-DESCRIPTION:Agenda: October 7\, 2026 Trustee of Trust Funs Agenda\nhttps://
- salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-2628\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
-UID:61f5593b7d6ac0482186@granite-docket
-DTSTAMP:20261103T145142Z
-DTSTART;TZID=America/New_York:20261007T170000
-DURATION:PT2H
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1811
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 7\, 2026 10/7/26 Con
- servation Commission Agenda & Meeting Material\nhttps://www.salemnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10072026-1811\n\nAgenda: 10/7/26 Conservation 
- Commission Agenda & Meeting Materials\nhttps://salemnh.gov/AgendaCenter/Vi
- ewFile/ArchivedAgenda/_10072026-2681\n\nAgenda: Packet\nhttps://salemnh.go
- v/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-2681?packet=true\n\nMinut
- es: Oct 7\, 2026 10/7/26 Conservation Commission Agenda & Meeting Material
- s\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10072026-1811\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c2f65b77120e2f6a9fcb@granite-docket
-DTSTAMP:20261103T143914Z
-DTSTART;TZID=America/New_York:20261007T150000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1811
-DESCRIPTION:Agenda: PDF\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_
- 10072026-1811\n\nAgenda: Cancelled - October 7\, 2026 Trustee of Trust Fun
- s Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-1815\
- n\nAgenda: Packet\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10072
- 026-1811?packet=true\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6af3b42cec2ce5d2a60a@granite-docket
 DTSTAMP:20261116T081745Z
 DTSTART;VALUE=DATE:20261008
@@ -384,6 +309,32 @@ URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5178
 DESCRIPTION:Agenda: Norwood Email DPW.pdf\nhttps://www.salemnh.gov/AgendaCe
  nter/ViewFile/Item/1182?fileID=5178\n\nFrom the town's posted records via 
  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:503d0d4070360ec97a86@granite-docket
+DTSTAMP:20261207T074103Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Salem Select board / council
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827
+DESCRIPTION:Minutes: Oct 26\, 2026 Transfer Station Study Committee Agenda\
+ nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:6bbdf9a0e5d4cfaa5c9a@granite-docket
+DTSTAMP:20261207T080953Z
+DTSTART;TZID=America/New_York:20261026T160000
+DURATION:PT2H
+SUMMARY:Salem Transfer Station Study Committee Agenda
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-2767
+DESCRIPTION:Agenda: Transfer Station Study Committee Agenda\nhttps://salemn
+ h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-2767\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:94872f08c40821075e11@granite-docket
@@ -948,7 +899,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:59fc745eb3d29eecc224@granite-docket
-DTSTAMP:20261130T082605Z
+DTSTAMP:20261207T081133Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
 SUMMARY:Salem Zoning / ZBA
@@ -1003,7 +954,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c7fc51bc94151c6411f4@granite-docket
-DTSTAMP:20261130T083946Z
+DTSTAMP:20261207T074013Z
 DTSTART;TZID=America/New_York:20261202T170000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Conservation commission
@@ -1014,9 +965,11 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 2\, 2026 12/2/26 Con
  endaCenter/ViewFile/Agenda/_12022026-1844\n\nAgenda: 12/2/26 Conservation 
  Commission Agenda & Meeting Materials\nhttps://www.salemnh.gov/AgendaCente
  r/ViewFile/Agenda/1844?html=true\n\nAgenda: CC 12-2-26 Agenda.pdf\nhttps:/
- /www.salemnh.gov/AgendaCenter/ViewFile/Item/1193?fileID=5216\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
+ /www.salemnh.gov/AgendaCenter/ViewFile/Item/1193?fileID=5216\n\nMinutes: D
+ ec 2\, 2026 12/2/26 Conservation Commission Agenda & Meeting Materials\nht
+ tps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_12022026-1844\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1033,18 +986,18 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda (if necessary)\nhttps:/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5ff5475f9da06f9814@granite-docket
-DTSTAMP:20261130T083156Z
-DTSTART;TZID=America/New_York:20261207T190000
+DTSTAMP:20261207T074053Z
+DTSTART;TZID=America/New_York:20261207T181500
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Select board / council
 LOCATION:Salem\, NH
-URL:https://salemnh.gov/DocumentCenter/View/7643/Town-Council---Charter-Ame
- ndments---December-7-2026
-DESCRIPTION:Notice: here. · The Salem\, NH Town Council will hold a public
-  hearing on Monday\, December 7\, 2026 at 7:00 p.\nhttps://salemnh.gov/Doc
- umentCenter/View/7643/Town-Council---Charter-Amendments---December-7-2026\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1850
+DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
+ Center/ViewFile/Agenda/_12072026-1850\n\nNotice: here. · The Salem\, NH T
+ own Council will hold a public hearing on Monday\, December 7\, 2026 at 7:
+ 00 p.\nhttps://salemnh.gov/DocumentCenter/View/7643/Town-Council---Charter
+ -Amendments---December-7-2026\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

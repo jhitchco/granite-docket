@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:8cadaa0bb9c7931a9e57@granite-docket
+DTSTAMP:20261207T072109Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Select board / council
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10082026-1371
+DESCRIPTION:Minutes: Oct 8\, 2026 10/08/2026 HFC Minutes\nhttps://hanovernh
+ .org/AgendaCenter/ViewFile/Minutes/_10082026-1371\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:fab5d1818a2219f5ead1@granite-docket
 DTSTAMP:20261123T080903Z
 DTSTART;VALUE=DATE:20261019
@@ -39,5 +52,19 @@ DESCRIPTION:Other: 2026-2027 Town of Hanover Selectboard Objectives & Key R
  esults (OKRs)\nhttps://hanovernh.org/DocumentCenter/View/10208/ADOPTED-10-
  19-26-2026-2027-Selectboard-OKRs-\n\nFrom the town's posted records via Gr
  anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bece951a65fa600564a4@granite-docket
+DTSTAMP:20261207T072209Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Select board / council
+LOCATION:Hanover\, NH
+URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10282026-1367
+DESCRIPTION:Minutes: Oct 28\, 2026 Trustees of the Trust Funds Regular Meet
+ ing\nhttps://hanovernh.org/AgendaCenter/ViewFile/Minutes/_10282026-1367\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 END:VCALENDAR

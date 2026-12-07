@@ -79,6 +79,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  or changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:67c9360402a54ad312c5@granite-docket
+DTSTAMP:20261207T070500Z
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+TRANSP:TRANSPARENT
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://newdurhamnh.gov/uploads/2026-cip-20261025-final.pdf
+DESCRIPTION:Other: Download\nhttps://newdurhamnh.gov/uploads/2026-cip-20261
+ 025-final.pdf\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7ca92587a8a504ae233b@granite-docket
 DTSTAMP:20261103T112752Z
 DTSTART;TZID=America/New_York:20261028T183000

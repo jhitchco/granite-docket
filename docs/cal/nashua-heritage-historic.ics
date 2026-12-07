@@ -41,7 +41,7 @@ DESCRIPTION:Agenda: Downtown Improvement Committee Agenda 2026-10-09 DIC 10
 END:VEVENT
 BEGIN:VEVENT
 UID:87c11794ffa9fa555d5b@granite-docket
-DTSTAMP:20261130T085427Z
+DTSTAMP:20261207T110932Z
 DTSTART;TZID=America/New_York:20261026T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Historic district
@@ -55,8 +55,10 @@ DESCRIPTION:Agenda: Historic District Commission Agenda 2026-10-26 agenda\n
  etingFileStream(fileId=14722\,plainText=false)\n\nMinutes: Historic Distri
  ct Commission Minutes 2026-10-26 DRAFT MINUTES\nhttps://nashuanh.api.civic
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14948\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nMinutes: Historic District Commission Minutes 2026-10-26 minutes\nhttps
+ ://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=151
+ 91\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Littleton Planning board
-X-WR-CALDESC:Planning board meetings in Littleton\, NH.
+X-WR-CALNAME:Troy Budget / CIP
+X-WR-CALDESC:Budget / CIP meetings in Troy\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:77dc130bda4d2eded0ff@granite-docket
-DTSTAMP:20261103T103139Z
-DTSTART;TZID=America/New_York:20261007T173000
+UID:ab29b09432713c89e9fe@granite-docket
+DTSTAMP:20261207T101243Z
+DTSTART;TZID=America/New_York:20261123T183000
 DURATION:PT2H
-SUMMARY:Littleton Planning board
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_10072026-
- 208
-DESCRIPTION:Agenda: Parks and Recreation Agenda Oct 7\, 2026 Parks and Recr
- eation - Pool Sub-Committee Agenda\nhttps://www.townoflittleton.org/Agenda
- Center/ViewFile/Agenda/_10072026-208\n\nFrom the town's posted records via
+SUMMARY:Troy Budget / CIP
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/11.23.26_Meeting_Agenda.pdf
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda November 23\, 2026\nhtt
+ ps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D
+ /uploads/11.23.26_Meeting_Agenda.pdf\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

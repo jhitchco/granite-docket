@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Brookfield Historic district
+X-WR-CALDESC:Historic district meetings in Brookfield\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a290451d0ce85670d0ca@granite-docket
+DTSTAMP:20261207T111316Z
+DTSTART;TZID=America/New_York:20261014T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1014
+ 2026-65
+DESCRIPTION:Agenda: Heritage Commission Agenda\nhttps://www.brookfieldnh.go
+ v/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-65\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:56e3e469cf8e630fe81a@granite-docket
+DTSTAMP:20261207T111246Z
+DTSTART;TZID=America/New_York:20261104T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1104
+ 2026-64
+DESCRIPTION:Agenda: Brookfield Heritage Commission Meeting 11-4-2026\nhttps
+ ://www.brookfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-64\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:62c601a0744f5d3d37ce@granite-docket
+DTSTAMP:20261207T110735Z
+DTSTART;TZID=America/New_York:20261209T170000
+DURATION:PT2H
+SUMMARY:Brookfield Historic district
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-180
+DESCRIPTION:Agenda: Heritage Commission Meeting 12-9-2026\nhttps://www.broo
+ kfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-180\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0fd4da101024f59b5781@granite-docket
-DTSTAMP:20261103T095430Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_10072026-508
-DESCRIPTION:Agenda: Selectboard meeting with Budget Committee and Boards/Co
- mmittee/Departments on the 2027 budget\nhttps://www.hampsteadnh.us/AgendaC
- enter/ViewFile/Agenda/_10072026-508\n\nMinutes: Oct 7\, 2026 Selectboard m
- eeting with Budget Committee and Boards/Committee/Departments on the 2027 
- b\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_10072026-508\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f7442abe591687bbb755@granite-docket
-DTSTAMP:20261103T100935Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Hampstead Budget / CIP
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/DocumentCenter/View/820/2027-Budget-Schedule
- -of-Meetings-and-Deadlines
-DESCRIPTION:Other: 2027 Budget Schedule of Meetings and Deadlines\nhttps://
- www.hampsteadnh.us/DocumentCenter/View/820/2027-Budget-Schedule-of-Meeting
- s-and-Deadlines\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:322d134646d525bc52e0@granite-docket
 DTSTAMP:20261103T095543Z
 DTSTART;TZID=America/New_York:20261014T174500

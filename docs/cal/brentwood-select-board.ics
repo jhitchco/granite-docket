@@ -53,15 +53,17 @@ DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
 END:VEVENT
 BEGIN:VEVENT
 UID:f99f747cb0d40f9c035b@granite-docket
-DTSTAMP:20261103T105159Z
+DTSTAMP:20261207T070155Z
 DTSTART;TZID=America/New_York:20261020T180000
 DURATION:PT2H
-SUMMARY:Brentwood Select board / council
+SUMMARY:Public hearing: Brentwood Select board / council
 LOCATION:Brentwood\, NH
 URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14890
 DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14890\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
+ e=agendaDoc&docid=14890\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
+ ocview.aspx?doctype=minuteDoc&docid=14890\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8b71c90ee95337ac6398@granite-docket
@@ -75,6 +77,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
  e=agendaDoc&docid=14879\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
  ocview.aspx?doctype=minuteDoc&docid=14879\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:12fce3be8c87ed399dc0@granite-docket
+DTSTAMP:20261207T070148Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Brentwood Select board / council
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14894
+DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
+ ype=minuteDoc&docid=14894\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:23d7082cf2ed2d1ee27b@granite-docket
@@ -124,5 +139,30 @@ URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14888
 DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
  ype=minuteDoc&docid=14888\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2e766d98c5a9ea4be92b@granite-docket
+DTSTAMP:20261207T070135Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Brentwood Select board / council
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14912
+DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
+ ype=minuteDoc&docid=14912\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:844603f3c861b09fab50@granite-docket
+DTSTAMP:20261207T070259Z
+DTSTART;TZID=America/New_York:20261130T180000
+DURATION:PT2H
+SUMMARY:Brentwood Select board / council
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14889
+DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
+ e=agendaDoc&docid=14889\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

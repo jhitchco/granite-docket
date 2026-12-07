@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b508f9a0fe79fd035d31@granite-docket
+DTSTAMP:20261207T110116Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Stoddard Conservation commission
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10272026-367
+DESCRIPTION:Agenda: Conservation Commission Agenda Oct 27\, 2026 October 20
+ 26 SCC Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10
+ 272026-367\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ffb9abe519559a78a11e@granite-docket
 DTSTAMP:20261201T114714Z
 DTSTART;TZID=America/New_York:20261117T190000

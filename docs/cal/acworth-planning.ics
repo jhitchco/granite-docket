@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Somersworth Zoning / ZBA
-X-WR-CALDESC:Zoning / ZBA meetings in Somersworth\, NH.
+X-WR-CALNAME:Acworth Planning board
+X-WR-CALDESC:Planning board meetings in Acworth\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f0d9e84647b48a0f5850@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
+UID:998dc455ceac53299a23@granite-docket
+DTSTAMP:20261207T084300Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
 TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Somersworth Zoning / ZBA
-LOCATION:Somersworth\, NH
-URL:inbox://Somersworth/ZBA__2026-10-07__Minutes.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-07__Minutes\ninbox://Somersworth/ZBA__202
- 6-10-07__Minutes.pdf\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-CATEGORIES:Public hearing
+SUMMARY:Acworth Planning board
+LOCATION:Acworth\, NH
+URL:https://www.acworthnh.net/_files/ugd/a327e9_154ec32683d54483b5571ad3a46
+ 98109.pdf
+DESCRIPTION:Minutes: October 26\, 2026\nhttps://www.acworthnh.net/_files/ug
+ d/a327e9_154ec32683d54483b5571ad3a4698109.pdf\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

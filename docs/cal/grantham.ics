@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:188556048308f96b9b2d@granite-docket
-DTSTAMP:20261103T113909Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Grantham Planning board
-LOCATION:Grantham\, NH
-URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
- F96E35%7D/uploads/Grantham_MPTF_Minutes_2026-10-07_DRAFT.docx
-DESCRIPTION:Minutes: Grantham_MPTF_Minutes_2026-10-07_DRAFT.docx\nhttps://g
- ranthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/up
- loads/Grantham_MPTF_Minutes_2026-10-07_DRAFT.docx\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:796d1aee2d2fd845bfcc@granite-docket
 DTSTAMP:20261103T113442Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -366,5 +351,21 @@ DESCRIPTION:Notice: To view proposed changes to the Town of Grantham Zoning
  PB-Meeting-Materials-Rev2(1).pdf\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:be1faba5f32433750d02@granite-docket
+DTSTAMP:20261207T084845Z
+DTSTART;TZID=America/New_York:20261209T170000
+DURATION:PT2H
+SUMMARY:Grantham Select board / council
+LOCATION:Grantham\, NH
+URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
+ F96E35%7D/uploads/Agenda_2026.12.09.pdf
+DESCRIPTION:Agenda: Agenda_2026.12.09.pdf\nhttps://granthamnh.gov/vertical/
+ sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/Agenda_2026.12.09
+ .pdf\n\nAgenda: Agenda_Packet_12-09-2026.pdf\nhttps://granthamnh.gov/verti
+ cal/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/Agenda_Packet
+ _12-09-2026.pdf\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 END:VEVENT
 END:VCALENDAR

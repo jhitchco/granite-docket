@@ -38,4 +38,19 @@ DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/effingham-nh/agenda
  s/679/pdf_packet/get_agenda_document_link\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:cf63dbb3e178752168f1@granite-docket
+DTSTAMP:20261207T080611Z
+DTSTART;TZID=America/New_York:20261208T163000
+DURATION:PT2H
+SUMMARY:Effingham Zoning / ZBA
+LOCATION:Effingham\, NH
+URL:https://towncloud.io/go/effingham-nh/agendas/731/PDF/get_agenda_documen
+ t_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
+ s/731/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
+ d.io/go/effingham-nh/agendas/731/pdf_packet/get_agenda_document_link\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
 END:VCALENDAR

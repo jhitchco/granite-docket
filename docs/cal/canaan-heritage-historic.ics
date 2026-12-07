@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:497f474d53ff82f89c5a@granite-docket
-DTSTAMP:20261103T112221Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Historic district
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026
- -485?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_10072026-485?packet=true\n\nAgenda: Packet\nhttps://www.ca
- naannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10072026-473?packet=true\
- n\nAgenda: Packet\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Archived
- Agenda/_10072026-472?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b533db927d85000d71f4@granite-docket
 DTSTAMP:20261130T100426Z
 DTSTART;TZID=America/New_York:20261019T190000

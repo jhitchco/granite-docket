@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0767edebbbb07e41e024@granite-docket
+DTSTAMP:20261207T090539Z
+DTSTART;VALUE=DATE:20261013
+DTEND;VALUE=DATE:20261014
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Town meeting / warrant
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Marked Setbacks 2v3.docx?t=202610190920290
+DESCRIPTION:Minutes: 10/13/26 Special Meeting Agenda Packet Minutes\nhttps:
+ //sandwichnh.org/Marked Setbacks 2v3.docx?t=202610190920290\n\nMinutes: 10
+ /13/26 Special Meeting Agenda Packet Minutes\nhttps://sandwichnh.org/2026-
+ 10-13 SCC Minutes Draft .docx?t=202610190915300\n\nMinutes: 10/13/26 Speci
+ al Meeting Agenda Packet Minutes\nhttps://sandwichnh.org/SCC Special Meeti
+ ng Agenda 10.13.26.docx?t=202610120841080\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bd6e0c9f448e458ffbd1@granite-docket
 DTSTAMP:20261201T115040Z
 DTSTART;VALUE=DATE:20261215

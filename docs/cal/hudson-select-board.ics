@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d6c4e04cda3fa5b8a55c@granite-docket
-DTSTAMP:20261103T093413Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-372
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10072026-372\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter
- /ViewFile/Agenda/_10072026-372?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:af3197bad51149ccbddd@granite-docket
 DTSTAMP:20261103T093411Z
 DTSTART;TZID=America/New_York:20261008T190000

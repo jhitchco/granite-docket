@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:94bd5d7e05301aeb0bba@granite-docket
+DTSTAMP:20261207T071142Z
+DTSTART;TZID=America/New_York:20261021T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Plainfield Conservation commission
+LOCATION:Plainfield\, NH
+URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13428
+DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
+ pe=agendaDoc&docid=13428\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:5e0c6e894e41e3e5380c@granite-docket
 DTSTAMP:20261103T113651Z
 DTSTART;VALUE=DATE:20261022

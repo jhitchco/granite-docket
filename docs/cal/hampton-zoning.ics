@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8faad21b96cb0e22beff@granite-docket
-DTSTAMP:20261103T135445Z
-DTSTART;VALUE=DATE:20261007
-DTEND;VALUE=DATE:20261008
-TRANSP:TRANSPARENT
-SUMMARY:Hampton Zoning / ZBA
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/13080/Planners-Memo---138-and
- -142-Little-River-Road-LLA
-DESCRIPTION:Other: Town Planner's Memorandum · 26-027 138 & 142 Little Riv
- er Road Map: 147 Lots: 29-1 and 32 Applicant:\nhttps://hamptonnh.gov/Docum
- entCenter/View/13080/Planners-Memo---138-and-142-Little-River-Road-LLA\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:60892af32070864a6cfb@granite-docket
 DTSTAMP:20261103T135406Z
 DTSTART;TZID=America/New_York:20261015T190000
@@ -126,6 +110,36 @@ DESCRIPTION:Agenda: ZBA\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Agenda
  aCenter/ViewFile/Minutes/_11192026-2097\n\nFrom the town's posted records 
  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e1e60ab079d858e1a9f1@granite-docket
+DTSTAMP:20261207T080306Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13486/35-26-237-Mill-Rd-Suppl
+ ement-document
+DESCRIPTION:Other: 35-26 237 Mill Rd Supplement document\nhttps://hamptonnh
+ .gov/DocumentCenter/View/13486/35-26-237-Mill-Rd-Supplement-document\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ea27c47c29bceaf54e28@granite-docket
+DTSTAMP:20261207T080256Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13487/30-26-112-Ashworth-Ave-
+ Supplement-Document
+DESCRIPTION:Other: 30-26 112 Ashworth Ave Supplement Document\nhttps://hamp
+ tonnh.gov/DocumentCenter/View/13487/30-26-112-Ashworth-Ave-Supplement-Docu
+ ment\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a6ccd95dcb151137cfe4@granite-docket

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Plymouth Energy committee
+X-WR-CALDESC:Energy committee meetings in Plymouth\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:6293e3c5868e772f297b@granite-docket
+DTSTAMP:20261207T084316Z
+DTSTART;VALUE=DATE:20261014
+DTEND;VALUE=DATE:20261015
+TRANSP:TRANSPARENT
+SUMMARY:Plymouth Energy committee
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Energy Commission/Minutes/2025/PEC Minutes N
+ ov 13 2025.docx?t=202610142126580
+DESCRIPTION:Minutes: PEC Minutes Nov 13 2025 document date 10-14-2026\nhttp
+ s://www.plymouthnh.gov/Energy Commission/Minutes/2025/PEC Minutes Nov 13 2
+ 025.docx?t=202610142126580\n\nMinutes: PEC January 8 2026 Minutes document
+  date 10-14-2026\nhttps://www.plymouthnh.gov/Energy Commission/Minutes/202
+ 6/PEC January 8 2026 Minutes.docx?t=202610142132040\n\nMinutes: PEC Octobe
+ r 9 2025 meeting document date 10-14-2026\nhttps://www.plymouthnh.gov/Ener
+ gy Commission/Minutes/2025/PEC October 9 2025 meeting.docx?t=2026101421254
+ 20\n\nMinutes: PEC Minutes December 11 2025.docx document date 10-14-2026\
+ nhttps://www.plymouthnh.gov/Energy Commission/Minutes/2025/PEC Minutes Dec
+ ember 11 2025.docx?t=202610142127320\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

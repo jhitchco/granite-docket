@@ -27,18 +27,45 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f9272feb6a1ec2dd8cc4@granite-docket
-DTSTAMP:20261109T082704Z
-DTSTART;TZID=America/New_York:20261007T183000
-DURATION:PT2H
-SUMMARY:Hollis Conservation commission
+UID:476d252f039d0bad90bd@granite-docket
+DTSTAMP:20261207T070236Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Packet
 LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10072026-361
-DESCRIPTION:Agenda: Conservation Commission Meeting (PDF)\nhttps://hollisnh
- .gov/AgendaCenter/ViewFile/Agenda/_10072026-361\n\nMinutes: Oct 7\, 2026 C
- onservation Commission Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/Vi
- ewFile/Minutes/_10072026-361\n\nFrom the town's posted records via Granite
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-392?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agen
+ da/_10082026-392?packet=true\n\nFrom the town's posted records via Granite
   Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:70eac6b34bd00016c2e4@granite-docket
+DTSTAMP:20261207T070216Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392
+DESCRIPTION:Minutes: Oct 8\, 2026 Agricultural Commission Meeting No Agenda
+ \nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:87ee3e71bfc64a4be10f@granite-docket
+DTSTAMP:20261207T070226Z
+DTSTART;VALUE=DATE:20261008
+DTEND;VALUE=DATE:20261009
+TRANSP:TRANSPARENT
+SUMMARY:Hollis PDF
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-392
+DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
+ _10082026-392\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9cd69ae5c35d494c892f@granite-docket
@@ -57,7 +84,7 @@ DESCRIPTION:Minutes: October 8\, 2026 Approved Minutes (PDF)\nhttps://holli
 END:VEVENT
 BEGIN:VEVENT
 UID:2f58daf4dc5dfb67b28d@granite-docket
-DTSTAMP:20261103T095935Z
+DTSTAMP:20261207T071901Z
 DTSTART;TZID=America/New_York:20261012T180000
 DURATION:PT2H
 SUMMARY:Hollis Select board / council
@@ -66,8 +93,10 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10122026-365
 DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
  Center/ViewFile/Agenda/_10122026-365\n\nMinutes: Oct 12\, 2026 Select Boar
  d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10122
- 026-365\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+ 026-365\n\nMinutes: Oct 12\, 2026 Select Board Meeting (PDF)\nhttps://holl
+ isnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10122026-204\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:34b036a0c6e4d8217df6@granite-docket
@@ -248,15 +277,17 @@ DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
 END:VEVENT
 BEGIN:VEVENT
 UID:74ffcf0e5962d992d78d@granite-docket
-DTSTAMP:20261103T095807Z
+DTSTAMP:20261207T070357Z
 DTSTART;TZID=America/New_York:20261104T183000
 DURATION:PT2H
 SUMMARY:Hollis Conservation commission
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11042026-374
 DESCRIPTION:Agenda: Conservation Commission Meeting (PDF)\nhttps://hollisnh
- .gov/AgendaCenter/ViewFile/Agenda/_11042026-374\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
+ .gov/AgendaCenter/ViewFile/Agenda/_11042026-374\n\nMinutes: Nov 4\, 2026 C
+ onservation Commission Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/Vi
+ ewFile/Minutes/_11042026-374\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0ea58eb2a15f950e3fb1@granite-docket
@@ -287,7 +318,7 @@ DESCRIPTION:Agenda: November 5\, 2026 Agenda (PDF)\nhttps://hollisnh.gov/Do
 END:VEVENT
 BEGIN:VEVENT
 UID:fd1aea7d7edabd06bebc@granite-docket
-DTSTAMP:20261123T083211Z
+DTSTAMP:20261207T071250Z
 DTSTART;TZID=America/New_York:20261105T190000
 DURATION:PT2H
 SUMMARY:Hollis Historic district
@@ -296,8 +327,10 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-198
 DESCRIPTION:Agenda: Historic District Commission Meeting (PDF)\nhttps://hol
  lisnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-198\n\nMinutes: N
  ov 5\, 2026 Historic District Commission Meeting (PDF)\nhttps://hollisnh.g
- ov/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-198\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-198\n\nMinutes: Nov 5\,
+  2026 Historic District Commission Meeting (PDF)\nhttps://hollisnh.gov/Age
+ ndaCenter/ViewFile/ArchivedMinutes/_11052026-206\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:80002cff4f5b06cd818f@granite-docket
@@ -313,7 +346,7 @@ DESCRIPTION:Agenda: Cemetery Trustees Meeting (PDF)\nhttps://hollisnh.gov/A
 END:VEVENT
 BEGIN:VEVENT
 UID:fdcb3552bcad54a481f7@granite-docket
-DTSTAMP:20261123T082536Z
+DTSTAMP:20261207T071821Z
 DTSTART;TZID=America/New_York:20261109T180000
 DURATION:PT2H
 SUMMARY:Hollis Select board / council
@@ -322,8 +355,9 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-379
 DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
  Center/ViewFile/Agenda/_11092026-379\n\nMinutes: Nov 9\, 2026 Select Board
   Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_110920
- 26-379\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ 26-379\n\nMinutes: Nov 9\, 2026 Select Board Meeting (PDF)\nhttps://hollis
+ nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11092026-203\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d6bb15933cf70d52cb62@granite-docket
@@ -341,6 +375,47 @@ DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
  6-378\n\nFrom the town's posted records via Granite Docket. Check the town
  's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4f03fa7a97c2db7e228f@granite-docket
+DTSTAMP:20261207T070156Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Packet
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-393?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11122026-393?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:936dcd4505d8ab26185a@granite-docket
+DTSTAMP:20261207T070146Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Hollis PDF
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-393
+DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11122026-393\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9a13fe72d9e91e43c981@granite-docket
+DTSTAMP:20261207T070136Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Nov 12\, 2026 Agricultural Commission Meeting No Agenda
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-393
+DESCRIPTION:Minutes: Nov 12\, 2026 Agricultural Commission Meeting No Agend
+ a\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-393\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a6652d4ea8df6a01cddd@granite-docket
@@ -399,15 +474,17 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting (PDF)\nhttps://holli
 END:VEVENT
 BEGIN:VEVENT
 UID:709457feb345aaefc51a@granite-docket
-DTSTAMP:20261123T082526Z
+DTSTAMP:20261207T070638Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Hollis Select board / council
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-383
 DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
- Center/ViewFile/Agenda/_11232026-383\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ Center/ViewFile/Agenda/_11232026-383\n\nMinutes: Nov 23\, 2026 Select Boar
+ d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11232
+ 026-383\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:76444f20274b1f3f9648@granite-docket
@@ -422,6 +499,46 @@ URL:https://hollisnh.gov/DocumentCenter/View/6073/2027-Draft-Zoning-Amendme
 DESCRIPTION:Other: 2027 Draft Zoning Amendments\nhttps://hollisnh.gov/Docum
  entCenter/View/6073/2027-Draft-Zoning-Amendments-PDF\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0ad9e13ddedbfbd8e42e@granite-docket
+DTSTAMP:20261207T070507Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Packet
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-395?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11242026-395?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bd592d8e69c9aaa62cff@granite-docket
+DTSTAMP:20261207T070447Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-395
+DESCRIPTION:Minutes: Nov 24\, 2026 Heritage Commission Meeting (PDF)\nhttps
+ ://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-395\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa2171e05a7b20f2ce7d@granite-docket
+DTSTAMP:20261207T070457Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Hollis PDF
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-395
+DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11242026-395\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c5240d873ca8900d7032@granite-docket
@@ -448,33 +565,73 @@ DESCRIPTION:Agenda: Historic District Commission Meeting (PDF)\nhttps://hol
  sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:6c66dc153c3c0a5380d7@granite-docket
+DTSTAMP:20261207T070538Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Hollis Historic district
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-384
+DESCRIPTION:Minutes: Dec 3\, 2026 Historic District Commission Meeting (PDF
+ )\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-384\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5741b65f12ede4c00c7f@granite-docket
+DTSTAMP:20261207T070337Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Hollis Budget / CIP
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-396
+DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12072026-396\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f66162c5accd8952d259@granite-docket
-DTSTAMP:20261123T090018Z
+DTSTAMP:20261207T070628Z
 DTSTART;TZID=America/New_York:20261207T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Hollis Select board / council
 LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/DocumentCenter/View/6070/Public-Hearing-Notice-FY2
- 025-Primex-Workers-Compensation-Return-of-Surplus-PDF
-DESCRIPTION:Notice: Public Hearing 6pm December 7\, 2026\nhttps://hollisnh.
- gov/DocumentCenter/View/6070/Public-Hearing-Notice-FY2025-Primex-Workers-C
- ompensation-Return-of-Surplus-PDF\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-394
+DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
+ Center/ViewFile/Agenda/_12072026-394\n\nNotice: Public Hearing 6pm Decembe
+ r 7\, 2026\nhttps://hollisnh.gov/DocumentCenter/View/6070/Public-Hearing-N
+ otice-FY2025-Primex-Workers-Compensation-Return-of-Surplus-PDF\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:44e429f26c951a77facc@granite-docket
+DTSTAMP:20261207T070327Z
+DTSTART;TZID=America/New_York:20261208T190000
+DURATION:PT2H
+SUMMARY:Hollis Budget / CIP
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-397
+DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12082026-397\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:3154a2f3436a036ae651@granite-docket
-DTSTAMP:20261116T090058Z
+DTSTAMP:20261207T081532Z
 DTSTART;TZID=America/New_York:20261210T170000
 DURATION:PT2H
 SUMMARY:Public hearing: Hollis Budget / CIP
 LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/DocumentCenter/View/6061/Notice-2027-Proposed-Budg
- et-PDF
-DESCRIPTION:Notice: Public Hearing 5pm December 10\, 2026\nhttps://hollisnh
- .gov/DocumentCenter/View/6061/Notice-2027-Proposed-Budget-PDF\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
+URL:https://hollisnh.gov/DocumentCenter/View/6082/December-10-2026-Agenda-P
+ DF
+DESCRIPTION:Agenda: December 10\, 2026 Agenda (PDF)\nhttps://hollisnh.gov/D
+ ocumentCenter/View/6082/December-10-2026-Agenda-PDF\n\nNotice: Public Hear
+ ing 5pm December 10\, 2026\nhttps://hollisnh.gov/DocumentCenter/View/6061/
+ Notice-2027-Proposed-Budget-PDF\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

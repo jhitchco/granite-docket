@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9faaf59f940f9d150d59@granite-docket
-DTSTAMP:20261207T075326Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Exeter Planning board
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10082026-613
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10082026-613\n\nAgenda: Planning Board Agenda\nhttps://www.exeternh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-394\n\nAgenda: Planning 
- Board Agenda\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_10082026-393\n\nAgenda: Planning Board Agenda\nhttps://www.exeternh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10082026-392\n\nAgenda: Packet\nhtt
- ps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10082026-613?packet=tr
- ue\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Archi
- vedAgenda/_10082026-394?packet=true\n\nAgenda: Packet\nhttps://www.exetern
- h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-393?packet=true\n\nAg
- enda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_10082026-392?packet=true\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:00c1809358189581fd43@granite-docket
 DTSTAMP:20261103T093401Z
 DTSTART;VALUE=DATE:20261010

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Hampton Historic district
-X-WR-CALDESC:Historic district meetings in Hampton\, NH.
+X-WR-CALNAME:Nelson Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Nelson\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7d8d1dd0b36f3634d4df@granite-docket
-DTSTAMP:20261103T092725Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Hampton Historic district
-LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-2084
-DESCRIPTION:Agenda: Heritage Commission Agenda Oct 8\, 2026 Heritage Commis
- sion\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-208
- 4\n\nMinutes: Heritage Commission Minutes Oct 8\, 2026 Heritage Commission
- \nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-2084\n
+UID:5cd59c7f3fcab1da3deb@granite-docket
+DTSTAMP:20261103T124849Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Nelson Conservation commission
+LOCATION:Nelson\, NH
+URL:http://minutes.townofnelson.org/documents/Conservation-Commission-Meeti
+ ng-12-8-26.pdf
+DESCRIPTION:Minutes: conservation-commission-meeting-12-8-26\nhttp://minute
+ s.townofnelson.org/documents/Conservation-Commission-Meeting-12-8-26.pdf\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 END:VEVENT

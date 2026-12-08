@@ -56,14 +56,29 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:05b244aac24daae2db1b@granite-docket
-DTSTAMP:20261130T071838Z
+DTSTAMP:20261208T103123Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
-SUMMARY:Litchfield Planning board
+SUMMARY:Public hearing: Litchfield Planning board
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-987
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
- Center/ViewFile/Agenda/_12012026-987\n\nFrom the town's posted records via
+ Center/ViewFile/Agenda/_12012026-987\n\nMinutes: Dec 1\, 2026 Planning Boa
+ rd Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_120120
+ 26-987\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd49bcbb3a4d8d0d930@granite-docket
+DTSTAMP:20261208T103113Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Litchfield Planning board
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-991
+DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
+ Center/ViewFile/Agenda/_12152026-991\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

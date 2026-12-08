@@ -27,95 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:30442c3c6f16899e3c24@granite-docket
-DTSTAMP:20261103T102823Z
-DTSTART;TZID=America/New_York:20261008T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Swanzey Public Notice - Ad Hoc Community Committee 
- - 10-08-26 document _record
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Public Notice AD Hoc Committee 10-08-26.pdf?t
- =202610020855350
-DESCRIPTION:Notice: Public Notice - Ad Hoc Community Committee - 10-08-26 d
- ocument _recordid 1174\nhttps://www.swanzeynh.gov/Public Notice AD Hoc Com
- mittee 10-08-26.pdf?t=202610020855350\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:3dd37067d11f8e4d44ff@granite-docket
-DTSTAMP:20261207T091943Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey Select board / council
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Swan
- zey Water and Waste Water Advisory Committee/2026/Minutes/2026-10-08 Water
-  and Sewer Advisory Committee Approved Minutes.pdf?t=202611131034450
-DESCRIPTION:Minutes: Water and Sewer Advisory Committee Approved Minutes Co
- py document link\nhttps://www.swanzeynh.gov/Documents/Government/Agendas a
- nd Minutes/Swanzey Water and Waste Water Advisory Committee/2026/Minutes/2
- 026-10-08 Water and Sewer Advisory Committee Approved Minutes.pdf?t=202611
- 131034450\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:90cfb44537693634b3ee@granite-docket
-DTSTAMP:20261207T091952Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Swanzey Planning board
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/PB Packet 10 8 2026.pdf?t=202610011601460
-DESCRIPTION:Minutes: 10/08/26 Planning Board Agenda Packet Minutes\nhttps:/
- /www.swanzeynh.gov/PB Packet 10 8 2026.pdf?t=202610011601460\n\nMinutes: 1
- 0/08/26 Planning Board Agenda Packet Minutes\nhttps://www.swanzeynh.gov/PB
-  Agenda 10 8 2026v2.pdf?t=202610011602120\n\nMinutes: 10/08/26 Planning Bo
- ard Agenda Packet Minutes\nhttps://www.swanzeynh.gov/10 8 2026 PB Draft Mi
- nutes.pdf?t=202610151427080\n\nMinutes: 2026 10 08 PB Minutes Approved Cop
- y document link\nhttps://www.swanzeynh.gov/Documents/Government/Agendas an
- d Minutes/Planning Board/2026/Minutes/2026-10-08 PB Minutes Approved.pdf?t
- =202611231602040\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:b2a6c412d860e13de50c@granite-docket
-DTSTAMP:20261207T092134Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey 2026 10 08 Water and Sewer Advisory Committee Draft Minutes
-  Copy docum
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Swan
- zey Water and Waste Water Advisory Committee/2026/Minutes/2026-10-08 Water
-  and Sewer Advisory Committee Draft Minutes.pdf?t=202610121436510
-DESCRIPTION:Minutes: 2026 10 08 Water and Sewer Advisory Committee Draft Mi
- nutes Copy document link\nhttps://www.swanzeynh.gov/Documents/Government/A
- gendas and Minutes/Swanzey Water and Waste Water Advisory Committee/2026/M
- inutes/2026-10-08 Water and Sewer Advisory Committee Draft Minutes.pdf?t=2
- 02610121436510\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f688538eb77e8874c0e3@granite-docket
-DTSTAMP:20261103T100815Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey 10/08/26 Swanzey Water & Sewer Advisory Committee Minutes
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/2026-10-08 Water and Sewer Advisory Committee
-  Draft Minutes.pdf?t=202610120743210
-DESCRIPTION:Minutes: 10/08/26 Swanzey Water & Sewer Advisory Committee Minu
- tes\nhttps://www.swanzeynh.gov/2026-10-08 Water and Sewer Advisory Committ
- ee Draft Minutes.pdf?t=202610120743210\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4798cda57f5083bbdc0d@granite-docket
 DTSTAMP:20261103T102824Z
 DTSTART;TZID=America/New_York:20261012T100000
@@ -673,20 +584,23 @@ DESCRIPTION:Minutes: Water and Sewer Advisory Committee Draft Minutes Copy
 END:VEVENT
 BEGIN:VEVENT
 UID:64989a7c519dfdf03b8b@granite-docket
-DTSTAMP:20261201T103017Z
+DTSTAMP:20261208T103049Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 TRANSP:TRANSPARENT
 SUMMARY:Swanzey Ad Hoc Meeting notes Copy document link
 LOCATION:Swanzey\, NH
 URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Ad H
- oc Community Committee/2026/agendas/minutes/Ad Hoc Meeting notes of 11.12.
- 26.pdf?t=202611301450450
+ oc Community Committee/2026/agendas/Ad Hoc Meeting notes of 11.12.26 (002)
+ .pdf?t=202612071352170
 DESCRIPTION:Minutes: Ad Hoc Meeting notes Copy document link\nhttps://www.s
  wanzeynh.gov/Documents/Government/Agendas and Minutes/Ad Hoc Community Com
- mittee/2026/agendas/minutes/Ad Hoc Meeting notes of 11.12.26.pdf?t=2026113
- 01450450\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
+ mittee/2026/agendas/Ad Hoc Meeting notes of 11.12.26 (002).pdf?t=202612071
+ 352170\n\nMinutes: Ad Hoc Meeting notes Copy document link\nhttps://www.sw
+ anzeynh.gov/Documents/Government/Agendas and Minutes/Ad Hoc Community Comm
+ ittee/2026/agendas/minutes/Ad Hoc Meeting notes of 11.12.26.pdf?t=20261130
+ 1450450\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7208a48670ea0d6e08cd@granite-docket
@@ -893,6 +807,23 @@ DESCRIPTION:Minutes: BOS Agenda Copy document link\nhttps://www.swanzeynh.g
  t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:658ba21cc5d333d63ac5@granite-docket
+DTSTAMP:20261208T103049Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Swanzey Ad Hoc meeting notes Copy document link
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Ad H
+ oc Community Committee/2026/agendas/minutes/Ad Hoc Committee Meeting 12.3.
+ 26.pdf?t=202612071359150
+DESCRIPTION:Minutes: Ad Hoc meeting notes Copy document link\nhttps://www.s
+ wanzeynh.gov/Documents/Government/Agendas and Minutes/Ad Hoc Community Com
+ mittee/2026/agendas/minutes/Ad Hoc Committee Meeting 12.3.26.pdf?t=2026120
+ 71359150\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:da6b19ae9accd76e08be@granite-docket
 DTSTAMP:20261201T103016Z
 DTSTART;TZID=America/New_York:20261203T180000
@@ -964,6 +895,35 @@ DESCRIPTION:Notice: Public Hearing Notice 12 09 26\nhttps://www.swanzeynh.g
  ov/Documents/Government/Public & Non Public Hearing Notices/Public Hearing
   Notice 12-09-26.pdf?t=202612010754020\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a81ef68dae27de96badb@granite-docket
+DTSTAMP:20261208T104427Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Swanzey December 10th Meeting Agenda
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Community/Old Home Day/2027/Dec. 10
+ , 2026 OHD Agenda.pdf?t=202612071339230
+DESCRIPTION:Agenda: December 10th Meeting Agenda\nhttps://www.swanzeynh.gov
+ /Documents/Community/Old Home Day/2027/Dec. 10\, 2026 OHD Agenda.pdf?t=202
+ 612071339230\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ac414bbc1e56764ad376@granite-docket
+DTSTAMP:20261208T104505Z
+DTSTART;TZID=America/New_York:20270107T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Swanzey Public Notice AD Hoc 1 07 27
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Public & Non Public Hear
+ ing Notices/Public Notice AD Hoc 1-07-27.pdf?t=202612071553140
+DESCRIPTION:Notice: Public Notice AD Hoc 1 07 27\nhttps://www.swanzeynh.gov
+ /Documents/Government/Public & Non Public Hearing Notices/Public Notice AD
+  Hoc 1-07-27.pdf?t=202612071553140\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

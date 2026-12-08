@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd21e1f895a7ffb72e0e@granite-docket
-DTSTAMP:20261103T110525Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Boscawen Budget / CIP
-LOCATION:Boscawen\, NH
-URL:https://boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10082026-343
-DESCRIPTION:Agenda: Agricultural Commission (PDF)\nhttps://boscawennh.gov/A
- gendaCenter/ViewFile/Agenda/_10082026-343\n\nMinutes: Oct 8\, 2026 Agricul
- tural Commission (PDF)\nhttps://boscawennh.gov/AgendaCenter/ViewFile/Minut
- es/_10082026-343\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:63ea615fd2e66f3bdedf@granite-docket
 DTSTAMP:20261103T110715Z
 DTSTART;TZID=America/New_York:20261013T180000

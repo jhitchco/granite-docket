@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ab5f59129e9468ebbfee@granite-docket
-DTSTAMP:20261207T112810Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Errol Planning board
-LOCATION:Errol\, NH
-URL:https://www.errolnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-67
-DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.erro
- lnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-67\n\nMinutes: Oct 8\, 2026
-  Planning Board Regular Meeting Agenda\nhttps://www.errolnh.gov/AgendaCent
- er/ViewFile/Minutes/_10082026-67\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3f14e297e759a2f39629@granite-docket
 DTSTAMP:20261201T115721Z
 DTSTART;TZID=America/New_York:20261112T180000

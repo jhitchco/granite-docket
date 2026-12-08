@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0456d232b08b47b0aaa6@granite-docket
-DTSTAMP:20261103T111717Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Gilmanton Planning board
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-403
-DESCRIPTION:Agenda: Planning Board Agenda Oct 8\, 2026 — Amended Oct 8\, 
- 2026 5:12 PM Planning Board Meeting Rescheduled t\nhttps://www.gilmantonnh
- .gov/AgendaCenter/ViewFile/Agenda/_10082026-403\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7cf21109898bb6da79ab@granite-docket
 DTSTAMP:20261103T113542Z
 DTSTART;VALUE=DATE:20261013

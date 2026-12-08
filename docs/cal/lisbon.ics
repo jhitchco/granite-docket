@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:32853e306ba39c98c76d@granite-docket
-DTSTAMP:20261207T084603Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Lisbon Planning board
-LOCATION:Lisbon\, NH
-URL:https://www.lisbon.nh.gov/AgendaCenter/ViewFile/Agenda/_10082026-88
-DESCRIPTION:Agenda: Planning Board Agenda 10-08-2026\nhttps://www.lisbon.nh
- .gov/AgendaCenter/ViewFile/Agenda/_10082026-88\n\nMinutes: Oct 8\, 2026 Pl
- anning Board Agenda 10-08-2026\nhttps://www.lisbon.nh.gov/AgendaCenter/Vie
- wFile/Minutes/_10082026-88\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:eac6c033b5bf2047d93f@granite-docket
 DTSTAMP:20261103T120847Z
 DTSTART;VALUE=DATE:20261019

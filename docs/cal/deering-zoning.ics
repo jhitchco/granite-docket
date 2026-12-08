@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eae863ed7bff79de8f94@granite-docket
-DTSTAMP:20261103T120442Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Deering Zoning / ZBA
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_10082026-447
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 8\, 2026 October 
- Zoning Board Meeting\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Agen
- da/_10082026-447\n\nMinutes: Zoning Board of Adjustment Minutes Oct 8\, 20
- 26 October Zoning Board Meeting\nhttps://www.deering.nh.us/AgendaCenter/Vi
- ewFile/Minutes/_10082026-447\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7f0824a8e021aa123c50@granite-docket
 DTSTAMP:20261130T105014Z
 DTSTART;TZID=America/New_York:20261124T190000

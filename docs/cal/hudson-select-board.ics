@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:af3197bad51149ccbddd@granite-docket
-DTSTAMP:20261103T093411Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-373
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/Agenda/_10082026-373\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1a7335d9ff666a91b3f8@granite-docket
 DTSTAMP:20261103T093124Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -331,6 +319,19 @@ DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
  acket\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_11232026-40
  0\n\nFrom the town's posted records via Granite Docket. Check the town's s
  ite for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a48299025cd8fbd4bfd4@granite-docket
+DTSTAMP:20261208T105230Z
+DTSTART;TZID=America/New_York:20261208T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Select board / council
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-411
+DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12082026-411\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:46747976bbd49da642fe@granite-docket

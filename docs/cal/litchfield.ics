@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:73f671061d5845077aa2@granite-docket
-DTSTAMP:20261103T095807Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Litchfield Budget / CIP
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026
- -728
-DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/ArchivedAgenda/_10082026-728\n\nMinutes: Oct 8\, 2026 Bu
- dget Committee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Arc
- hivedMinutes/_10082026-728\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:747ad836bb1f43d1fc32@granite-docket
-DTSTAMP:20261103T095525Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Litchfield Select board / council
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-967
-DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/Agenda/_10082026-967\n\nMinutes: Oct 8\, 2026 Budget Com
- mittee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_10
- 082026-967\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:33eee740dadc0a2c7677@granite-docket
 DTSTAMP:20261103T095623Z
 DTSTART;TZID=America/New_York:20261013T193000
@@ -348,6 +319,21 @@ DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
  e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:b7148729e28daa923fb9@granite-docket
+DTSTAMP:20261208T103626Z
+DTSTART;TZID=America/New_York:20261112T190000
+DURATION:PT2H
+SUMMARY:Litchfield Budget / CIP
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11122026
+ -747
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
+ daCenter/ViewFile/ArchivedAgenda/_11122026-747\n\nMinutes: Nov 12\, 2026 B
+ udget Committee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Ar
+ chivedMinutes/_11122026-747\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0d8c63f4d6e266b2dd3a@granite-docket
 DTSTAMP:20261103T095635Z
 DTSTART;TZID=America/New_York:20261116T190000
@@ -419,15 +405,45 @@ DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:05b244aac24daae2db1b@granite-docket
-DTSTAMP:20261130T071838Z
+DTSTAMP:20261208T103123Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
-SUMMARY:Litchfield Planning board
+SUMMARY:Public hearing: Litchfield Planning board
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-987
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
- Center/ViewFile/Agenda/_12012026-987\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ Center/ViewFile/Agenda/_12012026-987\n\nMinutes: Dec 1\, 2026 Planning Boa
+ rd Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_120120
+ 26-987\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:0bb77ee9b0ae505f48d7@granite-docket
+DTSTAMP:20261208T103103Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Litchfield Conservation commission
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-988
+DESCRIPTION:Minutes: Dec 3\, 2026 Conservation Commission Meeting\nhttps://
+ litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-988\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:50366ae89086b390f9ff@granite-docket
+DTSTAMP:20261208T103053Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Litchfield Budget / CIP
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-989
+DESCRIPTION:Minutes: Dec 3\, 2026 Budget Committee Meeting\nhttps://litchfi
+ eldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-989\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:58c44ff560b5ac04dc9d@granite-docket
@@ -442,5 +458,41 @@ DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
  Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-9
  88\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:508f5ba930d035ef7546@granite-docket
+DTSTAMP:20261208T103133Z
+DTSTART;TZID=America/New_York:20261208T193000
+DURATION:PT2H
+SUMMARY:Litchfield Recreation Commission Meeting
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-992
+DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
+ /AgendaCenter/ViewFile/Agenda/_12082026-992\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c0574aee588951cda71c@granite-docket
+DTSTAMP:20261208T103042Z
+DTSTART;TZID=America/New_York:20261210T190000
+DURATION:PT2H
+SUMMARY:Litchfield Budget / CIP
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-990
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
+ daCenter/ViewFile/Agenda/_12102026-990\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd49bcbb3a4d8d0d930@granite-docket
+DTSTAMP:20261208T103113Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Litchfield Planning board
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-991
+DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
+ Center/ViewFile/Agenda/_12152026-991\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

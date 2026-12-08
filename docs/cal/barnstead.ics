@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20219a00933edad7e775@granite-docket
-DTSTAMP:20261103T104458Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Barnstead Select board / council
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10082026-235
-DESCRIPTION:Minutes: Capital Improvement Program (CIP) Agenda & Minutes\nht
- tps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10082026-235\n\nMinu
- tes: Oct 8\, 2026 Capital Improvement Program (CIP) Agenda & Minutes\nhttp
- s://www.barnstead.org/AgendaCenter/ViewFile/Minutes/_10082026-235\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:7798bf9e1df075c4f912@granite-docket
-DTSTAMP:20261103T104732Z
-DTSTART;TZID=America/New_York:20261008T140000
-DURATION:PT2H
-SUMMARY:Barnstead Budget / CIP
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_1008202
- 6-106
-DESCRIPTION:Agenda: Capital Improvement Program (CIP) Agenda\nhttps://www.b
- arnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-106\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:a23308fa7d24d655614c@granite-docket
 DTSTAMP:20261103T104402Z
 DTSTART;TZID=America/New_York:20261013T180000

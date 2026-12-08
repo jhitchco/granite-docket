@@ -27,48 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6af3b42cec2ce5d2a60a@granite-docket
-DTSTAMP:20261116T081745Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Salem Recreation Advisory Committee Agenda
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-2713
-DESCRIPTION:Agenda: Recreation Advisory Committee Agenda\nhttps://salemnh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026-2713\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b812c97c408d5d16f474@granite-docket
-DTSTAMP:20261103T143815Z
-DTSTART;TZID=America/New_York:20261008T150000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-1821
-DESCRIPTION:Agenda: MBAC Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/
- Agenda/_10082026-1821\n\nAgenda: Recreation Advisory Committee Agenda\nhtt
- ps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-1814\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:ec5bacaeb75ca026876d@granite-docket
-DTSTAMP:20261103T092830Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Salem Recreation Advisory Committee Agenda Oct 8\, 2026 Recreation 
- Advisory C
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-1814
-DESCRIPTION:Agenda: Recreation Advisory Committee Agenda Oct 8\, 2026 Recre
- ation Advisory Committee Agenda\nhttps://www.salemnh.gov/AgendaCenter/View
- File/Agenda/_10082026-1814\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:01052ba513b9a223d995@granite-docket
 DTSTAMP:20261103T152047Z
 DTSTART;VALUE=DATE:20261013

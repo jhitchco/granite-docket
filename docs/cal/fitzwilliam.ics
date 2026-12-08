@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:61bd425bb501c4aaffae@granite-docket
-DTSTAMP:20261103T120432Z
-DTSTART;TZID=America/New_York:20261008T160000
-DURATION:PT2H
-SUMMARY:Fitzwilliam Historic district
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/2026-10-08_HDCAgenda.pdf
-DESCRIPTION:Agenda: HDC Agenda - 10/08/26\nhttps://fitzwilliam-nh.gov/verti
- cal/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/2026-10-08_HD
- CAgenda.pdf\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ef5e4e24194855e64ead@granite-docket
-DTSTAMP:20261103T120445Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Fitzwilliam Budget / CIP
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/CIP_Minutes_10-08-26.pdf
-DESCRIPTION:Minutes: CIP Minutes 10-08-26\nhttps://fitzwilliam-nh.gov/verti
- cal/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/CIP_Minutes_1
- 0-08-26.pdf\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c638bddfd8b1bac7f78f@granite-docket
 DTSTAMP:20261103T115940Z
 DTSTART;TZID=America/New_York:20261014T180000

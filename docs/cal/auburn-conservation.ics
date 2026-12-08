@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Boscawen Town meeting / warrant
-X-WR-CALDESC:Town meeting / warrant meetings in Boscawen\, NH.
+X-WR-CALNAME:Auburn Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Auburn\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,15 +26,15 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5d4ac165d05036655fe9@granite-docket
-DTSTAMP:20261103T113958Z
-DTSTART;TZID=America/New_York:20261008T183000
+UID:e0594a1f21798b3eebac@granite-docket
+DTSTAMP:20261208T115537Z
+DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
-SUMMARY:Boscawen Town meeting / warrant
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10082026-343
-DESCRIPTION:Agenda: Agricultural Commission (PDF)\nhttps://www.boscawennh.g
- ov/AgendaCenter/ViewFile/Agenda/_10082026-343\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+SUMMARY:Auburn Conservation commission
+LOCATION:Auburn\, NH
+URL:https://www.auburnnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-210
+DESCRIPTION:Agenda: Conservation Commission Meeting 12/1/26\nhttps://www.au
+ burnnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-210\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

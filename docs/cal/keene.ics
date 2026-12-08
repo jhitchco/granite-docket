@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:47e9aa4fa4225d157b04@granite-docket
-DTSTAMP:20261103T092239Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Keene Budget / CIP
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_08_FOP_Canceled.
- pdf
-DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Canceled
-  Agendas for October 8\, 2026 - Canceled\nhttps://keenenh.gov/wp-content/u
- ploads/2026/10/2026_10_08_FOP_Canceled.pdf\n\nMinutes: Finance\, Organizat
- ion and Personnel Committee Canceled Minutes for October 8\, 2026 - Cancel
- ed\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10_08_FOP_Meeting_
- Canceled.pdf\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f15445d5acdb9a559d37@granite-docket
 DTSTAMP:20261103T092248Z
 DTSTART;TZID=America/New_York:20261010T170000
@@ -872,6 +855,19 @@ DESCRIPTION:Agenda: City Council Agendas for December 3\, 2026\nhttps://kee
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:1232a686abcabe9a518b@granite-docket
+DTSTAMP:20261208T103007Z
+DTSTART;TZID=America/New_York:20261207T170000
+DURATION:PT2H
+SUMMARY:Keene Select board / council
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/07.-December-2026.pdf
+DESCRIPTION:Agenda: Human Rights Committee Agendas for December 7\, 2026\nh
+ ttps://keenenh.gov/wp-content/uploads/2026/12/07.-December-2026.pdf\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ea1f6027c65941d70c3f@granite-docket
 DTSTAMP:20261130T070004Z
 DTSTART;TZID=America/New_York:20261207T183000
@@ -925,6 +921,20 @@ DESCRIPTION:Agenda: Heritage Commission Agendas for December 9\, 2026\nhttp
  s://keenenh.gov/wp-content/uploads/2026/12/HC-Agenda-Packet_12-09-26.pdf\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:607f8b34103822616573@granite-docket
+DTSTAMP:20261208T103007Z
+DTSTART;TZID=America/New_York:20261214T183000
+DURATION:PT2H
+SUMMARY:Keene Planning board
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/Agenda-Packet_2026-12-14
+ .pdf
+DESCRIPTION:Agenda: Joint Planning Board and Planning\, Licenses and Develo
+ pment Committee Agendas for December 14\, 2026\nhttps://keenenh.gov/wp-con
+ tent/uploads/2026/12/Agenda-Packet_2026-12-14.pdf\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a73721ff74f37399d076@granite-docket

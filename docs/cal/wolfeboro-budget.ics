@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c184b71a6133d7be321c@granite-docket
-DTSTAMP:20261103T103318Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Budget / CIP
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_100820
- 26-478
-DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.wolfeboronh.us/Ag
- endaCenter/ViewFile/ArchivedAgenda/_10082026-478\n\nAgenda: Budget Committ
- ee Meeting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgend
- a/_10082026-465\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:84321ef88e6360d6a806@granite-docket
 DTSTAMP:20261116T093240Z
 DTSTART;VALUE=DATE:20261103

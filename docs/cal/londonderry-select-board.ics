@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8f3102defaddb19f2ce1@granite-docket
-DTSTAMP:20261123T071826Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10082026-13
- 06
-DESCRIPTION:Agenda: Arts Council Agenda Oct 8\, 2026 Arts Council Regular M
- eeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/A
- genda/_10082026-1306\n\nMinutes: Arts Council Minutes Oct 8\, 2026 Arts Co
- uncil Regular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCe
- nter/ViewFile/Minutes/_10082026-1306\n\nMinutes: Oct 8\, 2026 Arts Council
-  Regular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/
- ViewFile/ArchivedMinutes/_10082026-1214\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1ddd070c52324884fdc7@granite-docket
 DTSTAMP:20261103T095129Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -340,6 +321,21 @@ URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-13
 DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
  File/Agenda/_12082026-1351?packet=true\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:be3c69477e5825321672@granite-docket
+DTSTAMP:20261208T103018Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12102026-13
+ 61
+DESCRIPTION:Agenda: Arts Council Agenda Dec 10\, 2026 Arts Council Regular 
+ Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/
+ Agenda/_12102026-1361\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:90c89b46e705808a5ac6@granite-docket

@@ -125,15 +125,30 @@ DESCRIPTION:Agenda: Select Board Special Meeting\nhttps://www.wolfeboronh.u
 END:VEVENT
 BEGIN:VEVENT
 UID:b8c070b973dfe759630c@granite-docket
-DTSTAMP:20261207T075231Z
-DTSTART;VALUE=DATE:20261208
-DTEND;VALUE=DATE:20261209
-TRANSP:TRANSPARENT
+DTSTAMP:20261208T114234Z
+DTSTART;TZID=America/New_York:20261208T130000
+DURATION:PT2H
 SUMMARY:Wolfeboro Town meeting / warrant
 LOCATION:Wolfeboro\, NH
 URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12082026-463
 DESCRIPTION:Agenda: Special Meeting of the Board\nhttps://www.wolfeboronh.u
- s/AgendaCenter/ViewFile/Agenda/_12082026-463\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ s/AgendaCenter/ViewFile/Agenda/_12082026-463\n\nAgenda: Special Meeting of
+  the Board\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgend
+ a/_12082026-516\n\nAgenda: Special Meeting of the Board\nhttps://www.wolfe
+ boronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_12082026-515\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
+UID:71d3863fc918710054c3@granite-docket
+DTSTAMP:20261208T112803Z
+DTSTART;TZID=America/New_York:20261209T170000
+DURATION:PT2H
+SUMMARY:Wolfeboro Town meeting / warrant
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12092026-464
+DESCRIPTION:Agenda: Special Meeting\nhttps://www.wolfeboronh.us/AgendaCente
+ r/ViewFile/Agenda/_12092026-464\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

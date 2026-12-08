@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5d4ac165d05036655fe9@granite-docket
-DTSTAMP:20261103T113958Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Boscawen Town meeting / warrant
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10082026-343
-DESCRIPTION:Agenda: Agricultural Commission (PDF)\nhttps://www.boscawennh.g
- ov/AgendaCenter/ViewFile/Agenda/_10082026-343\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:958d813004d1935baa19@granite-docket
-DTSTAMP:20261116T095536Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Boscawen Planning board
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10082026-343
-DESCRIPTION:Minutes: Oct 8\, 2026 Agricultural Commission (PDF)\nhttps://ww
- w.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10082026-343\n\nMinutes: O
- ct 8\, 2026 Agricultural Commission (PDF)\nhttps://boscawennh.gov/AgendaCe
- nter/ViewFile/ArchivedMinutes/_10082026-704\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:bd21e1f895a7ffb72e0e@granite-docket
-DTSTAMP:20261103T110525Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Boscawen Budget / CIP
-LOCATION:Boscawen\, NH
-URL:https://boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10082026-343
-DESCRIPTION:Agenda: Agricultural Commission (PDF)\nhttps://boscawennh.gov/A
- gendaCenter/ViewFile/Agenda/_10082026-343\n\nMinutes: Oct 8\, 2026 Agricul
- tural Commission (PDF)\nhttps://boscawennh.gov/AgendaCenter/ViewFile/Minut
- es/_10082026-343\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:63ea615fd2e66f3bdedf@granite-docket
 DTSTAMP:20261103T110715Z
 DTSTART;TZID=America/New_York:20261013T180000
@@ -478,6 +437,20 @@ DESCRIPTION:Agenda: Planning Board - TRC (PDF)\nhttps://boscawennh.gov/Agen
  inutes: Nov 20\, 2026 Planning Board - TRC (PDF)\nhttps://boscawennh.gov/A
  gendaCenter/ViewFile/Minutes/_11202026-369\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2931d1f674ee388ea79c@granite-docket
+DTSTAMP:20261208T110426Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Boscawen Planning board
+LOCATION:Boscawen\, NH
+URL:https://boscawennh.gov/DocumentCenter/View/7237/LUBIT-Meeting-Dates-202
+ 7-2028
+DESCRIPTION:Other: 2027-2028 Meeting Dates\nhttps://boscawennh.gov/Document
+ Center/View/7237/LUBIT-Meeting-Dates-2027-2028\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f4419ee48933954751d4@granite-docket

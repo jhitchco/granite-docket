@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6619f39dca6b31662d42@granite-docket
-DTSTAMP:20261103T143834Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Planning board
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/files/planning/apps/WoodburyAve_221/Wood
- buryAve_221_TAC_10082026.pdf
-DESCRIPTION:Other: 221 Woodbury Avenue\nhttps://files.portsmouthnh.gov/file
- s/planning/apps/WoodburyAve_221/WoodburyAve_221_TAC_10082026.pdf\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:075be94b4bf485b45e39@granite-docket
 DTSTAMP:20261103T143827Z
 DTSTART;TZID=America/New_York:20261013T140000
@@ -1490,7 +1475,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:04a35a4758aaaec1bbd3@granite-docket
-DTSTAMP:20261204T103416Z
+DTSTAMP:20261208T103425Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Portsmouth Agenda Packet
@@ -1499,8 +1484,10 @@ URL:https://files.portsmouthnh.gov/agendas/2026/Fire Commission/12 December
   08 2026 Fire Commission Agenda Packet.pdf
 DESCRIPTION:Agenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2
  026/Fire Commission/12 December 08 2026 Fire Commission Agenda Packet.pdf\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nAgenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2026/Fire
+  Commission/12 December 08\, 2026 Fire Commission Agenda Packet - REVISED.
+ pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:26f4fca0bf9045a788e1@granite-docket
@@ -1638,7 +1625,7 @@ DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
 END:VEVENT
 BEGIN:VEVENT
 UID:047e548b6ac3ac76237c@granite-docket
-DTSTAMP:20261205T103151Z
+DTSTAMP:20261208T103058Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Portsmouth Planning board
@@ -1646,8 +1633,10 @@ LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+M
  eeting/12-17-2026_pb_ln.pdf
 DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
- 26/Planning+Board/12-17-2026+Meeting/12-17-2026_pb_ln.pdf\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ 26/Planning+Board/12-17-2026+Meeting/12-17-2026_pb_ln.pdf\n\nAgenda: Notic
+ e of Quorum\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Board/12
+ -17-2026+Meeting/PB+Notice+of+Quorum_12092026_McIntyre.pdf\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

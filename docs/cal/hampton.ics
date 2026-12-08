@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2276c037f64d13598d94@granite-docket
-DTSTAMP:20261103T135245Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Hampton Budget / CIP
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-2084
-DESCRIPTION:Agenda: Heritage Commission\nhttps://hamptonnh.gov/AgendaCenter
- /ViewFile/Agenda/_10082026-2084\n\nMinutes: Oct 8\, 2026 Heritage Commissi
- on\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-2084\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7d8d1dd0b36f3634d4df@granite-docket
-DTSTAMP:20261103T092725Z
-DTSTART;TZID=America/New_York:20261008T180000
-DURATION:PT2H
-SUMMARY:Hampton Historic district
-LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-2084
-DESCRIPTION:Agenda: Heritage Commission Agenda Oct 8\, 2026 Heritage Commis
- sion\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-208
- 4\n\nMinutes: Heritage Commission Minutes Oct 8\, 2026 Heritage Commission
- \nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-2084\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1875771d1bf299fc9275@granite-docket
 DTSTAMP:20261103T092704Z
 DTSTART;VALUE=DATE:20261014

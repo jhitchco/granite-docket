@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce7994eaefcce63c2df0@granite-docket
-DTSTAMP:20261103T133405Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Laconia Select board / council
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10082026-3241?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
- /Agenda/_10082026-3241?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:762f74f603fa16041343@granite-docket
 DTSTAMP:20261103T143711Z
 DTSTART;TZID=America/New_York:20261009T113000

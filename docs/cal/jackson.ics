@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ec64c88996372521844c@granite-docket
-DTSTAMP:20261103T122339Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Planning board
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Agenda-10.8.26-Re
- gular-meeting.pdf
-DESCRIPTION:Agenda: Planning Board Agenda Regular Meeting\nhttps://www.jack
- son-nh.gov/wp-content/uploads/2026/10/Agenda-10.8.26-Regular-meeting.pdf\n
- \nMinutes: Planning Board Regular Meeting Minutes\nhttps://www.jackson-nh.
- gov/wp-content/uploads/2026/10/2026-10-Town-of-Jackson-Planning-Board-Regu
- lar-Meeting-Minutes.pdf\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1554c793a4a8fcdd8281@granite-docket
 DTSTAMP:20261103T122357Z
 DTSTART;TZID=America/New_York:20261010T170000

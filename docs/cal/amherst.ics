@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:272746b157fd78e046e3@granite-docket
-DTSTAMP:20261116T072356Z
-DTSTART;TZID=America/New_York:20261008T170000
-DURATION:PT2H
-SUMMARY:Amherst Souhegan Regional Landfill District Regular Meeting Agenda
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1008202
- 6-234
-DESCRIPTION:Agenda: Souhegan Regional Landfill District Regular Meeting Age
- nda\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082
- 026-234\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2924ce16d51fa90fe7ce@granite-docket
-DTSTAMP:20261116T071145Z
-DTSTART;TZID=America/New_York:20261008T170000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-457
-DESCRIPTION:Agenda: Heritage Commission Regular Meeting CANCELLED\nhttps://
- www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-457\n\nAgenda: So
- uhegan Regional Landfill District Regular Meeting Agenda\nhttps://www.amhe
- rstnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-455\n\nMinutes: Oct 8\, 2
- 026 Souhegan Regional Landfill District Regular Meeting Agenda\nhttps://ww
- w.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-455\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:37cc0317b74a09b6d25d@granite-docket
 DTSTAMP:20261103T094052Z
 DTSTART;TZID=America/New_York:20261012T130000
@@ -579,6 +549,19 @@ DESCRIPTION:Notice: 2027 Planning Board Meeting and Deadlines Schedule\nhtt
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:f5a1e01ec04d1f8e2611@granite-docket
+DTSTAMP:20261208T103043Z
+DTSTART;TZID=America/New_York:20261209T190000
+DURATION:PT2H
+SUMMARY:Amherst Conservation commission
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499
+DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
+ nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d65cc9a8eb7d2037e70f@granite-docket
 DTSTAMP:20261116T082430Z
 DTSTART;TZID=America/New_York:20261210T170000
@@ -591,6 +574,18 @@ DESCRIPTION:Notice: NOTICE OF PUBLIC HEARING.pdf\nhttps://www.amherstnh.gov
  /DocumentCenter/View/5803/NOTICE-OF-PUBLIC-HEARINGpdf\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ef0333b6e0e202f98d43@granite-docket
+DTSTAMP:20261208T103052Z
+DTSTART;TZID=America/New_York:20261210T183000
+DURATION:PT2H
+SUMMARY:Amherst Historic district
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-500
+DESCRIPTION:Agenda: Heritage Commission Regular Meeting\nhttps://www.amhers
+ tnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-500\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:824e6eccc33fb9f66f53@granite-docket

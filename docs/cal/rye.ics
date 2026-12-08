@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4982c9f39369e5a1aeb1@granite-docket
-DTSTAMP:20261103T125938Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Rye Conservation commission
-LOCATION:Rye\, NH
-URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_10082026-776
-DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://www.ryenh.gov/A
- gendaCenter/ViewFile/Agenda/_10082026-776\n\nAgenda: Conservation Commissi
- on Agenda\nhttps://www.ryenh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100
- 82026-229\n\nMinutes: Oct 8\, 2026 — Amended Oct 6\, 2026 12:31 PM Conse
- rvation Commission Agenda\nhttps://www.ryenh.gov/AgendaCenter/ViewFile/Min
- utes/_10082026-776\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b49431b88a38dcd891b2@granite-docket
 DTSTAMP:20261103T125735Z
 DTSTART;TZID=America/New_York:20261009T080000
@@ -617,6 +601,30 @@ DESCRIPTION:Agenda: Budget Committee/School Board Joint Work Session\nhttps
  wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:391413272eceda47aa37@granite-docket
+DTSTAMP:20261208T115607Z
+DTSTART;TZID=America/New_York:20261207T173000
+DURATION:PT2H
+SUMMARY:Rye Beach Committee
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12072026-902
+DESCRIPTION:Agenda: Beach Committee\nhttps://www.ryenh.gov/AgendaCenter/Vie
+ wFile/Agenda/_12072026-902\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b0c6de9c6616e88fe7ab@granite-docket
+DTSTAMP:20261208T115637Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Rye Planning board
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12072026-901
+DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://www.ryenh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12072026-901\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d72e3ac5f55ffd76a550@granite-docket
 DTSTAMP:20261201T114359Z
 DTSTART;TZID=America/New_York:20261207T133000
@@ -656,5 +664,41 @@ DESCRIPTION:Notice: RZO Legal Notice 12-8-2026\nhttps://www.ryenh.gov/Docum
  entCenter/View/7710/RZO-Legal-Notice-12-8-2026\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:29e98bb21fd0443c224b@granite-docket
+DTSTAMP:20261208T115627Z
+DTSTART;TZID=America/New_York:20261209T083000
+DURATION:PT2H
+SUMMARY:Rye Parsons Creek Advisory Committee
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12092026-904
+DESCRIPTION:Agenda: Parsons Creek Advisory Committee\nhttps://www.ryenh.gov
+ /AgendaCenter/ViewFile/Agenda/_12092026-904\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:941a9068aecd58671e86@granite-docket
+DTSTAMP:20261208T115617Z
+DTSTART;TZID=America/New_York:20261209T173000
+DURATION:PT2H
+SUMMARY:Rye Historic district
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12092026-903
+DESCRIPTION:Agenda: Historic District Commission\nhttps://www.ryenh.gov/Age
+ ndaCenter/ViewFile/Agenda/_12092026-903\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:31450a4def1dae9fe75f@granite-docket
+DTSTAMP:20261208T115647Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Rye Recycling Education Committee
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12152026-905
+DESCRIPTION:Agenda: Recycling Education Committee\nhttps://www.ryenh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12152026-905\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

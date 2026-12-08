@@ -27,62 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:476d252f039d0bad90bd@granite-docket
-DTSTAMP:20261207T070236Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Hollis Packet
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-392?packet=
- true
-DESCRIPTION:Agenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agen
- da/_10082026-392?packet=true\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:70eac6b34bd00016c2e4@granite-docket
-DTSTAMP:20261207T070216Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Hollis Historic district
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392
-DESCRIPTION:Minutes: Oct 8\, 2026 Agricultural Commission Meeting No Agenda
- \nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
-UID:87ee3e71bfc64a4be10f@granite-docket
-DTSTAMP:20261207T070226Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Hollis PDF
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-392
-DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
- _10082026-392\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9cd69ae5c35d494c892f@granite-docket
-DTSTAMP:20261116T093558Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Hollis October 8\, 2026 Approved Minutes (PDF)
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/DocumentCenter/View/6064/October-8-2026-Approved-M
- inutes-PDF
-DESCRIPTION:Minutes: October 8\, 2026 Approved Minutes (PDF)\nhttps://holli
- snh.gov/DocumentCenter/View/6064/October-8-2026-Approved-Minutes-PDF\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2f58daf4dc5dfb67b28d@granite-docket
 DTSTAMP:20261207T071901Z
 DTSTART;TZID=America/New_York:20261012T180000

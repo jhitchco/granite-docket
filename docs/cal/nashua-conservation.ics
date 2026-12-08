@@ -46,7 +46,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:80c94d4565ff42981b85@granite-docket
-DTSTAMP:20261130T083155Z
+DTSTAMP:20261208T115236Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 TRANSP:TRANSPARENT
@@ -56,12 +56,14 @@ URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15155,plainText=false)
 DESCRIPTION:Minutes: Boards & Committees Minutes 2026-11-23 DRAFT MINUTES\n
  https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
- d=15155\,plainText=false)\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ d=15155\,plainText=false)\n\nMinutes: Boards & Committees Minutes 2026-11-
+ 23 minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=15228\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:75bfe624a21800f4f3fb@granite-docket
-DTSTAMP:20261130T082725Z
+DTSTAMP:20261208T115157Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Conservation commission
@@ -72,8 +74,10 @@ DESCRIPTION:Agenda: Conservation Commission Agenda 2026-12-01 agenda\nhttps
  ://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=151
  48\,plainText=false)\n\nNotice: Conservation Commission Notice 2026-12-01 
  Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileS
- tream(fileId=15122\,plainText=false)\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ tream(fileId=15122\,plainText=false)\n\nMinutes: Conservation Commission M
+ inutes 2026-12-01 DRAFT MINUTES\nhttps://nashuanh.api.civicclerk.com/v1/Me
+ etings/GetMeetingFileStream(fileId=15227\,plainText=false)\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

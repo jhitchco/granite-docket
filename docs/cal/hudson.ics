@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:78dbe4eb6bbaed6bea97@granite-docket
-DTSTAMP:20261207T100422Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Hudson Budget / CIP
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026
- -436
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/ArchivedAgenda/_10082026-436\n\nAgenda: Budget Committee 
- Agenda\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100
- 82026-523\n\nMinutes: Oct 8\, 2026 Budget Committee Agenda and Packet\nhtt
- ps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-373\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:af3197bad51149ccbddd@granite-docket
-DTSTAMP:20261103T093411Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-373
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/Agenda/_10082026-373\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1a7335d9ff666a91b3f8@granite-docket
 DTSTAMP:20261103T093124Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -396,8 +367,22 @@ DESCRIPTION:Agenda: Conservation Commission\nhttps://www.hudsonnh.gov/Agend
  a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:11e475b98d5288ee830e@granite-docket
+DTSTAMP:20261208T110600Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Packet
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026
+ -541?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
+ ArchivedAgenda/_11092026-541?packet=true\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:17e7910627d5fc897d17@granite-docket
-DTSTAMP:20261109T073927Z
+DTSTAMP:20261208T110550Z
 DTSTART;TZID=America/New_York:20261109T190000
 DURATION:PT2H
 SUMMARY:Hudson Conservation commission
@@ -406,8 +391,12 @@ URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026
  -472
 DESCRIPTION:Agenda: Conservation Commission Meeting Agenda and Packet\nhttp
  s://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-472\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
+ nAgenda: Conservation Commission Meeting Agenda and Packet\nhttps://www.hu
+ dsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-541\n\nMinutes: 
+ Nov 9\, 2026 Conservation Commission Meeting Agenda and Packet\nhttps://ww
+ w.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11092026-541\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 END:VEVENT
 BEGIN:VEVENT
 UID:61cb99ff022fc37be395@granite-docket
@@ -674,6 +663,48 @@ DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
  ite for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:1c5082e31460334ae3b9@granite-docket
+DTSTAMP:20261208T105329Z
+DTSTART;TZID=America/New_York:20261123T190000
+DURATION:PT2H
+SUMMARY:Hudson Conservation commission
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-413
+DESCRIPTION:Agenda: Conservation Commission Workshop Agenda\nhttps://www.hu
+ dsonnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-413\n\nMinutes: Nov 23\,
+  2026 Conservation Commission Workshop Agenda\nhttps://www.hudsonnh.gov/Ag
+ endaCenter/ViewFile/Minutes/_11232026-413\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec8489570b29e5395d85@granite-docket
+DTSTAMP:20261208T105259Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Budget / CIP
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-409
+DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12022026-409\n\nMinutes: Dec 2\, 2026 
+ Budget Committee Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/
+ ViewFile/Minutes/_12022026-409\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a48299025cd8fbd4bfd4@granite-docket
+DTSTAMP:20261208T105230Z
+DTSTART;TZID=America/New_York:20261208T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Select board / council
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-411
+DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12082026-411\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:46747976bbd49da642fe@granite-docket
 DTSTAMP:20261130T072630Z
 DTSTART;VALUE=DATE:20261209
@@ -752,6 +783,18 @@ DESCRIPTION:Agenda: PDF\nhttps://nh-hudson.civicplus.com/AgendaCenter/ViewF
  s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:10475299ecef5fe5cbeb@granite-docket
+DTSTAMP:20261208T105239Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Hudson Budget / CIP
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-410
+DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12152026-410\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1c64eae1ab208d3a555b@granite-docket
 DTSTAMP:20261204T105240Z
 DTSTART;TZID=America/New_York:20261217T093000
@@ -762,6 +805,18 @@ URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-408
 DESCRIPTION:Agenda: Trustees of the Trust Fund Agenda and Packet\nhttps://w
  ww.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-408\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e6e09711bdb32adcdcd9@granite-docket
+DTSTAMP:20261208T105309Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Hudson Conservation commission
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-412
+DESCRIPTION:Agenda: Conservation Commission Workshop Agenda\nhttps://www.hu
+ dsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-412\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0d245be23d5220b30c7d@granite-docket

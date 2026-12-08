@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:78dbe4eb6bbaed6bea97@granite-docket
-DTSTAMP:20261207T100422Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Hudson Budget / CIP
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10082026
- -436
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/ArchivedAgenda/_10082026-436\n\nAgenda: Budget Committee 
- Agenda\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_100
- 82026-523\n\nMinutes: Oct 8\, 2026 Budget Committee Agenda and Packet\nhtt
- ps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-373\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
 UID:27f3872d9dc9af9963a1@granite-docket
 DTSTAMP:20261204T110251Z
 DTSTART;TZID=America/New_York:20261104T190000
@@ -122,5 +105,32 @@ DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
  9\, 2026 Budget Committee Agenda and Packet\nhttps://www.hudsonnh.gov/Agen
  daCenter/ViewFile/ArchivedMinutes/_11192026-526\n\nFrom the town's posted 
  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec8489570b29e5395d85@granite-docket
+DTSTAMP:20261208T105259Z
+DTSTART;TZID=America/New_York:20261202T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Budget / CIP
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-409
+DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12022026-409\n\nMinutes: Dec 2\, 2026 
+ Budget Committee Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/
+ ViewFile/Minutes/_12022026-409\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:10475299ecef5fe5cbeb@granite-docket
+DTSTAMP:20261208T105239Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Hudson Budget / CIP
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-410
+DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12152026-410\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

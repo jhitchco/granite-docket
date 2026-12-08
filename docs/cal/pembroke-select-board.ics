@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d6f89d569014a39958ef@granite-docket
-DTSTAMP:20261103T100351Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10082026-411
-DESCRIPTION:Agenda: Cemetery Commission Meeting Agenda\nhttps://www.pembrok
- e-nh.com/AgendaCenter/ViewFile/Agenda/_10082026-411\n\nMinutes: Oct 8\, 20
- 26 Cemetery Commission Meeting Agenda\nhttps://www.pembroke-nh.com/AgendaC
- enter/ViewFile/Minutes/_10082026-411\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:eddfcd308b4f833b37ab@granite-docket
 DTSTAMP:20261123T083255Z
 DTSTART;TZID=America/New_York:20261014T180000

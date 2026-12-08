@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a3125a9ef5d17445a734@granite-docket
-DTSTAMP:20261103T104736Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Fremont Select board / council
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10082026-278
-DESCRIPTION:Minutes: Select Board Agenda Oct 8\, 2026 Select Board Minutes\
- nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10082026-278\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ad721b6cfac514e4d1c5@granite-docket
 DTSTAMP:20261103T104734Z
 DTSTART;VALUE=DATE:20261015
@@ -97,7 +83,7 @@ DESCRIPTION:Minutes: Select Board Agenda Nov 3\, 2026 Select Board Minutes\
 END:VEVENT
 BEGIN:VEVENT
 UID:b3c908e17cd36797a215@granite-docket
-DTSTAMP:20261130T032554Z
+DTSTAMP:20261208T115716Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20261113
 TRANSP:TRANSPARENT
@@ -106,6 +92,36 @@ LOCATION:Fremont\, NH
 URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-292
 DESCRIPTION:Minutes: Select Board Agenda Nov 12\, 2026 Select Board Minutes
  \nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-292\n\
+ nMinutes: Select Board Agenda Nov 12\, 2026 Select Board Minutes\nhttps://
+ www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11122026-298\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
+UID:cc4bc92c707eabe12946@granite-docket
+DTSTAMP:20261208T115706Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Select board / council
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-296
+DESCRIPTION:Minutes: Select Board Agenda Nov 18\, 2026 Select Board Minutes
+ \nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-296\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4ade0876a1b5832cad4d@granite-docket
+DTSTAMP:20261208T115646Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Select board / council
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11192026-299
+DESCRIPTION:Minutes: Select Board Agenda Nov 19\, 2026 Select Board Minutes
+ \nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11192026-299\n\
  nFrom the town's posted records via Granite Docket. Check the town's site 
  for changes.
 END:VEVENT

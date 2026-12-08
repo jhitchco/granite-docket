@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a603419bde208da2f86a@granite-docket
-DTSTAMP:20261103T122106Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Washington Select board / council
-LOCATION:Washington\, NH
-URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_10082026-23
- 4
-DESCRIPTION:Minutes: Select Board Agenda Oct 8\, 2026 Select Board Meeting 
- Minutes\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_10082
- 026-234\n\nMinutes: Select Board Minutes Oct 8\, 2026 Select Board Meeting
-  Minutes\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Minutes/_100
- 82026-234\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fd893fc99909d86e3e47@granite-docket
 DTSTAMP:20261103T121924Z
 DTSTART;TZID=America/New_York:20261014T083000
@@ -306,7 +289,7 @@ DESCRIPTION:Minutes: Select Board Agenda Nov 19\, 2026 Select Board Meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:e6ee22ffff01b14f5e38@granite-docket
-DTSTAMP:20261201T104626Z
+DTSTAMP:20261208T104130Z
 DTSTART;TZID=America/New_York:20261201T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Washington Planning board
@@ -317,8 +300,25 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 1\, 2026 Planing Board Meetin
  g and Public Hearing\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/
  Agenda/_12012026-250\n\nNotice: Notice of Public Hearing Barkie Subdivisio
  ns\nhttps://www.washington.nh.gov/DocumentCenter/View/1857/Notice-of-Publi
- c-Hearing-Barkie-Subdivisions\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
+ c-Hearing-Barkie-Subdivisions\n\nMinutes: Planning Board Minutes Dec 1\, 2
+ 026 Planing Board Meeting and Public Hearing\nhttps://www.washington.nh.go
+ v/AgendaCenter/ViewFile/Minutes/_12012026-250\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5087849168e6fa2b0e52@granite-docket
+DTSTAMP:20261208T105110Z
+DTSTART;TZID=America/New_York:20261215T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Washington Town meeting / warrant
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/DocumentCenter/View/1862/Camp-Morgan-Prot
+ ection-Committee-Annual-Meeting
+DESCRIPTION:Notice: Camp Morgan Protection Committee Annual Meeting\nhttps:
+ //www.washington.nh.gov/DocumentCenter/View/1862/Camp-Morgan-Protection-Co
+ mmittee-Annual-Meeting\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

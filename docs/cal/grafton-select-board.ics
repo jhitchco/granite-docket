@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:12148c8f4b3e2d9c950e@granite-docket
-DTSTAMP:20261103T121932Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Select board / council
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10082026-
- 206
-DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
- ile/Agenda/_10082026-206\n\nAgenda: Packet\nhttps://www.townofgraftonnh.co
- m/AgendaCenter/ViewFile/Agenda/_10082026-206?packet=true\n\nMinutes: Oct 8
- \, 2026 Recreation Committee Meeting Material (No Agenda)\nhttps://www.tow
- nofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_10082026-206\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:cd4d88d79d045d6d9d52@granite-docket
 DTSTAMP:20261103T121751Z
 DTSTART;TZID=America/New_York:20261012T080400

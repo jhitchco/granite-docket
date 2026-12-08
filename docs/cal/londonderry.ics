@@ -27,25 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8f3102defaddb19f2ce1@granite-docket
-DTSTAMP:20261123T071826Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10082026-13
- 06
-DESCRIPTION:Agenda: Arts Council Agenda Oct 8\, 2026 Arts Council Regular M
- eeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/A
- genda/_10082026-1306\n\nMinutes: Arts Council Minutes Oct 8\, 2026 Arts Co
- uncil Regular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCe
- nter/ViewFile/Minutes/_10082026-1306\n\nMinutes: Oct 8\, 2026 Arts Council
-  Regular Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/
- ViewFile/ArchivedMinutes/_10082026-1214\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1858209ff5fa71830c44@granite-docket
 DTSTAMP:20261103T092855Z
 DTSTART;TZID=America/New_York:20261013T193000
@@ -1147,7 +1128,7 @@ DESCRIPTION:Agenda: Leach Library Trustees Regular Meeting Agenda (PDF)\nht
 END:VEVENT
 BEGIN:VEVENT
 UID:803383a2e5bc4f9e4511@granite-docket
-DTSTAMP:20261130T012906Z
+DTSTAMP:20261208T105720Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Londonderry Planning board
@@ -1156,8 +1137,9 @@ URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12022026-13
  48
 DESCRIPTION:Agenda: Planning Board Agenda Dec 2\, 2026 Planning Board Agend
  a and Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Agend
- a/_12022026-1348\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
+ a/_12022026-1348\n\nAgenda: Packet\nhttps://www.londonderrynh.gov/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_12022026-1231?packet=true\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1193,6 +1175,54 @@ DESCRIPTION:Agenda: Leach Library Trustees Agenda Dec 2\, 2026 Leach Librar
  site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:bd9f2fc263c2a620c124@granite-docket
+DTSTAMP:20261208T110430Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Packet
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12032026-13
+ 60?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
+ File/Agenda/_12032026-1360?packet=true\n\nAgenda: Packet\nhttps://www.lond
+ onderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12032026-1230?packet=t
+ rue\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f36ae97239d08e66f0f1@granite-docket
+DTSTAMP:20261208T103128Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Trustees of the Trust Fund Agenda Dec 3\, 2026 Trustees
+  of the Trust Fu
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12032026-13
+ 60
+DESCRIPTION:Agenda: Trustees of the Trust Fund Agenda Dec 3\, 2026 Trustees
+  of the Trust Fund Regular Meeting Materials (\nhttps://www.londonderrynh.
+ gov/AgendaCenter/ViewFile/Agenda/_12032026-1360\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f863e24c7f828f048b41@granite-docket
+DTSTAMP:20261208T110420Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Trustees of the Trust Fund Regular Meeting Materials (N
+ o Agenda)
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_120
+ 32026-1230
+DESCRIPTION:Agenda: Trustees of the Trust Fund Regular Meeting Materials (N
+ o Agenda)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAge
+ nda/_12032026-1230\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:5585954161736a55394b@granite-docket
 DTSTAMP:20261205T103208Z
 DTSTART;TZID=America/New_York:20261207T180000
@@ -1208,6 +1238,21 @@ DESCRIPTION:Agenda: Town Council Agenda Dec 7\, 2026 Town Council Meeting a
  own's posted records via Granite Docket. Check the town's site for changes
  .
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b4e06c659b6263125ec7@granite-docket
+DTSTAMP:20261208T103058Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Londonderry Housing & Redevelopment Authority Agenda Dec 7\, 2026 H
+ ousing & Redevel
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-13
+ 62
+DESCRIPTION:Agenda: Housing & Redevelopment Authority Agenda Dec 7\, 2026 H
+ ousing & Redevelopment Authority Regular Meeti\nhttps://www.londonderrynh.
+ gov/AgendaCenter/ViewFile/Agenda/_12072026-1362\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:229fba23b2a8e18db488@granite-docket
@@ -1237,6 +1282,20 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 8\, 2026 Budget Committee M
  cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:f02e05e4fab3acf025ac@granite-docket
+DTSTAMP:20261208T103028Z
+DTSTART;TZID=America/New_York:20261208T193000
+DURATION:PT2H
+SUMMARY:Londonderry Conservation commission
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12082026-13
+ 59
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 8\, 2026 Conservatio
+ n Commission Regular Meeting Agenda (PDF) - ca\nhttps://www.londonderrynh.
+ gov/AgendaCenter/ViewFile/Agenda/_12082026-1359\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0df85dcfbffbec3a5fa2@granite-docket
 DTSTAMP:20261204T103057Z
 DTSTART;TZID=America/New_York:20261209T190000
@@ -1249,6 +1308,21 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 9\, 2026 Planning Board Agend
  a and Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Agend
  a/_12092026-1358\n\nFrom the town's posted records via Granite Docket. Che
  ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:be3c69477e5825321672@granite-docket
+DTSTAMP:20261208T103018Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12102026-13
+ 61
+DESCRIPTION:Agenda: Arts Council Agenda Dec 10\, 2026 Arts Council Regular 
+ Meeting Agenda (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/
+ Agenda/_12102026-1361\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:90c89b46e705808a5ac6@granite-docket

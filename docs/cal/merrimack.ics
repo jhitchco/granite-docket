@@ -27,26 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aa45b69d66de3083b72f@granite-docket
-DTSTAMP:20261103T092620Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10082026-369
-DESCRIPTION:Agenda: Town Council Regular Meeting Agenda\nhttps://www.merrim
- acknh.gov/AgendaCenter/ViewFile/Agenda/_10082026-369\n\nAgenda: Town Counc
- il Nonpublic Agenda (PDF)\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFi
- le/Agenda/_10082026-370\n\nAgenda: Amended Town Council Regular Meeting Ag
- enda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10082026-3
- 71\n\nMinutes: Oct 8\, 2026 Town Council Regular Meeting Agenda\nhttps://w
- ww.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_10082026-369\n\nMinutes:
-  Oct 8\, 2026 Town Council Regular Meeting Agenda\nhttps://www.merrimacknh
- .gov/AgendaCenter/ViewFile/ArchivedMinutes/_10082026-257\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d2bdd7f2b6d2d6c09b37@granite-docket
 DTSTAMP:20261103T094453Z
 DTSTART;TZID=America/New_York:20261012T183000
@@ -599,6 +579,30 @@ DESCRIPTION:Agenda: Town Center Committee Regular Meeting Agenda\nhttps://w
  ww.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12042026-408\n\nFrom the 
  town's posted records via Granite Docket. Check the town's site for change
  s.
+END:VEVENT
+BEGIN:VEVENT
+UID:d7159e956b42a0cb840e@granite-docket
+DTSTAMP:20261208T103106Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Merrimack Conservation commission
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12072026-409
+DESCRIPTION:Agenda: Sklar Subcommittee Regular Meeting Agenda\nhttps://www.
+ merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12072026-409\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1eeac54d4afe6cb85fcd@granite-docket
+DTSTAMP:20261208T103054Z
+DTSTART;TZID=America/New_York:20261208T190000
+DURATION:PT2H
+SUMMARY:Merrimack Planning board
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12082026-410
+DESCRIPTION:Agenda: HHNP Subcommittee Regular Meeting Agenda\nhttps://www.m
+ errimacknh.gov/AgendaCenter/ViewFile/Agenda/_12082026-410\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2126da24e9cfb7408922@granite-docket

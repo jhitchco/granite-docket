@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b4b6f335dce9c74b1b9f@granite-docket
-DTSTAMP:20261103T105951Z
-DTSTART;TZID=America/New_York:20261008T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Pittsfield Planning board
-LOCATION:Pittsfield\, NH
-URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-236
-DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda (PDF)\nhttps://ww
- w.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-236\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:672a74ac594d04d01672@granite-docket
 DTSTAMP:20261109T092617Z
 DTSTART;TZID=America/New_York:20261112T190000

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b812c97c408d5d16f474@granite-docket
-DTSTAMP:20261103T143815Z
-DTSTART;TZID=America/New_York:20261008T150000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-1821
-DESCRIPTION:Agenda: MBAC Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/
- Agenda/_10082026-1821\n\nAgenda: Recreation Advisory Committee Agenda\nhtt
- ps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10082026-1814\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:425ce1422811575ccf99@granite-docket
 DTSTAMP:20261103T143804Z
 DTSTART;TZID=America/New_York:20261013T090000

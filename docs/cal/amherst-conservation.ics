@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:f5a1e01ec04d1f8e2611@granite-docket
+DTSTAMP:20261208T103043Z
+DTSTART;TZID=America/New_York:20261209T190000
+DURATION:PT2H
+SUMMARY:Amherst Conservation commission
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499
+DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
+ nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:49abf25fbda05664feec@granite-docket
 DTSTAMP:20261203T104635Z
 DTSTART;VALUE=DATE:20270113

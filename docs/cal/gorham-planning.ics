@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b9618dcdfae909b1dbb@granite-docket
-DTSTAMP:20261103T112505Z
-DTSTART;TZID=America/New_York:20261008T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Gorham Planning board
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/245/PDF/get_agenda_document_l
- ink
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
- 45/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
- o/go/gorham-nh/agendas/245/pdf_packet/get_agenda_document_link\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:662e60f518473d8e88d2@granite-docket
 DTSTAMP:20261116T101601Z
 DTSTART;TZID=America/New_York:20261109T183000

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:70eac6b34bd00016c2e4@granite-docket
-DTSTAMP:20261207T070216Z
-DTSTART;VALUE=DATE:20261008
-DTEND;VALUE=DATE:20261009
-TRANSP:TRANSPARENT
-SUMMARY:Hollis Historic district
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392
-DESCRIPTION:Minutes: Oct 8\, 2026 Agricultural Commission Meeting No Agenda
- \nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10082026-392\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:fd1aea7d7edabd06bebc@granite-docket
 DTSTAMP:20261207T071250Z
 DTSTART;TZID=America/New_York:20261105T190000

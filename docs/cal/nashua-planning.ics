@@ -138,7 +138,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:42d65d80501708545b39@granite-docket
-DTSTAMP:20261202T115020Z
+DTSTAMP:20261209T115203Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Planning board
@@ -151,8 +151,11 @@ DESCRIPTION:Agenda: Planning Board Agenda 2026-12-03 20261203 NCPB Agenda\n
   20261203 NCPB Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Get
  MeetingFileStream(fileId=15162\,plainText=false)\n\nNotice: Planning Board
   Notice 2026-12-03 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=15092\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
+ ngs/GetMeetingFileStream(fileId=15092\,plainText=false)\n\nMinutes: Planni
+ ng Board Minutes 2026-12-03 20261203 NCPB Minutes\nhttps://nashuanh.api.ci
+ vicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15218\,plainText=fals
+ e)\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

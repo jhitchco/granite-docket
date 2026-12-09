@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11a4c12d77b238a46642@granite-docket
-DTSTAMP:20261103T104442Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-TRANSP:TRANSPARENT
-SUMMARY:Newton Select board / council
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10092026-247
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 9\, 2026 BOS Agenda- Emer
- gency Non-Public Meeting @ 2PM\nhttps://www.newton-nh.gov/AgendaCenter/Vie
- wFile/Agenda/_10092026-247\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:05b38650b31eed9cf9a2@granite-docket
 DTSTAMP:20261130T032225Z
 DTSTART;TZID=America/New_York:20261020T180000
@@ -125,5 +111,18 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 3\, 2026 BOS Agenda\nhttp
  : BOS Agenda\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/ArchivedAgen
  da/_12032026-158\n\nFrom the town's posted records via Granite Docket. Che
  ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9fbbabaa76cf65a93c@granite-docket
+DTSTAMP:20261209T115520Z
+DTSTART;TZID=America/New_York:20261210T173000
+DURATION:PT2H
+SUMMARY:Newton Select board / council
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12102026-270
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 10\, 2026 BOS Agenda-Meet
+ ing @Thursday- 5:30PM\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Age
+ nda/_12102026-270\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,7 +27,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:b699dc27a6d214574350@granite-docket
-DTSTAMP:20261123T095850Z
+DTSTAMP:20261209T112428Z
 DTSTART;TZID=America/New_York:20261112T190000
 DURATION:PT2H
 SUMMARY:Canterbury Conservation commission
@@ -36,6 +36,22 @@ URL:https://www.canterburynh.gov/wp-content/uploads/2026/11/2026-11-12_Cons
  ervation_Commission_Agenda.pdf
 DESCRIPTION:Agenda: 2026-11-12_Conservation_Commission_Agenda.pdf\nhttps://
  www.canterburynh.gov/wp-content/uploads/2026/11/2026-11-12_Conservation_Co
+ mmission_Agenda.pdf\n\nMinutes: 2026-11-12_Conservation_Commission_Minutes
+ _DRAFT.pdf\nhttps://www.canterburynh.gov/wp-content/uploads/2026/11/2026-1
+ 1-12_Conservation_Commission_Minutes_DRAFT.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1f36dadc2e89f7b89883@granite-docket
+DTSTAMP:20261209T112349Z
+DTSTART;TZID=America/New_York:20261210T190000
+DURATION:PT2H
+SUMMARY:Canterbury Conservation commission
+LOCATION:Canterbury\, NH
+URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-10_Cons
+ ervation_Commission_Agenda.pdf
+DESCRIPTION:Agenda: 2026-12-10_Conservation_Commission_Agenda.pdf\nhttps://
+ www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-10_Conservation_Co
  mmission_Agenda.pdf\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
 END:VEVENT

@@ -67,7 +67,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:63a4233440cfae358f48@granite-docket
-DTSTAMP:20261204T115052Z
+DTSTAMP:20261209T115153Z
 DTSTART;TZID=America/New_York:20261207T120000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Economic development
@@ -78,8 +78,11 @@ DESCRIPTION:Agenda: Economic Development Agenda 2026-12-07 RLF 120726 Agend
  a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15188\,plainText=false)\n\nNotice: Economic Development Notice 2026-1
  2-07 RLF 120726 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
- tMeetingFileStream(fileId=15190\,plainText=false)\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ tMeetingFileStream(fileId=15190\,plainText=false)\n\nMinutes: Economic Dev
+ elopment Minutes 2026-12-07 RLF 120726 Minutes\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15249\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

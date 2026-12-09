@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:70f2cf95c0c62516703f@granite-docket
-DTSTAMP:20261103T115849Z
-DTSTART;TZID=America/New_York:20261009T173000
-DURATION:PT2H
-SUMMARY:Ashland Economic development
-LOCATION:Ashland\, NH
-URL:https://towncloud.io/go/ashland-nh/agendas/325/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
- 325/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/ashland-nh/agendas/325/pdf_packet/get_agenda_document_link\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:41bc8bd3d598478ec3a5@granite-docket
 DTSTAMP:20261103T115851Z
 DTSTART;TZID=America/New_York:20261015T183000

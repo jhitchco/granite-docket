@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a642b49a38eaded6f41d@granite-docket
-DTSTAMP:20261103T095540Z
-DTSTART;TZID=America/New_York:20261009T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Derry Select board / council
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/DocumentCenter/View/7200/Public-Notice-109-Gene
- ral-Code-Electioneering-2nd-public-hearing-Master-Lease-NHDES--BLA-Milfoil
- -Treatment-Grants
-DESCRIPTION:Notice: Public Notice 10.9-General Code Electioneering 2nd publ
- ic hearing\, Master Lease\, NHDES & BLA Milfoil\nhttps://www.derrynh.gov/D
- ocumentCenter/View/7200/Public-Notice-109-General-Code-Electioneering-2nd-
- public-hearing-Master-Lease-NHDES--BLA-Milfoil-Treatment-Grants\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:094483c2446f9287713e@granite-docket
 DTSTAMP:20261116T071126Z
 DTSTART;VALUE=DATE:20261015
@@ -538,6 +520,47 @@ DESCRIPTION:Notice: 12.16.2026 PB legal notice\nhttps://www.derrynh.gov/Doc
  umentCenter/View/7393/12162026-PB-legal-notice\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5c6aedd1c3ce62862a5a@granite-docket
+DTSTAMP:20261209T103652Z
+DTSTART;TZID=America/New_York:20261217T090000
+DURATION:PT2H
+SUMMARY:Derry Highway Safety Committee Meeting December 17\, 2026
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-398
+DESCRIPTION:Agenda: Highway Safety Committee Meeting December 17\, 2026\nht
+ tps://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-398\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
+UID:99eefe7588fc703d8946@granite-docket
+DTSTAMP:20261209T105631Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Derry Zoning / ZBA
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-399
+DESCRIPTION:Agenda: Zoning Board Regular Meeting Agenda\nhttps://www.derryn
+ h.gov/AgendaCenter/ViewFile/Agenda/_12172026-399\n\nNotice: December 17\, 
+ 2026\nhttps://www.derrynh.gov/DocumentCenter/View/7413/December-17-2026\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c21aa92daa9b687429ea@granite-docket
+DTSTAMP:20261209T103753Z
+DTSTART;TZID=America/New_York:20261217T090000
+DURATION:PT2H
+SUMMARY:Derry Highway Safety Committee Meeting Agenda
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-
+ 46
+DESCRIPTION:Agenda: Highway Safety Committee Meeting Agenda\nhttps://www.de
+ rrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-46\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bca388324d7dd4140592@granite-docket

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e51944392439220ba562@granite-docket
-DTSTAMP:20261130T090457Z
-DTSTART;TZID=America/New_York:20261009T074500
-DURATION:PT2H
-SUMMARY:Nashua Historic district
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14766,plainText=false)
-DESCRIPTION:Agenda: Downtown Improvement Committee Agenda 2026-10-09 DIC 10
- 0926 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
- eStream(fileId=14766\,plainText=false)\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:87c11794ffa9fa555d5b@granite-docket
 DTSTAMP:20261207T110932Z
 DTSTART;TZID=America/New_York:20261026T180000

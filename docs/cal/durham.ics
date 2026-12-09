@@ -778,6 +778,22 @@ DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
  ges.
 END:VEVENT
 BEGIN:VEVENT
+UID:ba090ce7baeef273b798@granite-docket
+DTSTAMP:20261209T110709Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/DocumentCenter/View/21084/2026-19---Rescinding
+ -Authorized-and-Unissued-Debt-from-2020-and-2021
+DESCRIPTION:Other: 2026-19 - Rescinding Authorized and Unissued Debt from 2
+ 020 and 2021\nhttps://www.durhamnh.gov/DocumentCenter/View/21084/2026-19--
+ -Rescinding-Authorized-and-Unissued-Debt-from-2020-and-2021\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7898b14918bb1365e16b@granite-docket
 DTSTAMP:20261201T103041Z
 DTSTART;TZID=America/New_York:20261123T190000
@@ -958,7 +974,7 @@ DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
 END:VEVENT
 BEGIN:VEVENT
 UID:cb4c6d69f0ff4bde6ab4@granite-docket
-DTSTAMP:20261204T110004Z
+DTSTAMP:20261209T105939Z
 DTSTART;TZID=America/New_York:20261209T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Zoning / ZBA
@@ -1001,6 +1017,23 @@ DESCRIPTION:Agenda: Conservation Commission Subcommittee Meeting\nhttps://w
  -Hearing-Notice---Conservation-Commission-Subcommittee---WSOD-Review-Decem
  ber-16-2026\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7f254851809250279f2a@granite-docket
+DTSTAMP:20261209T105024Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-453
+DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12212026-453\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
+ /ViewFile/Agenda/_12212026-453?packet=true\n\nNotice: Town Council Public 
+ Hearing Notice for Conservation Grant - December 21\, 2026\nhttps://www.du
+ rhamnh.gov/DocumentCenter/View/21086/Town-Council-Public-Hearing-Notice-fo
+ r-Conservation-Grant---December-21-2026\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

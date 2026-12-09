@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b51943cc485c1fe04f4@granite-docket
-DTSTAMP:20261207T071043Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-TRANSP:TRANSPARENT
-SUMMARY:Marlborough Select board / council
-LOCATION:Marlborough\, NH
-URL:https://www.marlboroughnh.gov/BOS meeting minutes/2026-9-30 BOS Meeting
-  Minutes.pdf?t=202610090630220
-DESCRIPTION:Minutes: 2026-9-30 BOS Meeting Minutes.pdf document date 10-09-
- 2026\nhttps://www.marlboroughnh.gov/BOS meeting minutes/2026-9-30 BOS Meet
- ing Minutes.pdf?t=202610090630220\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b0e2cee724ce3257c4f2@granite-docket
 DTSTAMP:20261207T071043Z
 DTSTART;TZID=America/New_York:20261014T100000

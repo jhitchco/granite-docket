@@ -214,6 +214,22 @@ DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
  ges.
 END:VEVENT
 BEGIN:VEVENT
+UID:ba090ce7baeef273b798@granite-docket
+DTSTAMP:20261209T110709Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/DocumentCenter/View/21084/2026-19---Rescinding
+ -Authorized-and-Unissued-Debt-from-2020-and-2021
+DESCRIPTION:Other: 2026-19 - Rescinding Authorized and Unissued Debt from 2
+ 020 and 2021\nhttps://www.durhamnh.gov/DocumentCenter/View/21084/2026-19--
+ -Rescinding-Authorized-and-Unissued-Debt-from-2020-and-2021\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:bf3084eb691e65aa30dc@granite-docket
 DTSTAMP:20261109T074505Z
 DTSTART;VALUE=DATE:20261128
@@ -276,5 +292,22 @@ URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-451
 DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
  amnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-451\n\nFrom the town's pos
  ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7f254851809250279f2a@granite-docket
+DTSTAMP:20261209T105024Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-453
+DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12212026-453\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
+ /ViewFile/Agenda/_12212026-453?packet=true\n\nNotice: Town Council Public 
+ Hearing Notice for Conservation Grant - December 21\, 2026\nhttps://www.du
+ rhamnh.gov/DocumentCenter/View/21086/Town-Council-Public-Hearing-Notice-fo
+ r-Conservation-Grant---December-21-2026\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

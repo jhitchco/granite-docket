@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4a25824b2db81c5a583c@granite-docket
-DTSTAMP:20261103T135013Z
-DTSTART;TZID=America/New_York:20261009T073000
-DURATION:PT2H
-SUMMARY:Windham Economic development
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10092026-3058
-DESCRIPTION:Agenda: WEDC Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10092026-3058\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4232b0db3818b332052e@granite-docket
 DTSTAMP:20261103T135221Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -626,6 +614,18 @@ DESCRIPTION:Agenda: Economic Development Committee Agenda Dec 11\, 2026 WED
  C Meeting\nhttps://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_1211202
  6-3088\n\nFrom the town's posted records via Granite Docket. Check the tow
  n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7d821f00975cfed010b3@granite-docket
+DTSTAMP:20261209T113919Z
+DTSTART;TZID=America/New_York:20261215T194500
+DURATION:PT2H
+SUMMARY:Windham Energy committee
+LOCATION:Windham\, NH
+URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-3090
+DESCRIPTION:Agenda: Local Energy Committee Meeting\nhttps://windhamnh.gov/A
+ gendaCenter/ViewFile/Agenda/_12152026-3090\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:143e7a096c18be6ae3d3@granite-docket

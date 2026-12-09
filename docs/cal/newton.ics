@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11a4c12d77b238a46642@granite-docket
-DTSTAMP:20261103T104442Z
-DTSTART;VALUE=DATE:20261009
-DTEND;VALUE=DATE:20261010
-TRANSP:TRANSPARENT
-SUMMARY:Newton Select board / council
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10092026-247
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 9\, 2026 BOS Agenda- Emer
- gency Non-Public Meeting @ 2PM\nhttps://www.newton-nh.gov/AgendaCenter/Vie
- wFile/Agenda/_10092026-247\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:064e7898966eb0630249@granite-docket
 DTSTAMP:20261116T085725Z
 DTSTART;TZID=America/New_York:20261013T190000
@@ -381,6 +367,32 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026 Planning Board Agend
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:60708c2e85a328401596@granite-docket
+DTSTAMP:20261209T115530Z
+DTSTART;TZID=America/New_York:20261209T100000
+DURATION:PT2H
+SUMMARY:Newton Town meeting / warrant
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12092026-268
+DESCRIPTION:Agenda: Gale Library Agenda Dec 9\, 2026 Trustee Special Meetin
+ g Agenda\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12092026
+ -268\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7d9fbbabaa76cf65a93c@granite-docket
+DTSTAMP:20261209T115520Z
+DTSTART;TZID=America/New_York:20261210T173000
+DURATION:PT2H
+SUMMARY:Newton Select board / council
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_12102026-270
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 10\, 2026 BOS Agenda-Meet
+ ing @Thursday- 5:30PM\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Age
+ nda/_12102026-270\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:71d5c96a90d983ca16ed@granite-docket
 DTSTAMP:20261130T033745Z
 DTSTART;TZID=America/New_York:20270104T100000
@@ -391,6 +403,19 @@ URL:https://www.newton-nh.gov/DocumentCenter/View/4055
 DESCRIPTION:Agenda: January 4\, 2027 @ 10:00am\nhttps://www.newton-nh.gov/D
  ocumentCenter/View/4055\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bb399f70ad5d0ac1f7c6@granite-docket
+DTSTAMP:20261209T115610Z
+DTSTART;TZID=America/New_York:20270106T183000
+DURATION:PT2H
+SUMMARY:Newton Zoning / ZBA
+LOCATION:Newton\, NH
+URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_01062027-269
+DESCRIPTION:Agenda: Public Meeting & Priliminary Review-90 South Main\nhttp
+ s://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_01062027-269\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:b075be90ab1fc97a2bea@granite-docket

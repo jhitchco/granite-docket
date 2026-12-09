@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bc854d61b30c48769a78@granite-docket
-DTSTAMP:20261103T102919Z
-DTSTART;TZID=America/New_York:20261009T140000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10092026-410
-DESCRIPTION:Agenda: Conservation Commission Notice\nhttps://www.wolfeboronh
- .us/AgendaCenter/ViewFile/Agenda/_10092026-410\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3d2403a8ac7088666389@granite-docket
 DTSTAMP:20261103T103103Z
 DTSTART;TZID=America/New_York:20261013T090000
@@ -560,6 +548,33 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://www.wolfebor
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:0a3ba7c227abfd39a998@granite-docket
+DTSTAMP:20261209T113504Z
+DTSTART;TZID=America/New_York:20261117T080000
+DURATION:PT2H
+SUMMARY:Wolfeboro Economic development
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_111720
+ 26-518
+DESCRIPTION:Agenda: EDC Meeting\nhttps://www.wolfeboronh.us/AgendaCenter/Vi
+ ewFile/ArchivedAgenda/_11172026-518\n\nMinutes: Nov 17\, 2026 EDC Meeting\
+ nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_11172026-452\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1e360010cff715f45494@granite-docket
+DTSTAMP:20261209T112844Z
+DTSTART;TZID=America/New_York:20261117T093000
+DURATION:PT2H
+SUMMARY:Wolfeboro Wolfeboro Waters
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11172026-468
+DESCRIPTION:Agenda: Wolfeboro Waters\nhttps://www.wolfeboronh.us/AgendaCent
+ er/ViewFile/Agenda/_11172026-468\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4711f39f4cd01f483f86@granite-docket
 DTSTAMP:20261130T083325Z
 DTSTART;TZID=America/New_York:20261117T180000
@@ -641,15 +656,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6ebe48a06eee5b33b68c@granite-docket
-DTSTAMP:20261130T083415Z
+DTSTAMP:20261209T112834Z
 DTSTART;TZID=America/New_York:20261130T170000
 DURATION:PT2H
 SUMMARY:Wolfeboro Town meeting / warrant
 LOCATION:Wolfeboro\, NH
 URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11302026-454
 DESCRIPTION:Agenda: Special Meeting\nhttps://www.wolfeboronh.us/AgendaCente
- r/ViewFile/Agenda/_11302026-454\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
+ r/ViewFile/Agenda/_11302026-454\n\nMinutes: Nov 30\, 2026 Special Meeting\
+ nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_11302026-454\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a9a089d6ec24e5c7f363@granite-docket
@@ -807,6 +824,19 @@ DESCRIPTION:Agenda: Special Meeting of the Board\nhttps://www.wolfeboronh.u
  .
 END:VEVENT
 BEGIN:VEVENT
+UID:5d0fc2c2a8f3238a33cc@granite-docket
+DTSTAMP:20261209T112814Z
+DTSTART;TZID=America/New_York:20261209T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Wolfeboro Historic district
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12092026-466
+DESCRIPTION:Agenda: Heritage Commission Meeting\nhttps://www.wolfeboronh.us
+ /AgendaCenter/ViewFile/Agenda/_12092026-466\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:71d3863fc918710054c3@granite-docket
 DTSTAMP:20261208T112803Z
 DTSTART;TZID=America/New_York:20261209T170000
@@ -871,26 +901,26 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c44dcd4e8eeb82308888@granite-docket
-DTSTAMP:20261207T083616Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-TRANSP:TRANSPARENT
+DTSTAMP:20261209T112824Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Planning board
 LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/DocumentCenter/View/1820/Ch-65-Floodplain-Ma
- nagement-PB-PH-Version-121526pdf
-DESCRIPTION:Notice: Ch 65 Floodplain Management (PB PH Version\, 12.15.26).
- pdf\nhttps://www.wolfeboronh.us/DocumentCenter/View/1820/Ch-65-Floodplain-
- Management-PB-PH-Version-121526pdf\n\nNotice: Demolition Review Ordinance 
- (PB PH Version\, Revised 12.15.26).pdf\nhttps://www.wolfeboronh.us/Documen
- tCenter/View/1819/Demolition-Review-Ordinance-PB-PH-Version-Revised-121526
- pdf\n\nNotice: Secs. 175-83 Amendments Water Hook Up (PB PH Version\, 12.1
- 5.26).pdf\nhttps://www.wolfeboronh.us/DocumentCenter/View/1818/Secs-175-83
- -Amendments-Water-Hook-Up-PB-PH-Version-121526pdf\n\nNotice: Secs. 175-186
-  D Amendments posting permits (PB PH Version\, 12.15.26).pdf\nhttps://www.
- wolfeboronh.us/DocumentCenter/View/1821/Secs-175-186-D-Amendments-posting-
- permits-PB-PH-Version-121526pdf\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12152026-469
+DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.wolfeboronh.
+ us/AgendaCenter/ViewFile/Agenda/_12152026-469\n\nNotice: Ch 65 Floodplain 
+ Management (PB PH Version\, 12.15.26).pdf\nhttps://www.wolfeboronh.us/Docu
+ mentCenter/View/1820/Ch-65-Floodplain-Management-PB-PH-Version-121526pdf\n
+ \nNotice: Demolition Review Ordinance (PB PH Version\, Revised 12.15.26).p
+ df\nhttps://www.wolfeboronh.us/DocumentCenter/View/1819/Demolition-Review-
+ Ordinance-PB-PH-Version-Revised-121526pdf\n\nNotice: Secs. 175-83 Amendmen
+ ts Water Hook Up (PB PH Version\, 12.15.26).pdf\nhttps://www.wolfeboronh.u
+ s/DocumentCenter/View/1818/Secs-175-83-Amendments-Water-Hook-Up-PB-PH-Vers
+ ion-121526pdf\n\nNotice: Secs. 175-186 D Amendments posting permits (PB PH
+  Version\, 12.15.26).pdf\nhttps://www.wolfeboronh.us/DocumentCenter/View/1
+ 821/Secs-175-186-D-Amendments-posting-permits-PB-PH-Version-121526pdf\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

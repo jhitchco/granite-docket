@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4a25824b2db81c5a583c@granite-docket
-DTSTAMP:20261103T135013Z
-DTSTART;TZID=America/New_York:20261009T073000
-DURATION:PT2H
-SUMMARY:Windham Economic development
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10092026-3058
-DESCRIPTION:Agenda: WEDC Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10092026-3058\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d3badc0d8393b4ec3e00@granite-docket
 DTSTAMP:20261116T080504Z
 DTSTART;TZID=America/New_York:20261113T073000

@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1554c793a4a8fcdd8281@granite-docket
-DTSTAMP:20261103T122357Z
-DTSTART;TZID=America/New_York:20261010T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Select board / council
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/10.13.2026-Select
- -Board-Agenda1.pdf
-DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.jackson-nh.gov/wp-cont
- ent/uploads/2026/10/10.13.2026-Select-Board-Agenda1.pdf\n\nAgenda: Selectb
- oard Agenda\nhttps://www.jackson-nh.gov/wp-content/uploads/2026/10/10.27.2
- 026-Select-Board-Agenda-revised2.pdf\n\nMinutes: Select Board Meeting Minu
- tes\nhttps://www.jackson-nh.gov/wp-content/uploads/2026/10/10.13.26-Select
- -Board-Meeting-Minutes.pdf\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:228df19c453e339274b6@granite-docket
-DTSTAMP:20261103T122250Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Jackson Conservation commission
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/10-5-2026-CC-Minu
- tes-.pdf
-DESCRIPTION:Minutes: CC Minutes\nhttps://www.jackson-nh.gov/wp-content/uplo
- ads/2026/10/10-5-2026-CC-Minutes-.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:87967418639bbbe3ce3e@granite-docket
 DTSTAMP:20261207T102449Z
 DTSTART;TZID=America/New_York:20261026T203000

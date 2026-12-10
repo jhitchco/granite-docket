@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:935ea4c0c896a8b22439@granite-docket
-DTSTAMP:20261103T120701Z
-DTSTART;TZID=America/New_York:20261010T180000
-DURATION:PT2H
-SUMMARY:Bradford Select board / council
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/415/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /415/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/bradford-nh/agendas/415/pdf_packet/get_agenda_document_link\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:00a4f1f900d36a9340af@granite-docket
 DTSTAMP:20261103T120659Z
 DTSTART;TZID=America/New_York:20261013T180000

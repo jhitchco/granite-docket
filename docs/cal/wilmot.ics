@@ -82,6 +82,22 @@ DESCRIPTION:Agenda: PLAN_agenda_11-19-2026 DRAFT REVISED\nhttps://www.wilmo
  ite for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0aab7c71b4c5e8592611@granite-docket
+DTSTAMP:20261210T115442Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Wilmot Budget / CIP
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/12/Merrimack-Cty-propo
+ sed-2027-budget.pdf
+DESCRIPTION:Notice: Merrimack Cty proposed 2027 budget\nhttps://www.wilmotn
+ h.org/wp-content/uploads/2026/12/Merrimack-Cty-proposed-2027-budget.pdf\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:02afaa2c13a6c293e6c5@granite-docket
 DTSTAMP:20261205T115630Z
 DTSTART;TZID=America/New_York:20261202T180000
@@ -137,5 +153,47 @@ DESCRIPTION:Agenda: FAC_WSSFC DRAFT agenda 12-07-2026\nhttps://www.wilmotnh
  rom the town's posted records via Granite Docket. Check the town's site fo
  r changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:818db57cf4ee808ab622@granite-docket
+DTSTAMP:20261210T115242Z
+DTSTART;TZID=America/New_York:20261209T180000
+DURATION:PT2H
+SUMMARY:Wilmot Select board / council
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/12/12092026_BOS-Meetin
+ g-DRAFT-Agenda-1.pdf
+DESCRIPTION:Agenda: 12092026_BOS Meeting DRAFT Agenda\nhttps://www.wilmotnh
+ .org/wp-content/uploads/2026/12/12092026_BOS-Meeting-DRAFT-Agenda-1.pdf\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:466bbd27573ab0720aaa@granite-docket
+DTSTAMP:20261210T115442Z
+DTSTART;TZID=America/New_York:20261211T100000
+DURATION:PT2H
+SUMMARY:Public hearing: Wilmot Meriimack Cty hearing notices_12112026
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/12/Meriimack-Cty-heari
+ ng-notices_12112026.pdf
+DESCRIPTION:Notice: Meriimack Cty hearing notices_12112026\nhttps://www.wil
+ motnh.org/wp-content/uploads/2026/12/Meriimack-Cty-hearing-notices_1211202
+ 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:65a7f86603a16eb77f82@granite-docket
+DTSTAMP:20261210T115249Z
+DTSTART;TZID=America/New_York:20261217T183000
+DURATION:PT2H
+SUMMARY:Wilmot Planning board
+LOCATION:Wilmot\, NH
+URL:https://www.wilmotnh.org/wp-content/uploads/2026/12/PLAN_agenda_12-17-2
+ 026-DRAFT.pdf
+DESCRIPTION:Agenda: PLAN_agenda_12-17-2026 DRAFT\nhttps://www.wilmotnh.org/
+ wp-content/uploads/2026/12/PLAN_agenda_12-17-2026-DRAFT.pdf\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

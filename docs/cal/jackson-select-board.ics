@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1554c793a4a8fcdd8281@granite-docket
-DTSTAMP:20261103T122357Z
-DTSTART;TZID=America/New_York:20261010T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Select board / council
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/10.13.2026-Select
- -Board-Agenda1.pdf
-DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.jackson-nh.gov/wp-cont
- ent/uploads/2026/10/10.13.2026-Select-Board-Agenda1.pdf\n\nAgenda: Selectb
- oard Agenda\nhttps://www.jackson-nh.gov/wp-content/uploads/2026/10/10.27.2
- 026-Select-Board-Agenda-revised2.pdf\n\nMinutes: Select Board Meeting Minu
- tes\nhttps://www.jackson-nh.gov/wp-content/uploads/2026/10/10.13.26-Select
- -Board-Meeting-Minutes.pdf\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5aea5cf67e0f451ec9d9@granite-docket
 DTSTAMP:20261201T115050Z
 DTSTART;VALUE=DATE:20261110

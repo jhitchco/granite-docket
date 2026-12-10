@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:228df19c453e339274b6@granite-docket
-DTSTAMP:20261103T122250Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Jackson Conservation commission
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/10-5-2026-CC-Minu
- tes-.pdf
-DESCRIPTION:Minutes: CC Minutes\nhttps://www.jackson-nh.gov/wp-content/uplo
- ads/2026/10/10-5-2026-CC-Minutes-.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1a5fe72f553df01f9990@granite-docket
 DTSTAMP:20261103T122331Z
 DTSTART;TZID=America/New_York:20261102T173000

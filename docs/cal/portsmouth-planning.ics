@@ -264,18 +264,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/TAC
 END:VEVENT
 BEGIN:VEVENT
 UID:4ef112ce4a4a9033015f@granite-docket
-DTSTAMP:20261201T103052Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Planning board
+DTSTAMP:20261210T104014Z
+DTSTART;TZID=America/New_York:20261202T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Planning board
 LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/Sta
- teSt_129_HDC_PH_120226.pdf
-DESCRIPTION:Agenda: 129 State Street- Work Session/Public Hearing\nhttps://
- files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/StateSt_129_HD
- C_PH_120226.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-
+ 02-26_HDC_as.pdf
+DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/HDC/December+02%2C+2026/12-02-26_HDC_as.pdf\n\nAgenda: 129 State Street
+ - Work Session/Public Hearing\nhttps://files.portsmouthnh.gov/agendas/2026
+ /HDC/December+02%2C+2026/StateSt_129_HDC_PH_120226.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f5aa997eddd8522fb7d2@granite-docket
@@ -308,7 +309,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:26f4fca0bf9045a788e1@granite-docket
-DTSTAMP:20261205T103121Z
+DTSTAMP:20261210T103207Z
 DTSTART;TZID=America/New_York:20261209T183000
 DURATION:PT2H
 SUMMARY:Portsmouth Planning board
@@ -318,8 +319,9 @@ URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/HDC
  /December+09%2C+2026/12-09-26_ag_HDC_2.pdf\n\nAgenda: Agenda\nhttps://file
  s.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-09-26_ag_HDC_4.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ pdf\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026
+ /HDC/December+09%2C+2026/PublicComment_HDC_120926.pdf\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:047e548b6ac3ac76237c@granite-docket

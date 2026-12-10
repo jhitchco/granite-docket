@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ecd2fa2c692cf509ff75@granite-docket
-DTSTAMP:20261103T122618Z
-DTSTART;TZID=America/New_York:20261010T163800
-DURATION:PT2H
-SUMMARY:Public hearing: Dalton Select board / council
-LOCATION:Dalton\, NH
-URL:https://townofdaltonnh.gov/wp-content/uploads/2026/10/10.15.2026-Public
- -Hearing-and-Working-Session.pdf
-DESCRIPTION:Notice: 10/15/2026 Public Hearing and Working Session\nhttps://
- townofdaltonnh.gov/wp-content/uploads/2026/10/10.15.2026-Public-Hearing-an
- d-Working-Session.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:dcb86d88a65eff80b4e0@granite-docket
 DTSTAMP:20261103T122417Z
 DTSTART;VALUE=DATE:20261026

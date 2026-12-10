@@ -3038,7 +3038,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:31354c24afed77a3b34c@granite-docket
-DTSTAMP:20261205T115230Z
+DTSTAMP:20261210T115643Z
 DTSTART;TZID=America/New_York:20261208T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -3055,8 +3055,14 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-08 Board of Aldermen -
  etings/GetMeetingFileStream(fileId=15215\,plainText=false)\n\nNotice: Boar
  d of Aldermen Notice 2026-12-08 Special Board of Aldermen - Budget Discuss
  ion 12/08/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
- etingFileStream(fileId=15201\,plainText=false)\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+ etingFileStream(fileId=15201\,plainText=false)\n\nMinutes: Board of Alderm
+ en Minutes 2026-12-08 Board of Aldermen - 12/08/26 brief minutes\nhttps://
+ nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15255\
+ ,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-12-08 Special
+  Board of Aldermen - budget discussion - 12/22/26\nhttps://nashuanh.api.ci
+ vicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15252\,plainText=fals
+ e)\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3091,7 +3097,7 @@ DESCRIPTION:Minutes: Arts Commission Minutes 2026-12-08 NAC meeting 120826
 END:VEVENT
 BEGIN:VEVENT
 UID:a95562fde0653317baf3@granite-docket
-DTSTAMP:20261205T115250Z
+DTSTAMP:20261210T115653Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Joint Board of Public Works and Committee on
@@ -3104,9 +3110,11 @@ DESCRIPTION:Agenda: Joint Board of Public Works and Committee on Infrastruc
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15213\,plainText=false)\n
  \nNotice: Joint Board of Public Works and Committee on Infrastructure Noti
  ce 2026-12-08 Joint Meeting - Commit\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=15200\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
+ v1/Meetings/GetMeetingFileStream(fileId=15200\,plainText=false)\n\nMinutes
+ : Joint Board of Public Works and Committee on Infrastructure Minutes 2026
+ -12-08 Joint Meeting Committ\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
+ ngs/GetMeetingFileStream(fileId=15251\,plainText=false)\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3352,6 +3360,22 @@ DESCRIPTION:Notice: Board of Public Works Retirement System Trustees Notice
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15120\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:79c58ed5490c93e5885e@granite-docket
+DTSTAMP:20261210T115613Z
+DTSTART;TZID=America/New_York:20261222T110000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Boards & Committees Notice 2026-12-22 NAC QR
+  subcom mtg 122226 Notice
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15250,plainText=false)
+DESCRIPTION:Notice: Boards & Committees Notice 2026-12-22 NAC QR subcom mtg
+  122226 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
+ FileStream(fileId=15250\,plainText=false)\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

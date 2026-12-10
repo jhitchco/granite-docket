@@ -1315,18 +1315,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Con
 END:VEVENT
 BEGIN:VEVENT
 UID:4ef112ce4a4a9033015f@granite-docket
-DTSTAMP:20261201T103052Z
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261203
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Planning board
+DTSTAMP:20261210T104014Z
+DTSTART;TZID=America/New_York:20261202T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Planning board
 LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/Sta
- teSt_129_HDC_PH_120226.pdf
-DESCRIPTION:Agenda: 129 State Street- Work Session/Public Hearing\nhttps://
- files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/StateSt_129_HD
- C_PH_120226.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+02%2C+2026/12-
+ 02-26_HDC_as.pdf
+DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/HDC/December+02%2C+2026/12-02-26_HDC_as.pdf\n\nAgenda: 129 State Street
+ - Work Session/Public Hearing\nhttps://files.portsmouthnh.gov/agendas/2026
+ /HDC/December+02%2C+2026/StateSt_129_HDC_PH_120226.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:527362e5367f87c53908@granite-docket
@@ -1509,7 +1510,7 @@ DESCRIPTION:Agenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2
 END:VEVENT
 BEGIN:VEVENT
 UID:26f4fca0bf9045a788e1@granite-docket
-DTSTAMP:20261205T103121Z
+DTSTAMP:20261210T103207Z
 DTSTART;TZID=America/New_York:20261209T183000
 DURATION:PT2H
 SUMMARY:Portsmouth Planning board
@@ -1519,8 +1520,9 @@ URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/HDC
  /December+09%2C+2026/12-09-26_ag_HDC_2.pdf\n\nAgenda: Agenda\nhttps://file
  s.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-09-26_ag_HDC_4.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ pdf\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026
+ /HDC/December+09%2C+2026/PublicComment_HDC_120926.pdf\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5165f54a20c90c3a7a0c@granite-docket
@@ -1540,7 +1542,7 @@ DESCRIPTION:Agenda: Agenda & Meeting Packet\nhttps://files.portsmouthnh.gov
 END:VEVENT
 BEGIN:VEVENT
 UID:5efddddc852d3cf44123@granite-docket
-DTSTAMP:20261205T103120Z
+DTSTAMP:20261210T104013Z
 DTSTART;TZID=America/New_York:20261209T160000
 DURATION:PT2H
 SUMMARY:Portsmouth Conservation commission
@@ -1548,10 +1550,12 @@ LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Dec
  ember/12-9-26_CC_ag.pdf
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Con
- servation+Commission/December/12-9-26_CC_ag.pdf\n\nAgenda: Meeting Packet\
- nhttps://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Decem
- ber/Packet_CC_120926.pdf\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ servation+Commission/December/12-9-26_CC_ag.pdf\n\nAgenda: Action Sheet\nh
+ ttps://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Decembe
+ r/12-9-26_CC_as.pdf\n\nAgenda: Meeting Packet\nhttps://files.portsmouthnh.
+ gov/agendas/2026/Conservation+Commission/December/Packet_CC_120926.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d0520924cd536ad07f54@granite-docket
@@ -1641,6 +1645,32 @@ DESCRIPTION:Agenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2
   posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:d9b3cc28f634078580f0@granite-docket
+DTSTAMP:20261210T103600Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Portsmouth Meeting Packet
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Fire Commission/Fire Packet
+  12.15.26.pdf
+DESCRIPTION:Agenda: Meeting Packet\nhttps://files.portsmouthnh.gov/agendas/
+ 2026/Fire Commission/Fire Packet 12.15.26.pdf\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff075baf87e9a4297b29@granite-docket
+DTSTAMP:20261210T103555Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Portsmouth Meeting Notice
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Fire Commission/Meeting Not
+ ice 12.15.26.pdf
+DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
+ 2026/Fire Commission/Meeting Notice 12.15.26.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ff934aa5f7421bbda231@granite-docket
 DTSTAMP:20261203T103101Z
 DTSTART;TZID=America/New_York:20261215T190000
@@ -1669,5 +1699,32 @@ DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
  -17-2026+Meeting/PB+Notice+of+Quorum_12092026_McIntyre.pdf\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:420cd5c42dd153dee58e@granite-docket
+DTSTAMP:20261210T103136Z
+DTSTART;TZID=America/New_York:20261217T203000
+DURATION:PT2H
+SUMMARY:Portsmouth Energy committee
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Sustainability+Committee/De
+ cember/December_17_2026_agenda.pdf
+DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sus
+ tainability+Committee/December/December_17_2026_agenda.pdf\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4996d65ba437c7b06e7f@granite-docket
+DTSTAMP:20261210T103136Z
+DTSTART;TZID=America/New_York:20261222T190000
+DURATION:PT2H
+SUMMARY:Portsmouth Zoning / ZBA
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/
+ 12-22-2026 Meeting/12-15_12-22-2026 BOA LN_combined.pdf
+DESCRIPTION:Agenda: Legal Notice - Updated\nhttps://files.portsmouthnh.gov/
+ agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-202
+ 6 BOA LN_combined.pdf\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

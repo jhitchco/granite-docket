@@ -271,14 +271,28 @@ DESCRIPTION:Agenda: America 250 Agenda\nhttps://www.montvernonnh.us/AgendaC
 END:VEVENT
 BEGIN:VEVENT
 UID:1c2af000d5432acc8cfb@granite-docket
-DTSTAMP:20261130T100940Z
+DTSTAMP:20261210T115814Z
 DTSTART;TZID=America/New_York:20261123T190000
 DURATION:PT2H
 SUMMARY:Mont Vernon Select board / council
 LOCATION:Mont Vernon\, NH
 URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_11232026-439
 DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_11232026-439\n\nFrom the town's posted records via
+ Center/ViewFile/Agenda/_11232026-439\n\nMinutes: Nov 23\, 2026 Selectmen's
+  Meeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_11232
+ 026-439\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6758aba80ded9fcdcaa0@granite-docket
+DTSTAMP:20261210T115804Z
+DTSTART;TZID=America/New_York:20261207T190000
+DURATION:PT2H
+SUMMARY:Mont Vernon Select board / council
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12072026-442
+DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
+ Center/ViewFile/Agenda/_12072026-442\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

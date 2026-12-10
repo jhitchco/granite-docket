@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d0d847252a503da8295b@granite-docket
-DTSTAMP:20261103T093009Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/B
- udget/2010/agenda/BUDAG101026.pdf
-DESCRIPTION:Minutes: BUDAG101026.pdf\nhttps://www.exeternh.gov/sites/defaul
- t/files/archives/Meeting Minutes/Budget/2010/agenda/BUDAG101026.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:472230416feb6d1d96ec@granite-docket
 DTSTAMP:20261103T093626Z
 DTSTART;TZID=America/New_York:20261013T093000

@@ -97,7 +97,7 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 18\, 2026 Conservati
 END:VEVENT
 BEGIN:VEVENT
 UID:8456c6244e634db3b8d3@granite-docket
-DTSTAMP:20261203T104959Z
+DTSTAMP:20261210T105337Z
 DTSTART;TZID=America/New_York:20261202T170000
 DURATION:PT2H
 SUMMARY:Laconia Conservation commission
@@ -119,5 +119,18 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 2\, 2026 Conservatio
  21?packet=true\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/V
  iewFile/ArchivedAgenda/_12022026-8520?packet=true\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ed3103cc5845efa40f@granite-docket
+DTSTAMP:20261210T105327Z
+DTSTART;TZID=America/New_York:20261216T170000
+DURATION:PT2H
+SUMMARY:Laconia Conservation commission
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12162026-3294
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 16\, 2026 Conservati
+ on Commission Regular Meeting Agenda (PDF)\nhttps://www.laconianh.gov/Agen
+ daCenter/ViewFile/Agenda/_12162026-3294\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

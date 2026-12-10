@@ -94,6 +94,18 @@ DESCRIPTION:Agenda: Conservation Commission Subcommittee Meeting\nhttps://w
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:4bf4d094b99f87f65e74@granite-docket
+DTSTAMP:20261210T103100Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Durham Conservation commission
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-454
+DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://www.durhamnh.g
+ ov/AgendaCenter/ViewFile/Agenda/_12152026-454\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b47422821cb66447a878@granite-docket
 DTSTAMP:20261123T072731Z
 DTSTART;VALUE=DATE:20261216
@@ -110,5 +122,18 @@ DESCRIPTION:Agenda: Conservation Commission Subcommittee Meeting\nhttps://w
  ber-16-2026\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bb890edcfdf423c9909f@granite-docket
+DTSTAMP:20261210T103050Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Durham Conservation commission
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-444
+DESCRIPTION:Agenda: Conservation Commission Subcommittee Meeting\nhttps://w
+ ww.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-444\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

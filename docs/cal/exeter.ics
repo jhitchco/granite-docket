@@ -27,51 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:00c1809358189581fd43@granite-docket
-DTSTAMP:20261103T093401Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Planning board
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/T
- ransportation/2010/agenda/TRNAG101026.pdf
-DESCRIPTION:Minutes: TRNAG101026.pdf\nhttps://www.exeternh.gov/sites/defaul
- t/files/archives/Meeting Minutes/Transportation/2010/agenda/TRNAG101026.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2d41616f88ae479e619c@granite-docket
-DTSTAMP:20261103T093024Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Exeter CBLAG101026.pdf
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/C
- able TV/2010/agenda/CBLAG101026.pdf
-DESCRIPTION:Minutes: CBLAG101026.pdf\nhttps://www.exeternh.gov/sites/defaul
- t/files/archives/Meeting Minutes/Cable TV/2010/agenda/CBLAG101026.pdf\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d0d847252a503da8295b@granite-docket
-DTSTAMP:20261103T093009Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/archives/Meeting Minutes/B
- udget/2010/agenda/BUDAG101026.pdf
-DESCRIPTION:Minutes: BUDAG101026.pdf\nhttps://www.exeternh.gov/sites/defaul
- t/files/archives/Meeting Minutes/Budget/2010/agenda/BUDAG101026.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:472230416feb6d1d96ec@granite-docket
 DTSTAMP:20261103T093626Z
 DTSTART;TZID=America/New_York:20261013T093000
@@ -1719,16 +1674,17 @@ DESCRIPTION:Agenda: Communications Advisory Committee Meeting - 9:00 AM\nht
 END:VEVENT
 BEGIN:VEVENT
 UID:595b38a38129d0b9c665@granite-docket
-DTSTAMP:20261202T115700Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
+DTSTAMP:20261210T115738Z
+DTSTART;TZID=America/New_York:20261204T090000
+DURATION:PT2H
 SUMMARY:Exeter PDF
 LOCATION:Exeter\, NH
 URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12042026-615
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_12042026-615\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
+ nda/_12042026-615\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12042026-688\n\nAgenda: PDF\nhttps://www.exeternh.gov/Agend
+ aCenter/ViewFile/Agenda/_12042026-689\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6b59e398dd98b7cf3a49@granite-docket
@@ -1747,20 +1703,22 @@ DESCRIPTION:Minutes: RIVAG120426.pdf\nhttps://www.exeternh.gov/sites/defaul
 END:VEVENT
 BEGIN:VEVENT
 UID:aca3d124f4aa7cc672b7@granite-docket
-DTSTAMP:20261207T073944Z
-DTSTART;VALUE=DATE:20261204
-DTEND;VALUE=DATE:20261205
-TRANSP:TRANSPARENT
+DTSTAMP:20261210T115748Z
+DTSTART;TZID=America/New_York:20261204T090000
+DURATION:PT2H
 SUMMARY:Exeter Packet
 LOCATION:Exeter\, NH
 URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12042026-615?pac
  ket=true
 DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  Agenda/_12042026-615?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_12042026-432?packet=true\n\nAgend
- a: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
- 12042026-430?packet=true\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/Agenda/_12042026-688?packet=true\n\nAgenda: Packe
+ t\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12042026-689?pac
+ ket=true\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile
+ /ArchivedAgenda/_12042026-432?packet=true\n\nAgenda: Packet\nhttps://www.e
+ xeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12042026-430?packet=true
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:dc3215d5b95d8f0643f4@granite-docket
@@ -1961,6 +1919,31 @@ LOCATION:Exeter\, NH
 URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12152026-594
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  nda/_12152026-594\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:09698f13efd323cac7e9@granite-docket
+DTSTAMP:20261210T115958Z
+DTSTART;TZID=America/New_York:20261216T100000
+DURATION:PT2H
+SUMMARY:Exeter Planning board
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12162026-696?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
+ Agenda/_12162026-696?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:70b4da93a840efff67c1@granite-docket
+DTSTAMP:20261210T115948Z
+DTSTART;TZID=America/New_York:20261216T100000
+DURATION:PT2H
+SUMMARY:Exeter Historic district
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12162026-696
+DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
+ nda/_12162026-696\n\nFrom the town's posted records via Granite Docket. Ch
  eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT

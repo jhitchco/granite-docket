@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6e69cf08e6a9d1a8b77b@granite-docket
-DTSTAMP:20261103T122656Z
-DTSTART;VALUE=DATE:20261010
-DTEND;VALUE=DATE:20261011
-TRANSP:TRANSPARENT
-SUMMARY:Dalton Conservation commission
-LOCATION:Dalton\, NH
-URL:https://townofdaltonnh.gov/wp-content/uploads/2026/10/10-20-2026-DCC-Dr
- aft-Minutes.pdf
-DESCRIPTION:Minutes: DRAFT Meeting Minutes October 20\, 2026\nhttps://towno
- fdaltonnh.gov/wp-content/uploads/2026/10/10-20-2026-DCC-Draft-Minutes.pdf\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ecd2fa2c692cf509ff75@granite-docket
-DTSTAMP:20261103T122618Z
-DTSTART;TZID=America/New_York:20261010T163800
-DURATION:PT2H
-SUMMARY:Public hearing: Dalton Select board / council
-LOCATION:Dalton\, NH
-URL:https://townofdaltonnh.gov/wp-content/uploads/2026/10/10.15.2026-Public
- -Hearing-and-Working-Session.pdf
-DESCRIPTION:Notice: 10/15/2026 Public Hearing and Working Session\nhttps://
- townofdaltonnh.gov/wp-content/uploads/2026/10/10.15.2026-Public-Hearing-an
- d-Working-Session.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:dcb86d88a65eff80b4e0@granite-docket
 DTSTAMP:20261103T122417Z
 DTSTART;VALUE=DATE:20261026

@@ -358,6 +358,20 @@ DESCRIPTION:Agenda: Supervisor of the Checklist Session\nhttps://newportnh.
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:b029bc23c21f204dbfad@granite-docket
+DTSTAMP:20261210T115342Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Newport Nov 30\, 2026 Supervisor of the Checklist Session
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Minutes/_11302026-245
+DESCRIPTION:Minutes: Nov 30\, 2026 Supervisor of the Checklist Session\nhtt
+ ps://newportnh.gov/AgendaCenter/ViewFile/Minutes/_11302026-245\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
 UID:235e5739e20311e7284a@granite-docket
 DTSTAMP:20261203T114403Z
 DTSTART;TZID=America/New_York:20261201T183000
@@ -395,5 +409,19 @@ URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-248
 DESCRIPTION:Agenda: Conservation Commission Meeting Agenda\nhttps://newport
  nh.gov/AgendaCenter/ViewFile/Agenda/_12092026-248\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6610331f1a2f76f8dbee@granite-docket
+DTSTAMP:20261210T115512Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Newport Budget / CIP
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-249
+DESCRIPTION:Agenda: Town of Newport Budget Advisory Committee Meeting\nhttp
+ s://newportnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-249\n\nAgenda: To
+ wn of Newport Budget Advisory Committee Meeting\nhttps://newportnh.gov/Age
+ ndaCenter/ViewFile/ArchivedAgenda/_12152026-56\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

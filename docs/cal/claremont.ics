@@ -1035,6 +1035,41 @@ DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:aa8729ddb0ce32783ccb@granite-docket
+DTSTAMP:20261211T103326Z
+DTSTART;TZID=America/New_York:20261211T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVF7B5QLG4KLDMK
+ VN%2F20261211%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261211T10130
+ 9Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=41222ea0d0
+ d0ddf74b0d3baae9a5ca1a39899e95c983da3ef0f3789340fadb78
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Crede
+ ntial=AKIAVF7B5QLG4KLDMKVN%2F20261211%2Feu-central-1%2Fs3%2Faws4_request&X
+ -Amz-Date=20261211T101309Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-
+ Amz-Signature=41222ea0d0d0ddf74b0d3baae9a5ca1a39899e95c983da3ef0f3789340fa
+ db78\n\nNotice: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1
+ .amazonaws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950a25.pdf?
+ X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-A
+ mz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261211%2Feu-central-1%2Fs3%2Faws4_r
+ equest&X-Amz-Date=20261211T101309Z&X-Amz-SignedHeaders=host&X-Amz-Expires=
+ 10800&X-Amz-Signature=d4f9d722f9ec2328f73eb1cb24188a95afb1fca7aed9a83fbc35
+ 2a9d3a45fa4b\n\nOther: Meeting Documents\nhttps://coing-user-docs.s3.eu-ce
+ ntral-1.amazonaws.com/user_documents/745542/b184af71a3b7fb3dc36464f9cc6cd1
+ 20.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA
+ 256&X-Amz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261211%2Feu-central-1%2Fs3%2
+ Faws4_request&X-Amz-Date=20261211T101309Z&X-Amz-SignedHeaders=host&X-Amz-E
+ xpires=10800&X-Amz-Signature=ac6388e6859119c189f7d62ab945ec5067c8b7adac78c
+ 44279b48a86eeb6b3ca\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:913a8487046c11cc88cd@granite-docket
 DTSTAMP:20261109T070514Z
 DTSTART;TZID=America/New_York:20261214T173000
@@ -1121,17 +1156,20 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8cb5ba44b0b2bdbe2c27@granite-docket
-DTSTAMP:20261202T103129Z
+DTSTAMP:20261211T103148Z
 DTSTART;TZID=America/New_York:20261217T170000
 DURATION:PT2H
 SUMMARY:Public hearing: Claremont Energy committee
 LOCATION:Claremont\, NH
 URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/12 17 26  EAC PN_1796149386.pdf
-DESCRIPTION:Notice: 12 17 26 Energy Advisory Committee Public Notice - STAR
- TS AT 5:00 PM\nhttps://www.claremontnh.com/corecode/uploads/document6/uplo
- aded_pdfs/corecode/12 17 26  EAC PN_1796149386.pdf\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ recode/12 17  26  EAC MEETING PACKET_1796928131.pdf
+DESCRIPTION:Agenda: 12 17 26 Energy Advisory Committee Meeting Packet\nhttp
+ s://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/
+ 12 17  26  EAC MEETING PACKET_1796928131.pdf\n\nNotice: 12 17 26 Energy Ad
+ visory Committee Public Notice - STARTS AT 5:00 PM\nhttps://www.claremontn
+ h.com/corecode/uploads/document6/uploaded_pdfs/corecode/12 17 26  EAC PN_1
+ 796149386.pdf\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1151,17 +1189,19 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:fdcc8c75a7fc215b1226@granite-docket
-DTSTAMP:20261123T070754Z
+DTSTAMP:20261211T103405Z
 DTSTART;TZID=America/New_York:20261217T073000
 DURATION:PT2H
 SUMMARY:Public hearing: Claremont Planning board
 LOCATION:Claremont\, NH
 URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/12 17 26 CDA PUBLIC NOTICE_1795192181.pdf
-DESCRIPTION:Notice: December 17\, 2026 CDA Public Notice\nhttps://www.clare
- montnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/12 17 26 CDA 
- PUBLIC NOTICE_1795192181.pdf\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ recode/12 17  26 CDA MEETING PACKET_1796939963.pdf
+DESCRIPTION:Agenda: December 17\, 2026 CDA Meeting Packet\nhttps://www.clar
+ emontnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/12 17  26 CD
+ A MEETING PACKET_1796939963.pdf\n\nNotice: December 17\, 2026 CDA Public N
+ otice\nhttps://www.claremontnh.com/corecode/uploads/document6/uploaded_pdf
+ s/corecode/12 17 26 CDA PUBLIC NOTICE_1795192181.pdf\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

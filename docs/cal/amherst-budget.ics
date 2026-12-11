@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:4d9ff057d906a99a31c5@granite-docket
+DTSTAMP:20261211T103058Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Amherst Budget / CIP
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_12072026-495
+DESCRIPTION:Minutes: Dec 7\, 2026 — Amended Dec 10\, 2026 8:58 AM Ways an
+ d Means Meeting Agenda\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Mi
+ nutes/_12072026-495\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d65cc9a8eb7d2037e70f@granite-docket
 DTSTAMP:20261116T082430Z
 DTSTART;TZID=America/New_York:20261210T170000

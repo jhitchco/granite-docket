@@ -301,6 +301,33 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 2\, 2026 Board of Selectm
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:3fcda13348ff506ea5ad@granite-docket
+DTSTAMP:20261211T113148Z
+DTSTART;TZID=America/New_York:20261203T160000
+DURATION:PT2H
+SUMMARY:Hampton Falls Cemetery Trustees Agenda Dec 3\, 2026 Cemetery Truste
+ e Meeting
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12032026-202
+DESCRIPTION:Agenda: Cemetery Trustees Agenda Dec 3\, 2026 Cemetery Trustee 
+ Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_120320
+ 26-202\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0b17342abb673ebe52@granite-docket
+DTSTAMP:20261211T113158Z
+DTSTART;TZID=America/New_York:20261208T183000
+DURATION:PT2H
+SUMMARY:Hampton Falls Conservation commission
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12082026-203
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 8\, 2026 Conservatio
+ n Commission Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/A
+ genda/_12082026-203\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1456dbb63fd9e33ee37e@granite-docket
 DTSTAMP:20261130T045316Z
 DTSTART;TZID=America/New_York:20261215T190000
@@ -316,5 +343,48 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 15\, 2026 Planning Board Meet
  t=true\n\nFrom the town's posted records via Granite Docket. Check the tow
  n's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3ef86a611b9d868e3d6b@granite-docket
+DTSTAMP:20261211T113138Z
+DTSTART;TZID=America/New_York:20261216T080000
+DURATION:PT2H
+SUMMARY:Hampton Falls Select board / council
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12162026-204
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 Board of Select
+ men Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12
+ 162026-204\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:233c92330001b815eb28@granite-docket
+DTSTAMP:20261211T114418Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hampton Falls Zoning / ZBA
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12172026-199
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 17\, 2026 Zoning 
+ Board of Adjustment\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Ag
+ enda/_12172026-199\n\nAgenda: Zoning Board of Adjustment\nhttps://www.hamp
+ tonfalls.org/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-157\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:becac087b7ef0fefd4bf@granite-docket
+DTSTAMP:20261211T114428Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Falls Packet
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/ArchivedAgenda/_1217
+ 2026-157?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.hamptonfalls.org/AgendaCenter/ViewF
+ ile/ArchivedAgenda/_12172026-157?packet=true\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

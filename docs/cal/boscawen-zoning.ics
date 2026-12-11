@@ -53,7 +53,7 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment (PDF) - Canceled\nhttps://bo
 END:VEVENT
 BEGIN:VEVENT
 UID:9ea06ed94ac9caaef863@granite-docket
-DTSTAMP:20261210T105745Z
+DTSTAMP:20261211T105653Z
 DTSTART;TZID=America/New_York:20261202T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Boscawen Zoning / ZBA
@@ -62,8 +62,10 @@ URL:https://boscawennh.gov/DocumentCenter/View/7249/2027-Zoning-Ordinance-c
  hanges-Draft-12-2-26pdf
 DESCRIPTION:Notice: 2027 Zoning Ordinance changes Draft 12-2-26.pdf\nhttps:
  //boscawennh.gov/DocumentCenter/View/7249/2027-Zoning-Ordinance-changes-Dr
- aft-12-2-26pdf\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ aft-12-2-26pdf\n\nNotice: 2027 Zoning Ordinance changes Draft 12-2-26.pdf\
+ nhttps://boscawennh.gov/DocumentCenter/View/7252/2027-Zoning-Ordinance-cha
+ nges-Draft-12-2-26pdf\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -79,5 +81,20 @@ URL:https://boscawennh.gov/DocumentCenter/View/7229/ZBA-Application-Fees-12
 DESCRIPTION:Other: Application Fees\nhttps://boscawennh.gov/DocumentCenter/
  View/7229/ZBA-Application-Fees-120326\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f370112b4d2b4db510@granite-docket
+DTSTAMP:20261211T103024Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Boscawen Zoning / ZBA
+LOCATION:Boscawen\, NH
+URL:https://www.boscawennh.gov/DocumentCenter/View/7251/2027-Zoning-Ordinan
+ ce-changes-Draft-12-2-26
+DESCRIPTION:Notice: Planning Board Zoning Ordinance Amendments Public Heari
+ ng 01.05.27\nhttps://www.boscawennh.gov/DocumentCenter/View/7251/2027-Zoni
+ ng-Ordinance-changes-Draft-12-2-26\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

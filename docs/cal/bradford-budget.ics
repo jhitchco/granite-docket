@@ -55,4 +55,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT
+BEGIN:VEVENT
+UID:cbd723938ec012c727e5@granite-docket
+DTSTAMP:20261211T103015Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Bradford Budget / CIP
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/470/PDF/get_agenda_document
+ _link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
+ /470/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/bradford-nh/agendas/470/pdf_packet/get_agenda_document_link\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
 END:VCALENDAR

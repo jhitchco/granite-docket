@@ -117,6 +117,21 @@ DESCRIPTION:Agenda: Select Board Agenda 11-16-2026\nhttps://www.sugarhillnh
  osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:60a98ef0bc7804769488@granite-docket
+DTSTAMP:20261211T114825Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Sugar Hill Town meeting / warrant
+LOCATION:Sugar Hill\, NH
+URL:https://www.sugarhillnh.org/wp-content/uploads/2026/12/Minutes-SHCC-11-
+ 17-2026.pdf
+DESCRIPTION:Minutes: November 17 2026 · January 15 2026 February 19 2026 M
+ arch 19 2026 April 16 2026 May 21 2026 June 18 \nhttps://www.sugarhillnh.o
+ rg/wp-content/uploads/2026/12/Minutes-SHCC-11-17-2026.pdf\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1911f6fdb8d07ac20afa@granite-docket
 DTSTAMP:20261201T115340Z
 DTSTART;TZID=America/New_York:20261123T170000
@@ -141,5 +156,20 @@ URL:https://www.sugarhillnh.org/wp-content/uploads/2026/12/Agenda-11-30-202
 DESCRIPTION:Agenda: Select Board Agenda 11-30-2026\nhttps://www.sugarhillnh
  .org/wp-content/uploads/2026/12/Agenda-11-30-2026.pdf\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9760217b86357e169abb@granite-docket
+DTSTAMP:20261211T114800Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Sugar Hill Zoning / ZBA
+LOCATION:Sugar Hill\, NH
+URL:https://www.sugarhillnh.org/wp-content/uploads/2026/12/ZBA-Dec-1-2026-0
+ 02.pdf
+DESCRIPTION:Minutes: December 1\, 2026 Minutes Special Exception Hearing DR
+ AFT · ZBA application Tower January 27\, 2026 Mi\nhttps://www.sugarhillnh
+ .org/wp-content/uploads/2026/12/ZBA-Dec-1-2026-002.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

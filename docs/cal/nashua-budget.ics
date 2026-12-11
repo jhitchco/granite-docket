@@ -191,4 +191,21 @@ DESCRIPTION:Agenda: Finance Committee Agenda 2026-12-02 Finance Committee-1
  own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:0593b46d592f03b783a8@granite-docket
+DTSTAMP:20261211T115514Z
+DTSTART;TZID=America/New_York:20261216T173000
+DURATION:PT2H
+SUMMARY:Nashua Budget / CIP
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15257,plainText=false)
+DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-16 12. 16. 2026 Capi
+ tal Improvements Committee\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
+ s/GetMeetingFileStream(fileId=15257\,plainText=false)\n\nAgenda: Boards & 
+ Committees Notice 2026-12-16 12.16. 2026 Capital Improvements Committee Ag
+ enda Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=15258\,plainText=false)\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

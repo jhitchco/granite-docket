@@ -986,8 +986,22 @@ DESCRIPTION:Agenda: Packet\nhttps://www.northhampton-nh.gov/AgendaCenter/Vi
  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:1745e208a59fb2239da4@granite-docket
+DTSTAMP:20261211T113215Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:North Hampton Little Boar's Head Commissioners Meeting
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-
+ 616
+DESCRIPTION:Agenda: Little Boar's Head Commissioners Meeting\nhttps://www.n
+ orthhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-616\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
 UID:994ca2b0c1a20b2d3c55@granite-docket
-DTSTAMP:20261209T113142Z
+DTSTAMP:20261211T113235Z
 DTSTART;TZID=America/New_York:20261222T183000
 DURATION:PT2H
 SUMMARY:Public hearing: North Hampton Zoning / ZBA
@@ -995,8 +1009,10 @@ LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12222026-
  613
 DESCRIPTION:Agenda: ZBA Public Hearing Notice\nhttps://www.northhampton-nh.
- gov/AgendaCenter/ViewFile/Agenda/_12222026-613\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+ gov/AgendaCenter/ViewFile/Agenda/_12222026-613\n\nAgenda: ZBA Meeting Agen
+ da\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12222026
+ -615\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

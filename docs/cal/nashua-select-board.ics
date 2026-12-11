@@ -351,4 +351,19 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-08 Board of Aldermen -
  site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:383a218443119ba3b7f9@granite-docket
+DTSTAMP:20261211T115524Z
+DTSTART;TZID=America/New_York:20261215T093000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15263,plainText=false)
+DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-12-15 Mayor's Opio
+ id Task Force-December 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
+ gs/GetMeetingFileStream(fileId=15263\,plainText=false)\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

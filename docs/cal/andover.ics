@@ -347,7 +347,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:9b03f3a7bff0e9644683@granite-docket
-DTSTAMP:20261205T114807Z
+DTSTAMP:20261211T115419Z
 DTSTART;TZID=America/New_York:20261202T190000
 DURATION:PT2H
 SUMMARY:Andover Conservation commission
@@ -355,8 +355,10 @@ LOCATION:Andover\, NH
 URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-439
 DESCRIPTION:Agenda: Conservation Commission Agenda Dec 2\, 2026 Conservatio
  n Commission Meeting Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewF
- ile/Agenda/_12022026-439\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ ile/Agenda/_12022026-439\n\nMinutes: Conservation Commission Minutes Dec 2
+ \, 2026 Conservation Commission Meeting Agenda\nhttps://www.andover-nh.gov
+ /AgendaCenter/ViewFile/Minutes/_12022026-439\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:11c80f0448b17f0e471c@granite-docket
@@ -385,6 +387,19 @@ DESCRIPTION:Agenda: Andover Budget Committee Agenda Dec 7\, 2026 Budget Com
  heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:96bba8381c47e0fa64fb@granite-docket
+DTSTAMP:20261211T115439Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Andover Planning board
+LOCATION:Andover\, NH
+URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_12082026-442
+DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026 — Amended Dec 8\, 
+ 2026 10:03 AM Planning Board Meeting Agenda\nhttps://www.andover-nh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12082026-442\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:70fd9ceba375427220e6@granite-docket
 DTSTAMP:20261205T114827Z
 DTSTART;TZID=America/New_York:20261210T160000
@@ -397,5 +412,33 @@ DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda Dec 10\, 2026 Truste
  e of The Trust Funds Meeting Agenda\nhttps://www.andover-nh.gov/AgendaCent
  er/ViewFile/Agenda/_12102026-440\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:daf21f4fc03b1d5dd273@granite-docket
+DTSTAMP:20261211T115409Z
+DTSTART;TZID=America/New_York:20261210T173000
+DURATION:PT2H
+SUMMARY:Andover Andover Library Trustees Agenda Dec 10\, 2026 Andover Libra
+ ry Trustees 
+LOCATION:Andover\, NH
+URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_12102026-443
+DESCRIPTION:Agenda: Andover Library Trustees Agenda Dec 10\, 2026 Andover L
+ ibrary Trustees Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/A
+ genda/_12102026-443\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9e53d299ff2dc810b8b5@granite-docket
+DTSTAMP:20261211T115429Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Andover Planning board
+LOCATION:Andover\, NH
+URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_12222026-445
+DESCRIPTION:Agenda: Planning Board Agenda Dec 22\, 2026 Planning Board Publ
+ ic Notice\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_122220
+ 26-445\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

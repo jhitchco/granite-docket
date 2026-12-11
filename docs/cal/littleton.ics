@@ -461,6 +461,19 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 10\, 2026 Budget Committee
  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:55f1282eda5b70274189@granite-docket
+DTSTAMP:20261211T103050Z
+DTSTART;TZID=America/New_York:20261214T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Littleton Select board / council
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/DocumentCenter/View/1301
+DESCRIPTION:Agenda: 12/14/2026 Select Board Agenda\nhttps://www.townoflittl
+ eton.org/DocumentCenter/View/1301\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:1eda4890160969b5cedb@granite-docket
 DTSTAMP:20261210T103018Z
 DTSTART;TZID=America/New_York:20261215T173000
@@ -487,5 +500,19 @@ DESCRIPTION:Agenda: Pool Subcommittee Agenda Dec 16\, 2026 Littleton Parks
  and Recreation Pool Subcommittee Agenda - Dece\nhttps://www.townoflittleto
  n.org/AgendaCenter/ViewFile/Agenda/_12162026-233\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8f614b80b8be096c2223@granite-docket
+DTSTAMP:20261211T103020Z
+DTSTART;TZID=America/New_York:20261221T130000
+DURATION:PT2H
+SUMMARY:Littleton Zoning / ZBA
+LOCATION:Littleton\, NH
+URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_12212026-
+ 236
+DESCRIPTION:Agenda: Water and Light Commission Agenda Dec 21\, 2026 Water &
+  Light Agenda\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Agend
+ a/_12212026-236\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 END:VEVENT
 END:VCALENDAR

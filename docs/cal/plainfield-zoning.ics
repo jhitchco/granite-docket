@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a3e527ec16425991f098@granite-docket
-DTSTAMP:20261103T113725Z
-DTSTART;TZID=America/New_York:20261012T180000
-DURATION:PT2H
-SUMMARY:Plainfield Zoning / ZBA
-LOCATION:Plainfield\, NH
-URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13394
-DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
- pe=agendaDoc&docid=13394\n\nMinutes: Minutes\nhttps://www.plainfieldnh.gov
- /docview.aspx?doctype=minuteDoc&docid=13394\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8f2708b87902a5c47ce2@granite-docket
 DTSTAMP:20261103T113722Z
 DTSTART;TZID=America/New_York:20261019T180000

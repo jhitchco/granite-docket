@@ -305,6 +305,18 @@ DESCRIPTION:Agenda: Conservation Commission\nhttps://greenland.nh.gov/Agend
  a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:de9343f9c93db01d40b8@granite-docket
+DTSTAMP:20261212T104558Z
+DTSTART;TZID=America/New_York:20261214T180000
+DURATION:PT2H
+SUMMARY:Greenland Select board / council
+LOCATION:Greenland\, NH
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12142026-153
+DESCRIPTION:Agenda: Board of Selectmen\nhttps://greenland.nh.gov/AgendaCent
+ er/ViewFile/Agenda/_12142026-153\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bff99fb4a6723ca3d099@granite-docket
 DTSTAMP:20261103T105719Z
 DTSTART;VALUE=DATE:20261215
@@ -319,6 +331,20 @@ DESCRIPTION:Notice: 2026 Greenland Public Health Mosquito Control Program\n
  https://www.greenland.nh.gov/DocumentCenter/View/2656/2026-Greenland-Bulle
  tin-Board-Public-Notice-Mosquito\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:250ca286fa3921d5dd4c@granite-docket
+DTSTAMP:20261212T105229Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Greenland Planning board
+LOCATION:Greenland\, NH
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-154
+DESCRIPTION:Agenda: Planning Board\nhttps://greenland.nh.gov/AgendaCenter/V
+ iewFile/Agenda/_12172026-154\n\nAgenda: Planning Board\nhttps://greenland.
+ nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-210\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

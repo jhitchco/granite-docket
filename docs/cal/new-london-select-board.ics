@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e8f70f61e639ccb6ba1e@granite-docket
-DTSTAMP:20261103T112929Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/Board_of_Firewards_Oct._2026_Meeting_Minutes.pdf
-DESCRIPTION:Minutes: Board of Firewards Minutes: October 12\, 2026 - DRAFT\
- nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECB
- B7F549%7D/uploads/Board_of_Firewards_Oct._2026_Meeting_Minutes.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:07d0a5ed14c7f1c114a5@granite-docket
 DTSTAMP:20261103T111826Z
 DTSTART;TZID=America/New_York:20261013T143000

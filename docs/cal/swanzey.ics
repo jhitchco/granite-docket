@@ -27,61 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4798cda57f5083bbdc0d@granite-docket
-DTSTAMP:20261103T102824Z
-DTSTART;TZID=America/New_York:20261012T100000
-DURATION:PT2H
-SUMMARY:Public hearing: Swanzey Budget / CIP
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Public Notice CIPC 10-12-26.pdf?t=20261001162
- 1010
-DESCRIPTION:Notice: Public Notice - Capital Improvement Program Committee -
-  10-12-26 document _recordid 1171\nhttps://www.swanzeynh.gov/Public Notice
-  CIPC 10-12-26.pdf?t=202610011621010\n\nMinutes: 10/12/26 Capital Improvem
- ent Plan Committee Minutes\nhttps://www.swanzeynh.gov/2026-10-12 CIPC Draf
- t Minutes v2.pdf?t=202610140734120\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:c9d45d193ae2fbb63344@granite-docket
-DTSTAMP:20261103T100432Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey Economic development
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/EDAC 10122026 Agenda.pdf?t=202610090655510
-DESCRIPTION:Minutes: 10/12/26 Economic Development Advisory Committee Agend
- a Minutes\nhttps://www.swanzeynh.gov/EDAC 10122026 Agenda.pdf?t=2026100906
- 55510\n\nMinutes: 10/12/26 Economic Development Advisory Committee Agenda 
- Minutes\nhttps://www.swanzeynh.gov/2026-10-12 EDAC Minutes.pdf?t=202611021
- 020490\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d34fb618d1455fceb30b@granite-docket
-DTSTAMP:20261207T091944Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Swanzey Energy committee
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Energy Com Agenda October 12 2026.pdf?t=20261
- 0081430270
-DESCRIPTION:Minutes: 10/12/26 Energy Commission Agenda Minutes\nhttps://www
- .swanzeynh.gov/Energy Com Agenda October 12 2026.pdf?t=202610081430270\n\n
- Minutes: 10/12/26 Energy Commission Agenda Minutes\nhttps://www.swanzeynh.
- gov/2026-10-12 EnergyCom minutes DRAFT.pdf?t=202610220833330\n\nMinutes: E
- C Agenda 2026 10 12 Copy document link\nhttps://www.swanzeynh.gov/Document
- s/Government/Agendas and Minutes/Energy Commission/2026/Agenda/EC Agenda 2
- 026-10-12.pdf?t=202610271113190\n\nMinutes: EC Minutes DRAFT 2026 10 12 Co
- py document link\nhttps://www.swanzeynh.gov/Documents/Government/Agendas a
- nd Minutes/Energy Commission/2026/Minutes/EC Minutes DRAFT 2026-10-12.pdf?
- t=202610271113510\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:07c1c4be8003cec1f046@granite-docket
 DTSTAMP:20261207T091937Z
 DTSTART;TZID=America/New_York:20261014T163000
@@ -804,7 +749,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:99ae0111ef45ba8c182b@granite-docket
-DTSTAMP:20261202T103040Z
+DTSTAMP:20261212T103052Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
@@ -817,8 +762,11 @@ DESCRIPTION:Minutes: BOS Agenda Copy document link\nhttps://www.swanzeynh.g
  /2026-12-02 BOS Agenda.pdf?t=202611301451570\n\nMinutes: BOS Agenda Packet
   Copy document link\nhttps://www.swanzeynh.gov/Documents/Government/Agenda
  s and Minutes/Board of Selectmen/2026/Packets/2026-12-02 BOS Agenda Packet
- .pdf?t=202612011626110\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
+ .pdf?t=202612011626110\n\nMinutes: BOS Minutes Approved Copy document link
+ \nhttps://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Board
+  of Selectmen/2026/Minutes/2026-12-02 BOS Minutes Approved (002).pdf?t=202
+ 612110922460\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:658ba21cc5d333d63ac5@granite-docket
@@ -869,7 +817,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:acc3166e39129f022ebd@granite-docket
-DTSTAMP:20261204T104327Z
+DTSTAMP:20261212T103050Z
 DTSTART;TZID=America/New_York:20261204T090000
 DURATION:PT2H
 SUMMARY:Public hearing: Swanzey Select board / council
@@ -878,8 +826,11 @@ URL:https://www.swanzeynh.gov/Documents/Government/Public & Non Public Hear
  ing Notices/Public Notice BOS 12-4-26.pdf?t=202612031135540
 DESCRIPTION:Notice: Public Notice BOS 12 4 26\nhttps://www.swanzeynh.gov/Do
  cuments/Government/Public & Non Public Hearing Notices/Public Notice BOS 1
- 2-4-26.pdf?t=202612031135540\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ 2-4-26.pdf?t=202612031135540\n\nMinutes: BOS Minutes Approved Copy documen
+ t link\nhttps://www.swanzeynh.gov/Documents/Government/Agendas and Minutes
+ /Board of Selectmen/2026/Minutes/2026-12-04 BOS Minutes Approved (002).pdf
+ ?t=202612110926500\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -949,17 +900,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:bdf66dc7eb0f13ebb8d6@granite-docket
-DTSTAMP:20261211T104547Z
+DTSTAMP:20261212T103051Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Swanzey Zoning / ZBA
 LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Request for Rehearing - 12 14 2026.pdf?t=2026
- 12101311370
-DESCRIPTION:Notice: Request for Rehearing 12 14 2026\nhttps://www.swanzeynh
- .gov/Request for Rehearing - 12 14 2026.pdf?t=202612101311370\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
+URL:https://www.swanzeynh.gov/ZBA Packet 12 14 2026.pdf?t=202612101322040
+DESCRIPTION:Agenda: ZBA Packet 12 14 2026 Copy document link\nhttps://www.s
+ wanzeynh.gov/ZBA Packet 12 14 2026.pdf?t=202612101322040\n\nNotice: Reques
+ t for Rehearing 12 14 2026\nhttps://www.swanzeynh.gov/Request for Rehearin
+ g - 12 14 2026.pdf?t=202612101311370\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

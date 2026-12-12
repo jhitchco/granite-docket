@@ -453,7 +453,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:94caeef513d18ec9c7df@granite-docket
-DTSTAMP:20261201T115936Z
+DTSTAMP:20261212T115542Z
 DTSTART;TZID=America/New_York:20261130T173000
 DURATION:PT2H
 SUMMARY:Francestown Select board / council
@@ -461,8 +461,10 @@ LOCATION:Francestown\, NH
 URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_11302026-40
  2
 DESCRIPTION:Agenda: Select Board Meeting 11.30.2026\nhttps://www.francestow
- nnh.org/AgendaCenter/ViewFile/Agenda/_11302026-402\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ nnh.org/AgendaCenter/ViewFile/Agenda/_11302026-402\n\nMinutes: Nov 30\, 20
+ 26 Select Board Meeting 11.30.2026\nhttps://www.francestownnh.org/AgendaCe
+ nter/ViewFile/Minutes/_11302026-402\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b3fc5099761e888a8d22@granite-docket
@@ -581,6 +583,21 @@ DESCRIPTION:Agenda: Library Board of Trustees Meeting Agenda\nhttps://www.f
  wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:6378bd5584b011a0f864@granite-docket
+DTSTAMP:20261212T115522Z
+DTSTART;TZID=America/New_York:20261210T174500
+DURATION:PT2H
+SUMMARY:Public hearing: Francestown Budget / CIP
+LOCATION:Francestown\, NH
+URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_12102026-40
+ 7
+DESCRIPTION:Agenda: Budget & Advisory Committee Meeting 12.10.2026\nhttps:/
+ /www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_12102026-407\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:804b2b5f27fce0b8b389@granite-docket
 DTSTAMP:20261206T115509Z
 DTSTART;TZID=America/New_York:20261210T190000
@@ -593,5 +610,18 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment 12.10.2026\nhttps://www.fran
  cestownnh.org/AgendaCenter/ViewFile/Agenda/_12102026-403\n\nFrom the town'
  s posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9510da83093119eb533e@granite-docket
+DTSTAMP:20261212T115532Z
+DTSTART;TZID=America/New_York:20261214T173000
+DURATION:PT2H
+SUMMARY:Francestown Select board / council
+LOCATION:Francestown\, NH
+URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_12142026-40
+ 8
+DESCRIPTION:Agenda: Select Board Meeting 12.14.2026\nhttps://www.francestow
+ nnh.org/AgendaCenter/ViewFile/Agenda/_12142026-408\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

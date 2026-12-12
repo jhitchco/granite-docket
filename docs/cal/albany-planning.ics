@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d933515bc934e0250efc@granite-docket
-DTSTAMP:20261123T100133Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Albany Planning board
-LOCATION:Albany\, NH
-URL:https://albanynh.org/wp-content/2026/11/APB-20261012-Minutes-Approved.p
- df
-DESCRIPTION:Minutes: 2026 Minutes APB 20261012 Minutes Approved APB 2026091
- 4 Minutes Approved APB 20260810 Minutes Approv\nhttps://albanynh.org/wp-co
- ntent/2026/11/APB-20261012-Minutes-Approved.pdf\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:05a22d036138a3769505@granite-docket
 DTSTAMP:20261103T124017Z
 DTSTART;TZID=America/New_York:20261109T180000

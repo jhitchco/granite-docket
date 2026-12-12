@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6993febb3da3ec2ddfae@granite-docket
-DTSTAMP:20261103T113546Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Chichester RAC 10-12-2026 Agenda
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1012
- 2026-165
-DESCRIPTION:Agenda: RAC 10-12-2026 Agenda\nhttps://www.chichesternh.org/Age
- ndaCenter/ViewFile/ArchivedAgenda/_10122026-165\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:772df567b01e35c900fb@granite-docket
-DTSTAMP:20261103T112820Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Road Advisory Committee Agenda Oct 12\, 2026 Road Adviso
- ry Committee
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10122026-261
-DESCRIPTION:Agenda: Road Advisory Committee Agenda Oct 12\, 2026 Road Advis
- ory Committee\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_
- 10122026-261\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:016801bc79f3f05cef5a@granite-docket
 DTSTAMP:20261103T113618Z
 DTSTART;TZID=America/New_York:20261013T180000

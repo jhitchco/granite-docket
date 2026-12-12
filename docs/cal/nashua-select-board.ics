@@ -366,4 +366,20 @@ DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-12-15 Mayor's Opio
  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:b730e9b969a91f26e2f7@granite-docket
+DTSTAMP:20261212T115255Z
+DTSTART;TZID=America/New_York:20261222T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15271,plainText=false)
+DESCRIPTION:Notice: Board of Aldermen Notice 2026-12-22 Special Board of Al
+ dermen - Public Hearing R-26-082 -12/22/26 No\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15271\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

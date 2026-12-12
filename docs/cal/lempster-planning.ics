@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4523471c74380335c28c@granite-docket
-DTSTAMP:20261123T095633Z
-DTSTART;TZID=America/New_York:20261012T190000
-DURATION:PT2H
-SUMMARY:Lempster Planning board
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/PB.2026-10-12.Agenda.
- pdf
-DESCRIPTION:Agenda: PB Agenda 10/12/2026\nhttps://lempsternh.org/wp-content
- /uploads/2026/10/PB.2026-10-12.Agenda.pdf\n\nMinutes: PB Draft Minutes 10/
- 12/2026\nhttps://lempsternh.org/wp-content/uploads/2026/11/PB.2026-10-12.D
- raftMinutes.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8759adcd33f72b6336e9@granite-docket
 DTSTAMP:20261123T095629Z
 DTSTART;TZID=America/New_York:20261109T190000

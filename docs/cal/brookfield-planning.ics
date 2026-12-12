@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c1a1b8ad2960e27dbc1c@granite-docket
-DTSTAMP:20261123T100424Z
-DTSTART;TZID=America/New_York:20261012T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Brookfield Planning board
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10122026-153
-DESCRIPTION:Agenda: Planning Board Agenda 10-12-2026\nhttps://www.brookfiel
- dnh.gov/AgendaCenter/ViewFile/Agenda/_10122026-153\n\nAgenda: Planning Boa
- rd Agenda 10-12-2026\nhttps://www.brookfieldnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10122026-46\n\nMinutes: Oct 12\, 2026 — Amended Oct 7\, 2
- 026 4:58 PM Planning Board Agenda 10-12-2026\nhttps://www.brookfieldnh.gov
- /AgendaCenter/ViewFile/Minutes/_10122026-153\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:308008724ed58a5bd6a7@granite-docket
 DTSTAMP:20261103T125030Z
 DTSTART;VALUE=DATE:20261026
@@ -71,6 +54,19 @@ URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-158
 DESCRIPTION:Agenda: Planning Board Agenda 11-9-2026\nhttps://www.brookfield
  nh.gov/AgendaCenter/ViewFile/Agenda/_11092026-158\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:fe767f0e0ac39bd2bf0e@granite-docket
+DTSTAMP:20261212T115556Z
+DTSTART;TZID=America/New_York:20261214T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Brookfield Planning board
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-184
+DESCRIPTION:Agenda: Planning Board Agenda 12-14-2026\nhttps://www.brookfiel
+ dnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-184\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

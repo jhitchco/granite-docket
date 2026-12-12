@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03fcd0a2914d9a429604@granite-docket
-DTSTAMP:20261130T090416Z
-DTSTART;TZID=America/New_York:20261012T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Housing Revolving Fund Committee Notice 2026
- -10-12 HRF Meeting Notice
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14787,plainText=false)
-DESCRIPTION:Notice: Housing Revolving Fund Committee Notice 2026-10-12 HRF 
- Meeting Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=14787\,plainText=false)\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:eb42acbb790d49dc9627@granite-docket
-DTSTAMP:20261130T090406Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Housing Revolving Fund Committee Minutes 2026-10-12 HRF Meet
- ing Minute
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15008,plainText=false)
-DESCRIPTION:Minutes: Housing Revolving Fund Committee Minutes 2026-10-12 HR
- F Meeting Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeet
- ingFileStream(fileId=15008\,plainText=false)\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:103d09876d24bccc1e58@granite-docket
 DTSTAMP:20261130T090257Z
 DTSTART;TZID=America/New_York:20261013T193000
@@ -3135,7 +3103,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f5d4d84bfead446db0c4@granite-docket
-DTSTAMP:20261130T082525Z
+DTSTAMP:20261212T115414Z
 DTSTART;TZID=America/New_York:20261208T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Zoning / ZBA
@@ -3146,8 +3114,11 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 2026-12-08 agenda\nht
  tps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=
  15127\,plainText=false)\n\nNotice: Zoning Board of Adjustment Notice 2026-
  12-08 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
- gFileStream(fileId=15081\,plainText=false)\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ gFileStream(fileId=15081\,plainText=false)\n\nMinutes: Zoning Board of Adj
+ ustment Minutes 2026-12-08 DRAFT MINUTES\nhttps://nashuanh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=15272\,plainText=false)\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3248,6 +3219,23 @@ DESCRIPTION:Notice: Business & Industrial Development Authority Notice 2026
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:da6282cdd0012ad74317@granite-docket
+DTSTAMP:20261212T115355Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Nashua Public Library Board of Trustees Minutes 2026-12-09 N
+ ahsua Libr
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15280,plainText=false)
+DESCRIPTION:Minutes: Nashua Public Library Board of Trustees Minutes 2026-1
+ 2-09 Nahsua Library Board of Trustees 12092026\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15280\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:046d7578c5ecfe249905@granite-docket
 DTSTAMP:20261208T115106Z
 DTSTART;TZID=America/New_York:20261210T130000
@@ -3280,6 +3268,23 @@ DESCRIPTION:Agenda: Homeless Services Gap Analysis Committee Agenda 2026-12
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15256\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d0ab1246f3cdd0d656c6@granite-docket
+DTSTAMP:20261212T115344Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Homeless Services Gap Analysis Committee Minutes 2026-12-10 
+ Homeless S
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15266,plainText=false)
+DESCRIPTION:Minutes: Homeless Services Gap Analysis Committee Minutes 2026-
+ 12-10 Homeless Services Gap Analysis Committee\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15266\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1714f16697ec2af76716@granite-docket
@@ -3397,6 +3402,57 @@ DESCRIPTION:Notice: Board of Public Works Notice 2026-12-17 BPW December Me
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:ad444b6094c9a6195b5b@granite-docket
+DTSTAMP:20261212T115334Z
+DTSTART;TZID=America/New_York:20261217T130000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Homeless Services Gap Analysis Committee Not
+ ice 2026-12-17 Homeless Se
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15268,plainText=false)
+DESCRIPTION:Notice: Homeless Services Gap Analysis Committee Notice 2026-12
+ -17 Homeless Services Gap Analysis Committee \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15268\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2a882e19fc808a89bf27@granite-docket
+DTSTAMP:20261212T115314Z
+DTSTART;TZID=America/New_York:20261218T080000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Pennichuck Corporation Notice 2026-12-18 Pen
+ nichuck Nominating and Gov
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15269,plainText=false)
+DESCRIPTION:Notice: Pennichuck Corporation Notice 2026-12-18 Pennichuck Nom
+ inating and Governance Committee Meeting - 12\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15269\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4f51d96c871547ca2534@granite-docket
+DTSTAMP:20261212T115305Z
+DTSTART;TZID=America/New_York:20261218T083000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Pennichuck Corporation Notice 2026-12-18 Pen
+ nichuck Corporation Board 
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15270,plainText=false)
+DESCRIPTION:Notice: Pennichuck Corporation Notice 2026-12-18 Pennichuck Cor
+ poration Board of Director Meeting - 12/18/26\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15270\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7d1e13723bc5fc20198d@granite-docket
 DTSTAMP:20261208T115056Z
 DTSTART;TZID=America/New_York:20261218T083000
@@ -3443,6 +3499,22 @@ DESCRIPTION:Notice: Boards & Committees Notice 2026-12-22 NAC QR subcom mtg
   122226 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
  FileStream(fileId=15250\,plainText=false)\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b730e9b969a91f26e2f7@granite-docket
+DTSTAMP:20261212T115255Z
+DTSTART;TZID=America/New_York:20261222T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15271,plainText=false)
+DESCRIPTION:Notice: Board of Aldermen Notice 2026-12-22 Special Board of Al
+ dermen - Public Hearing R-26-082 -12/22/26 No\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15271\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

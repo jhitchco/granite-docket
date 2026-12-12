@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31a9cfa5e81bf15f7453@granite-docket
-DTSTAMP:20261103T141330Z
-DTSTART;TZID=America/New_York:20261012T190000
-DURATION:PT2H
-SUMMARY:Bow Select board / council
-LOCATION:Bow\, NH
-URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10122026-2787
-DESCRIPTION:Agenda: Bow Conservation Commission Agenda\nhttp://bownh.gov/Ag
- endaCenter/ViewFile/Agenda/_10122026-2787\n\nAgenda: Bow Conservation Comm
- ission Site Walk Public Notice\nhttp://bownh.gov/AgendaCenter/ViewFile/Age
- nda/_10122026-2788\n\nMinutes: Oct 12\, 2026 Bow Conservation Commission A
- genda\nhttp://bownh.gov/AgendaCenter/ViewFile/Minutes/_10122026-2787\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:25200a5aadbc57803118@granite-docket
 DTSTAMP:20261116T094008Z
 DTSTART;TZID=America/New_York:20261013T170000
@@ -336,6 +320,22 @@ DESCRIPTION:Agenda: Notice of Public Hearing\nhttp://bownh.gov/AgendaCenter
  /ViewFile/Agenda/_12142026-2816\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bb248b97df45f752fcf0@granite-docket
+DTSTAMP:20261212T114329Z
+DTSTART;TZID=America/New_York:20261215T170000
+DURATION:PT2H
+SUMMARY:Bow Select board / council
+LOCATION:Bow\, NH
+URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2820
+DESCRIPTION:Agenda: PDF\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_121
+ 52026-2820\n\nAgenda: Board of Selectmen December 15\, 2026\, Meeting\nhtt
+ p://bownh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-2706\n\nAgend
+ a: Packet\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2820?pa
+ cket=true\n\nAgenda: Packet\nhttp://bownh.gov/AgendaCenter/ViewFile/Archiv
+ edAgenda/_12152026-2706?packet=true\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7f1300cb8a3b1651ae71@granite-docket

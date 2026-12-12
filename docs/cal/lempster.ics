@@ -27,52 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4523471c74380335c28c@granite-docket
-DTSTAMP:20261123T095633Z
-DTSTART;TZID=America/New_York:20261012T190000
-DURATION:PT2H
-SUMMARY:Lempster Planning board
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/PB.2026-10-12.Agenda.
- pdf
-DESCRIPTION:Agenda: PB Agenda 10/12/2026\nhttps://lempsternh.org/wp-content
- /uploads/2026/10/PB.2026-10-12.Agenda.pdf\n\nMinutes: PB Draft Minutes 10/
- 12/2026\nhttps://lempsternh.org/wp-content/uploads/2026/11/PB.2026-10-12.D
- raftMinutes.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d35f6a0c3ca0cd3a496e@granite-docket
-DTSTAMP:20261123T095832Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Lempster Budget / CIP
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/Library.2026-10-12.Dr
- aftMinutes.pdf
-DESCRIPTION:Minutes: October 12\, 2026\nhttps://lempsternh.org/wp-content/u
- ploads/2026/10/Library.2026-10-12.DraftMinutes.pdf\n\nMinutes: October 12\
- , 2026\nhttps://lempsternh.org/wp-content/uploads/2026/11/Library.2026-10-
- 12.ApprovedMinutes.pdf\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:edd830ffb8a38e2f3114@granite-docket
-DTSTAMP:20261103T122556Z
-DTSTART;VALUE=DATE:20261012
-DTEND;VALUE=DATE:20261013
-TRANSP:TRANSPARENT
-SUMMARY:Lempster October 12\, 2026 Library Director’s Report
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/Library.Director.Repo
- rt.2026-10-12.pdf
-DESCRIPTION:Minutes: October 12\, 2026 Library Director’s Report\nhttps:/
- /lempsternh.org/wp-content/uploads/2026/10/Library.Director.Report.2026-10
- -12.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8e65c4622a577d50cc26@granite-docket
 DTSTAMP:20261123T095625Z
 DTSTART;TZID=America/New_York:20261013T183000

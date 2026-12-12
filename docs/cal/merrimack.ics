@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d2bdd7f2b6d2d6c09b37@granite-docket
-DTSTAMP:20261103T094453Z
-DTSTART;TZID=America/New_York:20261012T183000
-DURATION:PT2H
-SUMMARY:Merrimack Conservation commission
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10122
- 026-232
-DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10122026-232\n\
- nOther: 2026 Conservation Commission Rules of Procedure\nhttps://www.merri
- macknh.gov/889/2026-Conservation-Commission-Rules-of-Pr\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fee56e18bd32618836c3@granite-docket
-DTSTAMP:20261116T071056Z
-DTSTART;TZID=America/New_York:20261012T183000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10122026-373
-DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10122026-373\n\nMinutes
- : Oct 12\, 2026 Conservation Commission Regular Meeting Agenda\nhttps://ww
- w.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_10122026-373\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:1b37e354ed88951ba691@granite-docket
 DTSTAMP:20261130T071925Z
 DTSTART;VALUE=DATE:20261016
@@ -620,6 +590,22 @@ DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
   Conservation Commission Regular Meeting Agenda\nhttps://www.merrimacknh.g
  ov/AgendaCenter/ViewFile/ArchivedAgenda/_12142026-290\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0c1af63a291207ee2e20@granite-docket
+DTSTAMP:20261212T105313Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Merrimack /DocumentCenter/View/9176/December-2026-Supervisor-of-the
+ -Checklist-Se
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/DocumentCenter/View/9176/December-2026-Supe
+ rvisor-of-the-Checklist-Session
+DESCRIPTION:Other: /DocumentCenter/View/9176/December-2026-Supervisor-of-th
+ e-Checklist-Session\nhttps://www.merrimacknh.gov/DocumentCenter/View/9176/
+ December-2026-Supervisor-of-the-Checklist-Session\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2126da24e9cfb7408922@granite-docket

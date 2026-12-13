@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6d8e8e62f0dd0f9c1864@granite-docket
-DTSTAMP:20261109T072022Z
-DTSTART;TZID=America/New_York:20261013T185000
-DURATION:PT2H
-SUMMARY:Public hearing: Exeter Select board / council
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10132026-450
-DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://www.exeternh.gov/A
- gendaCenter/ViewFile/Agenda/_10132026-450\n\nAgenda: Select Board Meeting 
- Agenda\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_101
- 32026-282\n\nMinutes: Oct 13\, 2026 Select Board Meeting Agenda\nhttps://w
- ww.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10132026-450\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:bdacbf801d2aaad3340c@granite-docket
 DTSTAMP:20261207T073254Z
 DTSTART;VALUE=DATE:20261015

@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8e65c4622a577d50cc26@granite-docket
-DTSTAMP:20261123T095625Z
-DTSTART;TZID=America/New_York:20261013T183000
-DURATION:PT2H
-SUMMARY:Lempster Select board / council
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/BOS.2026-10-13.Agenda
- .pdf
-DESCRIPTION:Agenda: BOS Agenda 10/13/2026\nhttps://lempsternh.org/wp-conten
- t/uploads/2026/10/BOS.2026-10-13.Agenda.pdf\n\nMinutes: BOS Draft Minutes 
- 10/13/2026\nhttps://lempsternh.org/wp-content/uploads/2026/10/BOS.2026-10-
- 13.draftminutes.pdf\n\nMinutes: BOS Approved Minutes 10/13/2026\nhttps://l
- empsternh.org/wp-content/uploads/2026/11/BOS.2026-10-13.ApprovedMinutes.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2f7eae586274026f42f9@granite-docket
 DTSTAMP:20261103T122307Z
 DTSTART;VALUE=DATE:20261027

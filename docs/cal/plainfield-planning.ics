@@ -52,14 +52,28 @@ DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
 END:VEVENT
 BEGIN:VEVENT
 UID:a8f00a7578556ce14ef3@granite-docket
-DTSTAMP:20261103T113445Z
+DTSTAMP:20261213T115514Z
 DTSTART;TZID=America/New_York:20261116T190000
 DURATION:PT2H
 SUMMARY:Plainfield Planning board
 LOCATION:Plainfield\, NH
 URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13412
 DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
- pe=agendaDoc&docid=13412\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ pe=agendaDoc&docid=13412\n\nMinutes: Minutes\nhttps://www.plainfieldnh.gov
+ /docview.aspx?doctype=minuteDoc&docid=13412\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2ca42432bdf776e57eb0@granite-docket
+DTSTAMP:20261213T115510Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Plainfield Planning board
+LOCATION:Plainfield\, NH
+URL:https://www.plainfieldnh.gov/docview.aspx?doctype=minuteDoc&docid=13430
+DESCRIPTION:Minutes: Minutes\nhttps://www.plainfieldnh.gov/docview.aspx?doc
+ type=minuteDoc&docid=13430\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

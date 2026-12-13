@@ -27,58 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03baa36046ff0503e5be@granite-docket
-DTSTAMP:20261103T113853Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Packet
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10132026-78?
- packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.eknh.org/AgendaCenter/ViewFile/Arch
- ivedAgenda/_10132026-78?packet=true\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2b49e4ebbb00111af867@granite-docket
-DTSTAMP:20261103T113853Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Trustees of the Trust Fund Meeting Agenda
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10132026-78
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting Agenda\nhttps://www.
- eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10132026-78\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7223a978e40b8c771856@granite-docket
-DTSTAMP:20261103T113608Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Select board / council
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/Agenda/_10132026-123
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting Agenda\nhttps://www.
- eknh.org/AgendaCenter/ViewFile/Agenda/_10132026-123\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7f2c073aa642d45dc5c6@granite-docket
-DTSTAMP:20261103T113854Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:East Kingston Planning board
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10132026-77
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting Agenda\nhttps://www.
- eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10132026-77\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:462aa26d276b10bf36b3@granite-docket
 DTSTAMP:20261103T113620Z
 DTSTART;TZID=America/New_York:20261014T183000

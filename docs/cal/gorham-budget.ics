@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Gorham Budget / CIP
+X-WR-CALDESC:Budget / CIP meetings in Gorham\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:182a590e2fb422d1e2f9@granite-docket
+DTSTAMP:20261213T115250Z
+DTSTART;TZID=America/New_York:20261209T090000
+DURATION:PT2H
+SUMMARY:Gorham Budget / CIP
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/307/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 07/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/307/pdf_packet/get_agenda_document_link\n\nMinutes:
+  Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas/307/minutes/get_ag
+ enda_document_link\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+END:VCALENDAR

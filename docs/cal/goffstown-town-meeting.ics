@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5eb9726c566afe84912f@granite-docket
-DTSTAMP:20261103T135229Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Goffstown Town meeting / warrant
-LOCATION:Goffstown\, NH
-URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-1585
-DESCRIPTION:Agenda: Sewer Commission Agenda Oct 13\, 2026 Sewer Commission 
- Regular Monthly Meeting\nhttps://goffstownnh.gov/AgendaCenter/ViewFile/Age
- nda/_10132026-1585\n\nMinutes: Oct 13\, 2026 Sewer Commission Regular Mont
- hly Meeting\nhttps://goffstownnh.gov/AgendaCenter/ViewFile/ArchivedMinutes
- /_10132026-1498\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:63beb83136432e56ac0b@granite-docket
 DTSTAMP:20261116T070935Z
 DTSTART;TZID=America/New_York:20261102T180000

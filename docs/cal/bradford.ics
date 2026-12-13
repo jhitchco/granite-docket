@@ -27,61 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:00a4f1f900d36a9340af@granite-docket
-DTSTAMP:20261103T120659Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Bradford Packet PDF
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/417/pdf_packet/get_agenda_d
- ocument_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /417/pdf_packet/get_agenda_document_link\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:848b7e78335fe1f2845b@granite-docket
-DTSTAMP:20261103T120701Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Bradford Select board / council
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/415/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/415/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:aaf537a61d26bc536ac8@granite-docket
-DTSTAMP:20261103T120702Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Bradford Energy committee
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/413/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/413/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:c28bea5114fa17b12e9a@granite-docket
-DTSTAMP:20261103T120603Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Bradford Agenda PDF
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/417/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /417/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e87915b0e1cf527a29fe@granite-docket
 DTSTAMP:20261103T120700Z
 DTSTART;TZID=America/New_York:20261014T190000

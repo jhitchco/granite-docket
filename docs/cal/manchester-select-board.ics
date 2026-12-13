@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3cb3158edf1b406fb530@granite-docket
-DTSTAMP:20261109T072627Z
-DTSTART;TZID=America/New_York:20261013T170000
-DURATION:PT2H
-SUMMARY:Manchester Select board / council
-LOCATION:Manchester\, NH
-URL:https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
- m(fileId=5308,plainText=false)
-DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-10-13 10-13-26 
- JSB\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
- eam(fileId=5308\,plainText=false)\n\nMinutes: Board of Mayor and Aldermen 
- Minutes 2026-10-13 10-13-26 JSB MIN\nhttps://manchesternh.api.civicclerk.c
- om/v1/Meetings/GetMeetingFileStream(fileId=5363\,plainText=false)\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
 UID:a3b6d77b4e71da903db7@granite-docket
 DTSTAMP:20261123T072756Z
 DTSTART;TZID=America/New_York:20261020T190000

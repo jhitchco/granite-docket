@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b971d317c55c3c8a883e@granite-docket
-DTSTAMP:20261123T095523Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Orford Planning board
-LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/planningboard/2026/10-13-2026%20Orf
- ord%20Planning%20Board%20Meeting%20Minutes.pdf
-DESCRIPTION:Minutes: 10-13-2026 Orford Planning Board Meeting Minutes.pdf\n
- https://orfordnh.us/wp-content/docs/planningboard/2026/10-13-2026%20Orford
- %20Planning%20Board%20Meeting%20Minutes.pdf\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0aa886d14eebc6f2d1b8@granite-docket
 DTSTAMP:20261103T121922Z
 DTSTART;VALUE=DATE:20261014

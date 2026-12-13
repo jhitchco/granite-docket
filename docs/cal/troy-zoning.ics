@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:889200c202de5cc6c011@granite-docket
-DTSTAMP:20261103T121816Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Troy Zoning / ZBA
-LOCATION:Troy\, NH
-URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
- 5B4%7D/uploads/10.13.2026_ZBA_Age.pdf
-DESCRIPTION:Agenda: Zoning Board Meeting Agenda10.13.2026\nhttps://troy.nh.
- gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/10.1
- 3.2026_ZBA_Age.pdf\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:32ba851f802e2b62323e@granite-docket
 DTSTAMP:20261103T115905Z
 DTSTART;TZID=America/New_York:20261015T180000

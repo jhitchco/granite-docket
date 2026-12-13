@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:064e7898966eb0630249@granite-docket
-DTSTAMP:20261116T085725Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:Newton Planning board
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10132026-246
-DESCRIPTION:Agenda: Planning Board Agenda Oct 13\, 2026 Planning Board Agen
- da\nhttps://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10132026-246\n
- \nMinutes: Planning Board Minutes Oct 13\, 2026 Planning Board Agenda\nhtt
- ps://www.newton-nh.gov/AgendaCenter/ViewFile/Minutes/_10132026-246\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:30b8510a21abc2a4ad38@granite-docket
 DTSTAMP:20261103T104736Z
 DTSTART;TZID=America/New_York:20261014T183000

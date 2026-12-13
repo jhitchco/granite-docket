@@ -27,46 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:63ea615fd2e66f3bdedf@granite-docket
-DTSTAMP:20261103T110715Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Boscawen Budget / CIP
-LOCATION:Boscawen\, NH
-URL:https://boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10132026-344
-DESCRIPTION:Agenda: Public Safety Advisory Committee (PDF)\nhttps://boscawe
- nnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-344\n\nMinutes: Oct 13\, 20
- 26 Public Safety Advisory Committee (PDF)\nhttps://boscawennh.gov/AgendaCe
- nter/ViewFile/Minutes/_10132026-344\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a3427e57c54313163ab3@granite-docket
-DTSTAMP:20261103T114321Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Boscawen Public Safety Advisory Committee (PDF)
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10132026-344
-DESCRIPTION:Agenda: Public Safety Advisory Committee (PDF)\nhttps://www.bos
- cawennh.gov/AgendaCenter/ViewFile/Agenda/_10132026-344\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b3b98e696b667b898abd@granite-docket
-DTSTAMP:20261103T114322Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Boscawen Oct 13\, 2026 Public Safety Advisory Committee (PDF)
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10132026-344
-DESCRIPTION:Minutes: Oct 13\, 2026 Public Safety Advisory Committee (PDF)\n
- https://www.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10132026-344\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4d754d308c2da4fd2210@granite-docket
 DTSTAMP:20261103T114450Z
 DTSTART;VALUE=DATE:20261014

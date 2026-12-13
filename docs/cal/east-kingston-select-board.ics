@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7223a978e40b8c771856@granite-docket
-DTSTAMP:20261103T113608Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Select board / council
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/Agenda/_10132026-123
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting Agenda\nhttps://www.
- eknh.org/AgendaCenter/ViewFile/Agenda/_10132026-123\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:462aa26d276b10bf36b3@granite-docket
 DTSTAMP:20261103T113620Z
 DTSTART;TZID=America/New_York:20261014T183000

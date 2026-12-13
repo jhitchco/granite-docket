@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bc95f991b48b634cc323@granite-docket
-DTSTAMP:20261103T112810Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:Public hearing: New Durham Zoning / ZBA
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/705/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/705/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/705/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8263541eb648b42ac923@granite-docket
 DTSTAMP:20261109T101015Z
 DTSTART;TZID=America/New_York:20261110T190000
@@ -56,6 +40,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:32462e753e00c74390d2@granite-docket
+DTSTAMP:20261213T115255Z
+DTSTART;TZID=America/New_York:20261202T120000
+DURATION:PT2H
+SUMMARY:New Durham Zoning / ZBA
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/785/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/785/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/785/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:100900c22680aec0fb90@granite-docket

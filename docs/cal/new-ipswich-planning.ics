@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:21a3ccb3099d2c724a51@granite-docket
-DTSTAMP:20261103T105257Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:Public hearing: New Ipswich Planning board
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/425/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/425/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/425/pdf_packet/get_agenda_document_link\n
- \nMinutes: Minutes 'PB' Agenda Show Home Agenda Read the full agenda Agend
- a PDF Packet Planning Board Wednesday\nhttps://towncloud-core-prod.s3.us-w
- est-2.amazonaws.com/uploads/new-ipswich-nh/meetings/item_attachment/attach
- ment/319/Planning_Board_meeting_minutes_10-13-2026_DRAFT.docx\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c7c817736af0097c96ba@granite-docket
 DTSTAMP:20261103T105303Z
 DTSTART;TZID=America/New_York:20261021T190000

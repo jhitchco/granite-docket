@@ -27,48 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c9fdea3623a93232674@granite-docket
-DTSTAMP:20261207T100224Z
-DTSTART;TZID=America/New_York:20261013T130000
-DURATION:PT2H
-SUMMARY:Moultonborough Budget / CIP
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-108
- 4
-DESCRIPTION:Agenda: CIPC Meeting 10.13.26\nhttps://moultonboroughnh.gov/Age
- ndaCenter/ViewFile/Agenda/_10132026-1084\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7125a2be4ba16deca759@granite-docket
-DTSTAMP:20261207T100234Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Moultonborough Planning board
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-10
- 84
-DESCRIPTION:Minutes: Oct 13\, 2026 CIPC Meeting 10.13.26\nhttps://moultonbo
- roughnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-1084\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:bf60ae539f0216aca164@granite-docket
-DTSTAMP:20261130T192454Z
-DTSTART;TZID=America/New_York:20261013T130000
-DURATION:PT2H
-SUMMARY:Moultonborough Select board / council
-LOCATION:Moultonborough\, NH
-URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10132026
- -1084
-DESCRIPTION:Agenda: CIPC Meeting 10.13.26\nhttps://www.moultonboroughnh.gov
- /AgendaCenter/ViewFile/Agenda/_10132026-1084\n\nMinutes: Oct 13\, 2026 CIP
- C Meeting 10.13.26\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewFile
- /Minutes/_10132026-1084\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2665bba7327410ef0145@granite-docket
 DTSTAMP:20261207T100944Z
 DTSTART;TZID=America/New_York:20261014T190000

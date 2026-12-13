@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2fc05dbae5ef009bbcbe@granite-docket
-DTSTAMP:20261103T114709Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:Canterbury Planning board
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/10/2026-10-13-Plan
- ning-Board-Agenda-1.pdf
-DESCRIPTION:Agenda: 2026-10-13-Planning-Board-Agenda-1.pdf\nhttps://www.can
- terburynh.gov/wp-content/uploads/2026/10/2026-10-13-Planning-Board-Agenda-
- 1.pdf\n\nMinutes: 2026-10-13-Planning-Board-Minutes-DRAFT.pdf\nhttps://www
- .canterburynh.gov/wp-content/uploads/2026/10/2026-10-13-Planning-Board-Min
- utes-DRAFT.pdf\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bfa62f1d17d3887f033c@granite-docket
 DTSTAMP:20261103T131503Z
 DTSTART;TZID=America/New_York:20261020T190000

@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a37bfe795b137184ceaf@granite-docket
-DTSTAMP:20261130T214319Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Lee Select board / council
-LOCATION:Lee\, NH
-URL:inbox://Lee/Select-Board__2026-10-13__Select-Board-Minutes.pdf
-DESCRIPTION:Minutes: Select-Board__2026-10-13__Select-Board-Minutes\ninbox:
- //Lee/Select-Board__2026-10-13__Select-Board-Minutes.pdf\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0aa7ad03dad8d861c468@granite-docket
 DTSTAMP:20261130T214319Z
 DTSTART;VALUE=DATE:20261014

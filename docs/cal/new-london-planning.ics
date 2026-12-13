@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:142403e3824b0399827d@granite-docket
-DTSTAMP:20261103T114659Z
-DTSTART;TZID=America/New_York:20261013T183000
-DURATION:PT2H
-SUMMARY:Public hearing: New London Planning board
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/10-13-2026_PB_Agenda.pdf
-DESCRIPTION:Agenda: Planning Board Meeting Agenda: October 13\, 2026\nhttps
- ://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549
- %7D/uploads/10-13-2026_PB_Agenda.pdf\n\nNotice: 10-13-2026 PB Public Heari
- ng Notice\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-9
- 5D7-E1EECBB7F549%7D/uploads/10-13-2026_PB_Public_Hearing_Notice.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:110fbde5a4c77ce18b7f@granite-docket
 DTSTAMP:20261103T115842Z
 DTSTART;VALUE=DATE:20261021

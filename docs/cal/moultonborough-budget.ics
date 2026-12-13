@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c9fdea3623a93232674@granite-docket
-DTSTAMP:20261207T100224Z
-DTSTART;TZID=America/New_York:20261013T130000
-DURATION:PT2H
-SUMMARY:Moultonborough Budget / CIP
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-108
- 4
-DESCRIPTION:Agenda: CIPC Meeting 10.13.26\nhttps://moultonboroughnh.gov/Age
- ndaCenter/ViewFile/Agenda/_10132026-1084\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b5e3476c5d5bf9776641@granite-docket
 DTSTAMP:20261207T101714Z
 DTSTART;TZID=America/New_York:20261020T130000

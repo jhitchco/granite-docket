@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5fe5b44605cf4be426c7@granite-docket
-DTSTAMP:20261103T112506Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Gorham Select board / council
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/246/minutes/get_agenda_docume
- nt_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
- /246/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:03e7260f8736858b8adb@granite-docket
 DTSTAMP:20261103T112528Z
 DTSTART;VALUE=DATE:20261014
@@ -477,6 +463,21 @@ DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
  a Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:a6d309cb956791fba962@granite-docket
+DTSTAMP:20261213T115251Z
+DTSTART;TZID=America/New_York:20261208T150000
+DURATION:PT2H
+SUMMARY:Gorham Packet PDF
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/305/pdf_packet/get_agenda_doc
+ ument_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 05/pdf_packet/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://town
+ cloud.io/go/gorham-nh/agendas/304/pdf_packet/get_agenda_document_link\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d00f3016c3d381331d2d@granite-docket
 DTSTAMP:20261208T114421Z
 DTSTART;TZID=America/New_York:20261208T130000
@@ -488,6 +489,109 @@ URL:https://towncloud.io/go/gorham-nh/agendas/303/PDF/get_agenda_document_l
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
  03/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
  o/go/gorham-nh/agendas/303/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:d13995cdd4cdd7ea4e84@granite-docket
+DTSTAMP:20261213T115252Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Gorham Minutes PDF
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/296/minutes/get_agenda_docume
+ nt_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
+ /296/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ee1474b70e783dd027b4@granite-docket
+DTSTAMP:20261213T115248Z
+DTSTART;TZID=America/New_York:20261208T150000
+DURATION:PT2H
+SUMMARY:Gorham Agenda PDF
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/305/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 05/PDF/get_agenda_document_link\n\nAgenda: Agenda PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/304/PDF/get_agenda_document_link\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:182a590e2fb422d1e2f9@granite-docket
+DTSTAMP:20261213T115250Z
+DTSTART;TZID=America/New_York:20261209T090000
+DURATION:PT2H
+SUMMARY:Gorham Budget / CIP
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/307/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 07/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/307/pdf_packet/get_agenda_document_link\n\nMinutes:
+  Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas/307/minutes/get_ag
+ enda_document_link\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2a5de3a0bbec54004362@granite-docket
+DTSTAMP:20261213T115250Z
+DTSTART;TZID=America/New_York:20261209T183000
+DURATION:PT2H
+SUMMARY:Gorham Planning board
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/306/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 06/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/306/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:b3be680b65f5517c15a8@granite-docket
+DTSTAMP:20261213T115251Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Gorham Select board / council
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/308/minutes/get_agenda_docume
+ nt_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
+ /308/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2be6709c44231dd7fc91@granite-docket
+DTSTAMP:20261213T115250Z
+DTSTART;TZID=America/New_York:20261211T183000
+DURATION:PT2H
+SUMMARY:Gorham Select board / council
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/309/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 09/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/309/pdf_packet/get_agenda_document_link\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:c01ef501041a298218cb@granite-docket
+DTSTAMP:20261213T115251Z
+DTSTART;TZID=America/New_York:20261214T173000
+DURATION:PT2H
+SUMMARY:Gorham Select board / council
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/308/PDF/get_agenda_document_l
+ ink
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
+ 08/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
+ o/go/gorham-nh/agendas/308/pdf_packet/get_agenda_document_link\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
 END:VEVENT

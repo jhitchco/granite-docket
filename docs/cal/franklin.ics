@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a11f641dd33c582a5f6b@granite-docket
-DTSTAMP:20261103T104912Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Franklin Town meeting / warrant
-LOCATION:Franklin\, NH
-URL:https://www.franklinnh.gov/DocumentCenter/View/3114
-DESCRIPTION:Notice: ​Click to Open​ · 10/13/2026 City Council Special 
- Meeting Notice and Public Hearings on Resolutions \nhttps://www.franklinnh
- .gov/DocumentCenter/View/3114\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:cb408b91bf06c453ae33@granite-docket
-DTSTAMP:20261116T084335Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Franklin Select board / council
-LOCATION:Franklin\, NH
-URL:https://franklinnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-199
-DESCRIPTION:Agenda: Special City Council Meeting: Packet\nhttps://franklinn
- h.gov/AgendaCenter/ViewFile/Agenda/_10132026-199\n\nMinutes: Oct 13\, 2026
-  Special City Council Meeting: Packet\nhttps://franklinnh.gov/AgendaCenter
- /ViewFile/Minutes/_10132026-199\n\nMinutes: City Council Minutes 2026-10-1
- 3 2026-10-13_CC_Minutes-Approved\nhttps://franklinnh.api.civicclerk.com/v1
- /Meetings/GetMeetingFileStream(fileId=409\,plainText=false)\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b959105bc115dd12f09b@granite-docket
 DTSTAMP:20261103T104911Z
 DTSTART;TZID=America/New_York:20261014T183000

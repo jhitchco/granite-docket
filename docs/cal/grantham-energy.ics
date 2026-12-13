@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:796d1aee2d2fd845bfcc@granite-docket
-DTSTAMP:20261103T113442Z
-DTSTART;TZID=America/New_York:20261013T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Grantham Energy committee
-LOCATION:Grantham\, NH
-URL:https://granthamnh.gov/uploads/dm/13090/GECAgenda_Oct13_2026.txt
-DESCRIPTION:Agenda: GECAgenda Oct13\, 2026.txt\nhttps://granthamnh.gov/uplo
- ads/dm/13090/GECAgenda_Oct13_2026.txt\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5dde33a539850384ebe4@granite-docket
 DTSTAMP:20261109T095733Z
 DTSTART;TZID=America/New_York:20261110T190000

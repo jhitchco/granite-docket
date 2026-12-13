@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3fefa95bf6b940b8e183@granite-docket
-DTSTAMP:20261103T104431Z
-DTSTART;TZID=America/New_York:20261013T193000
-DURATION:PT2H
-SUMMARY:New Ipswich Conservation commission
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/417/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/417/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/417/pdf_packet/get_agenda_document_link\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f72a65832d110a2f89a9@granite-docket
 DTSTAMP:20261123T084107Z
 DTSTART;TZID=America/New_York:20261116T193000

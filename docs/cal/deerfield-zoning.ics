@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1ddf1aae3b53acbbafe4@granite-docket
-DTSTAMP:20261103T104745Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Deerfield Zoning / ZBA
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10132026-423
-DESCRIPTION:Agenda: Zoning Board of Appeals Agenda\nhttps://deerfieldnh.gov
- /AgendaCenter/ViewFile/Agenda/_10132026-423\n\nMinutes: Oct 13\, 2026 Zoni
- ng Board of Appeals Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/
- Minutes/_10132026-423\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b879504916fbb2d5835b@granite-docket
 DTSTAMP:20261109T085156Z
 DTSTART;TZID=America/New_York:20261027T190000

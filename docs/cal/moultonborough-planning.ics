@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7125a2be4ba16deca759@granite-docket
-DTSTAMP:20261207T100234Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Moultonborough Planning board
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-10
- 84
-DESCRIPTION:Minutes: Oct 13\, 2026 CIPC Meeting 10.13.26\nhttps://moultonbo
- roughnh.gov/AgendaCenter/ViewFile/Minutes/_10132026-1084\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2665bba7327410ef0145@granite-docket
 DTSTAMP:20261207T100944Z
 DTSTART;TZID=America/New_York:20261014T190000

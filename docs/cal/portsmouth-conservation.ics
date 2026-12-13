@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:61be1ae3248b47ead107@granite-docket
-DTSTAMP:20261103T141322Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Conservation commission
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Conservation+Commission/Oct
- ober/Combined.pdf
-DESCRIPTION:Agenda: NHDES Correspondence\nhttps://files.portsmouthnh.gov/ag
- endas/2026/Conservation+Commission/October/Combined.pdf\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9f27f6d64314d29b3d90@granite-docket
 DTSTAMP:20261123T071712Z
 DTSTART;TZID=America/New_York:20261014T160000

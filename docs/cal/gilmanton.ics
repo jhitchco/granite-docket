@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7cf21109898bb6da79ab@granite-docket
-DTSTAMP:20261103T113542Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Gilmanton Additional Info...
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/DocumentCenter/View/3704/2026-10-13-Cable-F
- ranchise-Renewal-Clean
-DESCRIPTION:Notice: Additional Info...\nhttps://www.gilmantonnh.gov/Documen
- tCenter/View/3704/2026-10-13-Cable-Franchise-Renewal-Clean\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:602caaf644b19c5278b7@granite-docket
 DTSTAMP:20261130T035644Z
 DTSTART;TZID=America/New_York:20261014T180000
@@ -750,7 +735,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 10\, 2026 Board of Select
 END:VEVENT
 BEGIN:VEVENT
 UID:783ac409a73690301de2@granite-docket
-DTSTAMP:20261130T041605Z
+DTSTAMP:20261213T110347Z
 DTSTART;TZID=America/New_York:20261210T183000
 DURATION:PT2H
 SUMMARY:Gilmanton Planning board
@@ -759,8 +744,26 @@ URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-436
 DESCRIPTION:Agenda: Planning Board Agenda Dec 10\, 2026 Planning Board Meet
  ing\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-43
  6\n\nAgenda: Planning Board Meeting\nhttps://www.gilmantonnh.gov/AgendaCen
- ter/ViewFile/ArchivedAgenda/_12102026-386\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+ ter/ViewFile/ArchivedAgenda/_12102026-386\n\nAgenda: Planning Board Meetin
+ g\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102
+ 026-442\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4fc6090bb75ca79965fa@granite-docket
+DTSTAMP:20261213T112837Z
+DTSTART;TZID=America/New_York:20261211T070000
+DURATION:PT2H
+SUMMARY:Public hearing: Gilmanton Select board / council
+LOCATION:Gilmanton\, NH
+URL:https://www.gilmantonnh.gov/DocumentCenter/View/3943/Transfer-Station--
+ -Press-Release-12-11-26
+DESCRIPTION:Notice: Town of Gilmanton Announces Interim Plan to Keep Transf
+ er Station Open Home Posted on December 11\, 2\nhttps://www.gilmantonnh.go
+ v/DocumentCenter/View/3943/Transfer-Station---Press-Release-12-11-26\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:31d7cffef93df978ef40@granite-docket

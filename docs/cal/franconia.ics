@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:266d0de0a410d91a9e8d@granite-docket
-DTSTAMP:20261123T095648Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Franconia Planning board
-LOCATION:Franconia\, NH
-URL:https://www.franconianh.gov/uploads/1/1/6/8/11680191/10.13.2026.docx
-DESCRIPTION:Minutes: October 13\, 2026\nhttps://www.franconianh.gov/uploads
- /1/1/6/8/11680191/10.13.2026.docx\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:86f30b2719e1eb8b0620@granite-docket
 DTSTAMP:20261103T122159Z
 DTSTART;TZID=America/New_York:20261019T160000

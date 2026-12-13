@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:aaf537a61d26bc536ac8@granite-docket
-DTSTAMP:20261103T120702Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Bradford Energy committee
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/413/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/413/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7fbf348ebed06f80900e@granite-docket
 DTSTAMP:20261123T095218Z
 DTSTART;TZID=America/New_York:20261116T170000

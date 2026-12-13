@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2a6c87f042da75f4b92d@granite-docket
-DTSTAMP:20261116T110850Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Francestown Budget / CIP
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_10132026-38
- 8
-DESCRIPTION:Agenda: PDF\nhttps://www.francestownnh.org/AgendaCenter/ViewFil
- e/Agenda/_10132026-388\n\nAgenda: Packet\nhttps://www.francestownnh.org/Ag
- endaCenter/ViewFile/Agenda/_10132026-388?packet=true\n\nMinutes: Oct 13\, 
- 2026 Cemetery Trustees (No Agenda)\nhttps://www.francestownnh.org/AgendaCe
- nter/ViewFile/Minutes/_10132026-388\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9a6909c9910bfe091234@granite-docket
 DTSTAMP:20261123T095617Z
 DTSTART;TZID=America/New_York:20261014T160000

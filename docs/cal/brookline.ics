@@ -27,42 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4f8fcdfa975c24260bc0@granite-docket
-DTSTAMP:20261123T084151Z
-DTSTART;VALUE=DATE:20261013
-DTEND;VALUE=DATE:20261014
-TRANSP:TRANSPARENT
-SUMMARY:Brookline Conservation commission
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
- Conservation Commission/Agenda and Minutes/2026/2026.10.13 BCC Agenda.pdf?
- t=202610120816080
-DESCRIPTION:Minutes: 10/13/26 Agenda\nhttps://www.brooklinenh.gov/Documents
- /Government/Boards and Committees/Conservation Commission/Agenda and Minut
- es/2026/2026.10.13 BCC Agenda.pdf?t=202610120816080\n\nMinutes: 10/13/26 A
- genda Minutes\nhttps://www.brooklinenh.gov/Documents/Government/Boards and
-  Committees/Conservation Commission/Agenda and Minutes/2026/2026-10-13 BCC
-  Public Minutes.pdf?t=202611191205040\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5b5f06bdd2cfe5c029e8@granite-docket
-DTSTAMP:20261109T084634Z
-DTSTART;TZID=America/New_York:20261013T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Brookline 2026-10-13 document Header 2026-10-13
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
- Supervisors of the checklist/SOC public notice/Public Notice 2026-10-13.pd
- f?t=202610011450480
-DESCRIPTION:Notice: 2026-10-13 document Header 2026-10-13\nhttps://www.broo
- klinenh.gov/Documents/Government/Boards and Committees/Supervisors of the 
- checklist/SOC public notice/Public Notice 2026-10-13.pdf?t=202610011450480
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:cbbdf04b266af5ecc9c0@granite-docket
 DTSTAMP:20261103T131016Z
 DTSTART;TZID=America/New_York:20261014T190000
@@ -463,7 +427,7 @@ DESCRIPTION:Minutes: 11/18/26 Agenda\nhttps://www.brooklinenh.gov/Documents
 END:VEVENT
 BEGIN:VEVENT
 UID:a0ad8d56db11509a75d6@granite-docket
-DTSTAMP:20261123T084112Z
+DTSTAMP:20261213T115614Z
 DTSTART;TZID=America/New_York:20261119T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Brookline Planning board
@@ -488,24 +452,29 @@ DESCRIPTION:Notice: Public Hearing Notice for Nov 19\, 2026\nhttps://www.br
  otice.2026.11.19.Child Care.pdf?t=202611091154570\n\nMinutes: 11/19/26 Age
  nda\nhttps://www.brooklinenh.gov/Documents/Government/Boards and Committee
  s/Planning Board/Agenda and Minutes/2026/2026.11.19 Agenda.pdf?t=202611171
- 213360\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
+ 213360\n\nMinutes: 11/19/26 Agenda Minutes\nhttps://www.brooklinenh.gov/Do
+ cuments/Government/Boards and Committees/Planning Board/Agenda and Minutes
+ /2026.11.19.Meeting Minutes.Approved.pdf?t=202612101131500\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4cb6940f0a6ed9e405cb@granite-docket
-DTSTAMP:20261123T084041Z
+DTSTAMP:20261213T115454Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 TRANSP:TRANSPARENT
 SUMMARY:Brookline Select board / council
 LOCATION:Brookline\, NH
 URL:https://www.brooklinenh.gov/Documents/Government/Selectboard/Agenda and
-  Minutes/2026/SB Agenda Nov 23 2026.pdf?t=202611191110100
-DESCRIPTION:Minutes: 11/23/26 Selectboard Meeting Agenda\nhttps://www.brook
- linenh.gov/Documents/Government/Selectboard/Agenda and Minutes/2026/SB Age
- nda Nov 23 2026.pdf?t=202611191110100\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
+  Minutes/2026.11.23 SB Public Mins.pdf?t=202612090844520
+DESCRIPTION:Minutes: 11/23/26 Selectboard Meeting Agenda Minutes\nhttps://w
+ ww.brooklinenh.gov/Documents/Government/Selectboard/Agenda and Minutes/202
+ 6.11.23 SB Public Mins.pdf?t=202612090844520\n\nMinutes: 11/23/26 Selectbo
+ ard Meeting Agenda\nhttps://www.brooklinenh.gov/Documents/Government/Selec
+ tboard/Agenda and Minutes/2026/SB Agenda Nov 23 2026.pdf?t=202611191110100
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1ae20cb1b8ce06a1a324@granite-docket
@@ -665,6 +634,23 @@ DESCRIPTION:Agenda: SRLD Meeting Agenda document date 12-04-2026 December 1
  te for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:234fecd7f739f7e66d9b@granite-docket
+DTSTAMP:20261213T115732Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Planning board
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Planning Board/Other Docs/2027 ZO/BrooklineConditionalUseOverlay_Updated- 
+ Dec.pdf?t=202612091440340
+DESCRIPTION:Other: Map showing proposed lot that can have Mixed Use\nhttps:
+ //www.brooklinenh.gov/Documents/Government/Boards and Committees/Planning 
+ Board/Other Docs/2027 ZO/BrooklineConditionalUseOverlay_Updated- Dec.pdf?t
+ =202612091440340\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c8c07758b0e8b0df0a46@granite-docket
 DTSTAMP:20261208T114933Z
 DTSTART;VALUE=DATE:20261208
@@ -711,6 +697,34 @@ DESCRIPTION:Notice: 2027 Public Budget Hearing Notice document seq 0.00 202
  df?t=202611130940510\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f504f25317fc169c5bd8@granite-docket
+DTSTAMP:20261213T115914Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Economic development
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Economic Development Committee/Agenda and Minutes/2026/2026.12.10.Agenda.p
+ df?t=202612081516390
+DESCRIPTION:Minutes: 12/10/26 Agenda\nhttps://www.brooklinenh.gov/Documents
+ /Government/Boards and Committees/Economic Development Committee/Agenda an
+ d Minutes/2026/2026.12.10.Agenda.pdf?t=202612081516390\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2ed4b940f92600760d58@granite-docket
+DTSTAMP:20261213T115454Z
+DTSTART;TZID=America/New_York:20261214T183000
+DURATION:PT2H
+SUMMARY:Brookline Select board / council
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/2026.14.12 SB Agenda.pdf?t=202612100943430
+DESCRIPTION:Agenda: 12/14/26 Agenda\nhttps://www.brooklinenh.gov/2026.14.12
+  SB Agenda.pdf?t=202612100943430\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:41b87686a054fad658c0@granite-docket

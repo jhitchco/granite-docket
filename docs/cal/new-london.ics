@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:07d0a5ed14c7f1c114a5@granite-docket
-DTSTAMP:20261103T111826Z
-DTSTART;TZID=America/New_York:20261013T143000
-DURATION:PT2H
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/NL_Housing_Commission_Agenda_10-13-2026_(1).pdf
-DESCRIPTION:Agenda: Housing Commission Meeting Agenda: October 13\, 2026\nh
- ttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7
- F549%7D/uploads/NL_Housing_Commission_Agenda_10-13-2026_(1).pdf\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
-UID:142403e3824b0399827d@granite-docket
-DTSTAMP:20261103T114659Z
-DTSTART;TZID=America/New_York:20261013T183000
-DURATION:PT2H
-SUMMARY:Public hearing: New London Planning board
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/10-13-2026_PB_Agenda.pdf
-DESCRIPTION:Agenda: Planning Board Meeting Agenda: October 13\, 2026\nhttps
- ://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549
- %7D/uploads/10-13-2026_PB_Agenda.pdf\n\nNotice: 10-13-2026 PB Public Heari
- ng Notice\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-9
- 5D7-E1EECBB7F549%7D/uploads/10-13-2026_PB_Public_Hearing_Notice.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:21a3c743c125e10bb171@granite-docket
 DTSTAMP:20261116T092754Z
 DTSTART;VALUE=DATE:20261014
@@ -754,5 +721,19 @@ DESCRIPTION:Agenda: Budget Committee Agenda: December 16\, 2026\nhttps://ne
  wlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/u
  ploads/BC_Meeting_Agenda_12.16.26.pdf\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cd69579dd969ed8f72d8@granite-docket
+DTSTAMP:20261213T114903Z
+DTSTART;TZID=America/New_York:20261216T083000
+DURATION:PT2H
+SUMMARY:New London Conservation commission
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/12-16-2026_CC_Agenda.pdf
+DESCRIPTION:Agenda: Conservation Commission Meeting Agenda: December 16\, 2
+ 026\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1
+ EECBB7F549%7D/uploads/12-16-2026_CC_Agenda.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

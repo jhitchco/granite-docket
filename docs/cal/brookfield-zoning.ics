@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3ce6e43f887dd0facbbc@granite-docket
-DTSTAMP:20261103T124940Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Brookfield Zoning / ZBA
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/DocumentCenter/View/1801/2026-10-14-Motion
- -for-Rehearing
-DESCRIPTION:Notice: Ministeri Motion for Rehearing Documents\nhttps://www.b
- rookfieldnh.gov/DocumentCenter/View/1801/2026-10-14-Motion-for-Rehearing\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:60544ddfacba46a2c10b@granite-docket
 DTSTAMP:20261103T124721Z
 DTSTART;TZID=America/New_York:20261026T180000

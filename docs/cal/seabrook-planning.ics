@@ -93,18 +93,33 @@ DESCRIPTION:Agenda: 12-07-2026 Planning Board Agenda 11-30-2026 Planning Bo
   via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0d2ac2032fd6ce1584aa@granite-docket
+DTSTAMP:20261214T070033Z
+DTSTART;TZID=America/New_York:20261212T110000
+DURATION:PT2H
+SUMMARY:Seabrook Planning board
+LOCATION:Seabrook\, NH
+URL:https://seabrooknh.info/wp-content/uploads/2026/12/December-12th.pdf
+DESCRIPTION:Agenda: 12-14-2026 Planning Board Agenda 12-12-2026 Planning Bo
+ ard Agenda 12-07-2026 Planning Board Agenda 1\nhttps://seabrooknh.info/wp-
+ content/uploads/2026/12/December-12th.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c86707573b379a67f0ba@granite-docket
-DTSTAMP:20261207T072413Z
+DTSTAMP:20261214T070023Z
 DTSTART;TZID=America/New_York:20261214T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Seabrook Planning board
 LOCATION:Seabrook\, NH
-URL:https://seabrooknh.info/wp-content/uploads/2026/12/Mixed-Use-Dec-14th.p
- df
-DESCRIPTION:Notice: Mixed Used\nhttps://seabrooknh.info/wp-content/uploads/
- 2026/12/Mixed-Use-Dec-14th.pdf\n\nNotice: Data Centers\nhttps://seabrooknh
- .info/wp-content/uploads/2026/12/Data-Center-Dec-14th.pdf\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+URL:https://seabrooknh.info/wp-content/uploads/2026/12/December-14th.pdf
+DESCRIPTION:Agenda: 12-14-2026 Planning Board Agenda 12-12-2026 Planning Bo
+ ard Agenda 12-07-2026 Planning Board Agenda 1\nhttps://seabrooknh.info/wp-
+ content/uploads/2026/12/December-14th.pdf\n\nNotice: Mixed Used\nhttps://s
+ eabrooknh.info/wp-content/uploads/2026/12/Mixed-Use-Dec-14th.pdf\n\nNotice
+ : Data Centers\nhttps://seabrooknh.info/wp-content/uploads/2026/12/Data-Ce
+ nter-Dec-14th.pdf\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Lee Planning board
-X-WR-CALDESC:Planning board meetings in Lee\, NH.
+X-WR-CALNAME:Lincoln Town meeting / warrant
+X-WR-CALDESC:Town meeting / warrant meetings in Lincoln\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,18 +26,17 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0aa7ad03dad8d861c468@granite-docket
-DTSTAMP:20261130T214319Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
+UID:069ca7514fea60d716d9@granite-docket
+DTSTAMP:20261214T081920Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Lee Planning board
-LOCATION:Lee\, NH
-URL:inbox://Lee/Planning-Board__2026-10-14__Planning-Board-Minutes.pdf
-DESCRIPTION:Minutes: Planning-Board__2026-10-14__Planning-Board-Minutes\nin
- box://Lee/Planning-Board__2026-10-14__Planning-Board-Minutes.pdf\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-CATEGORIES:Public hearing
+SUMMARY:Lincoln Town meeting / warrant
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233
+DESCRIPTION:Minutes: Oct 15\, 2026 Trustees of the Trust Fund Meeting\nhttp
+ s://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 END:VCALENDAR

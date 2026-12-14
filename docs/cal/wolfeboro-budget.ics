@@ -26,6 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:19e56f61da46633e7bfc@granite-docket
+DTSTAMP:20261214T101614Z
+DTSTART;TZID=America/New_York:20261020T130000
+DURATION:PT2H
+SUMMARY:Wolfeboro Budget / CIP
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10202026-472
+DESCRIPTION:Agenda: Trustees of Trust Fund\nhttps://www.wolfeboronh.us/Agen
+ daCenter/ViewFile/Agenda/_10202026-472\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:84321ef88e6360d6a806@granite-docket
 DTSTAMP:20261116T093240Z
 DTSTART;VALUE=DATE:20261103

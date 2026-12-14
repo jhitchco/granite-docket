@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11d4d42fbd6c5e10897c@granite-docket
-DTSTAMP:20261103T112214Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Bristol Planning board
-LOCATION:Bristol\, NH
-URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-246
-DESCRIPTION:Agenda: Planning Board Regular Meeting\nhttps://bristolnh.gov/A
- gendaCenter/ViewFile/Agenda/_10142026-246\n\nMinutes: Oct 14\, 2026 Planni
- ng Board Regular Meeting\nhttps://bristolnh.gov/AgendaCenter/ViewFile/Minu
- tes/_10142026-246\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8d5a5c358b19b922c573@granite-docket
 DTSTAMP:20261130T035814Z
 DTSTART;TZID=America/New_York:20261028T180000

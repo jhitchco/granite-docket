@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:ede2a48a1d33426069bc@granite-docket
+DTSTAMP:20261214T095215Z
+DTSTART;TZID=America/New_York:20261105T183000
+DURATION:PT2H
+SUMMARY:Litchfield Conservation commission
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026
+ -749
+DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://litchfieldnh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-749\n\nMinutes: Nov 5\, 
+ 2026 Conservation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCente
+ r/ViewFile/ArchivedMinutes/_11052026-749\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0bb77ee9b0ae505f48d7@granite-docket
 DTSTAMP:20261208T103103Z
 DTSTART;VALUE=DATE:20261203

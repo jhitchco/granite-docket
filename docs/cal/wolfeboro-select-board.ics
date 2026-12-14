@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:be0884b079fb07a09e3d@granite-docket
-DTSTAMP:20261103T103227Z
-DTSTART;TZID=America/New_York:20261014T170000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10142026-416
-DESCRIPTION:Agenda: Heritage Meeting\nhttps://www.wolfeboronh.us/AgendaCent
- er/ViewFile/Agenda/_10142026-416\n\nAgenda: Technical Review Committee Age
- nda\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10142026-415
- \n\nMinutes: Oct 14\, 2026 Heritage Meeting\nhttps://www.wolfeboronh.us/Ag
- endaCenter/ViewFile/Minutes/_10142026-416\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d92aad9f0b85cc4b1c07@granite-docket
 DTSTAMP:20261103T103102Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -406,6 +391,20 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12142026-439
 DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
  /ViewFile/Agenda/_12142026-439\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:66086728b53522ef7566@granite-docket
+DTSTAMP:20261214T104838Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Wolfeboro Select board / council
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/DocumentCenter/View/1831/Meeting-Packet
+DESCRIPTION:Agenda: Meeting Packet\nhttps://www.wolfeboronh.us/DocumentCent
+ er/View/1831/Meeting-Packet\n\nAgenda: Select Board Meeting\nhttps://www.w
+ olfeboronh.us/AgendaCenter/ViewFile/Agenda/_12162026-477\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

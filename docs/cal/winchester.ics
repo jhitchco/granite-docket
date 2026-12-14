@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f7a2160bd21fda255213@granite-docket
-DTSTAMP:20261103T105715Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Winchester Select board / council
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-36
- 6
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 14\, 2026 BOS 101426 AGEN
- DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-3
- 66\n\nMinutes: Board of Selectmen Minutes Oct 14\, 2026 BOS 101426 AGENDA\
- nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_10142026-366
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1cc8d6d6de3140ad66d1@granite-docket
 DTSTAMP:20261103T110124Z
 DTSTART;VALUE=DATE:20261021
@@ -280,7 +263,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 17\, 2026 BUD 111726 AGENDA
 END:VEVENT
 BEGIN:VEVENT
 UID:52ebc6d2586a4444807e@granite-docket
-DTSTAMP:20261103T105710Z
+DTSTAMP:20261214T070034Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 TRANSP:TRANSPARENT
@@ -290,8 +273,10 @@ URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-37
  4
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 18\, 2026 BOS 111826 AGEN
  DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_11182026-3
- 74\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 74\n\nMinutes: Board of Selectmen Minutes Nov 18\, 2026 BOS 111826 AGENDA\
+ nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_11182026-374
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1d55afeaa1565eca1a58@granite-docket
@@ -315,7 +300,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0e493de63e1ab631b659@granite-docket
-DTSTAMP:20261103T105820Z
+DTSTAMP:20261214T070046Z
 DTSTART;TZID=America/New_York:20261121T090000
 DURATION:PT2H
 SUMMARY:Winchester Budget / CIP
@@ -324,8 +309,10 @@ URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_11212026-37
  8
 DESCRIPTION:Agenda: Budget Committee Agenda Nov 21\, 2026 BUD 112126 AGENDA
   - Dept. Heads\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda
- /_11212026-378\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ /_11212026-378\n\nMinutes: Budget Committee Minutes Nov 21\, 2026 BUD 1121
+ 26 AGENDA - Dept. Heads\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFi
+ le/Minutes/_11212026-378\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:68e958ec389a39c2ef03@granite-docket
@@ -343,7 +330,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 21\, 2026 BOS 112126 AGEN
 END:VEVENT
 BEGIN:VEVENT
 UID:1a60c516e9e25d4305ec@granite-docket
-DTSTAMP:20261130T035654Z
+DTSTAMP:20261214T070024Z
 DTSTART;TZID=America/New_York:20261124T171500
 DURATION:PT2H
 SUMMARY:Winchester Select board / council
@@ -352,8 +339,10 @@ URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_11242026-39
  7
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 24\, 2026 BOS 112426 AGEN
  DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_11242026-3
- 97\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 97\n\nMinutes: Board of Selectmen Minutes Nov 24\, 2026 BOS 112426 AGENDA\
+ nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_11242026-397
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4c9de55a5204c294f4a3@granite-docket
@@ -372,7 +361,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 25\, 2026 BOS 112526 AGEN
 END:VEVENT
 BEGIN:VEVENT
 UID:b08f1d1d6c173240269c@granite-docket
-DTSTAMP:20261130T035644Z
+DTSTAMP:20261214T070014Z
 DTSTART;TZID=America/New_York:20261202T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Winchester Select board / council
@@ -381,8 +370,10 @@ URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-39
  2
 DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 2\, 2026 BOS 120226 PUB H
  RG\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-3
- 92\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ 92\n\nMinutes: Board of Selectmen Minutes Dec 2\, 2026 BOS 120226 PUB HRG\
+ nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Minutes/_12022026-392
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

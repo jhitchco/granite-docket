@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:73e1dd2e0897ad3c592e@granite-docket
-DTSTAMP:20261123T100144Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Goshen Zoning / ZBA
-LOCATION:Goshen\, NH
-URL:https://goshennh.org/wp-content/uploads/2026/09/ZBA-Public-Hearing-Noti
- ce-Variance-144-Rand-Pond-Road.pdf
-DESCRIPTION:Notice: ZBA Public Hearing Notice-Variance (144 Rand Pond Road)
- \nhttps://goshennh.org/wp-content/uploads/2026/09/ZBA-Public-Hearing-Notic
- e-Variance-144-Rand-Pond-Road.pdf\n\nMinutes: ZBA Minutes of 10-14-26 Draf
- t\nhttps://goshennh.org/wp-content/uploads/2026/10/ZBA-Minutes-of-10-14-26
- -Draft.pdf\n\nMinutes: ZBA Minutes of 10-14-26 Final\nhttps://goshennh.org
- /wp-content/uploads/2026/11/ZBA-Minutes-of-10-14-26-Final.pdf\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f615b45c6fc302c6f8c4@granite-docket
 DTSTAMP:20261210T103123Z
 DTSTART;VALUE=DATE:20261111

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:facd6020308a946c1ac0@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Northwood Planning board
-LOCATION:Northwood\, NH
-URL:inbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official
- .pdf
-DESCRIPTION:Minutes: Planning-Board__2026-10-14__10142026-Minutes-Official\
- ninbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:62039877c4f4a67762b5@granite-docket
 DTSTAMP:20261130T214319Z
 DTSTART;VALUE=DATE:20261028

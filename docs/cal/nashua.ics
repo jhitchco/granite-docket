@@ -27,221 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0ab2b45897e2d32e2fd1@granite-docket
-DTSTAMP:20261130T090116Z
-DTSTART;TZID=America/New_York:20261014T160000
-DURATION:PT2H
-SUMMARY:Nashua Trustees of Trust Funds and Capital Reserve Funds Agenda 202
- 6-10-14 to
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14682,plainText=false)
-DESCRIPTION:Agenda: Trustees of Trust Funds and Capital Reserve Funds Agend
- a 2026-10-14 totf20261014\nhttps://nashuanh.api.civicclerk.com/v1/Meetings
- /GetMeetingFileStream(fileId=14682\,plainText=false)\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:18e87f38b70ae7c05675@granite-docket
-DTSTAMP:20261130T090146Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15063,plainText=false)
-DESCRIPTION:Minutes: Trustees of Trust Funds and Capital Reserve Funds Minu
- tes 2026-10-14 totf20261014-minutes\nhttps://nashuanh.api.civicclerk.com/v
- 1/Meetings/GetMeetingFileStream(fileId=15063\,plainText=false)\n\nMinutes:
-  Board of Public Works Minutes 2026-10-14 Holman Stadium Activation BPW su
- bcommittee\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
- Stream(fileId=14878\,plainText=false)\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3ef0c25eaa77a0765a08@granite-docket
-DTSTAMP:20261130T090046Z
-DTSTART;TZID=America/New_York:20261014T170000
-DURATION:PT2H
-SUMMARY:Nashua Planning board
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14799,plainText=false)
-DESCRIPTION:Agenda: Greeley Park Advisory Committee Agenda 2026-10-14 Greel
- ey Park Advisory Committee Meeting Agenda\nhttps://nashuanh.api.civicclerk
- .com/v1/Meetings/GetMeetingFileStream(fileId=14799\,plainText=false)\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:42908a0bf7e308b7b2c5@granite-docket
-DTSTAMP:20261130T090106Z
-DTSTART;TZID=America/New_York:20261014T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Greeley Park Advisory Committee Notice 2026-
- 10-14 Greeley Park Advisor
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14558,plainText=false)
-DESCRIPTION:Notice: Greeley Park Advisory Committee Notice 2026-10-14 Greel
- ey Park Advisory Committee Meeting Notice\nhttps://nashuanh.api.civicclerk
- .com/v1/Meetings/GetMeetingFileStream(fileId=14558\,plainText=false)\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:431abede923cadcba064@granite-docket
-DTSTAMP:20261130T090206Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Board of Health Minutes 2026-10-14 Board of Health October 2
- 026
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14843,plainText=false)
-DESCRIPTION:Minutes: Board of Health Minutes 2026-10-14 Board of Health Oct
- ober 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileS
- tream(fileId=14843\,plainText=false)\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:44c014bde15ef68549a9@granite-docket
-DTSTAMP:20261130T090226Z
-DTSTART;TZID=America/New_York:20261014T090000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Business & Industrial Development Authority 
- Notice 2026-10-14 BIDA Mee
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14785,plainText=false)
-DESCRIPTION:Notice: Business & Industrial Development Authority Notice 2026
- -10-14 BIDA Meeting Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
- s/GetMeetingFileStream(fileId=14785\,plainText=false)\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:83282d7fcbf22937dd8a@granite-docket
-DTSTAMP:20261130T090056Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Greeley Park Advisory Committee Minutes 2026-10-14 Greeley P
- ark Adviso
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14842,plainText=false)
-DESCRIPTION:Minutes: Greeley Park Advisory Committee Minutes 2026-10-14 Gre
- eley Park Advisory Committee Meeting Minutes\nhttps://nashuanh.api.civiccl
- erk.com/v1/Meetings/GetMeetingFileStream(fileId=14842\,plainText=false)\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8ca4414b6a8037606707@granite-docket
-DTSTAMP:20261130T090016Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Committee on Infrastructure Agenda 2026-10-1
- 4 Committee on Infrastruct
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14774,plainText=false)
-DESCRIPTION:Agenda: Committee on Infrastructure Agenda 2026-10-14 Committee
-  on Infrastructure - 10/14/26 agenda\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=14774\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:915199a2437ea02d26f1@granite-docket
-DTSTAMP:20261130T090027Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nashua Committee on Infrastructure Minutes 2026-10-
- 14 Committee on Infrastruc
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14832,plainText=false)
-DESCRIPTION:Minutes: Committee on Infrastructure Minutes 2026-10-14 Committ
- ee on Infrastructure - 10/14/26 minutes\nhttps://nashuanh.api.civicclerk.c
- om/v1/Meetings/GetMeetingFileStream(fileId=14832\,plainText=false)\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e0646adf4077cb905ce2@granite-docket
-DTSTAMP:20261130T090216Z
-DTSTART;TZID=America/New_York:20261014T123000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Board of Health Notice 2026-10-14 Board of H
- ealth October 2026
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14786,plainText=false)
-DESCRIPTION:Notice: Board of Health Notice 2026-10-14 Board of Health Octob
- er 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
- eam(fileId=14786\,plainText=false)\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e9806623a668650e6475@granite-docket
-DTSTAMP:20261130T090156Z
-DTSTART;TZID=America/New_York:20261014T150000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Board of Public Works Notice 2026-10-14 Holm
- an Stadium Activation BPW 
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14744,plainText=false)
-DESCRIPTION:Notice: Board of Public Works Notice 2026-10-14 Holman Stadium 
- Activation BPW subcommittee\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
- gs/GetMeetingFileStream(fileId=14744\,plainText=false)\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:ea45de2d17e42db60922@granite-docket
-DTSTAMP:20261130T090136Z
-DTSTART;TZID=America/New_York:20261014T160000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Pennichuck Corporation Notice 2026-10-14 Pen
- nichuck Nominating and Gov
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14758,plainText=false)
-DESCRIPTION:Notice: Pennichuck Corporation Notice 2026-10-14 Pennichuck Nom
- inating and Governance Committee Meeting - 10\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14758\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:f8de91b19895996882ca@granite-docket
-DTSTAMP:20261130T090036Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Committee on Infrastructure Notice 2026-10-1
- 4 Committee on Infrastruct
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14780,plainText=false)
-DESCRIPTION:Notice: Committee on Infrastructure Notice 2026-10-14 Committee
-  on Infrastructure - 10/14/26 w/PH Pet St Acc\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14780\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:305922dcf15a098ff703@granite-docket
 DTSTAMP:20261130T085926Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -1362,7 +1147,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:1ebf347e56404a94aafd@granite-docket
-DTSTAMP:20261130T084156Z
+DTSTAMP:20261214T110743Z
 DTSTART;TZID=America/New_York:20261110T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -1385,8 +1170,10 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-10 Board of Aldermen -
  ,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-11-10 Special
   Board of Aldermen - paving program - 11/10/26\nhttps://nashuanh.api.civic
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15016\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nMinutes: Board of Aldermen Minutes 2026-11-10 Board of Aldermen - 11/10
+ /26 verbatim minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetM
+ eetingFileStream(fileId=15260\,plainText=false)\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

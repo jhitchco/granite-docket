@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:d4343ef512b39f4c2d57@granite-docket
+DTSTAMP:20261214T075050Z
+DTSTART;TZID=America/New_York:20261206T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Rye Historic district
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/DocumentCenter/View/7727/PUBLIC-HEARING-HDC---541
+ -WASH
+DESCRIPTION:Notice: PUBLIC HEARING HDC - 541 WASH\nhttps://www.ryenh.gov/Do
+ cumentCenter/View/7727/PUBLIC-HEARING-HDC---541-WASH\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:941a9068aecd58671e86@granite-docket
 DTSTAMP:20261208T115617Z
 DTSTART;TZID=America/New_York:20261209T173000

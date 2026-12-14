@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:21a3c743c125e10bb171@granite-docket
-DTSTAMP:20261116T092754Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/COLA__Step_Information_-_2026.pdf
-DESCRIPTION:Other: COLA and Step Information - 2026\nhttps://newlondon.nh.g
- ov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/COLA_
- _Step_Information_-_2026.pdf\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ff86f431c2da59e8dc25@granite-docket
 DTSTAMP:20261103T105623Z
 DTSTART;TZID=America/New_York:20261015T173000

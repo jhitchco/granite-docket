@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd09f9641d32e56451fb@granite-docket
-DTSTAMP:20261103T104421Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Fremont Budget / CIP
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-283
-DESCRIPTION:Minutes: Budget Committee Agenda Oct 14\, 2026 Budget Committee
-  Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_1014202
- 6-283\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ad721b6cfac514e4d1c5@granite-docket
 DTSTAMP:20261103T104734Z
 DTSTART;VALUE=DATE:20261015
@@ -124,6 +110,20 @@ DESCRIPTION:Minutes: Select Board Agenda Nov 3\, 2026 Select Board Minutes\
  nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11032026-286\n\n
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9a86e32896349de1b5@granite-docket
+DTSTAMP:20261214T102224Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Budget / CIP
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11042026-294
+DESCRIPTION:Minutes: Budget Committee Agenda Nov 4\, 2026 Budget Committee 
+ Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11042026
+ -294\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:be1d81f55436224c5ce8@granite-docket
@@ -295,6 +295,22 @@ DESCRIPTION:Notice: ​Application Package​ · Map 2\, Lot 106 Bean Road
  vil\nhttps://www.fremont.nh.gov/DocumentCenter/View/2431/002-147-and-002-1
  47-001-Legal-Notice\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bfd0c7ba052566b6cd16@granite-docket
+DTSTAMP:20261214T103245Z
+DTSTART;TZID=America/New_York:20270203T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Fremont Planning board
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/DocumentCenter/View/4341
+DESCRIPTION:Notice: RPC Comment Letter · Map 2\, Lot 106 Bean Road (Fremon
+ t) and Brentwood Road (Danville) Age-Restricted\nhttps://www.fremont.nh.go
+ v/DocumentCenter/View/4341\n\nNotice: ​Site Walk Cancellation​ · Map 
+ 2\, Lot 106 Bean Road (Fremont) and Brentwood Road (Danville) Age-Rest\nht
+ tps://www.fremont.nh.gov/DocumentCenter/View/4343\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

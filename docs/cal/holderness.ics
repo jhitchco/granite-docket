@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fdc903c2072c68abc299@granite-docket
-DTSTAMP:20261103T121148Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Holderness Zoning / ZBA
-LOCATION:Holderness\, NH
-URL:https://www.holderness-nh.gov/DocumentCenter/View/1828
-DESCRIPTION:Other: ZBA NOD Case# 532-09-02 McDonough\nhttps://www.holdernes
- s-nh.gov/DocumentCenter/View/1828\n\nOther: ZBA NOD Case# 533-09-03 Darnel
- l\nhttps://www.holderness-nh.gov/DocumentCenter/View/1827\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e8e90aeaa17ad72dd53c@granite-docket
 DTSTAMP:20261103T115918Z
 DTSTART;TZID=America/New_York:20261019T173000

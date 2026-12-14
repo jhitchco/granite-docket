@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:08b51f69e706386fcd0f@granite-docket
-DTSTAMP:20261103T101423Z
-DTSTART;TZID=America/New_York:20261014T160000
-DURATION:PT2H
-SUMMARY:Meredith Budget / CIP
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1423
-DESCRIPTION:Agenda: CIP Advisory Committee Agenda Oct 14\, 2026 Tonight we 
- will continue our discussion on equipment and \nhttps://www.meredithnh.gov
- /AgendaCenter/ViewFile/Agenda/_10142026-1423\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b2ad5bc855da5ed61f3b@granite-docket
-DTSTAMP:20261103T101537Z
-DTSTART;TZID=America/New_York:20261014T123000
-DURATION:PT2H
-SUMMARY:Meredith Energy committee
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1427
-DESCRIPTION:Agenda: Energy Committee Agenda Oct 14\, 2026 Energy Committee 
- Agenda\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-
- 1427\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:21218f1f9a6bf7d891b9@granite-docket
 DTSTAMP:20261103T102114Z
 DTSTART;TZID=America/New_York:20261015T103000
@@ -199,7 +173,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c1d40514d89a199a1d@granite-docket
-DTSTAMP:20261109T083716Z
+DTSTAMP:20261214T070135Z
 DTSTART;TZID=America/New_York:20261105T190000
 DURATION:PT2H
 SUMMARY:Meredith Conservation commission
@@ -207,8 +181,10 @@ LOCATION:Meredith\, NH
 URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_11052026-1436
 DESCRIPTION:Agenda: Conservation Commission Agenda Nov 5\, 2026 Conservatio
  n Commission November Meeting\nhttps://www.meredithnh.gov/AgendaCenter/Vie
- wFile/Agenda/_11052026-1436\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ wFile/Agenda/_11052026-1436\n\nMinutes: Conservation Commission Minutes No
+ v 5\, 2026 Conservation Commission November Meeting\nhttps://www.meredithn
+ h.gov/AgendaCenter/ViewFile/Minutes/_11052026-1436\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e3ce5d883ef72ff50f74@granite-docket
@@ -230,7 +206,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:20639b2936a5e283ae49@granite-docket
-DTSTAMP:20261103T102113Z
+DTSTAMP:20261214T070235Z
 DTSTART;TZID=America/New_York:20261112T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Meredith Zoning / ZBA
@@ -240,8 +216,10 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Nov 12\, 2026 Zoning
  Board of Adjustment\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agen
  da/_11122026-1425\n\nAgenda: Zoning Board of Adjustment Agenda Nov 12\, 20
  26 Zoning Board of Adjustment Agenda\nhttps://www.meredithnh.gov/AgendaCen
- ter/ViewFile/Agenda/_11122026-1433\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ ter/ViewFile/Agenda/_11122026-1433\n\nMinutes: Zoning Board of Adjustment 
+ Minutes Nov 12\, 2026 Zoning Board of Adjustment Agenda\nhttps://www.mered
+ ithnh.gov/AgendaCenter/ViewFile/Minutes/_11122026-1433\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -260,7 +238,7 @@ DESCRIPTION:Agenda: Packet\nhttps://www.meredithnh.gov/AgendaCenter/ViewFil
 END:VEVENT
 BEGIN:VEVENT
 UID:cbbbae24afe4faae86c2@granite-docket
-DTSTAMP:20261116T084052Z
+DTSTAMP:20261214T070155Z
 DTSTART;TZID=America/New_York:20261112T123000
 DURATION:PT2H
 SUMMARY:Meredith Energy committee
@@ -268,8 +246,10 @@ LOCATION:Meredith\, NH
 URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-1438
 DESCRIPTION:Agenda: Energy Committee Agenda Nov 12\, 2026 Energy Committee 
  Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_11122026
- -1438\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ -1438\n\nMinutes: Energy Committee Minutes Nov 12\, 2026 Energy Committee 
+ Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Minutes/_1112202
+ 6-1438\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5bbfd13703fa65ceb3e9@granite-docket
@@ -467,6 +447,19 @@ DESCRIPTION:Other: The Planning Board will be reviewing proposed zoning ame
  Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:0707aff6b49e13251246@granite-docket
+DTSTAMP:20261214T070145Z
+DTSTART;TZID=America/New_York:20261210T123000
+DURATION:PT2H
+SUMMARY:Meredith Energy committee
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1455
+DESCRIPTION:Agenda: Energy Committee Agenda Dec 10\, 2026 Energy Committee\
+ nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1455\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d990f60dfda2d7a0c873@granite-docket
 DTSTAMP:20261103T102206Z
 DTSTART;VALUE=DATE:20261210
@@ -498,17 +491,19 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c38e1976f2dcb4371cae@granite-docket
-DTSTAMP:20261209T113625Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-TRANSP:TRANSPARENT
-SUMMARY:Meredith Select board / council
+DTSTAMP:20261214T070126Z
+DTSTART;TZID=America/New_York:20261214T163000
+DURATION:PT2H
+SUMMARY:Public hearing: Meredith Select board / council
 LOCATION:Meredith\, NH
 URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-1451
 DESCRIPTION:Agenda: Select Board Agenda Dec 14\, 2026 Dec 14\, 2026 Select 
  Board Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12
- 142026-1451\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+ 142026-1451\n\nAgenda: Select Board Agenda Dec 14\, 2026 Selectboard Meeti
+ ng 12/14/26\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_1214
+ 2026-1458\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:ec87ba45cec6b867ac43@granite-docket

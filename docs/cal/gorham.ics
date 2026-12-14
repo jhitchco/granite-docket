@@ -27,49 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03e7260f8736858b8adb@granite-docket
-DTSTAMP:20261103T112528Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Gorham Minutes PDF
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/236/minutes/get_agenda_docume
- nt_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
- /236/minutes/get_agenda_document_link\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:74d680869047e1e8bca8@granite-docket
-DTSTAMP:20261103T112514Z
-DTSTART;TZID=America/New_York:20261014T153000
-DURATION:PT2H
-SUMMARY:Gorham Packet PDF
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/249/pdf_packet/get_agenda_doc
- ument_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
- 49/pdf_packet/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://town
- cloud.io/go/gorham-nh/agendas/248/pdf_packet/get_agenda_document_link\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d91794a0e3a5c4912bf4@granite-docket
-DTSTAMP:20261103T112509Z
-DTSTART;TZID=America/New_York:20261014T153000
-DURATION:PT2H
-SUMMARY:Gorham Agenda PDF
-LOCATION:Gorham\, NH
-URL:https://towncloud.io/go/gorham-nh/agendas/249/PDF/get_agenda_document_l
- ink
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
- 49/PDF/get_agenda_document_link\n\nAgenda: Agenda PDF\nhttps://towncloud.i
- o/go/gorham-nh/agendas/248/PDF/get_agenda_document_link\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6280c5458fc782b7eff7@granite-docket
 DTSTAMP:20261103T112430Z
 DTSTART;TZID=America/New_York:20261020T150000

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:14ee076a3fa7ac5f9584@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Rochester Zoning / ZBA
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/ZBA__2026-10-14__ZBA-Minutes.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-14__ZBA-Minutes\ninbox://Rochester/ZBA__2
- 026-10-14__ZBA-Minutes.pdf\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:cba2a3cd8ace3710e4d2@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;VALUE=DATE:20261019

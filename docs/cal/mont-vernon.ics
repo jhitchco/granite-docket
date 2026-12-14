@@ -27,28 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e8c0c560be1feb6e8216@granite-docket
-DTSTAMP:20261116T101842Z
-DTSTART;TZID=America/New_York:20261014T193000
-DURATION:PT2H
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10142026-423
-DESCRIPTION:Agenda: PDF\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/
- Agenda/_10142026-423\n\nAgenda: Conservation Commission Mtg.\nhttps://www.
- montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10142026-420\n\nAgenda: Heri
- tage Commission Meeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile
- /Agenda/_10142026-413\n\nAgenda: Packet\nhttps://www.montvernonnh.us/Agend
- aCenter/ViewFile/Agenda/_10142026-423?packet=true\n\nMinutes: Oct 14\, 202
- 6 Selectmen's Advisory Committee\nhttps://www.montvernonnh.us/AgendaCenter
- /ViewFile/Minutes/_10142026-423\n\nMinutes: Oct 14\, 2026 Conservation Com
- mission Mtg.\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_1
- 0142026-421\n\nMinutes: Oct 14\, 2026 Heritage Commission Meeting\nhttps:/
- /www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_10142026-413\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:f7d4932d048e9e6f6a09@granite-docket
 DTSTAMP:20261103T113305Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -184,6 +162,20 @@ DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
  n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:7e858a8e5ece9409bf83@granite-docket
+DTSTAMP:20261214T074241Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Nov 5\, 2026 SRLD Meeting Agenda
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/ArchivedMinutes/_1105
+ 2026-129
+DESCRIPTION:Minutes: Nov 5\, 2026 SRLD Meeting Agenda\nhttps://www.montvern
+ onnh.us/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-129\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:db656144ce29601946f1@granite-docket
 DTSTAMP:20261103T114218Z
 DTSTART;TZID=America/New_York:20261105T170000
@@ -195,6 +187,19 @@ URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_11052
 DESCRIPTION:Agenda: SRLD Meeting\nhttps://www.montvernonnh.us/AgendaCenter/
  ViewFile/ArchivedAgenda/_11052026-116\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e8724b12b58a7aadf8a0@granite-docket
+DTSTAMP:20261214T074231Z
+DTSTART;TZID=America/New_York:20261105T170000
+DURATION:PT2H
+SUMMARY:Mont Vernon SRLD Meeting Agenda
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_11052
+ 026-129
+DESCRIPTION:Agenda: SRLD Meeting Agenda\nhttps://www.montvernonnh.us/Agenda
+ Center/ViewFile/ArchivedAgenda/_11052026-129\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ee8976490fd4eb0b742c@granite-docket
@@ -310,6 +315,20 @@ DESCRIPTION:Agenda: Library Trustees Monthly Meeting\nhttps://www.montverno
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:1e785caeb0a4271bc56d@granite-docket
+DTSTAMP:20261214T073131Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Budget / CIP
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_11182026-438
+DESCRIPTION:Minutes: Nov 18\, 2026 Advisory Budget Committee Meeting\nhttps
+ ://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_11182026-438\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
 UID:972750333caf9f06ed87@granite-docket
 DTSTAMP:20261123T090625Z
 DTSTART;TZID=America/New_York:20261118T190000
@@ -339,6 +358,22 @@ DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
  wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:15980f9a807c84352d7b@granite-docket
+DTSTAMP:20261214T073111Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Budget / CIP
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12022026-443
+DESCRIPTION:Agenda: Advisory Budget Committee Agenda for December 2\, 2026\
+ nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12022026-443\n\
+ nMinutes: Dec 2\, 2026 Advisory Budget Committee Agenda for December 2\, 2
+ 026\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_12022026-4
+ 43\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6758aba80ded9fcdcaa0@granite-docket
 DTSTAMP:20261210T115804Z
 DTSTART;TZID=America/New_York:20261207T190000
@@ -349,6 +384,33 @@ URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12072026-442
 DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
  Center/ViewFile/Agenda/_12072026-442\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9d4ca655a43577b1bded@granite-docket
+DTSTAMP:20261214T073052Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Budget / CIP
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12092026-444
+DESCRIPTION:Agenda: Advisory Budget Committee Agenda for December 9\, 2026\
+ nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12092026-444\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3038f12b20cb86e5adae@granite-docket
+DTSTAMP:20261214T073202Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Dec 10\, 2026 SRLD Meeting Agenda
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_12102026-440
+DESCRIPTION:Minutes: Dec 10\, 2026 SRLD Meeting Agenda\nhttps://www.montver
+ nonnh.us/AgendaCenter/ViewFile/Minutes/_12102026-440\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6eaf3d25710aaf0d5044@granite-docket

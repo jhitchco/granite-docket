@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eb1b142df29c59a00eb4@granite-docket
-DTSTAMP:20261103T152111Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5174
-DESCRIPTION:Agenda: 8926 WOLK wetlands permit plan (10-14-26).pdf\nhttps://
- www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5174\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:de700edd80780dec744e@granite-docket
 DTSTAMP:20261103T152108Z
 DTSTART;VALUE=DATE:20261019
@@ -110,7 +97,7 @@ DESCRIPTION:Agenda: 20261030_SalemPlantList.pdf\nhttps://www.salemnh.gov/Ag
 END:VEVENT
 BEGIN:VEVENT
 UID:a11532df6708b8b1aafa@granite-docket
-DTSTAMP:20261130T083956Z
+DTSTAMP:20261214T084916Z
 DTSTART;TZID=America/New_York:20261104T170000
 DURATION:PT2H
 SUMMARY:Salem Conservation commission
@@ -121,11 +108,17 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 4\, 2026 11/4/26 Con
  endaCenter/ViewFile/Agenda/_11042026-1828\n\nAgenda: 11/4/26 Conservation 
  Commission Agenda & Meeting Materials\nhttps://www.salemnh.gov/AgendaCente
  r/ViewFile/Agenda/1828?html=true\n\nAgenda: CC 11-4-26 Agenda.pdf\nhttps:/
- /www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5167\n\nAgenda: Pa
- cket\nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-2
- 711?packet=true\n\nMinutes: CC-11-4-26 Minutes.pdf\nhttps://www.salemnh.go
- v/AgendaCenter/ViewFile/Item/1193?fileID=5217\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ /www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5167\n\nAgenda: 11
+ /4/26 Conservation Commission Agenda & Meeting Materials\nhttps://salemnh.
+ gov/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-2788\n\nAgenda: Packet\
+ nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-2711?p
+ acket=true\n\nAgenda: Packet\nhttps://salemnh.gov/AgendaCenter/ViewFile/Ar
+ chivedAgenda/_11042026-2788?packet=true\n\nMinutes: Nov 4\, 2026 11/4/26 C
+ onservation Commission Agenda & Meeting Materials\nhttps://salemnh.gov/Age
+ ndaCenter/ViewFile/Minutes/_11042026-1828\n\nMinutes: CC-11-4-26 Minutes.p
+ df\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/Item/1193?fileID=5217\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1ff4509d0b68b23c4c35@granite-docket

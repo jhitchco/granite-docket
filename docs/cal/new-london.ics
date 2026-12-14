@@ -27,55 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:21a3c743c125e10bb171@granite-docket
-DTSTAMP:20261116T092754Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/COLA__Step_Information_-_2026.pdf
-DESCRIPTION:Other: COLA and Step Information - 2026\nhttps://newlondon.nh.g
- ov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/COLA_
- _Step_Information_-_2026.pdf\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:247f2c2b6653aa96a437@granite-docket
-DTSTAMP:20261103T105435Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:New London Conservation commission
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/CC_agenda10-14-26.pdf
-DESCRIPTION:Agenda: CC Agenda 10-14-26\nhttps://newlondon.nh.gov/vertical/s
- ites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/CC_agenda10-14-26.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:52388deb352cb5b5d46e@granite-docket
-DTSTAMP:20261123T090109Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:New London Budget / CIP
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BC_Meeting_Agenda_10.14.26_.pdf
-DESCRIPTION:Agenda: Budget Committee Agenda: October 14\, 2026\nhttps://new
- london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_10.14.26_.pdf\n\nMinutes: Budget Committee Minutes
- : October 14\, 2026 DRAFT\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9
- F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BC_Meeting_Minutes_10.14.26_DR
- AFT.pdf\n\nMinutes: Budget Committee Minutes: October 14\, 2026\nhttps://n
- ewlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/
- uploads/BC_Meeting_Minutes_10.14.26_FINAL.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ff86f431c2da59e8dc25@granite-docket
 DTSTAMP:20261103T105623Z
 DTSTART;TZID=America/New_York:20261015T173000
@@ -625,17 +576,21 @@ DESCRIPTION:Agenda: BOS Agenda 11-19-2026\nhttps://newlondon.nh.gov/vertica
 END:VEVENT
 BEGIN:VEVENT
 UID:410c4d65a3373816b9b6@granite-docket
-DTSTAMP:20261103T110714Z
+DTSTAMP:20261214T104547Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
-SUMMARY:New London Budget / CIP
+SUMMARY:Public hearing: New London Budget / CIP
 LOCATION:New London\, NH
 URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
  CBB7F549%7D/uploads/BC_Meeting_Agenda_12.2.26.pdf
 DESCRIPTION:Agenda: Budget Committee Agenda: December 2\, 2026\nhttps://new
  london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_12.2.26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ loads/BC_Meeting_Agenda_12.2.26.pdf\n\nMinutes: Budget Committee Minutes: 
+ December 2\, 2026\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5B
+ E-4423-95D7-E1EECBB7F549%7D/uploads/Budget_Committee_Meeting_Minutes_12.2.
+ 26_F_-_FINAL.pdf\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:96977f29243e3498a556@granite-docket
@@ -666,6 +621,21 @@ DESCRIPTION:Agenda: BOS Agenda 12-3-2026\nhttps://newlondon.nh.gov/vertical
  own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:a91d001034368288f13c@granite-docket
+DTSTAMP:20261214T114730Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:New London Planning board
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/95550-12_Stormwater_Report_R1.pdf
+DESCRIPTION:Other: Stormwater Report- Bar Harbor\nhttps://newlondon.nh.gov/
+ vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/95550-12
+ _Stormwater_Report_R1.pdf\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4854375be633f6fb407b@granite-docket
 DTSTAMP:20261130T091645Z
 DTSTART;TZID=America/New_York:20261207T083000
@@ -680,23 +650,41 @@ DESCRIPTION:Agenda: Conservation Commission Meeting Agenda: December 7\, 20
  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:181b60458327c2e2161c@granite-docket
+DTSTAMP:20261214T110238Z
+DTSTART;TZID=America/New_York:20261208T143000
+DURATION:PT2H
+SUMMARY:New London Budget / CIP
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/NL_Housing_Commission_Agenda_12-8-2026_(1).pdf
+DESCRIPTION:Agenda: Housing Commission Meeting Agenda: December 8\, 2026\nh
+ ttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7
+ F549%7D/uploads/NL_Housing_Commission_Agenda_12-8-2026_(1).pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
 UID:fa21f277c9dd39ff3ef9@granite-docket
-DTSTAMP:20261123T095940Z
+DTSTAMP:20261214T110348Z
 DTSTART;TZID=America/New_York:20261208T183000
 DURATION:PT2H
 SUMMARY:Public hearing: New London Planning board
 LOCATION:New London\, NH
 URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/12-08-2026_PB_Public_Hearing_Notice.pdf
-DESCRIPTION:Notice: 12-08-2026 PB Public Hearing Notice\nhttps://newlondon.
- nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/1
- 2-08-2026_PB_Public_Hearing_Notice.pdf\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+ CBB7F549%7D/uploads/12-08-2026_PB_Agenda.pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda: December 8\, 2026\nhttps
+ ://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549
+ %7D/uploads/12-08-2026_PB_Agenda.pdf\n\nNotice: 12-08-2026 PB Public Heari
+ ng Notice\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-9
+ 5D7-E1EECBB7F549%7D/uploads/12-08-2026_PB_Public_Hearing_Notice.pdf\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1fbd6d99de4cd1d2e2@granite-docket
-DTSTAMP:20261103T110714Z
+DTSTAMP:20261214T104537Z
 DTSTART;TZID=America/New_York:20261209T180000
 DURATION:PT2H
 SUMMARY:New London Budget / CIP
@@ -705,8 +693,25 @@ URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
  CBB7F549%7D/uploads/BC_Meeting_Agenda_12.9.26.pdf
 DESCRIPTION:Agenda: Budget Committee Agenda: December 9\, 2026\nhttps://new
  london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_12.9.26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ loads/BC_Meeting_Agenda_12.9.26.pdf\n\nMinutes: Budget Committee Minutes: 
+ December 9\, 2026 - DRAFT\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9
+ F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Budget_Committee_Meeting_Minut
+ es_12.9.26_F_-_DRAFT.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:78098f092e6fcacde7c0@granite-docket
+DTSTAMP:20261214T111019Z
+DTSTART;TZID=America/New_York:20261214T173000
+DURATION:PT2H
+SUMMARY:New London Planning board
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/Rec._Commission_Agenda_12-14-26.pdf
+DESCRIPTION:Agenda: Rec._Commission_Agenda_12-14-26.pdf\nhttps://newlondon.
+ nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/R
+ ec._Commission_Agenda_12-14-26.pdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3a48d5f79e463ee7195f@granite-docket

@@ -27,21 +27,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:436880e5c14ac0ffc4eb@granite-docket
-DTSTAMP:20261103T120837Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
+UID:069ca7514fea60d716d9@granite-docket
+DTSTAMP:20261214T081920Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:Lincoln Town meeting / warrant
 LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-238
-DESCRIPTION:Agenda: Impact Fee Committee Meeting\nhttps://lincolnnh.gov/Age
- ndaCenter/ViewFile/Agenda/_10142026-238\n\nAgenda: Planning Board Meeting\
- nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-236\n\nMinut
- es: Oct 14\, 2026 Impact Fee Committee Meeting\nhttps://lincolnnh.gov/Agen
- daCenter/ViewFile/Minutes/_10142026-238\n\nMinutes: Oct 14\, 2026 Planning
-  Board Meeting\nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10142
- 026-236\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233
+DESCRIPTION:Minutes: Oct 15\, 2026 Trustees of the Trust Fund Meeting\nhttp
+ s://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:9cb229b646a8a4585c42@granite-docket
@@ -56,6 +53,19 @@ DESCRIPTION:Agenda: JLMC Meeting\nhttps://lincolnnh.gov/AgendaCenter/ViewFi
  ps://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-233\n\nFrom the 
  town's posted records via Granite Docket. Check the town's site for change
  s.
+END:VEVENT
+BEGIN:VEVENT
+UID:d536622140747fdba24d@granite-docket
+DTSTAMP:20261214T083130Z
+DTSTART;TZID=America/New_York:20261015T100000
+DURATION:PT2H
+SUMMARY:Lincoln Trustees of the Trust Fund Meeting
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-28
+ 2
+DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting\nhttps://lincolnnh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-282\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3713377c16fd06af108f@granite-docket
@@ -149,15 +159,17 @@ DESCRIPTION:Agenda: Impact Fee Committee\nhttps://lincolnnh.gov/AgendaCente
 END:VEVENT
 BEGIN:VEVENT
 UID:46f78269190e80e0349e@granite-docket
-DTSTAMP:20261103T120835Z
+DTSTAMP:20261214T081850Z
 DTSTART;TZID=America/New_York:20261028T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Lincoln Planning board
 LOCATION:Lincoln\, NH
 URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-244
 DESCRIPTION:Agenda: Planning Board\nhttps://lincolnnh.gov/AgendaCenter/View
- File/Agenda/_10282026-244\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ File/Agenda/_10282026-244\n\nMinutes: Oct 28\, 2026 Planning Board Meeting
+ \nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10282026-244\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -273,15 +285,17 @@ DESCRIPTION:Agenda: Impact Fee Committee\nhttps://lincolnnh.gov/AgendaCente
 END:VEVENT
 BEGIN:VEVENT
 UID:ee1609c6920f007a6a96@granite-docket
-DTSTAMP:20261130T105909Z
+DTSTAMP:20261214T081841Z
 DTSTART;TZID=America/New_York:20261124T180000
 DURATION:PT2H
 SUMMARY:Lincoln Planning board
 LOCATION:Lincoln\, NH
 URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-249
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://lincolnnh.gov/AgendaCen
- ter/ViewFile/Agenda/_11242026-249\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+ ter/ViewFile/Agenda/_11242026-249\n\nMinutes: Nov 24\, 2026 Planning Board
+  Meeting\nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_11242026-24
+ 9\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:212fe619547c3c8b477d@granite-docket
@@ -386,5 +400,32 @@ URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-254
 DESCRIPTION:Agenda: Trustees of the Trust Funds Meeting\nhttps://lincolnnh.
  gov/AgendaCenter/ViewFile/Agenda/_12102026-254\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a8e6cfb7f8717b5c93e4@granite-docket
+DTSTAMP:20261214T082630Z
+DTSTART;TZID=America/New_York:20261214T173000
+DURATION:PT2H
+SUMMARY:Lincoln Select board / council
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-257
+DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
+ r/ViewFile/Agenda/_12142026-257\n\nAgenda: Select Board Meeting\nhttps://l
+ incolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12142026-283\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
+UID:8bdcc6d0b20f9c61aa54@granite-docket
+DTSTAMP:20261214T081831Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Lincoln Planning board
+LOCATION:Lincoln\, NH
+URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-256
+DESCRIPTION:Agenda: Planning Board Meeting\nhttps://lincolnnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12162026-256\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

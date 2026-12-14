@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f7c2b1242c549d0ec2a5@granite-docket
-DTSTAMP:20261103T094454Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=52&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=52&Type=Recent\n\nAgenda: Most Recent Agenda\nhttps://concordnh.gov/A
- rchive.aspx?AMID=156&Type=Recent\n\nMinutes: Most Recent Minutes\nhttps://
- concordnh.gov/Archive.aspx?AMID=56&Type=Recent\n\nMinutes: Most Recent Min
- utes\nhttps://concordnh.gov/Archive.aspx?AMID=157&Type=Recent\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7157f6b4976c9d3575cd@granite-docket
 DTSTAMP:20261103T093545Z
 DTSTART;TZID=America/New_York:20261015T150000

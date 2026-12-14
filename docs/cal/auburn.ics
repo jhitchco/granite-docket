@@ -137,6 +137,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agen
  ck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:d01e1524c91f0423c3a9@granite-docket
+DTSTAMP:20261214T070106Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Nov 3\, 2026 Agenda
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11032026-197
+DESCRIPTION:Minutes: Nov 3\, 2026 Agenda\nhttps://auburnnh.gov/AgendaCenter
+ /ViewFile/Minutes/_11032026-197\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0b7564043ed480571eea@granite-docket
 DTSTAMP:20261130T024552Z
 DTSTART;TZID=America/New_York:20261105T190000
@@ -329,6 +342,18 @@ URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-211
 DESCRIPTION:Agenda: Budget Committee Meeting 12-3-26\nhttps://auburnnh.gov/
  AgendaCenter/ViewFile/Agenda/_12032026-211\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1fbeb4f085e3c325e55@granite-docket
+DTSTAMP:20261214T070026Z
+DTSTART;TZID=America/New_York:20261210T180000
+DURATION:PT2H
+SUMMARY:Auburn Budget / CIP
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-213
+DESCRIPTION:Agenda: Budget Committee Meeting 12-10-26\nhttps://auburnnh.gov
+ /AgendaCenter/ViewFile/Agenda/_12102026-213\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0cdc820307e92ee46a3e@granite-docket

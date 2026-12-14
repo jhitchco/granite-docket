@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1768f138440dd80d1388@granite-docket
-DTSTAMP:20261103T111725Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Canaan Budget / CIP
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10142026-485
-DESCRIPTION:Agenda: Budget Committee Regular Meeting Agenda\nhttps://www.ca
- naannh.gov/AgendaCenter/ViewFile/Agenda/_10142026-485\n\nAgenda: *Canceled
- * Capital Improvement Committee Regular Meeting Agenda\nhttps://www.canaan
- nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-484\n\nMinutes: Oct 14\, 202
- 6 Budget Committee Regular Meeting Agenda\nhttps://www.canaannh.gov/Agenda
- Center/ViewFile/Minutes/_10142026-485\n\nMinutes: Oct 14\, 2026 Budget Com
- mittee Regular Meeting Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewF
- ile/ArchivedMinutes/_10142026-501\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:10acc36a5b36d498140a@granite-docket
 DTSTAMP:20261123T085619Z
 DTSTART;VALUE=DATE:20261019
@@ -516,6 +498,18 @@ DESCRIPTION:Agenda: PDF\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Age
  nda/_12142026-507\n\nAgenda: Packet\nhttps://www.canaannh.gov/AgendaCenter
  /ViewFile/Agenda/_12142026-507?packet=true\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:62162fedcf67bd2c166b@granite-docket
+DTSTAMP:20261214T072135Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Canaan Select board / council
+LOCATION:Canaan\, NH
+URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_12152026-510
+DESCRIPTION:Agenda: Selectboard Regular Meeting Agenda\nhttps://www.canaann
+ h.gov/AgendaCenter/ViewFile/Agenda/_12152026-510\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:fd6c59c57abe8ba7f446@granite-docket

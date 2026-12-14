@@ -27,25 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b6ee826087274b92fa2c@granite-docket
-DTSTAMP:20261109T100920Z
-DTSTART;TZID=America/New_York:20261014T160000
-DURATION:PT2H
-SUMMARY:Thornton Select board / council
-LOCATION:Thornton\, NH
-URL:https://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-254
-DESCRIPTION:Agenda: Board of Health Agenda Oct 14\, 2026 Board of Health Me
- eting AGENDA\nhttps://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_101
- 42026-254\n\nAgenda: Board of Selectmen Agenda Oct 14\, 2026 Board of Sele
- ctmen Meeting AGENDA\nhttps://www.thorntonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10142026-252\n\nMinutes: Board of Selectmen Agenda Oct 14\, 2026 Boar
- d of Selectman Meeting Minutes\nhttps://www.thorntonnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10142026-321\n\nMinutes: Board of Selectmen Agenda Oct 14\,
-  2026 Board of Selectman Non-Public Meeting Minutes\nhttps://www.thorntonn
- h.gov/AgendaCenter/ViewFile/Agenda/_10142026-322\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cbd156ab415f4001b59e@granite-docket
 DTSTAMP:20261103T112732Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -246,6 +227,19 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 9\, 2026 Board of Selectm
  Counsel\nhttps://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_12092026
  -331\n\nFrom the town's posted records via Granite Docket. Check the town'
  s site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4e8ab4a2127be662bf4@granite-docket
+DTSTAMP:20261214T071554Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Thornton Zoning / ZBA
+LOCATION:Thornton\, NH
+URL:https://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-338
+DESCRIPTION:Agenda: Zoning Board Agenda Dec 15\, 2026 Zoning Board Meeting 
+ Agenda\nhttps://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-
+ 338\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c2c70509f148e3939092@granite-docket

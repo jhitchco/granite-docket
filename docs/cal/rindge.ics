@@ -27,44 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ca5a0621a5f0de83a8e4@granite-docket
-DTSTAMP:20261103T102111Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Rindge Select board / council
-LOCATION:Rindge\, NH
-URL:https://rindgenh.gov/Documents/Boards Commission/Board of Selectmen/Age
- ndas Minutes/2026/02 Agendas/10.14.2026_Board of Selectmen_Agenda.pdf?t=20
- 2610131221240
-DESCRIPTION:Minutes: 10/14/26 Board of Selectmen Meeting & Joint Session wi
- th the Budget Advisory Committee Agenda Video \nhttps://rindgenh.gov/Docum
- ents/Boards Commission/Board of Selectmen/Agendas Minutes/2026/02 Agendas/
- 10.14.2026_Board of Selectmen_Agenda.pdf?t=202610131221240\n\nMinutes: 10.
- 14.2026_Public Notice_Board of Selectmen Meeting and Joint Session with Bu
- dget Advisory Committee\nhttps://rindgenh.gov/Documents/Boards Commission/
- Board of Selectmen/Agendas Minutes/2026/01 Public Notices/10.14.2026_Publi
- c Notice_Board of Selectmen.pdf?t=202610131222240\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e13dd73dc090f5c71592@granite-docket
-DTSTAMP:20261103T104854Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Rindge Budget / CIP
-LOCATION:Rindge\, NH
-URL:https://rindgenh.gov/Documents/Boards Commission/Budget Advisory Commit
- tee/Budget Documents/2027/2026 -2027 Joint Session Breakdown - UPDATED.pdf
- ?t=202610131229000
-DESCRIPTION:Other: 2026 -2027 Joint Session Breakdown document seq 0.00\nht
- tps://rindgenh.gov/Documents/Boards Commission/Budget Advisory Committee/B
- udget Documents/2027/2026 -2027 Joint Session Breakdown - UPDATED.pdf?t=20
- 2610131229000\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ee6ed7ead7a921e50539@granite-docket
 DTSTAMP:20261103T101523Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -224,7 +186,7 @@ DESCRIPTION:Minutes: 11/04/26 Board of Selectmen Meeting Agenda Video More.
 END:VEVENT
 BEGIN:VEVENT
 UID:009723e14eeb95bc87b3@granite-docket
-DTSTAMP:20261109T083847Z
+DTSTAMP:20261214T095926Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 TRANSP:TRANSPARENT
@@ -234,8 +196,11 @@ URL:https://rindgenh.gov/Documents/Boards Commission/Conservation Commissio
  n/Agenda Minutes/2026/Agenda/RCC Agenda 110926.pdf?t=202611070751120
 DESCRIPTION:Minutes: 11/09/26 Regular Meeting Agenda\nhttps://rindgenh.gov/
  Documents/Boards Commission/Conservation Commission/Agenda Minutes/2026/Ag
- enda/RCC Agenda 110926.pdf?t=202611070751120\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ enda/RCC Agenda 110926.pdf?t=202611070751120\n\nMinutes: 11/09/26 Regular 
+ Meeting Agenda Minutes\nhttps://rindgenh.gov/Documents/Boards Commission/C
+ onservation Commission/Agenda Minutes/2026/Minutes/RCC Minutes 110926.pdf?
+ t=202612111146380\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e7512d1188d5bffca1bd@granite-docket
@@ -400,5 +365,20 @@ DESCRIPTION:Minutes: 12/09/26 Budget Advisory Committee Meeting Agenda Vide
  2026/1 Public Notices/12.09.2026_Public Notice_Budget Advisory Committee.p
  df?t=202612071056360\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5aee46dd8e34adb16175@granite-docket
+DTSTAMP:20261213T115340Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Rindge Conservation commission
+LOCATION:Rindge\, NH
+URL:https://rindgenh.gov/Documents/Boards Commission/Conservation Commissio
+ n/Agenda Minutes/2026/Agenda/RCC Agenda 121426.pdf?t=202612111145240
+DESCRIPTION:Minutes: 12/14/26 Regular Meeting Agenda\nhttps://rindgenh.gov/
+ Documents/Boards Commission/Conservation Commission/Agenda Minutes/2026/Ag
+ enda/RCC Agenda 121426.pdf?t=202612111145240\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd09f9641d32e56451fb@granite-docket
-DTSTAMP:20261103T104421Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Fremont Budget / CIP
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-283
-DESCRIPTION:Minutes: Budget Committee Agenda Oct 14\, 2026 Budget Committee
-  Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_1014202
- 6-283\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f58834fe17e35e9e3ec2@granite-docket
 DTSTAMP:20261130T032444Z
 DTSTART;VALUE=DATE:20261028
@@ -52,6 +38,20 @@ DESCRIPTION:Minutes: Budget Committee Agenda Oct 28\, 2026 Budget Committee
   Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_1028202
  6-289\n\nFrom the town's posted records via Granite Docket. Check the town
  's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9e9a86e32896349de1b5@granite-docket
+DTSTAMP:20261214T102224Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Budget / CIP
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11042026-294
+DESCRIPTION:Minutes: Budget Committee Agenda Nov 4\, 2026 Budget Committee 
+ Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_11042026
+ -294\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4cce4bb99ccafff80a33@granite-docket

@@ -27,93 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b29035561b9c3a6d9f0@granite-docket
-DTSTAMP:20261207T101826Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Durham Oct 14\, 2026 Land Stewardship Subcommittee Meeting
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-419
-DESCRIPTION:Minutes: Oct 14\, 2026 Land Stewardship Subcommittee Meeting\nh
- ttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-419\n\nMin
- utes: Oct 14\, 2026 Land Stewardship Subcommittee Meeting\nhttps://www.dur
- hamnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10142026-240\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:67c2561f375e53933a7a@granite-docket
-DTSTAMP:20261116T074441Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20598/Miscellaneous-Amendm
- ents-for-October-14-2026
-DESCRIPTION:Other: Miscellaneous Amendments for October 14\, 2026\nhttps://
- www.durhamnh.gov/DocumentCenter/View/20598/Miscellaneous-Amendments-for-Oc
- tober-14-2026\n\nOther: Madbury Road Rezoning - Analysis by Paul Rasmussen
- \nhttps://www.durhamnh.gov/DocumentCenter/View/20901/Madbury-Road-Rezoning
- ---Analysis-by-Paul-Rasmussen\n\nOther: Davis Court Madbury Road - Analysi
- s by Paul Rasmussen\nhttps://www.durhamnh.gov/DocumentCenter/View/20591/Da
- vis-Court-Madbury-Road---Analysis-by-Paul-Rasmussen\n\nOther: Madbury Road
-  Rezoning - Planner Review - October 14 2026\nhttps://www.durhamnh.gov/Doc
- umentCenter/View/20900/Madbury-Road-Rezoning----Planner-Review---October-1
- 4-2026\n\nOther: Davis Court Madbury Road Planner's Review - October 14\, 
- 2026\nhttps://www.durhamnh.gov/DocumentCenter/View/20590/Davis-Court-Madbu
- ry-Road-Planners-Review---October-14-2026\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8d0fa4df89e67409be72@granite-docket
-DTSTAMP:20261103T092926Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Planning board
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-420
-DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10142026-420\n\nAgenda: Planning Board Meeting\nhttps://www.durhamnh.
- gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-205\n\nAgenda: Planning
-  Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAge
- nda/_10142026-204\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/Agenda/_10142026-420?packet=true\n\nAgenda: Packet\nhttps://www.
- durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-205?packet=tru
- e\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Archiv
- edAgenda/_10142026-204?packet=true\n\nMinutes: Oct 14\, 2026 Planning Boar
- d Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_1014202
- 6-420\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e460b759b34bad0375f5@granite-docket
-DTSTAMP:20261103T092421Z
-DTSTART;TZID=America/New_York:20261014T083000
-DURATION:PT2H
-SUMMARY:Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-419
-DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
- amnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-419\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f14b77be2bc5442d4853@granite-docket
-DTSTAMP:20261123T075928Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Durham October 14\, 2026
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20936/October-14-2026
-DESCRIPTION:Agenda: October 14\, 2026\nhttps://www.durhamnh.gov/DocumentCen
- ter/View/20936/October-14-2026\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5bab1a1ae0905f445e5b@granite-docket
 DTSTAMP:20261116T075722Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -137,7 +50,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:d45c050af87f960e8961@granite-docket
-DTSTAMP:20261103T093027Z
+DTSTAMP:20261214T100734Z
 DTSTART;TZID=America/New_York:20261019T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Select board / council
@@ -148,14 +61,16 @@ DESCRIPTION:Agenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCe
  nter/ViewFile/ArchivedAgenda/_10192026-213\n\nAgenda: Town Council Meeting
  \nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-
  212\n\nAgenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/ArchivedAgenda/_10192026-211\n\nAgenda: Packet\nhttps://www.durh
- amnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-213?packet=true\n\
- nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAg
- enda/_10192026-212?packet=true\n\nAgenda: Packet\nhttps://www.durhamnh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10192026-211?packet=true\n\nMinutes
- : Oct 19\, 2026 Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCente
- r/ViewFile/Minutes/_10192026-416\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ /ViewFile/ArchivedAgenda/_10192026-211\n\nAgenda: Town Council Meeting\nht
+ tps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-261\
+ n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Archived
+ Agenda/_10192026-213?packet=true\n\nAgenda: Packet\nhttps://www.durhamnh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-212?packet=true\n\nAgend
+ a: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
+ 10192026-211?packet=true\n\nMinutes: Oct 19\, 2026 Town Council Meeting\nh
+ ttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-416\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -265,7 +180,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:62e24a08e0b090289f63@granite-docket
-DTSTAMP:20261103T092924Z
+DTSTAMP:20261214T094903Z
 DTSTART;TZID=America/New_York:20261028T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Planning board
@@ -276,8 +191,10 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
  gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-220\n\nAgenda: Packet\n
  https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-426?packet
  =true\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_10282026-220?packet=true\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+ chivedAgenda/_10282026-220?packet=true\n\nMinutes: Oct 28\, 2026 Planning 
+ Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_102
+ 82026-426\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -381,7 +298,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6eb6265ef051d1f64d11@granite-docket
-DTSTAMP:20261103T092735Z
+DTSTAMP:20261214T094753Z
 DTSTART;TZID=America/New_York:20261103T190000
 DURATION:PT2H
 SUMMARY:Durham Energy committee
@@ -390,8 +307,9 @@ URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_11032026-424
 DESCRIPTION:Agenda: Energy Committee Agenda\nhttps://www.durhamnh.gov/Agend
  aCenter/ViewFile/Agenda/_11032026-424\n\nAgenda: Energy Committee Agenda\n
  https://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11032026-22
- 7\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ 7\n\nMinutes: Nov 3\, 2026 Energy Committee Agenda\nhttps://www.durhamnh.g
+ ov/AgendaCenter/ViewFile/Minutes/_11032026-424\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:80325a297b7e8f2dfd89@granite-docket

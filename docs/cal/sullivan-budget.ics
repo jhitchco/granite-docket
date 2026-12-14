@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:9aef160ea80497bfb07f@granite-docket
+DTSTAMP:20261214T083904Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sullivan Budget / CIP
+LOCATION:Sullivan\, NH
+URL:https://townofsullivannh.com/vertical/sites/%7B55112C42-38E1-4306-9104-
+ 21AA508BD373%7D/uploads/SSB_Adopted_SAU_Budget_2027-2028.pdf
+DESCRIPTION:Notice: SSB_Adopted_SAU_Budget_2027-2028.pdf\nhttps://townofsul
+ livannh.com/vertical/sites/%7B55112C42-38E1-4306-9104-21AA508BD373%7D/uplo
+ ads/SSB_Adopted_SAU_Budget_2027-2028.pdf\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:935aa68e54541c8d7ed5@granite-docket
 DTSTAMP:20261207T113353Z
 DTSTART;TZID=America/New_York:20261209T183000

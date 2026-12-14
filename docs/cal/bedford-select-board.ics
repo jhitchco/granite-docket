@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fbf1a75e97220e366b95@granite-docket
-DTSTAMP:20261103T092450Z
-DTSTART;TZID=America/New_York:20261014T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Bedford Select board / council
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-3017
-DESCRIPTION:Agenda: Town Council Meeting\nhttps://bedfordnh.gov/AgendaCente
- r/ViewFile/Agenda/_10142026-3017\n\nMinutes: Oct 14\, 2026 Town Council Me
- eting\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-3017\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b5c91a00069dfa7e6d4c@granite-docket
 DTSTAMP:20261103T092332Z
 DTSTART;VALUE=DATE:20261022

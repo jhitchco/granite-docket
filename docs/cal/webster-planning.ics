@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a65a08c38c0863f61a26@granite-docket
+DTSTAMP:20261214T101300Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Webster Planning board
+LOCATION:Webster\, NH
+URL:https://webster-nh.gov/Documents/Boards/Planning Board/Minutes/2026/App
+ roved AW PB MEETING MIN 110326.pdf?t=202612071526020
+DESCRIPTION:Minutes: Planning Board Minutes 11/3/26 document seq 0.00\nhttp
+ s://webster-nh.gov/Documents/Boards/Planning Board/Minutes/2026/Approved A
+ W PB MEETING MIN 110326.pdf?t=202612071526020\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:d1e8ae92b12a0833b1df@granite-docket
 DTSTAMP:20261204T114935Z
 DTSTART;TZID=America/New_York:20261201T183000

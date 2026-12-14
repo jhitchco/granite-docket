@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:43401c65e65a83e527cf@granite-docket
-DTSTAMP:20261123T101804Z
-DTSTART;TZID=America/New_York:20261014T170000
-DURATION:PT2H
-SUMMARY:Brookfield Select board / council
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-155
-DESCRIPTION:Agenda: Heritage Commission Agenda\nhttps://www.brookfieldnh.go
- v/AgendaCenter/ViewFile/Agenda/_10142026-155\n\nOther: Earth Excavation an
- d Restoration Regulations\nhttps://www.brookfieldnh.gov/DocumentCenter/Vie
- w/1828/Brookfield-Earth-Excavation-and-Restoration-Regulations\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
 UID:3758a7e3947c1a926402@granite-docket
 DTSTAMP:20261123T100304Z
 DTSTART;TZID=America/New_York:20261020T180000
@@ -237,6 +222,19 @@ DESCRIPTION:Agenda: Select Board Meeting Agenda - 12/08/2026\nhttps://www.b
   8\, 2026 Select Board Meeting Agenda - 12/08/2026\nhttps://www.brookfield
  nh.gov/AgendaCenter/ViewFile/Minutes/_12082026-181\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd546c1a6e37016bbd7@granite-docket
+DTSTAMP:20261214T091650Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/DocumentCenter/View/1871/TaxRateReport-1-1
+DESCRIPTION:Other: View the Tax Rate Breakdown.\nhttps://www.brookfieldnh.g
+ ov/DocumentCenter/View/1871/TaxRateReport-1-1\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f47d2634800f91653156@granite-docket

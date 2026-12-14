@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:89d782b619f2ca0640da@granite-docket
-DTSTAMP:20261103T094906Z
-DTSTART;TZID=America/New_York:20261014T161500
-DURATION:PT2H
-SUMMARY:Hooksett Town meeting / warrant
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Hooksett Heritage Commission Special Meeting A
- genda .pdf?t=202610131512210
-DESCRIPTION:Agenda: Heritage Commission document seq 0.00 10/14/2026\nhttps
- ://www.hooksett.gov/Hooksett Heritage Commission Special Meeting Agenda .p
- df?t=202610131512210\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e95eac7c9cccb9c8d4f6@granite-docket
-DTSTAMP:20261103T133357Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Town Council - 14 Oct 2026 - Agenda - Pdf.pdf?
- t=202610080845380
-DESCRIPTION:Agenda: Town Council Agenda 10/14/2026 document seq 10.14\nhttp
- s://www.hooksett.gov/Town Council - 14 Oct 2026 - Agenda - Pdf.pdf?t=20261
- 0080845380\n\nMinutes: Town Council Minutes 10/14/2026 document seq 10.14\
- nhttps://www.hooksett.gov/10.14.2026 TC Minutes.pdf?t=202610211609580\n\nO
- ther: October 14th\, 2026\nhttps://www.hooksett.gov/October 14 Recap.pdf?t
- =202610190756060\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1a22fe388aa231e67a18@granite-docket
 DTSTAMP:20261103T093442Z
 DTSTART;VALUE=DATE:20261015
@@ -972,6 +940,22 @@ DESCRIPTION:Agenda: Supervisor of the Checklist document date 12-01-2026 12
  /08/2026\nhttps://www.hooksett.gov/SoC_agenda_12-08-2026.pdf?t=20261201102
  8480\n\nFrom the town's posted records via Granite Docket. Check the town'
  s site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a7f392a39cedb379122@granite-docket
+DTSTAMP:20261214T090907Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett 12/08/2026 document date 12-13-2026 Supervisor of the Chec
+ klist
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/SoC_meeting_minutes_for_12_08_2026.pdf?t=20261
+ 2131340000
+DESCRIPTION:Minutes: 12/08/2026 document date 12-13-2026 Supervisor of the 
+ Checklist\nhttps://www.hooksett.gov/SoC_meeting_minutes_for_12_08_2026.pdf
+ ?t=202612131340000\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:811ee671738a6891ed8e@granite-docket

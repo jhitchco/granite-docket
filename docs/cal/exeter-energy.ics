@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc8e3011d00bd2ac9901@granite-docket
-DTSTAMP:20261116T071345Z
-DTSTART;TZID=America/New_York:20261014T153000
-DURATION:PT2H
-SUMMARY:Exeter Energy committee
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10142026-547
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10142026-547\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter
- /ViewFile/Agenda/_10142026-547?packet=true\n\nMinutes: Oct 14\, 2026 Energ
- y Committee Meeting Materials\nhttps://www.exeternh.gov/AgendaCenter/ViewF
- ile/Minutes/_10142026-547\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:123a1f84800559cc676b@granite-docket
 DTSTAMP:20261103T093557Z
 DTSTART;TZID=America/New_York:20261017T153000

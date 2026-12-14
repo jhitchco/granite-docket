@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eddfcd308b4f833b37ab@granite-docket
-DTSTAMP:20261123T083255Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10142026-413
-DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://www.pembroke-nh.co
- m/AgendaCenter/ViewFile/Agenda/_10142026-413\n\nMinutes: Oct 14\, 2026 Sel
- ect Board Meeting Agenda\nhttps://www.pembroke-nh.com/AgendaCenter/ViewFil
- e/Minutes/_10142026-413\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6977bb1f2e476b7c8329@granite-docket
 DTSTAMP:20261123T083435Z
 DTSTART;TZID=America/New_York:20261015T183000
@@ -77,10 +63,9 @@ DESCRIPTION:Agenda: Trustees of Trust Funds Meeting Agenda\nhttps://www.pem
 END:VEVENT
 BEGIN:VEVENT
 UID:39e5862bdd61972f7193@granite-docket
-DTSTAMP:20261103T100741Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T105831Z
+DTSTART;TZID=America/New_York:20261019T190000
+DURATION:PT2H
 SUMMARY:Public hearing: Pembroke Conservation commission
 LOCATION:Pembroke\, NH
 URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192
@@ -88,8 +73,14 @@ URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192
 DESCRIPTION:Agenda: Conservation Commission Meeting Agenda\nhttps://www.pem
  broke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-185\n\nAgenda:
   Conservation Commission Meeting Agenda\nhttps://www.pembroke-nh.com/Agend
- aCenter/ViewFile/ArchivedAgenda/_10192026-180\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ aCenter/ViewFile/ArchivedAgenda/_10192026-180\n\nAgenda: Conservation Comm
+ ission Public Hearing re: Gelinas Land\nhttps://www.pembroke-nh.com/Agenda
+ Center/ViewFile/ArchivedAgenda/_10192026-205\n\nMinutes: Oct 19\, 2026 Con
+ servation Commission Meeting Agenda\nhttps://www.pembroke-nh.com/AgendaCen
+ ter/ViewFile/Minutes/_10192026-412\n\nMinutes: Oct 19\, 2026 Conservation 
+ Commission Public Hearing re: Gelinas Land\nhttps://www.pembroke-nh.com/Ag
+ endaCenter/ViewFile/ArchivedMinutes/_10192026-205\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -188,15 +179,18 @@ DESCRIPTION:Agenda: Solid Waste Advisory Committee Meeting Agenda\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:a9763a50f1640f599cc1@granite-docket
-DTSTAMP:20261103T100516Z
+DTSTAMP:20261214T105441Z
 DTSTART;TZID=America/New_York:20261026T190000
 DURATION:PT2H
-SUMMARY:Pembroke Zoning / ZBA
+SUMMARY:Public hearing: Pembroke Zoning / ZBA
 LOCATION:Pembroke\, NH
 URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-422
 DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting Agenda\nhttps://www.
- pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-422\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
+ pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-422\n\nMinutes: Oct
+  26\, 2026 Zoning Board of Adjustment Meeting Agenda\nhttps://www.pembroke
+ -nh.com/AgendaCenter/ViewFile/Minutes/_10262026-422\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b5c94358f94f7706f3c6@granite-docket
@@ -237,6 +231,20 @@ URL:https://www.pembroke-nh.com/1437/Trust-and-Capital-Reserve-Funds
 DESCRIPTION:Other: Trust and Capital Reserve Funds\nhttps://www.pembroke-nh
  .com/1437/Trust-and-Capital-Reserve-Funds\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:05b3d6f88c4c03caca7e@granite-docket
+DTSTAMP:20261214T105401Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Pembroke Economic development
+LOCATION:Pembroke\, NH
+URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11022026-425
+DESCRIPTION:Minutes: Nov 2\, 2026 Economic Development Committee Agenda\nht
+ tps://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11022026-425\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e4a5b246e20919da2bc2@granite-docket

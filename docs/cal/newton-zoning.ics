@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:30b8510a21abc2a4ad38@granite-docket
-DTSTAMP:20261103T104736Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Newton Zoning / ZBA
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-249
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 14\, 2026 — Ame
- nded Oct 13\, 2026 12:51 PM Meeting canceled per \nhttps://www.newton-nh.g
- ov/AgendaCenter/ViewFile/Agenda/_10142026-249\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fd384723b59bf5eacf96@granite-docket
 DTSTAMP:20261103T105343Z
 DTSTART;VALUE=DATE:20261015

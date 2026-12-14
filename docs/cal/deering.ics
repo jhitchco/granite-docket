@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b7d3299ea7bae0a1508f@granite-docket
-DTSTAMP:20261116T105122Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Deering Planning board
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_10142026-453
-DESCRIPTION:Agenda: Planning Board Agenda Oct 14\, 2026 October Planning Bo
- ard Meeting Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Agenda
- /_10142026-453\n\nMinutes: Planning Board Minutes Oct 14\, 2026 October Pl
- anning Board Meeting Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFi
- le/Minutes/_10142026-453\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:716b1dfa38a75b1449ad@granite-docket
 DTSTAMP:20261103T115926Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -142,6 +127,21 @@ DESCRIPTION:Minutes: Cemetery Trustees Minutes Nov 2\, 2026 November Cemete
  ry Trustees Meeting\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Minut
  es/_11022026-459\n\nFrom the town's posted records via Granite Docket. Che
  ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:459f40f0d01112492602@granite-docket
+DTSTAMP:20261214T075914Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Deering Nov 2\, 2026 November Cemetery Trustees Meeting
+LOCATION:Deering\, NH
+URL:https://www.deering.nh.us/AgendaCenter/ViewFile/ArchivedMinutes/_110220
+ 26-161
+DESCRIPTION:Minutes: Nov 2\, 2026 November Cemetery Trustees Meeting\nhttps
+ ://www.deering.nh.us/AgendaCenter/ViewFile/ArchivedMinutes/_11022026-161\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a2501192abc4d1890bb9@granite-docket

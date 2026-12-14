@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0aa7ad03dad8d861c468@granite-docket
-DTSTAMP:20261130T214319Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Lee Planning board
-LOCATION:Lee\, NH
-URL:inbox://Lee/Planning-Board__2026-10-14__Planning-Board-Minutes.pdf
-DESCRIPTION:Minutes: Planning-Board__2026-10-14__Planning-Board-Minutes\nin
- box://Lee/Planning-Board__2026-10-14__Planning-Board-Minutes.pdf\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f28ac19ce180a75b0143@granite-docket
 DTSTAMP:20261130T214319Z
 DTSTART;VALUE=DATE:20261020

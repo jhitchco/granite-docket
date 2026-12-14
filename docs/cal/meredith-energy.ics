@@ -26,21 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b2ad5bc855da5ed61f3b@granite-docket
-DTSTAMP:20261103T101537Z
-DTSTART;TZID=America/New_York:20261014T123000
-DURATION:PT2H
-SUMMARY:Meredith Energy committee
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1427
-DESCRIPTION:Agenda: Energy Committee Agenda Oct 14\, 2026 Energy Committee 
- Agenda\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-
- 1427\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cbbbae24afe4faae86c2@granite-docket
-DTSTAMP:20261116T084052Z
+DTSTAMP:20261214T070155Z
 DTSTART;TZID=America/New_York:20261112T123000
 DURATION:PT2H
 SUMMARY:Meredith Energy committee
@@ -48,7 +35,22 @@ LOCATION:Meredith\, NH
 URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_11122026-1438
 DESCRIPTION:Agenda: Energy Committee Agenda Nov 12\, 2026 Energy Committee 
  Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_11122026
- -1438\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ -1438\n\nMinutes: Energy Committee Minutes Nov 12\, 2026 Energy Committee 
+ Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Minutes/_1112202
+ 6-1438\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0707aff6b49e13251246@granite-docket
+DTSTAMP:20261214T070145Z
+DTSTART;TZID=America/New_York:20261210T123000
+DURATION:PT2H
+SUMMARY:Meredith Energy committee
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1455
+DESCRIPTION:Agenda: Energy Committee Agenda Dec 10\, 2026 Energy Committee\
+ nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-1455\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 END:VCALENDAR

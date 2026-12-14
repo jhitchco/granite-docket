@@ -27,31 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0437f07338bdccf7eec1@granite-docket
-DTSTAMP:20261103T105350Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Brentwood Select board / council
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14877
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14877\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
- ocview.aspx?doctype=minuteDoc&docid=14877\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d862b95e2921f28fcf5e@granite-docket
-DTSTAMP:20261103T105714Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Brentwood Conservation commission
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14882
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14882\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6f63fcd587e5f9ceffaf@granite-docket
 DTSTAMP:20261103T105013Z
 DTSTART;TZID=America/New_York:20261015T190000
@@ -454,6 +429,18 @@ LOCATION:Brentwood\, NH
 URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14920
 DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
  e=agendaDoc&docid=14920\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:794d6f49dbef6eb89b85@granite-docket
+DTSTAMP:20261214T095618Z
+DTSTART;TZID=America/New_York:20261209T183000
+DURATION:PT2H
+SUMMARY:Brentwood Planning board
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14942
+DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
+ e=agendaDoc&docid=14942\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT

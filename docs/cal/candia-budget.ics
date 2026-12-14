@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:66cf8ccecb737e4e5910@granite-docket
-DTSTAMP:20261103T110330Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Candia Budget / CIP
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10142026-615
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.candianh.org/Agend
- aCenter/ViewFile/Agenda/_10142026-615\n\nMinutes: Oct 14\, 2026 Budget Com
- mittee Agenda\nhttps://www.candianh.org/AgendaCenter/ViewFile/Minutes/_101
- 42026-615\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b5f491baf13e6c70683c@granite-docket
 DTSTAMP:20261109T093539Z
 DTSTART;TZID=America/New_York:20261015T183000

@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:447d01f6d0405d01762a@granite-docket
-DTSTAMP:20261103T102946Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Peterborough Planning board
-LOCATION:Peterborough\, NH
-URL:https://www.peterboroughnh.gov/PB Packet 10-14-26 - Redacted.pdf?t=2026
- 10071352180
-DESCRIPTION:Agenda: 10/14/26 Meeting Packet Packet More...\nhttps://www.pet
- erboroughnh.gov/PB Packet 10-14-26 - Redacted.pdf?t=202610071352180\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:138405a34af4bdca7e01@granite-docket
 DTSTAMP:20261103T102224Z
 DTSTART;VALUE=DATE:20261015
@@ -101,6 +86,22 @@ DESCRIPTION:Agenda: 11/02/26 Meeting Packet Packet\nhttps://www.peterboroug
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:0e38f1028e48f31d7d5e@granite-docket
+DTSTAMP:20261214T091004Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Peterborough Recreation Committee Minutes . · Peterborough's Recre
+ ation Committee m
+LOCATION:Peterborough\, NH
+URL:https://www.peterboroughnh.gov/Approved  PRC minutes 11_4_26.pdf?t=2026
+ 12090918290
+DESCRIPTION:Minutes: Recreation Committee Minutes . · Peterborough's Recre
+ ation Committee meets regularly on the first We\nhttps://www.peterboroughn
+ h.gov/Approved  PRC minutes 11_4_26.pdf?t=202612090918290\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:8dd9a511f90e0a241ce5@granite-docket
 DTSTAMP:20261109T083911Z
 DTSTART;TZID=America/New_York:20261109T180000
@@ -115,7 +116,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3105e75cab25ec7c870e@granite-docket
-DTSTAMP:20261116T084110Z
+DTSTAMP:20261214T090852Z
 DTSTART;TZID=America/New_York:20261110T170000
 DURATION:PT2H
 SUMMARY:Public hearing: Peterborough Select board / council
@@ -125,8 +126,10 @@ URL:https://www.peterboroughnh.gov/SB Meeting Packet 11102026.pdf?t=2026110
 DESCRIPTION:Agenda: 11/10/26 Select Board Meeting Packet\nhttps://www.peter
  boroughnh.gov/SB Meeting Packet 11102026.pdf?t=202611051649110\n\nAgenda: 
  11/10/26 Select Board Meeting Packet Video\nhttps://www.peterboroughnh.gov
- /SB Meeting Packet 11102026.pdf?t=202611091228460\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ /SB Meeting Packet 11102026.pdf?t=202611091228460\n\nMinutes: 11/10/26 Sel
+ ect Board Meeting Packet Minutes Video\nhttps://www.peterboroughnh.gov/111
+ 02026 SB Meeting Minutes Approved.pdf?t=202612101244410\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

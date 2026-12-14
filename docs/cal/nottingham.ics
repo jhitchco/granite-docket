@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ab1312179375d689ef9d@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nottingham Planning board
-LOCATION:Nottingham\, NH
-URL:inbox://Nottingham/Planning-Board__2026-10-14__PB-Meeting-Minutes-10-14
- -26__2.pdf
-DESCRIPTION:Minutes: Planning-Board__2026-10-14__PB-Meeting-Minutes-10-14-2
- 6__2\ninbox://Nottingham/Planning-Board__2026-10-14__PB-Meeting-Minutes-10
- -14-26__2.pdf\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:10ff8b9f96bb71c427ce@granite-docket
 DTSTAMP:20261130T214320Z
 DTSTART;VALUE=DATE:20261019

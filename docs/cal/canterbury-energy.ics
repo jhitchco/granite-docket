@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:922bf5011e0b43ca55f2@granite-docket
-DTSTAMP:20261103T131538Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Canterbury Energy committee
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/10/2026-10-14-Cant
- erbury-Community-Power-Committee-Agenda.pdf
-DESCRIPTION:Agenda: 2026-10-14-Canterbury-Community-Power-Committee-Agenda.
- pdf\nhttps://www.canterburynh.gov/wp-content/uploads/2026/10/2026-10-14-Ca
- nterbury-Community-Power-Committee-Agenda.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7c0a9533d2761d76e207@granite-docket
 DTSTAMP:20261123T100510Z
 DTSTART;TZID=America/New_York:20261109T190000

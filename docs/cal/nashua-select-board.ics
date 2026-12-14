@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:18e87f38b70ae7c05675@granite-docket
-DTSTAMP:20261130T090146Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15063,plainText=false)
-DESCRIPTION:Minutes: Trustees of Trust Funds and Capital Reserve Funds Minu
- tes 2026-10-14 totf20261014-minutes\nhttps://nashuanh.api.civicclerk.com/v
- 1/Meetings/GetMeetingFileStream(fileId=15063\,plainText=false)\n\nMinutes:
-  Board of Public Works Minutes 2026-10-14 Holman Stadium Activation BPW su
- bcommittee\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
- Stream(fileId=14878\,plainText=false)\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:55c9b3dc794f3de22f0a@granite-docket
 DTSTAMP:20261130T085726Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -157,7 +139,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:1ebf347e56404a94aafd@granite-docket
-DTSTAMP:20261130T084156Z
+DTSTAMP:20261214T110743Z
 DTSTART;TZID=America/New_York:20261110T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -180,8 +162,10 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-11-10 Board of Aldermen -
  ,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-11-10 Special
   Board of Aldermen - paving program - 11/10/26\nhttps://nashuanh.api.civic
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15016\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nMinutes: Board of Aldermen Minutes 2026-11-10 Board of Aldermen - 11/10
+ /26 verbatim minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetM
+ eetingFileStream(fileId=15260\,plainText=false)\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

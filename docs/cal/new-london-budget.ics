@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:52388deb352cb5b5d46e@granite-docket
-DTSTAMP:20261123T090109Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:New London Budget / CIP
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BC_Meeting_Agenda_10.14.26_.pdf
-DESCRIPTION:Agenda: Budget Committee Agenda: October 14\, 2026\nhttps://new
- london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_10.14.26_.pdf\n\nMinutes: Budget Committee Minutes
- : October 14\, 2026 DRAFT\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9
- F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BC_Meeting_Minutes_10.14.26_DR
- AFT.pdf\n\nMinutes: Budget Committee Minutes: October 14\, 2026\nhttps://n
- ewlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/
- uploads/BC_Meeting_Minutes_10.14.26_FINAL.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f5ec9d1bf5fb928d2c8a@granite-docket
 DTSTAMP:20261103T112412Z
 DTSTART;TZID=America/New_York:20261102T173000
@@ -95,21 +76,40 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:410c4d65a3373816b9b6@granite-docket
-DTSTAMP:20261103T110714Z
+DTSTAMP:20261214T104547Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
-SUMMARY:New London Budget / CIP
+SUMMARY:Public hearing: New London Budget / CIP
 LOCATION:New London\, NH
 URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
  CBB7F549%7D/uploads/BC_Meeting_Agenda_12.2.26.pdf
 DESCRIPTION:Agenda: Budget Committee Agenda: December 2\, 2026\nhttps://new
  london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_12.2.26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ loads/BC_Meeting_Agenda_12.2.26.pdf\n\nMinutes: Budget Committee Minutes: 
+ December 2\, 2026\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5B
+ E-4423-95D7-E1EECBB7F549%7D/uploads/Budget_Committee_Meeting_Minutes_12.2.
+ 26_F_-_FINAL.pdf\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:181b60458327c2e2161c@granite-docket
+DTSTAMP:20261214T110238Z
+DTSTART;TZID=America/New_York:20261208T143000
+DURATION:PT2H
+SUMMARY:New London Budget / CIP
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/NL_Housing_Commission_Agenda_12-8-2026_(1).pdf
+DESCRIPTION:Agenda: Housing Commission Meeting Agenda: December 8\, 2026\nh
+ ttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7
+ F549%7D/uploads/NL_Housing_Commission_Agenda_12-8-2026_(1).pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:6a1fbd6d99de4cd1d2e2@granite-docket
-DTSTAMP:20261103T110714Z
+DTSTAMP:20261214T104537Z
 DTSTART;TZID=America/New_York:20261209T180000
 DURATION:PT2H
 SUMMARY:New London Budget / CIP
@@ -118,8 +118,11 @@ URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
  CBB7F549%7D/uploads/BC_Meeting_Agenda_12.9.26.pdf
 DESCRIPTION:Agenda: Budget Committee Agenda: December 9\, 2026\nhttps://new
  london.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/up
- loads/BC_Meeting_Agenda_12.9.26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ loads/BC_Meeting_Agenda_12.9.26.pdf\n\nMinutes: Budget Committee Minutes: 
+ December 9\, 2026 - DRAFT\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9
+ F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Budget_Committee_Meeting_Minut
+ es_12.9.26_F_-_DRAFT.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3a48d5f79e463ee7195f@granite-docket

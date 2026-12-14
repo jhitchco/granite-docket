@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6e217877a80284b33444@granite-docket
-DTSTAMP:20261103T104701Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Deerfield Planning board
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-414
-DESCRIPTION:Agenda: Planning Board Agenda\nhttps://deerfieldnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10142026-414\n\nMinutes: Oct 14\, 2026 Planning Boar
- d Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-
- 414\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b795c27253dc4a0abc73@granite-docket
 DTSTAMP:20261130T214318Z
 DTSTART;TZID=America/New_York:20261028T190000

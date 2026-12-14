@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2665bba7327410ef0145@granite-docket
-DTSTAMP:20261207T100944Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Moultonborough Planning board
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-110
- 1
-DESCRIPTION:Agenda: CANCELED: Planning Board Agenda October 14\, 2026\nhttp
- s://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1101\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:af2ba78e046b60125630@granite-docket
 DTSTAMP:20261207T111527Z
 DTSTART;TZID=America/New_York:20261028T190000
@@ -83,15 +69,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a99b61784eddac14189d@granite-docket
-DTSTAMP:20261207T100854Z
+DTSTAMP:20261214T095914Z
 DTSTART;TZID=America/New_York:20261209T190000
 DURATION:PT2H
-SUMMARY:Moultonborough Planning board
+SUMMARY:Public hearing: Moultonborough Planning board
 LOCATION:Moultonborough\, NH
 URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-113
  6
 DESCRIPTION:Agenda: Planning Board Agenda December 09\, 2026\nhttps://moult
- onboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-1136\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
+ onboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-1136\n\nNotice: Pla
+ nning Board Decisions 12-09-2026 (PDF)\nhttps://moultonboroughnh.gov/Archi
+ ve.aspx?ADID=1353\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:e6a1ce9ae828624f0c5b@granite-docket
+DTSTAMP:20261214T091054Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:Swanzey Zoning / ZBA
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Zoni
+ ng Board of Adjustments/Zoning Board of Adjustments/AD HOC Agenda 10.15.26
+ .pdf?t=202612081240330
+DESCRIPTION:Minutes: Ad Hoc Meeting Agenda Copy document link\nhttps://www.
+ swanzeynh.gov/Documents/Government/Agendas and Minutes/Zoning Board of Adj
+ ustments/Zoning Board of Adjustments/AD HOC Agenda 10.15.26.pdf?t=20261208
+ 1240330\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ccafbe35003d09fab6c3@granite-docket
 DTSTAMP:20261207T091940Z
 DTSTART;TZID=America/New_York:20261019T190000

@@ -27,54 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:08d63140b5d0b0f5f381@granite-docket
-DTSTAMP:20261207T104045Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Oct 14\, 2026 Cemetery Trustee Meeting
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10142026-22
-DESCRIPTION:Minutes: Oct 14\, 2026 Cemetery Trustee Meeting\nhttps://www.to
- wnofgraftonnh.com/AgendaCenter/ViewFile/ArchivedMinutes/_10142026-22\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:43c2598acb22770fe9b2@granite-docket
-DTSTAMP:20261123T100215Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Select board / council
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10142026-
- 214
-DESCRIPTION:Agenda: Cemetery Trustee Meeting\nhttps://www.townofgraftonnh.c
- om/AgendaCenter/ViewFile/Agenda/_10142026-214\n\nAgenda: PDF\nhttps://www.
- townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10142026-218\n\nAgenda: 
- Packet\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_1014
- 2026-218?packet=true\n\nMinutes: Oct 14\, 2026 Trustees of the Trust Funds
-  Meeting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCente
- r/ViewFile/Minutes/_10142026-218\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ab984f0a0fff36eb7d36@granite-docket
-DTSTAMP:20261207T104035Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Cemetery Trustee Meeting
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0142026-22
-DESCRIPTION:Agenda: Cemetery Trustee Meeting\nhttps://www.townofgraftonnh.c
- om/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-22\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2e7a1deb5ba10b2dae39@granite-docket
 DTSTAMP:20261207T103725Z
 DTSTART;VALUE=DATE:20261015
@@ -315,6 +267,20 @@ DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
  r changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:b5667d41f0585fd4089a@granite-docket
+DTSTAMP:20261214T085423Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Grafton Packet
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_11042026-
+ 234?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.townofgraftonnh.com/AgendaCenter/Vi
+ ewFile/Agenda/_11042026-234?packet=true\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bcf52155cef6cd99aaab@granite-docket
 DTSTAMP:20261123T095905Z
 DTSTART;VALUE=DATE:20261104
@@ -328,6 +294,36 @@ DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
  ile/Agenda/_11042026-217\n\nAgenda: Packet\nhttps://www.townofgraftonnh.co
  m/AgendaCenter/ViewFile/Agenda/_11042026-217?packet=true\n\nFrom the town'
  s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d2aad06426d4be86c34f@granite-docket
+DTSTAMP:20261214T085413Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Grafton PDF
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_11042026-
+ 234
+DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
+ ile/Agenda/_11042026-234\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f2a6e1c869a140f63985@granite-docket
+DTSTAMP:20261214T085403Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Grafton Nov 4\, 2026 Trustees of the Trust Funds Meeting Material (
+ No Agenda)
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_11042026
+ -234
+DESCRIPTION:Minutes: Nov 4\, 2026 Trustees of the Trust Funds Meeting Mater
+ ial (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewFile/Min
+ utes/_11042026-234\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d4712726a844b5f6f737@granite-docket

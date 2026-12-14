@@ -27,6 +27,26 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:6084a5e29e7d3018e89a@granite-docket
+DTSTAMP:20261214T104559Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton Oct 15\, 2026 LBH Commissioners Meeting (Draft Minute
+ s)
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
+ 10152026-469
+DESCRIPTION:Minutes: Oct 15\, 2026 LBH Commissioners Meeting (Draft Minutes
+ )\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
+ 10152026-469\n\nMinutes: Oct 15\, 2026 LBH Commissioners Meeting (Draft Mi
+ nutes)\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinu
+ tes/_10152026-468\n\nMinutes: Oct 15\, 2026 LBH Commissioners Meeting (Dra
+ ft Minutes)\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Archive
+ dMinutes/_10152026-466\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a90c8aa9242e384f805a@granite-docket
 DTSTAMP:20261103T105217Z
 DTSTART;VALUE=DATE:20261015
@@ -73,6 +93,21 @@ DESCRIPTION:Agenda: Planning Board Long Range Planning Committee Meeting\nh
  ting\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10152
  026-566\n\nFrom the town's posted records via Granite Docket. Check the to
  wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:eff6112886cab7a981c8@granite-docket
+DTSTAMP:20261214T104509Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton LBH Commissioners Meeting (Draft Minutes)
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 0152026-469
+DESCRIPTION:Minutes: LBH Commissioners Meeting (Draft Minutes)\nhttps://www
+ .northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-469\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4cd0bfcf4afe83efb487@granite-docket
@@ -128,6 +163,22 @@ DESCRIPTION:Agenda: Select Board Budget Workshop - CANCELLED\nhttps://www.n
  g Agenda\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_1
  0262026-537\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:348702a103720e5d1f28@granite-docket
+DTSTAMP:20261214T103038Z
+DTSTART;TZID=America/New_York:20261027T183000
+DURATION:PT2H
+SUMMARY:Public hearing: North Hampton Zoning / ZBA
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-
+ 612
+DESCRIPTION:Agenda: ZBA Agenda\nhttps://www.northhampton-nh.gov/AgendaCente
+ r/ViewFile/Agenda/_10272026-612\n\nMinutes: Oct 27\, 2026 ZBA Agenda\nhttp
+ s://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10272026-612\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:34c8b7c78944578de65b@granite-docket
@@ -302,7 +353,7 @@ DESCRIPTION:Agenda: Recreation Commission Meeting Agenda\nhttps://www.north
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7257433396bcc8d141@granite-docket
-DTSTAMP:20261103T110110Z
+DTSTAMP:20261214T102948Z
 DTSTART;TZID=America/New_York:20261104T143000
 DURATION:PT2H
 SUMMARY:North Hampton Zoning / ZBA
@@ -313,8 +364,26 @@ DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
  ork Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/
  _11042026-563\n\nAgenda: LBH Planning Board Zoning Ordinance Working Group
   — Work Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_11042026-410\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ rchivedAgenda/_11042026-410\n\nMinutes: Nov 4\, 2026 LBH Planning Board Zo
+ ning Ordinance Working Group — Work Session\nhttps://www.northhampton-nh
+ .gov/AgendaCenter/ViewFile/Minutes/_11042026-563\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:115b4d045418c5e84ac6@granite-docket
+DTSTAMP:20261214T104448Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton Select board / council
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
+ 11052026-467
+DESCRIPTION:Minutes: Nov 5\, 2026 — Amended Nov 7\, 2026 9:36 AM Joint Li
+ ttle Boars Head and Rye Beach Commissioners Meetin\nhttps://www.northhampt
+ on-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11052026-467\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b2522298ae73b322de@granite-docket
@@ -378,7 +447,7 @@ DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://www.northhampton-n
 END:VEVENT
 BEGIN:VEVENT
 UID:65f27c11a620dfec161d@granite-docket
-DTSTAMP:20261109T091909Z
+DTSTAMP:20261214T102938Z
 DTSTART;TZID=America/New_York:20261109T140000
 DURATION:PT2H
 SUMMARY:North Hampton Zoning / ZBA
@@ -387,8 +456,10 @@ URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_11092026-
  574
 DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
  ork Session Agenda\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/
- Agenda/_11092026-574\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+ Agenda/_11092026-574\n\nMinutes: Nov 9\, 2026 LBH Planning Board Zoning Or
+ dinance Working Group — Work Session Agenda\nhttps://www.northhampton-nh
+ .gov/AgendaCenter/ViewFile/Minutes/_11092026-574\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d317ffb043df3eb63935@granite-docket

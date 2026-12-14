@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:67be05654c4c14980976@granite-docket
-DTSTAMP:20261116T070927Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/11/2026_10_14_BPPAC_Minutes
- _Adopted.pdf
-DESCRIPTION:Minutes: Bicycle/Pedestrian Path Advisory Committee Minutes for
-  October 14\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/11/2026_10
- _14_BPPAC_Minutes_Adopted.pdf\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6fcefcbca882c452dded@granite-docket
 DTSTAMP:20261116T070941Z
 DTSTART;TZID=America/New_York:20261015T190000
@@ -81,7 +66,7 @@ DESCRIPTION:Agenda: Municipal Services\, Facilities and Infrastructure Comm
 END:VEVENT
 BEGIN:VEVENT
 UID:069bc88c7f375188f1d8@granite-docket
-DTSTAMP:20261103T092218Z
+DTSTAMP:20261214T090608Z
 DTSTART;TZID=America/New_York:20261027T090000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
@@ -90,19 +75,23 @@ URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_27_ADMC_Agenda.p
  df
 DESCRIPTION:Agenda: Airport Development and Marketing Committee Agendas for
   October 27\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10
- _27_ADMC_Agenda.pdf\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ _27_ADMC_Agenda.pdf\n\nMinutes: Airport Development and Marketing Committe
+ e Minutes for October 27\, 2026\nhttps://keenenh.gov/wp-content/uploads/20
+ 26/12/2026_10_27_ADMC_Minutes_Adopted.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f6ece84ab707c76f230a@granite-docket
-DTSTAMP:20261103T092217Z
+DTSTAMP:20261214T090608Z
 DTSTART;TZID=America/New_York:20261102T170000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
 LOCATION:Keene\, NH
 URL:https://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf
 DESCRIPTION:Agenda: Human Rights Committee Agendas for November 2\, 2026\nh
- ttps://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf\n\nFrom
+ ttps://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf\n\nMinu
+ tes: Human Rights Committee Minutes for November 2\, 2026\nhttps://keenenh
+ .gov/wp-content/uploads/2026/12/2026_11_02_HRC_Minutes_Adopted.pdf\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT

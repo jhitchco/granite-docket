@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f9d92a4dc8dfaf3228dd@granite-docket
-DTSTAMP:20261103T124240Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nelson Town meeting / warrant
-LOCATION:Nelson\, NH
-URL:http://minutes.townofnelson.org/documents/10-14-2026-Selectmens-Minutes
- .pdf
-DESCRIPTION:Minutes: 10-14-2026 Selectmen’s Minutes\nhttp://minutes.towno
- fnelson.org/documents/10-14-2026-Selectmens-Minutes.pdf\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:08989a58aa87677ed770@granite-docket
 DTSTAMP:20261103T124239Z
 DTSTART;VALUE=DATE:20261021

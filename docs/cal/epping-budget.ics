@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Epping Budget / CIP
+X-WR-CALDESC:Budget / CIP meetings in Epping\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:01d4ee0f41ac2f10d5eb@granite-docket
+DTSTAMP:20261214T070055Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Epping Budget / CIP
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_11042026-169
+DESCRIPTION:Minutes: Nov 4\, 2026 Budget Committee Agenda\nhttps://www.eppi
+ ngnh.gov/AgendaCenter/ViewFile/Minutes/_11042026-169\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c2b2ab0739e8d5d86c9f@granite-docket
+DTSTAMP:20261214T070046Z
+DTSTART;TZID=America/New_York:20261209T180000
+DURATION:PT2H
+SUMMARY:Epping Budget / CIP
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-182
+DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.eppingnh.gov/Agend
+ aCenter/ViewFile/Agenda/_12092026-182\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

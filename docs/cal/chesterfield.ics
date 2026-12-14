@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7073718afab761dd9acc@granite-docket
-DTSTAMP:20261103T111630Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Chesterfield Budget / CIP
-LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-
- 661
-DESCRIPTION:Agenda: Cemetery Commission Meeting Agenda (PDF) Agenda Oct 14\
- , 2026 Cemetery Commission Meeting Agenda (PDF\nhttps://www.chesterfield.n
- h.gov/AgendaCenter/ViewFile/Agenda/_10142026-661\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8b7559860752edb98583@granite-docket
-DTSTAMP:20261103T113635Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-662
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
- //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-662\n\nAgenda
- : Cemetery Commission Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Ag
- endaCenter/ViewFile/Agenda/_10142026-661\n\nMinutes: Oct 14\, 2026 Board o
- f Selectmen Regular Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
- daCenter/ViewFile/Minutes/_10142026-662\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2aa2a4e8500d85ebf792@granite-docket
 DTSTAMP:20261130T042315Z
 DTSTART;TZID=America/New_York:20261015T183000
@@ -201,7 +170,7 @@ DESCRIPTION:Agenda: Conservation Commission Meeting Agenda (PDF)\nhttps://c
 END:VEVENT
 BEGIN:VEVENT
 UID:bb6a7ab7ead6cb6d4568@granite-docket
-DTSTAMP:20261103T111737Z
+DTSTAMP:20261214T084700Z
 DTSTART;TZID=America/New_York:20261026T193000
 DURATION:PT2H
 SUMMARY:Chesterfield Conservation commission
@@ -210,8 +179,10 @@ URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10262026-
  670
 DESCRIPTION:Agenda: Conservation Commission Meeting Agendas Agenda Oct 26\,
   2026 Conservation Commission Meeting Agenda (\nhttps://www.chesterfield.n
- h.gov/AgendaCenter/ViewFile/Agenda/_10262026-670\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
+ h.gov/AgendaCenter/ViewFile/Agenda/_10262026-670\n\nMinutes: Oct 26\, 2026
+  Conservation Commission Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov
+ /AgendaCenter/ViewFile/Minutes/_10262026-670\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:589760614e35c0631466@granite-docket
@@ -305,18 +276,17 @@ DESCRIPTION:Agenda: Economic Development Committee Meeting Agendas Agenda N
 END:VEVENT
 BEGIN:VEVENT
 UID:05be3ef24b5902512fa9@granite-docket
-DTSTAMP:20261211T115517Z
+DTSTAMP:20261214T084730Z
 DTSTART;TZID=America/New_York:20261116T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Planning board
 LOCATION:Chesterfield\, NH
 URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_11162026-674
 DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
- ld.nh.gov/AgendaCenter/ViewFile/Agenda/_11162026-674\n\nMinutes: Planning 
- Board Meeting Minutes Nov 16\, 2026 Planning Board Meeting Agenda (PDF)\nh
- ttps://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/_11162026-674
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
+ ld.nh.gov/AgendaCenter/ViewFile/Agenda/_11162026-674\n\nMinutes: Nov 16\, 
+ 2026 Planning Board Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
+ daCenter/ViewFile/Minutes/_11162026-674\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -512,45 +482,40 @@ DESCRIPTION:Agenda: Conservation Commission Meeting Agenda (PDF)\nhttps://c
 END:VEVENT
 BEGIN:VEVENT
 UID:b39c9534c5aebc230e6a@granite-docket
-DTSTAMP:20261211T115457Z
+DTSTAMP:20261214T084710Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Chesterfield Economic development
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12142026-
- 692
-DESCRIPTION:Agenda: Economic Development Committee Meeting Agendas Agenda D
- ec 14\, 2026 Chesterfield Revitalization Group\nhttps://www.chesterfield.n
- h.gov/AgendaCenter/ViewFile/Agenda/_12142026-692\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12142026-692
+DESCRIPTION:Agenda: Chesterfield Revitalization Group (PDF)\nhttps://cheste
+ rfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12142026-692\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5107f5b3f23e0629c2d0@granite-docket
-DTSTAMP:20261211T115437Z
+DTSTAMP:20261214T084650Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Chesterfield Budget / CIP
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-
- 694
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
- Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCenter/ViewFil
- e/Agenda/_12152026-694\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-694
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://chesterf
+ ield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-694\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3cca9328c302af35d33f@granite-docket
-DTSTAMP:20261211T115427Z
+DTSTAMP:20261214T084520Z
 DTSTART;TZID=America/New_York:20261216T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Select board / council
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-
- 695
-DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 Board of Select
- men Regular Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCe
- nter/ViewFile/Agenda/_12162026-695\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-695
+DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
+ //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-695\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -568,30 +533,52 @@ DESCRIPTION:Agenda: Spofford Fire & Rescue Commissioners Meeting Agenda (PD
 END:VEVENT
 BEGIN:VEVENT
 UID:836ae16341e6f8b3357f@granite-docket
-DTSTAMP:20261211T115527Z
+DTSTAMP:20261214T084750Z
 DTSTART;TZID=America/New_York:20261217T183000
 DURATION:PT2H
 SUMMARY:Chesterfield Zoning / ZBA
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-
- 691
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 17\, 2026 Zoning 
- Board Meeting Agenda (pdf) - CANCELLED\nhttps://www.chesterfield.nh.gov/Ag
- endaCenter/ViewFile/Agenda/_12172026-691\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-691
+DESCRIPTION:Agenda: Zoning Board Meeting Agenda (pdf) - CANCELLED\nhttps://
+ chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-691\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:da6d5423191c44605ac4@granite-docket
+DTSTAMP:20261214T092237Z
+DTSTART;TZID=America/New_York:20261221T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Chesterfield Zoning / ZBA
+LOCATION:Chesterfield\, NH
+URL:https://chesterfield.nh.gov/DocumentCenter/View/1151/Public-Notice-1453
+ -Route-9-Petition-PDF
+DESCRIPTION:Notice: Public Notice 1453 Route 9 Petition (PDF)\nhttps://ches
+ terfield.nh.gov/DocumentCenter/View/1151/Public-Notice-1453-Route-9-Petiti
+ on-PDF\n\nNotice: Public Notice 1729 Route 9 Petition (PDF)\nhttps://chest
+ erfield.nh.gov/DocumentCenter/View/1152/Public-Notice-1729-Route-9-Petitio
+ n-PDF\n\nNotice: Public Notice Building and Zoning Ordinance for Dec 21 20
+ 26 701 (PDF)\nhttps://chesterfield.nh.gov/DocumentCenter/View/1154/Public-
+ Notice-Building-and-Zoning-Ordinance-for-Dec-21-2026-701-PDF\n\nNotice: Pu
+ blic Notice Building and Zoning Ordinance for Dec 21 2026 Building Height 
+ (PDF)\nhttps://chesterfield.nh.gov/DocumentCenter/View/1153/Public-Notice-
+ Building-and-Zoning-Ordinance-for-Dec-21-2026--Building-Height-PDF\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f311288cbe93b6f901da@granite-docket
-DTSTAMP:20261211T115507Z
+DTSTAMP:20261214T090111Z
 DTSTART;TZID=America/New_York:20261221T190000
 DURATION:PT2H
 SUMMARY:Chesterfield Planning board
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12212026-
- 693
-DESCRIPTION:Agenda: Planning Board Meeting Agenda Dec 21\, 2026 Planning Bo
- ard Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCenter/Vie
- wFile/Agenda/_12212026-693\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12212026-693
+DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
+ ld.nh.gov/AgendaCenter/ViewFile/Agenda/_12212026-693\n\nAgenda: Planning B
+ oard Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFi
+ le/ArchivedAgenda/_12212026-611\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

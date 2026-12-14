@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c0d8633c10cf603815c3@granite-docket
-DTSTAMP:20261103T105911Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Pittsfield Select board / council
-LOCATION:Pittsfield\, NH
-URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-241
-DESCRIPTION:Agenda: PDF\nhttps://www.pittsfieldnh.gov/AgendaCenter/ViewFile
- /Agenda/_10142026-241\n\nAgenda: Packet\nhttps://www.pittsfieldnh.gov/Agen
- daCenter/ViewFile/Agenda/_10142026-241?packet=true\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cbf94d96a32570af75b9@granite-docket
 DTSTAMP:20261116T093030Z
 DTSTART;TZID=America/New_York:20261020T173000
@@ -319,5 +305,17 @@ URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-251
 DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://www.pitt
  sfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-251\n\nFrom the town's
   posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c209a183f1d011b1f252@granite-docket
+DTSTAMP:20261214T085659Z
+DTSTART;TZID=America/New_York:20261216T170000
+DURATION:PT2H
+SUMMARY:Pittsfield Select board / council
+LOCATION:Pittsfield\, NH
+URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-262
+DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
+ ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-262\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

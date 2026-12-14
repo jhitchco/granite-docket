@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cf35a14c7a237954e92c@granite-docket
-DTSTAMP:20261103T095654Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Litchfield Select board / council
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-971
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting (PDF)\nhttps://litch
- fieldnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-971\n\nMinutes: Oct 14\
- , 2026 Board of Selectmen Regular Meeting (PDF)\nhttps://litchfieldnh.gov/
- AgendaCenter/ViewFile/Minutes/_10142026-971\n\nMinutes: Oct 14\, 2026 Boar
- d of Selectmen Regular Meeting (PDF)\nhttps://litchfieldnh.gov/AgendaCente
- r/ViewFile/ArchivedMinutes/_10142026-734\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:be8f3cd8ec9be7b7279c@granite-docket
 DTSTAMP:20261207T100847Z
 DTSTART;TZID=America/New_York:20261015T190000
@@ -186,6 +169,21 @@ DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://litchfieldnh.g
  servation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFi
  le/Minutes/_11052026-979\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ede2a48a1d33426069bc@granite-docket
+DTSTAMP:20261214T095215Z
+DTSTART;TZID=America/New_York:20261105T183000
+DURATION:PT2H
+SUMMARY:Litchfield Conservation commission
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026
+ -749
+DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://litchfieldnh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_11052026-749\n\nMinutes: Nov 5\, 
+ 2026 Conservation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCente
+ r/ViewFile/ArchivedMinutes/_11052026-749\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1dee1365bf8b53f8c6c4@granite-docket

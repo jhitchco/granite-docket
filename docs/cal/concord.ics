@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11046d2d766f14bbc5f7@granite-docket
-DTSTAMP:20261103T095211Z
-DTSTART;TZID=America/New_York:20261014T153000
-DURATION:PT2H
-SUMMARY:Concord Most Recent Agenda
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=85&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=85&Type=Recent\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f7c2b1242c549d0ec2a5@granite-docket
-DTSTAMP:20261103T094454Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=52&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=52&Type=Recent\n\nAgenda: Most Recent Agenda\nhttps://concordnh.gov/A
- rchive.aspx?AMID=156&Type=Recent\n\nMinutes: Most Recent Minutes\nhttps://
- concordnh.gov/Archive.aspx?AMID=56&Type=Recent\n\nMinutes: Most Recent Min
- utes\nhttps://concordnh.gov/Archive.aspx?AMID=157&Type=Recent\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2f7ec4135eb9394d5e54@granite-docket
 DTSTAMP:20261103T094741Z
 DTSTART;TZID=America/New_York:20261015T173000

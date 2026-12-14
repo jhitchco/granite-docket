@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:889817a7498754d199f2@granite-docket
-DTSTAMP:20261109T083635Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Epping Select board / council
-LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-161
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.eppingnh.gov/Agend
- aCenter/ViewFile/Agenda/_10142026-161\n\nMinutes: Oct 14\, 2026 Budget Com
- mittee Agenda\nhttps://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_101
- 42026-161\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4edbff1eb13c52cb9852@granite-docket
 DTSTAMP:20261103T100248Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -127,6 +113,19 @@ DESCRIPTION:Other: Click Here for Sample Ballot\nhttps://www.eppingnh.gov/D
  ber 03\, 20\nhttps://www.eppingnh.gov/DocumentCenter/View/1150/General-Ele
  ction-Results-2026\n\nFrom the town's posted records via Granite Docket. C
  heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:01d4ee0f41ac2f10d5eb@granite-docket
+DTSTAMP:20261214T070055Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Epping Budget / CIP
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_11042026-169
+DESCRIPTION:Minutes: Nov 4\, 2026 Budget Committee Agenda\nhttps://www.eppi
+ ngnh.gov/AgendaCenter/ViewFile/Minutes/_11042026-169\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:559a9dcb998e62062b0c@granite-docket
@@ -251,16 +250,48 @@ DESCRIPTION:Other: TA vs TM FAQs Click Here for Frequently Asked Questions
  ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:6b1d70dbfce62816d458@granite-docket
+DTSTAMP:20261214T073726Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Epping Planning board
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/DocumentCenter/View/1155/Official-Question-2-R
+ ecount-Results
+DESCRIPTION:Other: Question 2 Recount Results CLICK HERE FOR RESULTS Home P
+ osted on November 23\, 2026\nhttps://www.eppingnh.gov/DocumentCenter/View/
+ 1155/Official-Question-2-Recount-Results\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:714699f16ef2e4172825@granite-docket
-DTSTAMP:20261123T083314Z
+DTSTAMP:20261214T070035Z
 DTSTART;TZID=America/New_York:20261123T190000
 DURATION:PT2H
 SUMMARY:Epping Select board / council
 LOCATION:Epping\, NH
 URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-176
 DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
- ter/ViewFile/Agenda/_11232026-176\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
+ ter/ViewFile/Agenda/_11232026-176\n\nMinutes: Nov 23\, 2026 Select Board A
+ genda\nhttps://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_11232026-17
+ 6\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8cf7841f0c97f9efe9b3@granite-docket
+DTSTAMP:20261214T073717Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:Epping Planning board
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/DocumentCenter/View/1158/Transfer-Station-Quic
+ k-Guide
+DESCRIPTION:Other: Transfer Station Quick Guide CLICK HERE TO ACCESS QUICK 
+ GUIDE Home Posted on November 24\, 2026\nhttps://www.eppingnh.gov/Document
+ Center/View/1158/Transfer-Station-Quick-Guide\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bf01cfd1d5f63f8e93b2@granite-docket
@@ -291,6 +322,18 @@ DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:c2b2ab0739e8d5d86c9f@granite-docket
+DTSTAMP:20261214T070046Z
+DTSTART;TZID=America/New_York:20261209T180000
+DURATION:PT2H
+SUMMARY:Epping Budget / CIP
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-182
+DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.eppingnh.gov/Agend
+ aCenter/ViewFile/Agenda/_12092026-182\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6d865b5c1fc4013d83b7@granite-docket
 DTSTAMP:20261207T070150Z
 DTSTART;TZID=America/New_York:20261210T180000
@@ -305,17 +348,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:ee9a3238cfca7d454166@granite-docket
-DTSTAMP:20261207T070129Z
+DTSTAMP:20261214T070025Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Epping Select board / council
 LOCATION:Epping\, NH
 URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-180
 DESCRIPTION:Agenda: Select Board Public Hearing\nhttps://www.eppingnh.gov/A
- gendaCenter/ViewFile/Agenda/_12142026-180\n\nNotice: Additional Info...\nh
- ttps://www.eppingnh.gov/DocumentCenter/View/1143/Special-Assessment-Distri
- ct\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ gendaCenter/ViewFile/Agenda/_12142026-180\n\nAgenda: Select Board Agenda\n
+ https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-183\n\nNot
+ ice: Additional Info...\nhttps://www.eppingnh.gov/DocumentCenter/View/1143
+ /Special-Assessment-District\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

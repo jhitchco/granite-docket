@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1bdac3bb97a06bd3ee5b@granite-docket
-DTSTAMP:20261103T121803Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Salisbury Energy committee
-LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10142026-181
-DESCRIPTION:Minutes: Energy Committee Agenda Oct 14\, 2026 Energy Committee
-  Agenda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewFi
- le/Agenda/_10142026-181\n\nMinutes: Energy Committee Minutes Oct 14\, 2026
-  Energy Committee Agenda and Draft Minutes\nhttps://www.salisburynh.org/Ag
- endaCenter/ViewFile/Minutes/_10142026-181\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0b573740a526bfca69eb@granite-docket
 DTSTAMP:20261103T121739Z
 DTSTART;VALUE=DATE:20261019
@@ -150,6 +134,21 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 4\, 2026 BOS Meeting Agen
  2026 BOS Meeting Agenda and Draft Minutes\nhttps://www.salisburynh.org/Age
  ndaCenter/ViewFile/ArchivedMinutes/_11042026-249\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3844b4a8a1fe017c368e@granite-docket
+DTSTAMP:20261214T092021Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Salisbury Library Trustees Agendas Minutes Nov 5\, 2026 Library Tru
+ stees Agenda
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_11052026-188
+DESCRIPTION:Minutes: Library Trustees Agendas Minutes Nov 5\, 2026 Library 
+ Trustees Agenda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minutes
+ /_11052026-188\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:978cee5cd4979d22f5c2@granite-docket

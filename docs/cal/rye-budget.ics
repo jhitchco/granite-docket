@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c3afaac74a354e0a328d@granite-docket
-DTSTAMP:20261123T084130Z
-DTSTART;TZID=America/New_York:20261014T173000
-DURATION:PT2H
-SUMMARY:Rye Budget / CIP
-LOCATION:Rye\, NH
-URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_10142026-781
-DESCRIPTION:Agenda: Historic District Commission\nhttps://www.ryenh.gov/Age
- ndaCenter/ViewFile/Agenda/_10142026-781\n\nAgenda: Parsons Creek Advisory 
- Committee\nhttps://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_10142026-78
- 0\n\nMinutes: Oct 14\, 2026 Historic District Commission\nhttps://www.ryen
- h.gov/AgendaCenter/ViewFile/Minutes/_10142026-781\n\nMinutes: Oct 14\, 202
- 6 — Amended Oct 13\, 2026 8:42 AM Parsons Creek Advisory Committee\nhttp
- s://www.ryenh.gov/AgendaCenter/ViewFile/Minutes/_10142026-780\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:b31420d1f86502f4888e@granite-docket
 DTSTAMP:20261109T084559Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -205,5 +187,32 @@ URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12072026-899
 DESCRIPTION:Agenda: Budget Committee/School Board Joint Work Session\nhttps
  ://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12072026-899\n\nFrom the to
  wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:44b99629756a5b4a79cb@granite-docket
+DTSTAMP:20261214T070056Z
+DTSTART;TZID=America/New_York:20261217T183000
+DURATION:PT2H
+SUMMARY:Rye Budget / CIP
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Agenda/_12172026-907
+DESCRIPTION:Agenda: Budget Committee Work Session\nhttps://www.ryenh.gov/Ag
+ endaCenter/ViewFile/Agenda/_12172026-907\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed424e6c0c058a25b455@granite-docket
+DTSTAMP:20261214T075051Z
+DTSTART;TZID=America/New_York:20270107T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Rye Budget / CIP
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/DocumentCenter/View/7751/Legal-Notice-Public-Hear
+ ings-for-Budget-Committee-2027pdf
+DESCRIPTION:Notice: Legal Notice-Public Hearings for Budget Committee 2027.
+ pdf\nhttps://www.ryenh.gov/DocumentCenter/View/7751/Legal-Notice-Public-He
+ arings-for-Budget-Committee-2027pdf\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

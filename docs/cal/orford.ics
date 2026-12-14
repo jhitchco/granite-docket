@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0aa886d14eebc6f2d1b8@granite-docket
-DTSTAMP:20261103T121922Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Orford Select board / council
-LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minu
- tes%2010-14-2026.pdf
-DESCRIPTION:Minutes: Selectboard Minutes 10-14-2026.pdf\nhttps://orfordnh.u
- s/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2010-14-2026.pdf\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:13b5a323cb19831da743@granite-docket
 DTSTAMP:20261103T121922Z
 DTSTART;VALUE=DATE:20261021
@@ -117,5 +102,20 @@ DESCRIPTION:Minutes: Selectboard Minutes 11-09-2026.pdf\nhttps://orfordnh.u
  dnh.us/wp-content/docs/selectboard/2026/Selectboard%20Minutes%2011-09-2026
  %20Work%20Session.pdf\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bbfff321d326b6a9c7d1@granite-docket
+DTSTAMP:20261214T070444Z
+DTSTART;TZID=America/New_York:20261215T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Orford Planning board
+LOCATION:Orford\, NH
+URL:https://orfordnh.us/wp-content/docs/planningboard/Cell%20Tower%20Propos
+ ed%20Amendment.pdf
+DESCRIPTION:Notice: Cell Tower Proposed Amendment.pdf\nhttps://orfordnh.us/
+ wp-content/docs/planningboard/Cell%20Tower%20Proposed%20Amendment.pdf\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

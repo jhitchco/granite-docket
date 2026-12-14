@@ -166,4 +166,19 @@ DESCRIPTION:Agenda: Town Council Agenda 2026-12-02 December 2\, 2026\nhttps
  t. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:dc4f06edd15653d7b489@granite-docket
+DTSTAMP:20261214T082954Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Newmarket Select board / council
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7914,plainText=false)
+DESCRIPTION:Agenda: Town Council Agenda 2026-12-16 December 16\, 2026\nhttp
+ s://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId
+ =7914\,plainText=false)\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:59409a3926e004c7af49@granite-docket
-DTSTAMP:20261103T145345Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1816
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_10142026-1816\n\nMinutes: Oct 14\, 2026 Town Counc
- il Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_1014
- 2026-1816\n\nMinutes: Oct 14\, 2026 Town Council Meeting Agenda\nhttps://s
- alemnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10142026-2706\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:6557ea6834c8d49e0a44@granite-docket
 DTSTAMP:20261123T082742Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -113,7 +97,7 @@ DESCRIPTION:Agenda: Recreation Advisory Committee Agenda Nov 12\, 2026 Recr
 END:VEVENT
 BEGIN:VEVENT
 UID:57375804ab4d37a38ca6@granite-docket
-DTSTAMP:20261130T083056Z
+DTSTAMP:20261214T100613Z
 DTSTART;TZID=America/New_York:20261116T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Select board / council
@@ -128,29 +112,30 @@ DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
  gram---Paramedic-Training-November-16-2026---Revised\n\nMinutes: Nov 16\, 
  2026 Town Council Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFil
  e/Minutes/_11162026-1836\n\nOther: Resolution No. 2026-22 - RESCINDED - Au
- thorize Zone 1 Impact Fees for Traffic Signal Improvements (P\nhttps://www
- .salemnh.gov/DocumentCenter/View/7638/Resolution-No-2026-22---RESCINDED---
- Authorize-Zone-1-Impact-Fees-for-Traffic-Signal-Improvements-Pelham-Rd-Kee
- waydin-Drive\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
+ thorize Zone 1 Impact Fees for Traffic Signal Improvements (P\nhttps://sal
+ emnh.gov/DocumentCenter/View/7638/Resolution-No-2026-22---RESCINDED---Auth
+ orize-Zone-1-Impact-Fees-for-Traffic-Signal-Improvements-Pelham-Rd-Keewayd
+ in-Drive\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5d5ff5475f9da06f9814@granite-docket
-DTSTAMP:20261209T115504Z
+DTSTAMP:20261214T100513Z
 DTSTART;TZID=America/New_York:20261207T181500
 DURATION:PT2H
 SUMMARY:Public hearing: Salem Select board / council
 LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1850
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_12072026-1850\n\nAgenda: Town Council Agenda Dec 7
- \, 2026 Town Council Meeting Materials\nhttps://www.salemnh.gov/AgendaCent
- er/ViewFile/Agenda/_12072026-1851\n\nNotice: here. · The Salem\, NH Town 
- Council will hold a public hearing on Monday\, December 7\, 2026 at 7:00 p
- .\nhttps://salemnh.gov/DocumentCenter/View/7643/Town-Council---Charter-Ame
- ndments---December-7-2026\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+URL:https://salemnh.gov/AgendaCenter/MostRecent/Town-Council-2-2
+DESCRIPTION:Agenda: Most Recent Agenda\nhttps://salemnh.gov/AgendaCenter/Mo
+ stRecent/Town-Council-2-2\n\nAgenda: Town Council Meeting Agenda\nhttps://
+ salemnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1850\n\nAgenda: Town Co
+ uncil Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/ArchivedAg
+ enda/_12072026-2782\n\nNotice: here. · The Salem\, NH Town Council will h
+ old a public hearing on Monday\, December 7\, 2026 at 7:00 p.\nhttps://sal
+ emnh.gov/DocumentCenter/View/7643/Town-Council---Charter-Amendments---Dece
+ mber-7-2026\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

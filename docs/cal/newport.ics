@@ -27,30 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:81015c93d81f2143ddad@granite-docket
-DTSTAMP:20261103T103042Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Newport Conservation commission
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-46
-DESCRIPTION:Agenda: Conservation Commission Public Notice\nhttps://newportn
- h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-46\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9d69bfb0c0f6f36c854c@granite-docket
-DTSTAMP:20261103T102901Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Newport Select board / council
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-233
-DESCRIPTION:Agenda: Conservation Commission Meeting Agenda\nhttps://newport
- nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-233\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:43dce142f1152b62497f@granite-docket
 DTSTAMP:20261116T084402Z
 DTSTART;TZID=America/New_York:20261019T183000
@@ -63,6 +39,33 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Business Meeting Agenda\nhtt
  Oct 19\, 2026 Board of Selectmen Regular Business Meeting Agenda\nhttps://
  newportnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-234\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5cb6de6107ecb42e4b42@granite-docket
+DTSTAMP:20261214T071910Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+TRANSP:TRANSPARENT
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-256
+DESCRIPTION:Minutes: Oct 20\, 2026 Parlin Field Airport Advisory Board Regu
+ lar Meeting Agenda\nhttps://newportnh.gov/AgendaCenter/ViewFile/Minutes/_1
+ 0202026-256\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:65139aa7cc290caa2f88@granite-docket
+DTSTAMP:20261214T071900Z
+DTSTART;TZID=America/New_York:20261020T183000
+DURATION:PT2H
+SUMMARY:Newport Parlin Field Airport Advisory Board Regular Meeting Agenda
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-256
+DESCRIPTION:Agenda: Parlin Field Airport Advisory Board Regular Meeting Age
+ nda\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-256\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9e79662e4d17164cb90d@granite-docket
@@ -193,6 +196,20 @@ DESCRIPTION:Notice: Public Notice - Absentee Ballot Processing on 11/3/2026
  allots-General\n\nFrom the town's posted records via Granite Docket. Check
   the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:983fc3787b5e537e3de8@granite-docket
+DTSTAMP:20261214T072000Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+TRANSP:TRANSPARENT
+SUMMARY:Newport Nov 3\, 2026 Supervisor Session at General Election
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Minutes/_11032026-228
+DESCRIPTION:Minutes: Nov 3\, 2026 Supervisor Session at General Election\nh
+ ttps://newportnh.gov/AgendaCenter/ViewFile/Minutes/_11032026-228\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:d66ce6fca6c71c0c36a0@granite-docket
@@ -423,5 +440,69 @@ DESCRIPTION:Agenda: Town of Newport Budget Advisory Committee Meeting\nhttp
  wn of Newport Budget Advisory Committee Meeting\nhttps://newportnh.gov/Age
  ndaCenter/ViewFile/ArchivedAgenda/_12152026-56\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aa61f9d40c88105eb40b@granite-docket
+DTSTAMP:20261214T071850Z
+DTSTART;TZID=America/New_York:20270125T173000
+DURATION:PT2H
+SUMMARY:Newport Budget / CIP
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_01252027-251
+DESCRIPTION:Agenda: Town of Newport Budget Review Meeting\nhttps://newportn
+ h.gov/AgendaCenter/ViewFile/Agenda/_01252027-251\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:af38f876feead7292d0f@granite-docket
+DTSTAMP:20261214T071839Z
+DTSTART;TZID=America/New_York:20270128T173000
+DURATION:PT2H
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_01282027-252
+DESCRIPTION:Agenda: Town of Newport Board of Selectmen Budget Review Meetin
+ g\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_01282027-252\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:379af84173030ca2ef3e@granite-docket
+DTSTAMP:20261214T071829Z
+DTSTART;TZID=America/New_York:20270204T173000
+DURATION:PT2H
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02042027-253
+DESCRIPTION:Agenda: Town of Newport Board of Selectmen Budget Review Meetin
+ g\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02042027-253\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1e917228dd78b5509177@granite-docket
+DTSTAMP:20261214T071820Z
+DTSTART;TZID=America/New_York:20270208T173000
+DURATION:PT2H
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02082027-254
+DESCRIPTION:Agenda: Town of Newport Board of Selectmen Budget Review Meetin
+ g\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02082027-254\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1cc15527fa63ecc7048f@granite-docket
+DTSTAMP:20261214T071810Z
+DTSTART;TZID=America/New_York:20270211T173000
+DURATION:PT2H
+SUMMARY:Newport Select board / council
+LOCATION:Newport\, NH
+URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02112027-255
+DESCRIPTION:Agenda: Town of Newport Board of Selectmen Budget Review Meetin
+ g\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_02112027-255\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 END:VCALENDAR

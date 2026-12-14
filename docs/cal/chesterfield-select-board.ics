@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b7559860752edb98583@granite-docket
-DTSTAMP:20261103T113635Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-662
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
- //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-662\n\nAgenda
- : Cemetery Commission Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Ag
- endaCenter/ViewFile/Agenda/_10142026-661\n\nMinutes: Oct 14\, 2026 Board o
- f Selectmen Regular Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
- daCenter/ViewFile/Minutes/_10142026-662\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d26107a38f89dbebfdd1@granite-docket
 DTSTAMP:20261207T090958Z
 DTSTART;TZID=America/New_York:20261015T180000
@@ -225,17 +208,16 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3cca9328c302af35d33f@granite-docket
-DTSTAMP:20261211T115427Z
+DTSTAMP:20261214T084520Z
 DTSTART;TZID=America/New_York:20261216T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Select board / council
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-
- 695
-DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 Board of Select
- men Regular Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCe
- nter/ViewFile/Agenda/_12162026-695\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-695
+DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
+ //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-695\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

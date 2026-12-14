@@ -27,66 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:34ff8b489493c76a9a5c@granite-docket
-DTSTAMP:20261103T092235Z
-DTSTART;TZID=America/New_York:20261014T163000
-DURATION:PT2H
-SUMMARY:Keene Historic district
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/HC-Agenda-Packet_10-14-2
- 6.pdf
-DESCRIPTION:Agenda: Heritage Commission Agendas for October 14\, 2026\nhttp
- s://keenenh.gov/wp-content/uploads/2026/10/HC-Agenda-Packet_10-14-26.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:561e38cce2cb320b292f@granite-docket
-DTSTAMP:20261123T070808Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Keene 10-14-2026 KPL Trustees Building and Grounds minutes
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026-1014-Building-Groun
- ds.pdf
-DESCRIPTION:Minutes: 10-14-2026 KPL Trustees Building and Grounds minutes\n
- https://keenenh.gov/wp-content/uploads/2026/10/2026-1014-Building-Grounds.
- pdf\n\nMinutes: 10-14-2026 KPL Trustees Building and Grounds minutes\nhttp
- s://keenenh.gov/wp-content/uploads/2026/11/2026-1014-Building-Grounds_rev.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:67be05654c4c14980976@granite-docket
-DTSTAMP:20261116T070927Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/11/2026_10_14_BPPAC_Minutes
- _Adopted.pdf
-DESCRIPTION:Minutes: Bicycle/Pedestrian Path Advisory Committee Minutes for
-  October 14\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/11/2026_10
- _14_BPPAC_Minutes_Adopted.pdf\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7a03637bfa6ac1231b2b@granite-docket
-DTSTAMP:20261103T092234Z
-DTSTART;TZID=America/New_York:20261014T093000
-DURATION:PT2H
-SUMMARY:Keene Planning board
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/BPPAC-Agenda-10_14_26.pd
- f
-DESCRIPTION:Agenda: Bicycle/Pedestrian Path Advisory Committee Agendas for 
- October 14\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/BPPAC-Ag
- enda-10_14_26.pdf\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5f57f12a389cbca1f20c@granite-docket
 DTSTAMP:20261103T092232Z
 DTSTART;TZID=America/New_York:20261015T100000
@@ -209,7 +149,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:069bc88c7f375188f1d8@granite-docket
-DTSTAMP:20261103T092218Z
+DTSTAMP:20261214T090608Z
 DTSTART;TZID=America/New_York:20261027T090000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
@@ -218,8 +158,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_27_ADMC_Agenda.p
  df
 DESCRIPTION:Agenda: Airport Development and Marketing Committee Agendas for
   October 27\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10
- _27_ADMC_Agenda.pdf\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ _27_ADMC_Agenda.pdf\n\nMinutes: Airport Development and Marketing Committe
+ e Minutes for October 27\, 2026\nhttps://keenenh.gov/wp-content/uploads/20
+ 26/12/2026_10_27_ADMC_Minutes_Adopted.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:61c8f7c8b278ad644909@granite-docket
@@ -313,14 +255,16 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Not Scheduled Agendas for No
 END:VEVENT
 BEGIN:VEVENT
 UID:f6ece84ab707c76f230a@granite-docket
-DTSTAMP:20261103T092217Z
+DTSTAMP:20261214T090608Z
 DTSTART;TZID=America/New_York:20261102T170000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
 LOCATION:Keene\, NH
 URL:https://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf
 DESCRIPTION:Agenda: Human Rights Committee Agendas for November 2\, 2026\nh
- ttps://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf\n\nFrom
+ ttps://keenenh.gov/wp-content/uploads/2026/10/Agenda-11.2.2026.pdf\n\nMinu
+ tes: Human Rights Committee Minutes for November 2\, 2026\nhttps://keenenh
+ .gov/wp-content/uploads/2026/12/2026_11_02_HRC_Minutes_Adopted.pdf\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT

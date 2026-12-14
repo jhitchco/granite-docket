@@ -27,10 +27,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:39e5862bdd61972f7193@granite-docket
-DTSTAMP:20261103T100741Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
+DTSTAMP:20261214T105831Z
+DTSTART;TZID=America/New_York:20261019T190000
+DURATION:PT2H
 SUMMARY:Public hearing: Pembroke Conservation commission
 LOCATION:Pembroke\, NH
 URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192
@@ -38,8 +37,14 @@ URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192
 DESCRIPTION:Agenda: Conservation Commission Meeting Agenda\nhttps://www.pem
  broke-nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-185\n\nAgenda:
   Conservation Commission Meeting Agenda\nhttps://www.pembroke-nh.com/Agend
- aCenter/ViewFile/ArchivedAgenda/_10192026-180\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ aCenter/ViewFile/ArchivedAgenda/_10192026-180\n\nAgenda: Conservation Comm
+ ission Public Hearing re: Gelinas Land\nhttps://www.pembroke-nh.com/Agenda
+ Center/ViewFile/ArchivedAgenda/_10192026-205\n\nMinutes: Oct 19\, 2026 Con
+ servation Commission Meeting Agenda\nhttps://www.pembroke-nh.com/AgendaCen
+ ter/ViewFile/Minutes/_10192026-412\n\nMinutes: Oct 19\, 2026 Conservation 
+ Commission Public Hearing re: Gelinas Land\nhttps://www.pembroke-nh.com/Ag
+ endaCenter/ViewFile/ArchivedMinutes/_10192026-205\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

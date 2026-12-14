@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:005685d3e15f6877db4e@granite-docket
+DTSTAMP:20261214T104140Z
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Zoning / ZBA
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/DocumentCenter/View/11915/Zoning-Determination
+ -Form-
+DESCRIPTION:Other: Zoning Determination Form\nhttps://www.hudsonnh.gov/Docu
+ mentCenter/View/11915/Zoning-Determination-Form-\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c3de5eb65fa4cf66bd4a@granite-docket
 DTSTAMP:20261103T093545Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -39,7 +53,7 @@ DESCRIPTION:Agenda: Planning & Zoning Workshop\nhttps://www.hudsonnh.gov/Ag
 END:VEVENT
 BEGIN:VEVENT
 UID:1976a55da5d177fab833@granite-docket
-DTSTAMP:20261103T093614Z
+DTSTAMP:20261214T104130Z
 DTSTART;TZID=America/New_York:20261022T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hudson Zoning / ZBA

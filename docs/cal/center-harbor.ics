@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b34f15c52de4ca7dc09@granite-docket
-DTSTAMP:20261103T122222Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Center Harbor Select board / council
-LOCATION:Center Harbor\, NH
-URL:https://towncloud.io/go/center-harbor-nh/agendas/315/minutes/get_agenda
- _document_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/center-harbor-nh/
- agendas/315/minutes/get_agenda_document_link\n\nMinutes: Minutes PDF\nhttp
- s://towncloud.io/go/center-harbor-nh/agendas/314/minutes/get_agenda_docume
- nt_link\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f5e87ce4d0e151d77d31@granite-docket
 DTSTAMP:20261103T122219Z
 DTSTART;VALUE=DATE:20261017
@@ -132,6 +116,20 @@ DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/center-harbor-nh/
  agendas/319/minutes/get_agenda_document_link\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:365419b8b942c4d87df0@granite-docket
+DTSTAMP:20261214T070608Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Center Harbor Select board / council
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/318/minutes/get_agenda
+ _document_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/center-harbor-nh/
+ agendas/318/minutes/get_agenda_document_link\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2212ec20886b084f2bf1@granite-docket
@@ -331,6 +329,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
  hanges.
 END:VEVENT
 BEGIN:VEVENT
+UID:544f91060b9eded111bc@granite-docket
+DTSTAMP:20261214T070607Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Center Harbor Select board / council
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/361/minutes/get_agenda
+ _document_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/center-harbor-nh/
+ agendas/361/minutes/get_agenda_document_link\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7cfc972a3e114e9d5272@granite-docket
 DTSTAMP:20261210T114822Z
 DTSTART;TZID=America/New_York:20261208T180000
@@ -344,5 +357,31 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
  cloud.io/go/center-harbor-nh/agendas/364/pdf_packet/get_agenda_document_li
  nk\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0bc7ea86fa4fa3259355@granite-docket
+DTSTAMP:20261214T070604Z
+DTSTART;TZID=America/New_York:20261211T140000
+DURATION:PT2H
+SUMMARY:Center Harbor Agenda PDF
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/365/PDF/get_agenda_doc
+ ument_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
+ endas/365/PDF/get_agenda_document_link\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a8b4728f2e098f32a9@granite-docket
+DTSTAMP:20261214T070606Z
+DTSTART;TZID=America/New_York:20261211T140000
+DURATION:PT2H
+SUMMARY:Center Harbor Packet PDF
+LOCATION:Center Harbor\, NH
+URL:https://towncloud.io/go/center-harbor-nh/agendas/365/pdf_packet/get_age
+ nda_document_link
+DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/center-harbor-nh/ag
+ endas/365/pdf_packet/get_agenda_document_link\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1304dc49bf1ff9f34b47@granite-docket
-DTSTAMP:20261103T121959Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Bow Town meeting / warrant
-LOCATION:Bow\, NH
-URL:https://www.bownh.gov/AgendaCenter/ViewFile/Agenda/_10142026-2780
-DESCRIPTION:Agenda: Drinking Water Protection Committee Agenda Oct 14\, 202
- 6 Bow Drinking Water Protection Committee Agen\nhttps://www.bownh.gov/Agen
- daCenter/ViewFile/Agenda/_10142026-2780\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f67f50b44d7447ca6373@granite-docket
 DTSTAMP:20261109T100306Z
 DTSTART;VALUE=DATE:20261103

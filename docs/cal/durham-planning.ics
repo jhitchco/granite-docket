@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8d0fa4df89e67409be72@granite-docket
-DTSTAMP:20261103T092926Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Planning board
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-420
-DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10142026-420\n\nAgenda: Planning Board Meeting\nhttps://www.durhamnh.
- gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-205\n\nAgenda: Planning
-  Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAge
- nda/_10142026-204\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/Agenda/_10142026-420?packet=true\n\nAgenda: Packet\nhttps://www.
- durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-205?packet=tru
- e\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Archiv
- edAgenda/_10142026-204?packet=true\n\nMinutes: Oct 14\, 2026 Planning Boar
- d Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_1014202
- 6-420\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6d0d53296150ec3dd4d5@granite-docket
 DTSTAMP:20261103T092354Z
 DTSTART;TZID=America/New_York:20261021T080000
@@ -61,7 +39,7 @@ DESCRIPTION:Agenda: IWMAC Meeting\nhttps://www.durhamnh.gov/AgendaCenter/Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:62e24a08e0b090289f63@granite-docket
-DTSTAMP:20261103T092924Z
+DTSTAMP:20261214T094903Z
 DTSTART;TZID=America/New_York:20261028T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Planning board
@@ -72,8 +50,10 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
  gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-220\n\nAgenda: Packet\n
  https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-426?packet
  =true\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_10282026-220?packet=true\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+ chivedAgenda/_10282026-220?packet=true\n\nMinutes: Oct 28\, 2026 Planning 
+ Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_102
+ 82026-426\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

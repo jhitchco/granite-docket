@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Rochester Zoning / ZBA
-X-WR-CALDESC:Zoning / ZBA meetings in Rochester\, NH.
+X-WR-CALNAME:Newmarket Planning board
+X-WR-CALDESC:Planning board meetings in Newmarket\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:14ee076a3fa7ac5f9584@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
+UID:0e00ce10cab307ef5db3@granite-docket
+DTSTAMP:20261214T074014Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
 TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Rochester Zoning / ZBA
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/ZBA__2026-10-14__ZBA-Minutes.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-14__ZBA-Minutes\ninbox://Rochester/ZBA__2
- 026-10-14__ZBA-Minutes.pdf\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-CATEGORIES:Public hearing
+SUMMARY:Newmarket Planning board
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.gov/DocumentCenter/View/2020/2027_PB_Schedulepdf
+DESCRIPTION:Other: 2027_PB_Schedule.pdf\nhttps://newmarketnh.gov/DocumentCe
+ nter/View/2020/2027_PB_Schedulepdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

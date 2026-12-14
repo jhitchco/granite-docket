@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0408a49adda9b6704ab0@granite-docket
-DTSTAMP:20261103T095420Z
-DTSTART;TZID=America/New_York:20261014T173000
-DURATION:PT2H
-SUMMARY:Berlin Economic development
-LOCATION:Berlin\, NH
-URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-200
-DESCRIPTION:Agenda: Berlin Economic Development Authority Meeting Agenda\nh
- ttps://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-200\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:703b226764dd8416467a@granite-docket
 DTSTAMP:20261103T095446Z
 DTSTART;TZID=America/New_York:20261019T124400
@@ -56,7 +43,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8a38a8bec69f0de749be@granite-docket
-DTSTAMP:20261103T095420Z
+DTSTAMP:20261214T070133Z
 DTSTART;TZID=America/New_York:20261029T170000
 DURATION:PT2H
 SUMMARY:Berlin Town meeting / warrant
@@ -64,8 +51,10 @@ LOCATION:Berlin\, NH
 URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-202
 DESCRIPTION:Agenda: Berlin Economic Development Authority Meeting Agenda - 
  special meeting\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10
- 292026-202\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
+ 292026-202\n\nMinutes: Oct 29\, 2026 Berlin Economic Development Authority
+  Meeting Agenda - special meeting\nhttps://www.berlinnh.gov/AgendaCenter/V
+ iewFile/Minutes/_10292026-202\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5032c1dfb266dd5a0b30@granite-docket
@@ -138,6 +127,19 @@ DESCRIPTION:Agenda: City Council Meeting\nhttps://www.berlinnh.gov/AgendaCe
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:4fd419c67b7b09f60542@granite-docket
+DTSTAMP:20261214T070213Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Berlin Police Commission Agenda
+LOCATION:Berlin\, NH
+URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-215
+DESCRIPTION:Agenda: Police Commission Agenda\nhttps://www.berlinnh.gov/Agen
+ daCenter/ViewFile/Agenda/_11192026-215\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:972ffacb595d0a730100@granite-docket
 DTSTAMP:20261123T071815Z
 DTSTART;TZID=America/New_York:20261119T073000
@@ -148,6 +150,19 @@ URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-208
 DESCRIPTION:Agenda: Police Commission Agenda\nhttps://www.berlinnh.gov/Agen
  daCenter/ViewFile/Agenda/_11192026-208\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e1718763b484d129e688@granite-docket
+DTSTAMP:20261214T070223Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Berlin Nov 19\, 2026 Police Commission Agenda
+LOCATION:Berlin\, NH
+URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-215
+DESCRIPTION:Minutes: Nov 19\, 2026 Police Commission Agenda\nhttps://www.be
+ rlinnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-215\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:11e3637f2d35eff4c806@granite-docket
@@ -180,27 +195,31 @@ DESCRIPTION:Agenda: Case 08-26: Leo King-Request for a Rehearing\nhttps://w
 END:VEVENT
 BEGIN:VEVENT
 UID:657cfad9e0a9f7f3502c@granite-docket
-DTSTAMP:20261130T071103Z
+DTSTAMP:20261214T070203Z
 DTSTART;TZID=America/New_York:20261201T183000
 DURATION:PT2H
 SUMMARY:Berlin Planning board
 LOCATION:Berlin\, NH
 URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_12012026-210
 DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.berlinnh.gov
- /AgendaCenter/ViewFile/Agenda/_12012026-210\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ /AgendaCenter/ViewFile/Agenda/_12012026-210\n\nMinutes: Dec 1\, 2026 Plann
+ ing Board Meeting Agenda\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/M
+ inutes/_12012026-210\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:98c3a6c5a71412bef8b7@granite-docket
-DTSTAMP:20261207T070035Z
+DTSTAMP:20261214T070153Z
 DTSTART;TZID=America/New_York:20261207T123700
 DURATION:PT2H
 SUMMARY:Public hearing: Berlin Select board / council
 LOCATION:Berlin\, NH
 URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-211
 DESCRIPTION:Agenda: City Council Meeting\nhttps://www.berlinnh.gov/AgendaCe
- nter/ViewFile/Agenda/_12072026-211\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ nter/ViewFile/Agenda/_12072026-211\n\nMinutes: Dec 7\, 2026 City Council M
+ eeting\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/Minutes/_12072026-2
+ 11\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -226,6 +245,18 @@ URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-214
 DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://www.berlinnh.gov
  /AgendaCenter/ViewFile/Agenda/_12102026-214\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:67c3e55acc53c057c846@granite-docket
+DTSTAMP:20261214T070233Z
+DTSTART;TZID=America/New_York:20261221T170000
+DURATION:PT2H
+SUMMARY:Berlin Select board / council
+LOCATION:Berlin\, NH
+URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-216
+DESCRIPTION:Agenda: Traffic Safety Committee Meeting\nhttps://www.berlinnh.
+ gov/AgendaCenter/ViewFile/Agenda/_12212026-216\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e331895ef827051c1a9a@granite-docket

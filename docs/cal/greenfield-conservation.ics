@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:f7db6996cc1a58538f51@granite-docket
+DTSTAMP:20261214T082126Z
+DTSTART;TZID=America/New_York:20261029T190000
+DURATION:PT2H
+SUMMARY:Greenfield Conservation commission
+LOCATION:Greenfield\, NH
+URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10292026-20
+ 0
+DESCRIPTION:Agenda: Conservation Commission Agenda Oct 29\, 2026 Conservati
+ on Commission Meeting\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile
+ /Agenda/_10292026-200\n\nMinutes: Conservation Commission Minutes Oct 29\,
+  2026 Conservation Commission Meeting\nhttps://www.greenfield-nh.gov/Agend
+ aCenter/ViewFile/Minutes/_10292026-200\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a8d95b4f4f2ed74c0e2c@granite-docket
 DTSTAMP:20261103T120706Z
 DTSTART;VALUE=DATE:20261031

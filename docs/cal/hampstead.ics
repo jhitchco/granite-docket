@@ -27,26 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:322d134646d525bc52e0@granite-docket
-DTSTAMP:20261103T095543Z
-DTSTART;TZID=America/New_York:20261014T174500
-DURATION:PT2H
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_10142026-509
-DESCRIPTION:Agenda: Selectboard Meeting Agenda for Oct. 14th (moved from Oc
- t. 12th) (PDF) Amended 10.12.26\nhttps://www.hampsteadnh.us/AgendaCenter/V
- iewFile/Agenda/_10142026-509\n\nAgenda: Selectboard Meeting Agenda for Oct
- . 14th (moved from Oct. 12th) (PDF) Amended 10.12.26\nhttps://www.hampstea
- dnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-216\n\nAgenda: Selec
- tboard Meeting Agenda for Oct. 14th (moved from Oct. 12th) (PDF)\nhttps://
- www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-214\n\nM
- inutes: Oct 14\, 2026 — Amended Oct 19\, 2026 10:59 AM Selectboard Meeti
- ng Agenda for Oct. 14th (moved from Oc\nhttps://www.hampsteadnh.us/AgendaC
- enter/ViewFile/Minutes/_10142026-509\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ce0d9bc8cd10d45e9942@granite-docket
 DTSTAMP:20261103T095448Z
 DTSTART;VALUE=DATE:20261015
@@ -260,6 +240,33 @@ DESCRIPTION:Agenda: Budget Committee Agenda (PDF)\nhttps://www.hampsteadnh.
  dget Committee Agenda (PDF)\nhttps://www.hampsteadnh.us/AgendaCenter/ViewF
  ile/Minutes/_11102026-521\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a4860f25cc6c00a90c6@granite-docket
+DTSTAMP:20261214T105144Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead PDF
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11112026-535
+DESCRIPTION:Agenda: PDF\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/A
+ genda/_11112026-535\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ff3032edb72cbe125baf@granite-docket
+DTSTAMP:20261214T105154Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead Packet
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11112026-535?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFil
+ e/Agenda/_11112026-535?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ca2d8c352f7bf3f2bae0@granite-docket

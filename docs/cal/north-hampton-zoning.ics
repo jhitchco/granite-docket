@@ -26,6 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:348702a103720e5d1f28@granite-docket
+DTSTAMP:20261214T103038Z
+DTSTART;TZID=America/New_York:20261027T183000
+DURATION:PT2H
+SUMMARY:Public hearing: North Hampton Zoning / ZBA
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-
+ 612
+DESCRIPTION:Agenda: ZBA Agenda\nhttps://www.northhampton-nh.gov/AgendaCente
+ r/ViewFile/Agenda/_10272026-612\n\nMinutes: Oct 27\, 2026 ZBA Agenda\nhttp
+ s://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10272026-612\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:34c8b7c78944578de65b@granite-docket
 DTSTAMP:20261103T110115Z
 DTSTART;TZID=America/New_York:20261029T153000
@@ -57,7 +73,7 @@ DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
 END:VEVENT
 BEGIN:VEVENT
 UID:fa7257433396bcc8d141@granite-docket
-DTSTAMP:20261103T110110Z
+DTSTAMP:20261214T102948Z
 DTSTART;TZID=America/New_York:20261104T143000
 DURATION:PT2H
 SUMMARY:North Hampton Zoning / ZBA
@@ -68,12 +84,14 @@ DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
  ork Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/
  _11042026-563\n\nAgenda: LBH Planning Board Zoning Ordinance Working Group
   — Work Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_11042026-410\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ rchivedAgenda/_11042026-410\n\nMinutes: Nov 4\, 2026 LBH Planning Board Zo
+ ning Ordinance Working Group — Work Session\nhttps://www.northhampton-nh
+ .gov/AgendaCenter/ViewFile/Minutes/_11042026-563\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:65f27c11a620dfec161d@granite-docket
-DTSTAMP:20261109T091909Z
+DTSTAMP:20261214T102938Z
 DTSTART;TZID=America/New_York:20261109T140000
 DURATION:PT2H
 SUMMARY:North Hampton Zoning / ZBA
@@ -82,8 +100,10 @@ URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_11092026-
  574
 DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
  ork Session Agenda\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/
- Agenda/_11092026-574\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+ Agenda/_11092026-574\n\nMinutes: Nov 9\, 2026 LBH Planning Board Zoning Or
+ dinance Working Group — Work Session Agenda\nhttps://www.northhampton-nh
+ .gov/AgendaCenter/ViewFile/Minutes/_11092026-574\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc83d2bce1aa9c41775@granite-docket

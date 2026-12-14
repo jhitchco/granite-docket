@@ -26,4 +26,81 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:b57f35f2417715bbda55@granite-docket
+DTSTAMP:20261214T070243Z
+DTSTART;TZID=America/New_York:20261020T190000
+DURATION:PT2H
+SUMMARY:Newbury Planning board
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_10202026-44
+DESCRIPTION:Agenda: Planning Board Agenda\nhttps://www.newbury.nh.gov/Agend
+ aCenter/ViewFile/Agenda/_10202026-44\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b687be0c77e5a18711da@granite-docket
+DTSTAMP:20261214T070023Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Newbury BSUAC Meeting Minutes
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-62
+DESCRIPTION:Minutes: BSUAC Meeting Minutes\nhttps://www.newbury.nh.gov/Agen
+ daCenter/ViewFile/Agenda/_10272026-62\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f9cceec34747221e749a@granite-docket
+DTSTAMP:20261214T070033Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Newbury Oct 27\, 2026 BSUAC Meeting Minutes
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Minutes/_10272026-62
+DESCRIPTION:Minutes: Oct 27\, 2026 BSUAC Meeting Minutes\nhttps://www.newbu
+ ry.nh.gov/AgendaCenter/ViewFile/Minutes/_10272026-62\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1182149c464a901f0549@granite-docket
+DTSTAMP:20261214T070233Z
+DTSTART;TZID=America/New_York:20261117T190000
+DURATION:PT2H
+SUMMARY:Newbury Zoning / ZBA
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-56
+DESCRIPTION:Agenda: PDF\nhttps://www.newbury.nh.gov/AgendaCenter/ViewFile/A
+ genda/_11172026-56\n\nAgenda: Packet\nhttps://www.newbury.nh.gov/AgendaCen
+ ter/ViewFile/Agenda/_11172026-56?packet=true\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cb0d1a664c67da14ed4e@granite-docket
+DTSTAMP:20261214T070433Z
+DTSTART;TZID=America/New_York:20261202T190500
+DURATION:PT2H
+SUMMARY:Newbury Zoning / ZBA
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-60
+DESCRIPTION:Agenda: PDF\nhttps://www.newbury.nh.gov/AgendaCenter/ViewFile/A
+ genda/_12022026-60\n\nAgenda: Packet\nhttps://www.newbury.nh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12022026-60?packet=true\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cb5ad7d2822aa5560314@granite-docket
+DTSTAMP:20261214T070203Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Newbury Planning board
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-61
+DESCRIPTION:Agenda: Planning Board Agenda\nhttps://www.newbury.nh.gov/Agend
+ aCenter/ViewFile/Agenda/_12152026-61\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

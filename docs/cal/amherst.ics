@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2293fb850c40201a7758@granite-docket
-DTSTAMP:20261103T093928Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-462
-DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
- nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-462\n\nM
- inutes: Oct 14\, 2026 Amherst Conservation Commission Regular Meeting Agen
- da\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-462\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ce62f77b4c308bf47742@granite-docket
 DTSTAMP:20261123T070642Z
 DTSTART;TZID=America/New_York:20261015T073000
@@ -247,6 +232,21 @@ DESCRIPTION:Agenda: Thursday November 5\, 2026 @ Hollis DPW 10 Muzzey Rd. H
  ollis NH\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_11052026
  -478\n\nFrom the town's posted records via Granite Docket. Check the town'
  s site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b72a0dd43c1aab95acc8@granite-docket
+DTSTAMP:20261214T094323Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Amherst Nov 5\, 2026 Thursday November 5\, 2026 @ Hollis DPW 10 Muz
+ zey Rd. Holli
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_11052026-478
+DESCRIPTION:Minutes: Nov 5\, 2026 Thursday November 5\, 2026 @ Hollis DPW 1
+ 0 Muzzey Rd. Hollis NH\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Mi
+ nutes/_11052026-478\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ba20e6e315cc4e801dc4@granite-docket

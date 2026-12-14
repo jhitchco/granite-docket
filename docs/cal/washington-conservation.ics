@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fd893fc99909d86e3e47@granite-docket
-DTSTAMP:20261103T121924Z
-DTSTART;TZID=America/New_York:20261014T083000
-DURATION:PT2H
-SUMMARY:Washington Conservation commission
-LOCATION:Washington\, NH
-URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-23
- 7
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 14\, 2026 Conservati
- on Commission Meeting\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile
- /Agenda/_10142026-237\n\nMinutes: Conservation Commission Minutes Oct 14\,
-  2026 Conservation Commission Meeting\nhttps://www.washington.nh.gov/Agend
- aCenter/ViewFile/Minutes/_10142026-237\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0f47fd41913a6db2aa85@granite-docket
 DTSTAMP:20261207T092950Z
 DTSTART;VALUE=DATE:20261021

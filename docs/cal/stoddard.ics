@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11f759869a5a56a7be7a@granite-docket
-DTSTAMP:20261103T131417Z
-DTSTART;TZID=America/New_York:20261014T180000
-DURATION:PT2H
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10142026-355
-DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://stod
- dardnh.org/AgendaCenter/ViewFile/Agenda/_10142026-355\n\nMinutes: Oct 14\,
-  2026 Board of Selectmen Regular Meeting Agenda\nhttps://stoddardnh.org/Ag
- endaCenter/ViewFile/Minutes/_10142026-355\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9fb1406174b2ee6f4ad1@granite-docket
 DTSTAMP:20261103T131504Z
 DTSTART;VALUE=DATE:20261015
@@ -462,15 +448,14 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:78cd470b7e9671de76fc@granite-docket
-DTSTAMP:20261212T115800Z
+DTSTAMP:20261214T090907Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT2H
 SUMMARY:Stoddard Select board / council
 LOCATION:Stoddard\, NH
-URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-383
-DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 14\, 2026 Board of Select
- men Regular Meeting Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFi
- le/Agenda/_12142026-383\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
+URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-383
+DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://stod
+ dardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-383\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

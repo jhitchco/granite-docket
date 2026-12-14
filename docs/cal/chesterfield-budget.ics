@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7073718afab761dd9acc@granite-docket
-DTSTAMP:20261103T111630Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Chesterfield Budget / CIP
-LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-
- 661
-DESCRIPTION:Agenda: Cemetery Commission Meeting Agenda (PDF) Agenda Oct 14\
- , 2026 Cemetery Commission Meeting Agenda (PDF\nhttps://www.chesterfield.n
- h.gov/AgendaCenter/ViewFile/Agenda/_10142026-661\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:66b955dbe51d43f35a59@granite-docket
 DTSTAMP:20261130T035624Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -71,16 +57,14 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 17\, 2026 Budget Committee
 END:VEVENT
 BEGIN:VEVENT
 UID:5107f5b3f23e0629c2d0@granite-docket
-DTSTAMP:20261211T115437Z
+DTSTAMP:20261214T084650Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Chesterfield Budget / CIP
 LOCATION:Chesterfield\, NH
-URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-
- 694
-DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
- Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCenter/ViewFil
- e/Agenda/_12152026-694\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
+URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-694
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://chesterf
+ ield.nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-694\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:124766ea4a770ae217f7@granite-docket
-DTSTAMP:20261116T100621Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Campton Budget / CIP
-LOCATION:Campton\, NH
-URL:https://www.camptonnh.gov/Documents/Government/Agendas And Minutes/2026
- /CIPC/10.14.26 CIP AGENDA.pdf?t=202610091011530
-DESCRIPTION:Minutes: 10/14/26 Agenda\nhttps://www.camptonnh.gov/Documents/G
- overnment/Agendas And Minutes/2026/CIPC/10.14.26 CIP AGENDA.pdf?t=20261009
- 1011530\n\nMinutes: 10/14/26 Agenda Minutes\nhttps://www.camptonnh.gov/Doc
- uments/Government/Agendas And Minutes/2026/CIPC/10.14.26 CIP MINUTES.pdf?t
- =202611121222370\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4843b6f1435ea7871fe5@granite-docket
 DTSTAMP:20261123T085217Z
 DTSTART;VALUE=DATE:20261020
@@ -57,6 +39,21 @@ URL:https://www.camptonnh.gov/PB Minutes DRAFT 10.20.2026.pdf?t=20261118135
 DESCRIPTION:Minutes: 10/20/26 Agenda Minutes\nhttps://www.camptonnh.gov/PB 
  Minutes DRAFT 10.20.2026.pdf?t=202611181353360\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:02410408f37063e7acd0@granite-docket
+DTSTAMP:20261214T094152Z
+DTSTART;VALUE=DATE:20261021
+DTEND;VALUE=DATE:20261022
+TRANSP:TRANSPARENT
+SUMMARY:Campton 10/21/26 Minutes
+LOCATION:Campton\, NH
+URL:https://www.camptonnh.gov/Documents/Government/Agendas And Minutes/2026
+ /SOC/SOC MEETING MINUTES Oct. 21 2026.pdf?t=202612101450400
+DESCRIPTION:Minutes: 10/21/26 Minutes\nhttps://www.camptonnh.gov/Documents/
+ Government/Agendas And Minutes/2026/SOC/SOC MEETING MINUTES Oct. 21 2026.p
+ df?t=202612101450400\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:29f50fc71ea32f252e4a@granite-docket
@@ -259,5 +256,20 @@ DESCRIPTION:Other: 2027 Planning Board Application Deadlines document seq 0
  .00\nhttps://www.camptonnh.gov/Planning Board Application Deadlines 2027.p
  df?t=202611231034460\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b67ba6c48f0c0698f0a3@granite-docket
+DTSTAMP:20261103T112353Z
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+TRANSP:TRANSPARENT
+SUMMARY:Campton Zoning / ZBA
+LOCATION:Campton\, NH
+URL:https://www.camptonnh.gov/bus-directory/Documents/Department/Planning a
+ nd Zoning/Tax Maps/C_10.pdf?t=202512171406240
+DESCRIPTION:Other: Tax Map 10 document seq 0.00\nhttps://www.camptonnh.gov/
+ bus-directory/Documents/Department/Planning and Zoning/Tax Maps/C_10.pdf?t
+ =202512171406240\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 END:VEVENT
 END:VCALENDAR

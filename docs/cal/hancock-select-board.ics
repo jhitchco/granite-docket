@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:042da714a92e8ea52556@granite-docket
-DTSTAMP:20261207T080800Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Hancock Select board / council
-LOCATION:Hancock\, NH
-URL:https://www.hancocknh.org/Documents/Boards Committees/N to Z/Water Advi
- sory Committee/Agendas Minutes/2026/Minutes 10-14-2026.pdf?t=2026111609162
- 50
-DESCRIPTION:Minutes: Regular Meeting document seq 0.00 October 14\, 2026\nh
- ttps://www.hancocknh.org/Documents/Boards Committees/N to Z/Water Advisory
-  Committee/Agendas Minutes/2026/Minutes 10-14-2026.pdf?t=202611160916250\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:43a58e16dd5238a169cd@granite-docket
 DTSTAMP:20261207T080729Z
 DTSTART;VALUE=DATE:20261019
@@ -230,7 +213,7 @@ DESCRIPTION:Minutes: Regular Meeting document date 11-20-2026 November 23\,
 END:VEVENT
 BEGIN:VEVENT
 UID:42c3d7e5bd559eb2c173@granite-docket
-DTSTAMP:20261204T115340Z
+DTSTAMP:20261214T101244Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 TRANSP:TRANSPARENT
@@ -243,13 +226,16 @@ DESCRIPTION:Minutes: Regular Meeting document date 11-25-2026 November 30\,
  board/Agendas and Minutes/2026/20261130 Agenda.pdf?t=202611251320520\n\nMi
  nutes: Regular Meeting document date 12-03-2026 November 30\, 2026\nhttps:
  //www.hancocknh.org/Documents/Boards Committees/N to Z/Selectboard/Agendas
-  and Minutes/2026/Minutes/Selectboard Meeting Minutes - 20261130 (Draft).p
- df?t=202612031554490\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+  and Minutes/2026/Minutes/Selectboard Meeting Minutes - 20261130.pdf?t=202
+ 612081349220\n\nMinutes: Regular Meeting document date 12-03-2026 November
+  30\, 2026\nhttps://www.hancocknh.org/Documents/Boards Committees/N to Z/S
+ electboard/Agendas and Minutes/2026/Minutes/Selectboard Meeting Minutes - 
+ 20261130 (Draft).pdf?t=202612031554490\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:29cda0c215b9f89fce03@granite-docket
-DTSTAMP:20261204T115340Z
+DTSTAMP:20261214T101244Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -260,7 +246,26 @@ URL:https://www.hancocknh.org/Documents/Boards Committees/N to Z/Selectboar
 DESCRIPTION:Minutes: Regular Meeting document date 12-03-2026 December 7\, 
  2026\nhttps://www.hancocknh.org/Documents/Boards Committees/N to Z/Selectb
  oard/Agendas and Minutes/2026/Agendas/20261207 Agenda.pdf?t=20261203155701
- 0\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ 0\n\nMinutes: Regular Meeting document date 12-11-2026 December 7\, 2026\n
+ https://www.hancocknh.org/Documents/Boards Committees/N to Z/Selectboard/A
+ gendas and Minutes/2026/Minutes/Selectboard Meeting Minutes - 20261207 (Dr
+ aft).pdf?t=202612110823580\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:37a736a81fcfa844ab56@granite-docket
+DTSTAMP:20261214T101244Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Hancock Select board / council
+LOCATION:Hancock\, NH
+URL:https://www.hancocknh.org/Documents/Boards Committees/N to Z/Selectboar
+ d/Agendas and Minutes/20261214 Agenda.pdf?t=202612111428510
+DESCRIPTION:Minutes: Regular Meeting document date 12-11-2026 December 14\,
+  2026\nhttps://www.hancocknh.org/Documents/Boards Committees/N to Z/Select
+ board/Agendas and Minutes/20261214 Agenda.pdf?t=202612111428510\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 END:VEVENT
 END:VCALENDAR

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1bdac3bb97a06bd3ee5b@granite-docket
-DTSTAMP:20261103T121803Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Salisbury Energy committee
-LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10142026-181
-DESCRIPTION:Minutes: Energy Committee Agenda Oct 14\, 2026 Energy Committee
-  Agenda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewFi
- le/Agenda/_10142026-181\n\nMinutes: Energy Committee Minutes Oct 14\, 2026
-  Energy Committee Agenda and Draft Minutes\nhttps://www.salisburynh.org/Ag
- endaCenter/ViewFile/Minutes/_10142026-181\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f08cad8916432e3b2f43@granite-docket
 DTSTAMP:20261211T104524Z
 DTSTART;TZID=America/New_York:20261209T180000

@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b6a5a88c7ea665bbf791@granite-docket
-DTSTAMP:20261123T070549Z
-DTSTART;TZID=America/New_York:20261014T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Londonderry Planning board
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10142026-13
- 05
-DESCRIPTION:Agenda: Planning Board Agenda Oct 14\, 2026 — Amended Oct 13\
- , 2026 1:35 PM Planning Board Agenda and Material\nhttps://www.londonderry
- nh.gov/AgendaCenter/ViewFile/Agenda/_10142026-1305\n\nAgenda: Planning Boa
- rd Agenda and Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFi
- le/ArchivedAgenda/_10142026-1182\n\nAgenda: Planning Board Agenda and Mate
- rials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/
- _10142026-1179\n\nAgenda: Planning Board Agenda and Materials\nhttps://www
- .londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10142026-1178\n\n
- Agenda: Planning Board Agenda and Materials\nhttps://www.londonderrynh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10142026-1177\n\nAgenda: Planning B
- oard Agenda and Materials\nhttps://www.londonderrynh.gov/AgendaCenter/View
- File/ArchivedAgenda/_10142026-1176\n\nAgenda: Planning Board Agenda and Ma
- terials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_10142026-1175\n\nMinutes: Planning Board Minutes Oct 14\, 2026 — Amen
- ded Oct 13\, 2026 1:35 PM Planning Board Agenda and Materia\nhttps://www.l
- ondonderrynh.gov/AgendaCenter/ViewFile/Minutes/_10142026-1305\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1ddd070c52324884fdc7@granite-docket
 DTSTAMP:20261103T095129Z
 DTSTART;TZID=America/New_York:20261019T190000
@@ -249,7 +220,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:880ad50c0a47e92bee84@granite-docket
-DTSTAMP:20261103T140425Z
+DTSTAMP:20261214T110352Z
 DTSTART;TZID=America/New_York:20261021T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Londonderry Zoning / ZBA
@@ -262,10 +233,12 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 21\, 2026 Zoning
  Adjustment Regular Meeting Materials\nhttps://www.londonderrynh.gov/Agenda
  Center/ViewFile/ArchivedAgenda/_10212026-1190\n\nAgenda: Packet\nhttps://w
  ww.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-1190?p
- acket=true\n\nMinutes: Zoning Board of Adjustment Minutes Oct 21\, 2026 Zo
- ning Board of Adjustment Regular Meeting Materials\nhttps://www.londonderr
- ynh.gov/AgendaCenter/ViewFile/Minutes/_10212026-1315\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
+ acket=true\n\nAgenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/V
+ iewFile/ArchivedAgenda/_10212026-1238?packet=true\n\nMinutes: Zoning Board
+  of Adjustment Minutes Oct 21\, 2026 Zoning Board of Adjustment Regular Me
+ eting Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minut
+ es/_10212026-1315\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -333,6 +306,22 @@ DESCRIPTION:Other: October 28\, 2026 Town Council Press Release (DOC)\nhttp
  2026 Town Council Press Release (PDF)\nhttps://www.londonderrynh.gov/Docum
  entCenter/View/3146\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0c57ae27d5e7feb74203@granite-docket
+DTSTAMP:20261214T102329Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Housing & Redevelopment Authority Minutes Nov 2\, 2026 
+ Housing & Redeve
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11022026-1
+ 328
+DESCRIPTION:Minutes: Housing & Redevelopment Authority Minutes Nov 2\, 2026
+  Housing & Redevelopment Authority Regular Meet\nhttps://www.londonderrynh
+ .gov/AgendaCenter/ViewFile/Minutes/_11022026-1328\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:80740a6d2ef0e9f5eaeb@granite-docket
@@ -1257,7 +1246,7 @@ DESCRIPTION:Agenda: Trustees of the Trust Fund Regular Meeting Materials (N
 END:VEVENT
 BEGIN:VEVENT
 UID:5585954161736a55394b@granite-docket
-DTSTAMP:20261205T103208Z
+DTSTAMP:20261214T102259Z
 DTSTART;TZID=America/New_York:20261207T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Londonderry Select board / council
@@ -1267,9 +1256,11 @@ URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_12072026-13
 DESCRIPTION:Agenda: Town Council Agenda Dec 7\, 2026 Town Council Meeting a
  nd Budget Workshop Materials\nhttps://www.londonderrynh.gov/AgendaCenter/V
  iewFile/Agenda/_12072026-1357\n\nAgenda: Packet\nhttps://www.londonderrynh
- .gov/AgendaCenter/ViewFile/Agenda/_12072026-1357?packet=true\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
+ .gov/AgendaCenter/ViewFile/Agenda/_12072026-1357?packet=true\n\nMinutes: T
+ own Council Minutes Dec 7\, 2026 Town Council Meeting and Budget Workshop 
+ Materials\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_12
+ 072026-1357\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

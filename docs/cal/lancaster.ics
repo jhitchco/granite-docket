@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bee4f4021594bbc3d4df@granite-docket
-DTSTAMP:20261130T191734Z
-DTSTART;TZID=America/New_York:20261014T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Lancaster Planning board
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/09/Planning_Meeting_11_
- October_2026_Agenda.pdf
-DESCRIPTION:Agenda: 10/14/2026 Agenda\nhttps://lancasternh.org/wp-content/u
- ploads/2026/09/Planning_Meeting_11_October_2026_Agenda.pdf\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:fca95d0c34de2956dce6@granite-docket
 DTSTAMP:20261130T191808Z
 DTSTART;TZID=America/New_York:20261016T130000
@@ -226,6 +212,20 @@ DESCRIPTION:Agenda: 12/9/2026 Agenda\nhttps://lancasternh.org/wp-content/up
  loads/2026/11/Planning_Meeting_13_December_2026_Agenda.pdf\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:247e2897dc4f2676ea78@granite-docket
+DTSTAMP:20261214T070033Z
+DTSTART;TZID=America/New_York:20261216T171500
+DURATION:PT2H
+SUMMARY:Lancaster Budget / CIP
+LOCATION:Lancaster\, NH
+URL:https://lancasternh.org/wp-content/uploads/2026/12/Meeting-Agenda-12-16
+ -2026.pdf
+DESCRIPTION:Agenda: https://lancasternh.org/wp-content/uploads/2026/12/Meet
+ ing-Agenda-12-16-2026.pdf\nhttps://lancasternh.org/wp-content/uploads/2026
+ /12/Meeting-Agenda-12-16-2026.pdf\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5924718a672be2667c6e@granite-docket

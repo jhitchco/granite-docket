@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:32a3380e36fa7221a0ec@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Northwood Zoning / ZBA
-LOCATION:Northwood\, NH
-URL:inbox://Northwood/ZBA__2026-10-15__10142026-Minutes-Draft.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-15__10142026-Minutes-Draft\ninbox://North
- wood/ZBA__2026-10-15__10142026-Minutes-Draft.pdf\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:facd6020308a946c1ac0@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Northwood Planning board
-LOCATION:Northwood\, NH
-URL:inbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official
- .pdf
-DESCRIPTION:Minutes: Planning-Board__2026-10-14__10142026-Minutes-Official\
- ninbox://Northwood/Planning-Board__2026-10-14__10142026-Minutes-Official.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1ea4fd71fd0501a19095@granite-docket
 DTSTAMP:20261130T214320Z
 DTSTART;VALUE=DATE:20261020

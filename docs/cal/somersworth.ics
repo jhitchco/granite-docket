@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9d72be32c2c4fdb3a2fa@granite-docket
-DTSTAMP:20261130T214325Z
-DTSTART;VALUE=DATE:20261014
-DTEND;VALUE=DATE:20261015
-TRANSP:TRANSPARENT
-SUMMARY:Somersworth Conservation commission
-LOCATION:Somersworth\, NH
-URL:inbox://Somersworth/Conservation-Commission__2026-10-14__Minutes.pdf
-DESCRIPTION:Minutes: Conservation-Commission__2026-10-14__Minutes\ninbox://
- Somersworth/Conservation-Commission__2026-10-14__Minutes.pdf\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:39eb02c0ae4ab5270b58@granite-docket
 DTSTAMP:20261130T214325Z
 DTSTART;VALUE=DATE:20261020

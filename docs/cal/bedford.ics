@@ -27,23 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fbf1a75e97220e366b95@granite-docket
-DTSTAMP:20261103T092450Z
-DTSTART;TZID=America/New_York:20261014T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Bedford Select board / council
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10142026-3017
-DESCRIPTION:Agenda: Town Council Meeting\nhttps://bedfordnh.gov/AgendaCente
- r/ViewFile/Agenda/_10142026-3017\n\nMinutes: Oct 14\, 2026 Town Council Me
- eting\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10142026-3017\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c272970394abeab49f0e@granite-docket
-DTSTAMP:20261103T095337Z
+DTSTAMP:20261214T102939Z
 DTSTART;VALUE=DATE:20261015
 DTEND;VALUE=DATE:20261016
 TRANSP:TRANSPARENT
@@ -52,8 +37,9 @@ LOCATION:Bedford\, NH
 URL:https://bedfordnh.gov/Archive.aspx?ADID=1500
 DESCRIPTION:Warrant: Oct 15\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/
  Archive.aspx?ADID=1500\n\nWarrant: Oct 15\, 2026 ES AP Check Warrant\nhttp
- s://bedfordnh.gov/Archive.aspx?ADID=1499\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ s://bedfordnh.gov/Archive.aspx?ADID=1499\n\nWarrant: Oct 15\, 2026 MC AP C
+ heck Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1511\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:727da100bfe3bec2586c@granite-docket
@@ -153,15 +139,18 @@ DESCRIPTION:Minutes: Oct 22\, 2026 Facilities Committee Meeting\nhttps://be
 END:VEVENT
 BEGIN:VEVENT
 UID:e3345a5adecd77a65cb2@granite-docket
-DTSTAMP:20261103T092331Z
+DTSTAMP:20261214T103019Z
 DTSTART;TZID=America/New_York:20261022T173000
 DURATION:PT2H
 SUMMARY:Bedford Town meeting / warrant
 LOCATION:Bedford\, NH
 URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-3022
 DESCRIPTION:Agenda: Facilities Committee Meeting\nhttps://bedfordnh.gov/Age
- ndaCenter/ViewFile/Agenda/_10222026-3022\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ ndaCenter/ViewFile/Agenda/_10222026-3022\n\nWarrant: Oct 22\, 2026 ES AP C
+ heck Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1502\n\nWarrant: Oct
+  22\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1501\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:672d08bd8f25f3edfcd5@granite-docket
@@ -236,7 +225,7 @@ DESCRIPTION:Minutes: Oct 29\, 2026 BCTV-WBNH Board of Overseers Meeting Age
 END:VEVENT
 BEGIN:VEVENT
 UID:faf344dbbe2abd099dc5@granite-docket
-DTSTAMP:20261103T092233Z
+DTSTAMP:20261214T102959Z
 DTSTART;TZID=America/New_York:20261029T183000
 DURATION:PT2H
 SUMMARY:Bedford Town meeting / warrant
@@ -244,8 +233,9 @@ LOCATION:Bedford\, NH
 URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-3025
 DESCRIPTION:Agenda: BCTV-WBNH Board of Overseers Meeting Agenda October 29\
  , 2026\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-3025\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nWarrant: Oct 29\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/Archive.
+ aspx?ADID=1503\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7d015a936cfc73dfd1fb@granite-docket
@@ -318,6 +308,19 @@ DESCRIPTION:Agenda: Town Council Budget Workshop\nhttps://bedfordnh.gov/Age
  ncil Budget Workshop\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/
  _11042026-3028\n\nFrom the town's posted records via Granite Docket. Check
   the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7a1a482464a7b59eabaf@granite-docket
+DTSTAMP:20261214T102949Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Bedford Town meeting / warrant
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/Archive.aspx?ADID=1504
+DESCRIPTION:Warrant: Nov 05\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/
+ Archive.aspx?ADID=1504\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d4b942d5c1e15864f9b1@granite-docket

@@ -169,6 +169,22 @@ DESCRIPTION:Agenda: Budget Review Committee Agenda 2026-11-23 Budget Review
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:a7dea06829681b81485a@granite-docket
+DTSTAMP:20261215T115529Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Budget / CIP
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15283,plainText=false)
+DESCRIPTION:Minutes: 201 Main Street Financing Corp. Minutes 2026-12-01 201
+  Main St Finance Meeting Dec 2026\nhttps://nashuanh.api.civicclerk.com/v1/
+ Meetings/GetMeetingFileStream(fileId=15283\,plainText=false)\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+END:VEVENT
+BEGIN:VEVENT
 UID:45adb650e6424de318a2@granite-docket
 DTSTAMP:20261204T115122Z
 DTSTART;TZID=America/New_York:20261202T190000

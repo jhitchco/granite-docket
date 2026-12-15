@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c25b263656ea28635649@granite-docket
-DTSTAMP:20261109T091559Z
-DTSTART;TZID=America/New_York:20261015T111500
-DURATION:PT2H
-SUMMARY:North Hampton Planning board
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-
- 566
-DESCRIPTION:Agenda: Planning Board Long Range Planning Committee Meeting\nh
- ttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-566\
- n\nMinutes: Oct 15\, 2026 Planning Board Long Range Planning Committee Mee
- ting\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10152
- 026-566\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2128d6c0a7148954289a@granite-docket
 DTSTAMP:20261109T091539Z
 DTSTART;TZID=America/New_York:20261020T173000
@@ -173,7 +157,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0fdf70648900025a21b7@granite-docket
-DTSTAMP:20261123T084515Z
+DTSTAMP:20261215T113217Z
 DTSTART;TZID=America/New_York:20261215T183000
 DURATION:PT2H
 SUMMARY:Public hearing: North Hampton Planning board
@@ -181,8 +165,10 @@ LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-
  597
 DESCRIPTION:Agenda: Planning Board Public Hearing Notice\nhttps://www.north
- hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-597\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-597\n\nAgenda: Littl
+ e Boar's Head Planning Board Agenda\nhttps://www.northhampton-nh.gov/Agend
+ aCenter/ViewFile/Agenda/_12152026-619\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

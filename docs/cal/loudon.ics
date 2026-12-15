@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20f36d558e10f9a39edb@granite-docket
-DTSTAMP:20261103T125737Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Loudon Planning board
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10152026-211
-DESCRIPTION:Agenda: Planning Board Agenda Oct 15\, 2026 Planning Board Publ
- ic Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_1015202
- 6-211\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1f21e5dc18b586e8ce61@granite-docket
 DTSTAMP:20261130T024243Z
 DTSTART;TZID=America/New_York:20261020T180000

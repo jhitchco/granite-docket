@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:069ca7514fea60d716d9@granite-docket
-DTSTAMP:20261214T081920Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Lincoln Town meeting / warrant
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233
-DESCRIPTION:Minutes: Oct 15\, 2026 Trustees of the Trust Fund Meeting\nhttp
- s://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-233\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:9cb229b646a8a4585c42@granite-docket
-DTSTAMP:20261103T120947Z
-DTSTART;TZID=America/New_York:20261015T090500
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-237
-DESCRIPTION:Agenda: JLMC Meeting\nhttps://lincolnnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10152026-237\n\nAgenda: Trustees of the Trust Fund Meeting\nhtt
- ps://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-233\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:d536622140747fdba24d@granite-docket
-DTSTAMP:20261214T083130Z
-DTSTART;TZID=America/New_York:20261015T100000
-DURATION:PT2H
-SUMMARY:Lincoln Trustees of the Trust Fund Meeting
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-28
- 2
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting\nhttps://lincolnnh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-282\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3713377c16fd06af108f@granite-docket
 DTSTAMP:20261103T121736Z
 DTSTART;TZID=America/New_York:20261019T173000

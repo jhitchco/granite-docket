@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ff86f431c2da59e8dc25@granite-docket
-DTSTAMP:20261103T105623Z
-DTSTART;TZID=America/New_York:20261015T173000
-DURATION:PT2H
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BOS_Agenda_10-15-2026.pdf
-DESCRIPTION:Agenda: BOS Agenda 10-15-2026\nhttps://newlondon.nh.gov/vertica
- l/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BOS_Agenda_10-1
- 5-2026.pdf\n\nMinutes: BOS Minutes: 10-15-26 - DRAFT\nhttps://newlondon.nh
- .gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BOS
- _minutes_10-15-26_DRAFT.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c2fa3ce2b0b04315cdd3@granite-docket
 DTSTAMP:20261103T105622Z
 DTSTART;VALUE=DATE:20261019

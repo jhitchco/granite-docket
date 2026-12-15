@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dae2e2ab439a39abd50e@granite-docket
-DTSTAMP:20261103T095926Z
-DTSTART;TZID=America/New_York:20261015T183000
-DURATION:PT2H
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-367
-DESCRIPTION:Agenda: Recreation Commission Meeting (PDF)\nhttps://hollisnh.g
- ov/AgendaCenter/ViewFile/Agenda/_10152026-367\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4af02b3d74de3519bc58@granite-docket
 DTSTAMP:20261130T082357Z
 DTSTART;VALUE=DATE:20261019
@@ -220,15 +208,17 @@ DESCRIPTION:Agenda: Historic District Commission Meeting (PDF)\nhttps://hol
 END:VEVENT
 BEGIN:VEVENT
 UID:5741b65f12ede4c00c7f@granite-docket
-DTSTAMP:20261207T070337Z
+DTSTAMP:20261215T114943Z
 DTSTART;TZID=America/New_York:20261207T190000
 DURATION:PT2H
 SUMMARY:Hollis Budget / CIP
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-396
 DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
- endaCenter/ViewFile/Agenda/_12072026-396\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ endaCenter/ViewFile/Agenda/_12072026-396\n\nMinutes: Dec 7\, 2026 Budget C
+ ommittee Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes
+ /_12072026-396\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:44e429f26c951a77facc@granite-docket

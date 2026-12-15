@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c45164ffeed327603e5b@granite-docket
-DTSTAMP:20261103T100800Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Atkinson Planning board
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10152026-
- 266
-DESCRIPTION:Agenda: Recreation Commission Agenda Oct 15\, 2026 Recreation C
- ommission Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewF
- ile/Agenda/_10152026-266\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0ea2848c79ab9e95d38b@granite-docket
 DTSTAMP:20261103T100643Z
 DTSTART;TZID=America/New_York:20261021T183000
@@ -98,6 +84,21 @@ DESCRIPTION:Agenda: Atkinson Public Notices Agenda Dec 2\, 2026 Public Hear
  ing Board Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewF
  ile/Agenda/_12022026-294\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1a6a707766f85cd03ef8@granite-docket
+DTSTAMP:20261215T114245Z
+DTSTART;TZID=America/New_York:20261216T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Atkinson Planning board
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12162026-
+ 300
+DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Agen
+ da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12
+ 162026-300\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

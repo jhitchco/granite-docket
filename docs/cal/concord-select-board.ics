@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7157f6b4976c9d3575cd@granite-docket
-DTSTAMP:20261103T093545Z
-DTSTART;TZID=America/New_York:20261015T150000
-DURATION:PT2H
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/Archive.aspx?AMID=115&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://www.concordnh.gov/Archive.a
- spx?AMID=115&Type=Recent\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fcd5f067a28c3bf69159@granite-docket
 DTSTAMP:20261109T083952Z
 DTSTART;VALUE=DATE:20261016

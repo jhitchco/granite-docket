@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0472cbcb22ae6c95f54a@granite-docket
-DTSTAMP:20261103T111754Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Gilmanton Budget / CIP
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-400
-DESCRIPTION:Agenda: Sawyer Lake Village District Agenda Oct 15\, 2026 Sawye
- r Lake Village District Meeting Agenda\nhttps://www.gilmantonnh.gov/Agenda
- Center/ViewFile/Agenda/_10152026-400\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:1c64c17662da6f7c5ab6@granite-docket
-DTSTAMP:20261207T103308Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton Sawyer Lake Village District Minutes Oct 15\, 2026 Sawyer
-  Lake Village 
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Minutes/_10152026-400
-DESCRIPTION:Minutes: Sawyer Lake Village District Minutes Oct 15\, 2026 Saw
- yer Lake Village District Meeting Agenda\nhttps://www.gilmantonnh.gov/Agen
- daCenter/ViewFile/Minutes/_10152026-400\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5646a4c15ef297249e58@granite-docket
-DTSTAMP:20261103T111848Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Gilmanton Zoning / ZBA
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-404
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 15\, 2026 Zoning 
- Board Meeting\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_1
- 0152026-404\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1233629542a12094c328@granite-docket
 DTSTAMP:20261103T111648Z
 DTSTART;VALUE=DATE:20261019
@@ -656,7 +615,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 23\, 2026 Board of Select
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f69369c02036b6e480@granite-docket
-DTSTAMP:20261103T111326Z
+DTSTAMP:20261215T103407Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Gilmanton Budget / CIP
@@ -664,8 +623,11 @@ LOCATION:Gilmanton\, NH
 URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-407
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 2\, 2026 Budget Committee M
  eeting Agenda - School Presentation - Complete\nhttps://www.gilmantonnh.go
- v/AgendaCenter/ViewFile/Agenda/_12022026-407\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12022026-407\n\nMinutes: Budget Committee 
+ Minutes Dec 2\, 2026 Budget Committee Meeting Agenda - School Presentation
+  - Complet\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Minutes/_120
+ 22026-407\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

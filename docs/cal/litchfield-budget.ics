@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:be8f3cd8ec9be7b7279c@granite-docket
-DTSTAMP:20261207T100847Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Litchfield Budget / CIP
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026
- -745
-DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/ArchivedAgenda/_10152026-745\n\nMinutes: Oct 15\, 2026 B
- udget Committee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Ar
- chivedMinutes/_10152026-745\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b7148729e28daa923fb9@granite-docket
 DTSTAMP:20261208T103626Z
 DTSTART;TZID=America/New_York:20261112T190000
@@ -57,27 +42,43 @@ DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:50366ae89086b390f9ff@granite-docket
-DTSTAMP:20261208T103053Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-TRANSP:TRANSPARENT
+DTSTAMP:20261215T103552Z
+DTSTART;TZID=America/New_York:20261203T190000
+DURATION:PT2H
 SUMMARY:Litchfield Budget / CIP
 LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-989
-DESCRIPTION:Minutes: Dec 3\, 2026 Budget Committee Meeting\nhttps://litchfi
- eldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-989\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12032026
+ -751
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
+ daCenter/ViewFile/ArchivedAgenda/_12032026-751\n\nMinutes: Dec 3\, 2026 Bu
+ dget Committee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Min
+ utes/_12032026-989\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c0574aee588951cda71c@granite-docket
-DTSTAMP:20261208T103042Z
+DTSTAMP:20261215T103103Z
 DTSTART;TZID=America/New_York:20261210T190000
 DURATION:PT2H
 SUMMARY:Litchfield Budget / CIP
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-990
 DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
- daCenter/ViewFile/Agenda/_12102026-990\n\nFrom the town's posted records v
+ daCenter/ViewFile/Agenda/_12102026-990\n\nMinutes: Dec 10\, 2026 Budget Co
+ mmittee Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_1
+ 2102026-990\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d6bd16f4225181f9306@granite-docket
+DTSTAMP:20261215T103053Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Litchfield Budget / CIP
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-995
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://litchfieldnh.gov/Agen
+ daCenter/ViewFile/Agenda/_12172026-995\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

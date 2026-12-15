@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:716b1dfa38a75b1449ad@granite-docket
-DTSTAMP:20261103T115926Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Deering Select board / council
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_10152026-452
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 15\, 2026 Select Board Me
- eting Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_1015
- 2026-452\n\nMinutes: Board of Selectmen Minutes Oct 15\, 2026 Select Board
-  Meeting Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Minutes/_
- 10152026-452\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7ff4c67f44f9500fd918@granite-docket
 DTSTAMP:20261103T120205Z
 DTSTART;TZID=America/New_York:20261019T100000

@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:094483c2446f9287713e@granite-docket
-DTSTAMP:20261116T071126Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Derry Zoning / ZBA
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10152026-367
-DESCRIPTION:Agenda: Zoning Board Regular Meeting Agenda\nhttps://www.derryn
- h.gov/AgendaCenter/ViewFile/Agenda/_10152026-367\n\nMinutes: Oct 15\, 2026
-  Zoning Board Regular Meeting Agenda\nhttps://www.derrynh.gov/AgendaCenter
- /ViewFile/Minutes/_10152026-367\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:d169ca991d55a96e7f52@granite-docket
-DTSTAMP:20261103T092421Z
-DTSTART;TZID=America/New_York:20261015T090000
-DURATION:PT2H
-SUMMARY:Derry Conservation commission
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10152026-370
-DESCRIPTION:Agenda: Highway Safety Committee Meeting October 15\, 2026\nhtt
- ps://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10152026-370\n\nAgenda:
-  Net Zero Task Force Meeting 6-7 PM Room 207\nhttps://www.derrynh.gov/Agen
- daCenter/ViewFile/Agenda/_10152026-374\n\nAgenda: Records Retention Commit
- tee Meeting\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_1015202
- 6-373\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8e558ebd534ba5fc5d18@granite-docket
 DTSTAMP:20261109T070434Z
 DTSTART;TZID=America/New_York:20261017T130000
@@ -564,6 +532,18 @@ DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.derr
  PB-legal-notice\n\nFrom the town's posted records via Granite Docket. Chec
  k the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3b64e00685117c35e252@granite-docket
+DTSTAMP:20261215T104219Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Derry Energy committee
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-405
+DESCRIPTION:Agenda: Net Zero Task Force Regular Meeting Agenda\nhttps://www
+ .derrynh.gov/AgendaCenter/ViewFile/Agenda/_12172026-405\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5c6aedd1c3ce62862a5a@granite-docket

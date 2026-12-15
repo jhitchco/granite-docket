@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:787b821c55736d32286e@granite-docket
-DTSTAMP:20261214T090631Z
-DTSTART;TZID=America/New_York:20261015T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Plymouth Planning board
-LOCATION:Plymouth\, NH
-URL:https://www.plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Age
- nda 10-15-26.pdf?t=202610151321060
-DESCRIPTION:Agenda: PB Agenda 10-15-26 document _recordid 2000\nhttps://www
- .plymouthnh.gov/Government/Planning Board/Agenda/2026/PB Agenda 10-15-26.p
- df?t=202610151321060\n\nMinutes: PB Minutes 10-15-26 document _recordid 20
- 32\nhttps://www.plymouthnh.gov/Government/Planning Board/Minutes/2026/PB M
- inutes 10-15-26.pdf?t=202612111454220\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:be3741e178f19f1cef2d@granite-docket
 DTSTAMP:20261207T084307Z
 DTSTART;VALUE=DATE:20261026
@@ -186,6 +169,21 @@ DESCRIPTION:Notice: *Click here to view proposed zoning amendment 2* · Ame
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:7d354d0b3a462b4e842b@granite-docket
+DTSTAMP:20261215T103105Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Plymouth Select board / council
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Select Board/Agenda & Minutes/202
+ 6/12-14-2026 BOS AGENDA.doc?t=202612141315510
+DESCRIPTION:Minutes: 12-14-2026 BOS AGENDA document seq 0.00\nhttps://www.p
+ lymouthnh.gov/Government/Select Board/Agenda & Minutes/2026/12-14-2026 BOS
+  AGENDA.doc?t=202612141315510\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0ed25fb9ca2db26c95bc@granite-docket
 DTSTAMP:20261212T103014Z
 DTSTART;TZID=America/New_York:20261217T183000
@@ -227,5 +225,20 @@ DESCRIPTION:Agenda: 2027 ZBA Meeting Schedule document seq 0.00\nhttps://ww
  w.plymouthnh.gov/Government/ Zoning Board of Adjustment/Agenda/2027/2027_Z
  BA_Meeting_Schedule.pdf?t=202612091240440\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:df4a6f64156f848ebd7b@granite-docket
+DTSTAMP:20261215T103020Z
+DTSTART;TZID=America/New_York:20270107T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Plymouth Planning board
+LOCATION:Plymouth\, NH
+URL:https://www.plymouthnh.gov/Government/Planning Board/2027_PB_Meeting_Sc
+ hedule.pdf?t=202612140816510
+DESCRIPTION:Notice: 2027 PB Meeting Schedule document _recordid 2037\nhttps
+ ://www.plymouthnh.gov/Government/Planning Board/2027_PB_Meeting_Schedule.p
+ df?t=202612140816510\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

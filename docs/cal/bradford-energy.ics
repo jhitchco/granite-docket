@@ -40,4 +40,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT
+BEGIN:VEVENT
+UID:6f411790a31855431f56@granite-docket
+DTSTAMP:20261215T103020Z
+DTSTART;TZID=America/New_York:20261215T170000
+DURATION:PT2H
+SUMMARY:Bradford Energy committee
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/504/PDF/get_agenda_document
+ _link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
+ /504/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/bradford-nh/agendas/504/pdf_packet/get_agenda_document_link\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
 END:VCALENDAR

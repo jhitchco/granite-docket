@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9cb229b646a8a4585c42@granite-docket
-DTSTAMP:20261103T120947Z
-DTSTART;TZID=America/New_York:20261015T090500
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-237
-DESCRIPTION:Agenda: JLMC Meeting\nhttps://lincolnnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10152026-237\n\nAgenda: Trustees of the Trust Fund Meeting\nhtt
- ps://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-233\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:e0cd41c52db32e69302f@granite-docket
 DTSTAMP:20261103T120912Z
 DTSTART;TZID=America/New_York:20261019T173000

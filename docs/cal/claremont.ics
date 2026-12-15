@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a3f32068c70b17908ac@granite-docket
-DTSTAMP:20261103T092605Z
-DTSTART;TZID=America/New_York:20261015T140000
-DURATION:PT2H
-SUMMARY:Claremont 10 19 26 CHA AGENDA
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/10 19 2026 CHA eval mtg_1792097633.pdf
-DESCRIPTION:Agenda: 10 19 26 CHA AGENDA\nhttps://www.claremontnh.com/coreco
- de/uploads/document6/uploaded_pdfs/corecode/10 19 2026 CHA eval mtg_179209
- 7633.pdf\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e58c19bd18dfe22812e8@granite-docket
 DTSTAMP:20261103T092730Z
 DTSTART;TZID=America/New_York:20261021T090000
@@ -1220,6 +1206,41 @@ DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
  Faws4_request&X-Amz-Date=20261214T091651Z&X-Amz-SignedHeaders=host&X-Amz-E
  xpires=10800&X-Amz-Signature=7d088792b7a11f1c0955abb8bf124fdccfe30dc566ec9
  471c0948024d94e6268\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:815ed50b65cbde0e6caf@granite-docket
+DTSTAMP:20261215T103351Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVF7B5QLG4KLDMK
+ VN%2F20261215%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261215T10334
+ 7Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=af2237fafc
+ 5f60971d8ea5f23cfb06be9dfe10d06ec91a3d64c34d35762b0d91
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Crede
+ ntial=AKIAVF7B5QLG4KLDMKVN%2F20261215%2Feu-central-1%2Fs3%2Faws4_request&X
+ -Amz-Date=20261215T103347Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-
+ Amz-Signature=af2237fafc5f60971d8ea5f23cfb06be9dfe10d06ec91a3d64c34d35762b
+ 0d91\n\nNotice: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1
+ .amazonaws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950a25.pdf?
+ X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-A
+ mz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261215%2Feu-central-1%2Fs3%2Faws4_r
+ equest&X-Amz-Date=20261215T103347Z&X-Amz-SignedHeaders=host&X-Amz-Expires=
+ 10800&X-Amz-Signature=28d6bf3e3efb7c64f2fc596a87da4dc382527a75e94777e2b932
+ cc601be6bec5\n\nOther: Meeting Documents\nhttps://coing-user-docs.s3.eu-ce
+ ntral-1.amazonaws.com/user_documents/745542/b184af71a3b7fb3dc36464f9cc6cd1
+ 20.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA
+ 256&X-Amz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261215%2Feu-central-1%2Fs3%2
+ Faws4_request&X-Amz-Date=20261215T103347Z&X-Amz-SignedHeaders=host&X-Amz-E
+ xpires=10800&X-Amz-Signature=cd6e5d7eb910916dd3280e5945d6b466313fb0447ebe8
+ 1ab842f1236ecdfeb07\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT

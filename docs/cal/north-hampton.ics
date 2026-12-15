@@ -27,89 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6084a5e29e7d3018e89a@granite-docket
-DTSTAMP:20261214T104559Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:North Hampton Oct 15\, 2026 LBH Commissioners Meeting (Draft Minute
- s)
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10152026-469
-DESCRIPTION:Minutes: Oct 15\, 2026 LBH Commissioners Meeting (Draft Minutes
- )\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10152026-469\n\nMinutes: Oct 15\, 2026 LBH Commissioners Meeting (Draft Mi
- nutes)\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinu
- tes/_10152026-468\n\nMinutes: Oct 15\, 2026 LBH Commissioners Meeting (Dra
- ft Minutes)\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Archive
- dMinutes/_10152026-466\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a90c8aa9242e384f805a@granite-docket
-DTSTAMP:20261103T105217Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:North Hampton Budget / CIP
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-
- 553
-DESCRIPTION:Minutes: LBH Commissioners Meeting (Draft Minutes)\nhttps://www
- .northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-553\n\nMinutes
- : Oct 15\, 2026 LBH Commissioners Meeting (Draft Minutes)\nhttps://www.nor
- thhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10152026-553\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:b1056afab6aad934f1c4@granite-docket
-DTSTAMP:20261207T073007Z
-DTSTART;TZID=America/New_York:20261015T093000
-DURATION:PT2H
-SUMMARY:North Hampton Historic district
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-
- 603
-DESCRIPTION:Agenda: Heritage Commission Meeting Agenda\nhttps://www.northha
- mpton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-603\n\nMinutes: Oct 15
- \, 2026 Heritage Commission Meeting Agenda\nhttps://www.northhampton-nh.go
- v/AgendaCenter/ViewFile/Minutes/_10152026-603\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c25b263656ea28635649@granite-docket
-DTSTAMP:20261109T091559Z
-DTSTART;TZID=America/New_York:20261015T111500
-DURATION:PT2H
-SUMMARY:North Hampton Planning board
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-
- 566
-DESCRIPTION:Agenda: Planning Board Long Range Planning Committee Meeting\nh
- ttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-566\
- n\nMinutes: Oct 15\, 2026 Planning Board Long Range Planning Committee Mee
- ting\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10152
- 026-566\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:eff6112886cab7a981c8@granite-docket
-DTSTAMP:20261214T104509Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:North Hampton LBH Commissioners Meeting (Draft Minutes)
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0152026-469
-DESCRIPTION:Minutes: LBH Commissioners Meeting (Draft Minutes)\nhttps://www
- .northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-469\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4cd0bfcf4afe83efb487@granite-docket
 DTSTAMP:20261123T084345Z
 DTSTART;VALUE=DATE:20261019
@@ -964,7 +881,7 @@ DESCRIPTION:Agenda: Library Trustees Notice of Quorum\nhttps://www.northham
 END:VEVENT
 BEGIN:VEVENT
 UID:0fdf70648900025a21b7@granite-docket
-DTSTAMP:20261123T084515Z
+DTSTAMP:20261215T113217Z
 DTSTART;TZID=America/New_York:20261215T183000
 DURATION:PT2H
 SUMMARY:Public hearing: North Hampton Planning board
@@ -972,8 +889,10 @@ LOCATION:North Hampton\, NH
 URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-
  597
 DESCRIPTION:Agenda: Planning Board Public Hearing Notice\nhttps://www.north
- hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-597\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ hampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12152026-597\n\nAgenda: Littl
+ e Boar's Head Planning Board Agenda\nhttps://www.northhampton-nh.gov/Agend
+ aCenter/ViewFile/Agenda/_12152026-619\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

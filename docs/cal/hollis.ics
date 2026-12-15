@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dae2e2ab439a39abd50e@granite-docket
-DTSTAMP:20261103T095926Z
-DTSTART;TZID=America/New_York:20261015T183000
-DURATION:PT2H
-SUMMARY:Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-367
-DESCRIPTION:Agenda: Recreation Commission Meeting (PDF)\nhttps://hollisnh.g
- ov/AgendaCenter/ViewFile/Agenda/_10152026-367\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4af02b3d74de3519bc58@granite-docket
 DTSTAMP:20261130T082357Z
 DTSTART;VALUE=DATE:20261019
@@ -385,7 +373,7 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting (PDF)\nhttps://holli
 END:VEVENT
 BEGIN:VEVENT
 UID:709457feb345aaefc51a@granite-docket
-DTSTAMP:20261207T070638Z
+DTSTAMP:20261215T120005Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Hollis Select board / council
@@ -394,8 +382,10 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-383
 DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
  Center/ViewFile/Agenda/_11232026-383\n\nMinutes: Nov 23\, 2026 Select Boar
  d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_11232
- 026-383\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+ 026-383\n\nMinutes: Nov 23\, 2026 Select Board Meeting (PDF)\nhttps://holl
+ isnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11232026-207\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:76444f20274b1f3f9648@granite-docket
@@ -491,19 +481,21 @@ DESCRIPTION:Minutes: Dec 3\, 2026 Historic District Commission Meeting (PDF
 END:VEVENT
 BEGIN:VEVENT
 UID:5741b65f12ede4c00c7f@granite-docket
-DTSTAMP:20261207T070337Z
+DTSTAMP:20261215T114943Z
 DTSTART;TZID=America/New_York:20261207T190000
 DURATION:PT2H
 SUMMARY:Hollis Budget / CIP
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-396
 DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
- endaCenter/ViewFile/Agenda/_12072026-396\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ endaCenter/ViewFile/Agenda/_12072026-396\n\nMinutes: Dec 7\, 2026 Budget C
+ ommittee Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes
+ /_12072026-396\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f66162c5accd8952d259@granite-docket
-DTSTAMP:20261207T070628Z
+DTSTAMP:20261215T115013Z
 DTSTART;TZID=America/New_York:20261207T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Hollis Select board / council
@@ -512,9 +504,10 @@ URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-394
 DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
  Center/ViewFile/Agenda/_12072026-394\n\nNotice: Public Hearing 6pm Decembe
  r 7\, 2026\nhttps://hollisnh.gov/DocumentCenter/View/6070/Public-Hearing-N
- otice-FY2025-Primex-Workers-Compensation-Return-of-Surplus-PDF\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
+ otice-FY2025-Primex-Workers-Compensation-Return-of-Surplus-PDF\n\nMinutes:
+  Dec 7\, 2026 Select Board Meeting (PDF)\nhttps://hollisnh.gov/AgendaCente
+ r/ViewFile/Minutes/_12072026-394\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -544,6 +537,18 @@ DESCRIPTION:Agenda: December 10\, 2026 Agenda (PDF)\nhttps://hollisnh.gov/D
  Notice-2027-Proposed-Budget-PDF\n\nFrom the town's posted records via Gran
  ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f50c1991d2e07567ead5@granite-docket
+DTSTAMP:20261215T115003Z
+DTSTART;TZID=America/New_York:20261214T180000
+DURATION:PT2H
+SUMMARY:Hollis Select board / council
+LOCATION:Hollis\, NH
+URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-398
+DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
+ Center/ViewFile/Agenda/_12142026-398\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:196be8a0c9ed4500d530@granite-docket

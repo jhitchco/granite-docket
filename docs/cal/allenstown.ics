@@ -380,7 +380,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c855b567c0abb49bd2d5@granite-docket
-DTSTAMP:20261203T115407Z
+DTSTAMP:20261215T115048Z
 DTSTART;TZID=America/New_York:20261207T173000
 DURATION:PT2H
 SUMMARY:Allenstown Select board / council
@@ -388,8 +388,10 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-388
 DESCRIPTION:Agenda: Board Of Selectmen Agenda Dec 7\, 2026 Board of Selectm
  en Agenda 12.7.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agen
- da/_12072026-388\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
+ da/_12072026-388\n\nMinutes: Board Of Selectmen Minutes Dec 7\, 2026 Board
+  of Selectmen Agenda 12.7.26\nhttps://www.allenstownnh.gov/AgendaCenter/Vi
+ ewFile/Minutes/_12072026-388\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a15f3266bbdc63f374fd@granite-docket
@@ -418,6 +420,19 @@ DESCRIPTION:Agenda: Economic Development Agenda Dec 9\, 2026 — Amended De
  d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:d1414a4a8e6590af4457@granite-docket
+DTSTAMP:20261215T115119Z
+DTSTART;TZID=America/New_York:20261209T180000
+DURATION:PT2H
+SUMMARY:Allenstown School
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-392
+DESCRIPTION:Agenda: Community Events and Recreation Committee Agenda Dec 9\
+ , 2026 Community Events and Recreation Committ\nhttps://www.allenstownnh.g
+ ov/AgendaCenter/ViewFile/Agenda/_12092026-392\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a8102248d015a7ed825a@granite-docket
 DTSTAMP:20261207T071628Z
 DTSTART;TZID=America/New_York:20261212T090000
@@ -430,5 +445,18 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 12\, 2026 Municipal Budget
  ile/Agenda/_12122026-389\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c5c1f70a7a6d3d10bd0a@granite-docket
+DTSTAMP:20261215T115129Z
+DTSTART;TZID=America/New_York:20261214T170000
+DURATION:PT2H
+SUMMARY:Allenstown Town meeting / warrant
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-393
+DESCRIPTION:Agenda: Supervisors of the Checklist Agenda Dec 14\, 2026 Super
+ visors of the Checklist Meeting Agenda\nhttps://www.allenstownnh.gov/Agend
+ aCenter/ViewFile/Agenda/_12142026-393\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

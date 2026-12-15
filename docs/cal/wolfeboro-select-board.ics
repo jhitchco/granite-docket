@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d92aad9f0b85cc4b1c07@granite-docket
-DTSTAMP:20261103T103102Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10152026-412
-DESCRIPTION:Agenda: Budget Review\nhttps://www.wolfeboronh.us/AgendaCenter/
- ViewFile/Agenda/_10152026-412\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3f31600d6af9ad97c3ca@granite-docket
 DTSTAMP:20261109T083937Z
 DTSTART;TZID=America/New_York:20261019T180000

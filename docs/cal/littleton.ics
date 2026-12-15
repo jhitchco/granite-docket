@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:37edc83a248d75024472@granite-docket
-DTSTAMP:20261130T024402Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Littleton School
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Minutes/_10152026
- -226
-DESCRIPTION:Minutes: Parks and Recreation Minutes Oct 15\, 2026 Parks and R
- ecreation Commission Meeting\nhttps://www.townoflittleton.org/AgendaCenter
- /ViewFile/Minutes/_10152026-226\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:4f1ed33316c289e49e48@granite-docket
-DTSTAMP:20261130T024352Z
-DTSTART;TZID=America/New_York:20261015T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Littleton Budget / CIP
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_10152026-
- 226
-DESCRIPTION:Agenda: Parks and Recreation Agenda Oct 15\, 2026 Parks and Rec
- reation Commission Meeting\nhttps://www.townoflittleton.org/AgendaCenter/V
- iewFile/Agenda/_10152026-226\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:21855358972a6552bdd2@granite-docket
 DTSTAMP:20261103T104010Z
 DTSTART;TZID=America/New_York:20261019T130000

@@ -70,4 +70,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT
+BEGIN:VEVENT
+UID:82b2aaaec815bded0fdc@granite-docket
+DTSTAMP:20261215T103019Z
+DTSTART;TZID=America/New_York:20261214T190000
+DURATION:PT2H
+SUMMARY:Bradford Town meeting / warrant
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/505/PDF/get_agenda_document
+ _link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
+ /505/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/bradford-nh/agendas/505/pdf_packet/get_agenda_document_link\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
 END:VCALENDAR

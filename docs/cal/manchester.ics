@@ -153,7 +153,7 @@ DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-11-17 11-17-26
 END:VEVENT
 BEGIN:VEVENT
 UID:5937452f5613ec86c62c@granite-docket
-DTSTAMP:20261210T110339Z
+DTSTAMP:20261215T110047Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
 SUMMARY:Manchester Select board / council
@@ -184,7 +184,7 @@ DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-12-01 12-01-26
 END:VEVENT
 BEGIN:VEVENT
 UID:9d1e42f1fddcb28e406c@granite-docket
-DTSTAMP:20261205T105524Z
+DTSTAMP:20261215T110046Z
 DTSTART;TZID=America/New_York:20261208T170000
 DURATION:PT2H
 SUMMARY:Manchester Select board / council
@@ -193,8 +193,11 @@ URL:https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
  m(fileId=5453,plainText=false)
 DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-12-08 12-8-26 J
  SB\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStre
- am(fileId=5453\,plainText=false)\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ am(fileId=5453\,plainText=false)\n\nMinutes: Board of Mayor and Aldermen M
+ inutes 2026-12-08 12-08-26 JSB MIN\nhttps://manchesternh.api.civicclerk.co
+ m/v1/Meetings/GetMeetingFileStream(fileId=5490\,plainText=false)\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:ce721707c402735b7d0e@granite-docket

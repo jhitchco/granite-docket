@@ -27,90 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:305922dcf15a098ff703@granite-docket
-DTSTAMP:20261130T085926Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Energy committee
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14793,plainText=false)
-DESCRIPTION:Agenda: Environment and Energy Committee Agenda 2026-10-15 Agen
- da\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
- ileId=14793\,plainText=false)\n\nNotice: Environment and Energy Committee 
- Notice 2026-10-15 Meeting Notice\nhttps://nashuanh.api.civicclerk.com/v1/M
- eetings/GetMeetingFileStream(fileId=14760\,plainText=false)\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:486486f1b28f3dcadd58@granite-docket
-DTSTAMP:20261130T085956Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Ambulance Advisory Committee Minutes 2026-10-15 AAC 10152026
-  Minutes
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14839,plainText=false)
-DESCRIPTION:Minutes: Ambulance Advisory Committee Minutes 2026-10-15 AAC 10
- 152026 Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=14839\,plainText=false)\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b4eb8f094b0e4d9b34f3@granite-docket
-DTSTAMP:20261130T085947Z
-DTSTART;TZID=America/New_York:20261015T150000
-DURATION:PT2H
-SUMMARY:Nashua Ambulance Advisory Committee Agenda 2026-10-15 AAC 10152026 
- Agenda
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14494,plainText=false)
-DESCRIPTION:Agenda: Ambulance Advisory Committee Agenda 2026-10-15 AAC 1015
- 2026 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
- eStream(fileId=14494\,plainText=false)\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:baafe77897f2a58bd79e@granite-docket
-DTSTAMP:20261130T085906Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Planning board
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14742,plainText=false)
-DESCRIPTION:Agenda: Planning Board Agenda 2026-10-15 20261015 NCPB Agenda -
-  Amended\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileSt
- ream(fileId=14742\,plainText=false)\n\nNotice: Planning Board Notice 2026-
- 10-15 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
- gFileStream(fileId=14723\,plainText=false)\n\nMinutes: Planning Board Minu
- tes 2026-10-15 20261015 NCPB Minutes\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=15046\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:dd8c766fa5b98267445e@granite-docket
-DTSTAMP:20261130T090007Z
-DTSTART;TZID=America/New_York:20261015T150000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Ambulance Advisory Committee Notice 2026-10-
- 15 AAC 10152026 Notice of 
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14749,plainText=false)
-DESCRIPTION:Notice: Ambulance Advisory Committee Notice 2026-10-15 AAC 1015
- 2026 Notice of Meeting\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
- tMeetingFileStream(fileId=14749\,plainText=false)\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0bc9f79b0616ad2357c1@granite-docket
 DTSTAMP:20261207T110952Z
 DTSTART;VALUE=DATE:20261016
@@ -1947,7 +1863,7 @@ DESCRIPTION:Minutes: Boards & Committees Minutes 2026-11-23 DRAFT MINUTES\n
 END:VEVENT
 BEGIN:VEVENT
 UID:99188b505a94c738ae21@granite-docket
-DTSTAMP:20261130T083146Z
+DTSTAMP:20261215T115549Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Historic district
@@ -1958,8 +1874,11 @@ DESCRIPTION:Agenda: Historic District Commission Agenda 2026-11-23 agenda\n
  https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
  d=15053\,plainText=false)\n\nNotice: Historic District Commission Notice 2
  026-11-23 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
- etingFileStream(fileId=14887\,plainText=false)\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+ etingFileStream(fileId=14887\,plainText=false)\n\nMinutes: Historic Distri
+ ct Commission Minutes 2026-11-23 DRAFT MINUTES\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15282\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -2275,6 +2194,22 @@ DESCRIPTION:Notice: 201 Main Street Financing Corp. Notice 2026-12-01 201 M
  etings/GetMeetingFileStream(fileId=15070\,plainText=false)\n\nFrom the tow
  n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a7dea06829681b81485a@granite-docket
+DTSTAMP:20261215T115529Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Budget / CIP
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15283,plainText=false)
+DESCRIPTION:Minutes: 201 Main Street Financing Corp. Minutes 2026-12-01 201
+  Main St Finance Meeting Dec 2026\nhttps://nashuanh.api.civicclerk.com/v1/
+ Meetings/GetMeetingFileStream(fileId=15283\,plainText=false)\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:b1cdae3265fef7a9046f@granite-docket
@@ -2973,7 +2908,7 @@ DESCRIPTION:Agenda: Homeless Services Gap Analysis Committee Agenda 2026-12
 END:VEVENT
 BEGIN:VEVENT
 UID:d0ab1246f3cdd0d656c6@granite-docket
-DTSTAMP:20261212T115344Z
+DTSTAMP:20261215T115459Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
@@ -2985,8 +2920,11 @@ URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
 DESCRIPTION:Minutes: Homeless Services Gap Analysis Committee Minutes 2026-
  12-10 Homeless Services Gap Analysis Committee\nhttps://nashuanh.api.civic
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15266\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+ n\nMinutes: Homeless Services Gap Analysis Committee Minutes 2026-12-10 Ho
+ meless Services Gap Analysis Committee\nhttps://nashuanh.api.civicclerk.co
+ m/v1/Meetings/GetMeetingFileStream(fileId=15281\,plainText=false)\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:1714f16697ec2af76716@granite-docket
@@ -3085,6 +3023,21 @@ DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-16 BoFC 1216202
  ttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId
  =15261\,plainText=false)\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:6862faea31e60c459968@granite-docket
+DTSTAMP:20261215T115449Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Energy committee
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15285,plainText=false)
+DESCRIPTION:Notice: Environment and Energy Committee Notice 2026-12-17 Noti
+ ce\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=15285\,plainText=false)\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

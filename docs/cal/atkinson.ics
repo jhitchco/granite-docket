@@ -27,49 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05a29839ac0e07d43612@granite-docket
-DTSTAMP:20261103T103206Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Atkinson Foliage Trip 2026 (PDF)
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/DocumentCenter/View/3665/26-Foliage-Tri
- p-Turkey-Train-10152026
-DESCRIPTION:Minutes: Foliage Trip 2026 (PDF)\nhttps://www.town-atkinsonnh.c
- om/DocumentCenter/View/3665/26-Foliage-Trip-Turkey-Train-10152026\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:72ba2800ef33df499603@granite-docket
-DTSTAMP:20261103T100436Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Atkinson Budget / CIP
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10152026-
- 265
-DESCRIPTION:Agenda: Capital Improvement Program Committee Agenda Oct 15\, 2
- 026 Capital Improvement Program Committee Agen\nhttps://www.town-atkinsonn
- h.com/AgendaCenter/ViewFile/Agenda/_10152026-265\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c45164ffeed327603e5b@granite-docket
-DTSTAMP:20261103T100800Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Atkinson Planning board
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10152026-
- 266
-DESCRIPTION:Agenda: Recreation Commission Agenda Oct 15\, 2026 Recreation C
- ommission Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewF
- ile/Agenda/_10152026-266\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f7f540381fcb6827000b@granite-docket
 DTSTAMP:20261207T070029Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -582,6 +539,65 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 9\, 2026 Zoning B
  genda/_12092026-298\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9075007088678ea80c09@granite-docket
+DTSTAMP:20261215T114215Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Select board / council
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12142026-
+ 303
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 14\, 2026 Board of Select
+ men Regular Meeting Agenda\nhttps://www.town-atkinsonnh.com/AgendaCenter/V
+ iewFile/Agenda/_12142026-303\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9c14d7d719361fbf87@granite-docket
+DTSTAMP:20261215T114225Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Budget / CIP
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12152026-
+ 301
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
+ Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda
+ /_12152026-301\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1a6a707766f85cd03ef8@granite-docket
+DTSTAMP:20261215T114245Z
+DTSTART;TZID=America/New_York:20261216T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Atkinson Planning board
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12162026-
+ 300
+DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Agen
+ da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12
+ 162026-300\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7e77e4f4a2d34b3ae1@granite-docket
+DTSTAMP:20261215T114235Z
+DTSTART;TZID=America/New_York:20261217T190000
+DURATION:PT2H
+SUMMARY:Atkinson Conservation commission
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12172026-
+ 302
+DESCRIPTION:Agenda: Conservation Commission Agenda Dec 17\, 2026 Conservati
+ on Commission Regular Meeting Agenda (PDF)\nhttps://www.town-atkinsonnh.co
+ m/AgendaCenter/ViewFile/Agenda/_12172026-302\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e7dbe67a557cc7258a4b@granite-docket

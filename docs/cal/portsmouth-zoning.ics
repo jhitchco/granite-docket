@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:720275623ba7d85b91be@granite-docket
-DTSTAMP:20261103T093009Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Zoning / ZBA
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Planning+Board/10-15-2026+M
- eeting/Article10_DRAFT_pb_08202026_09172026_10152026.pdf
-DESCRIPTION:Agenda: DRAFT Article 10 Zoning Amendments\nhttps://files.ports
- mouthnh.gov/agendas/2026/Planning+Board/10-15-2026+Meeting/Article10_DRAFT
- _pb_08202026_09172026_10152026.pdf\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3089c1b3ea039886db2b@granite-docket
 DTSTAMP:20261123T070519Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -180,7 +165,7 @@ DESCRIPTION:Agenda: 64 Bridge Street\nhttps://files.portsmouthnh.gov/agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:ff934aa5f7421bbda231@granite-docket
-DTSTAMP:20261203T103101Z
+DTSTAMP:20261215T103117Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
@@ -189,8 +174,10 @@ URL:https://files.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/
  12-15-2026 Meeting/12-15_12-22-2026 BOA LN.pdf
 DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
  26/Zoning Board of Adjustment/12-15-2026 Meeting/12-15_12-22-2026 BOA LN.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
+ df\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026/
+ Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026_boa_public-commen
+ t.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4996d65ba437c7b06e7f@granite-docket

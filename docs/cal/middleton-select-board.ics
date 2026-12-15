@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:094d056557eb8918ad65@granite-docket
-DTSTAMP:20261116T105312Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Middleton Select board / council
-LOCATION:Middleton\, NH
-URL:https://middletonnh.gov/uploads/2026.10.15-board-of-selectmen-dept-head
- -meeting-minutes.pdf
-DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.10.15-b
- oard-of-selectmen-dept-head-meeting-minutes.pdf\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b8b22e1fc1d450d48a5d@granite-docket
 DTSTAMP:20261103T115854Z
 DTSTART;TZID=America/New_York:20261020T183000

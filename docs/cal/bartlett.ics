@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b06b9fe787a13855769c@granite-docket
-DTSTAMP:20261103T112217Z
-DTSTART;TZID=America/New_York:20261015T100000
-DURATION:PT2H
-SUMMARY:Public hearing: Bartlett Zoning / ZBA
-LOCATION:Bartlett\, NH
-URL:https://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Agenda/_1015202
- 6-207
-DESCRIPTION:Agenda: ZBA Public Hearing\nhttps://www.townofbartlett.nh.gov/A
- gendaCenter/ViewFile/Agenda/_10152026-207\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0610dfd3b1a0b48f7eaf@granite-docket
 DTSTAMP:20261103T112119Z
 DTSTART;TZID=America/New_York:20261021T160000

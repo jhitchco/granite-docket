@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:60892af32070864a6cfb@granite-docket
-DTSTAMP:20261103T135406Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampton Zoning / ZBA
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-2080
-DESCRIPTION:Agenda: ZBA\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Agenda
- /_10152026-2080\n\nMinutes: Oct 15\, 2026 ZBA\nhttps://hamptonnh.gov/Agend
- aCenter/ViewFile/Minutes/_10152026-2080\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:da0980a74d5ef7633831@granite-docket
 DTSTAMP:20261103T135433Z
 DTSTART;TZID=America/New_York:20261016T160300

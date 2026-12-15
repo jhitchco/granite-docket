@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f7100e1dc21cc1701b9c@granite-docket
-DTSTAMP:20261103T113543Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Public hearing: East Kingston Planning board
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/Agenda/_10152026-122
-DESCRIPTION:Agenda: Planning Board Meeting Agenda\nhttps://www.eknh.org/Age
- ndaCenter/ViewFile/Agenda/_10152026-122\n\nMinutes: Oct 15\, 2026 Planning
-  Board Meeting Agenda\nhttps://www.eknh.org/AgendaCenter/ViewFile/Minutes/
- _10152026-122\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:41f1761ccc05be3cf822@granite-docket
 DTSTAMP:20261103T114017Z
 DTSTART;VALUE=DATE:20261016

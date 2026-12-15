@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:19ab65eba7c7ae7b0fa1@granite-docket
-DTSTAMP:20261207T090251Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Planning board
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/2026-10-15 PB Agenda.docx?t=202610131555080
-DESCRIPTION:Minutes: 10/15/26 Work session Agenda Minutes\nhttps://sandwich
- nh.org/2026-10-15 PB Agenda.docx?t=202610131555080\n\nMinutes: 10/15/26 Wo
- rk session Agenda Minutes\nhttps://sandwichnh.org/2026-10-15 PB Minutes Ap
- proved.pdf?t=202611061035590\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:42a03474bd43396642e5@granite-docket
 DTSTAMP:20261207T090227Z
 DTSTART;VALUE=DATE:20261019
@@ -614,7 +599,7 @@ DESCRIPTION:Agenda: 12/08/26 Agenda\nhttps://sandwichnh.org/AGENDA December
 END:VEVENT
 BEGIN:VEVENT
 UID:c8fb03177c65e427b75e@granite-docket
-DTSTAMP:20261207T090250Z
+DTSTAMP:20261215T105005Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 TRANSP:TRANSPARENT
@@ -622,20 +607,24 @@ SUMMARY:Sandwich Planning board
 LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/2026-12-09 PB Site Walk.docx?t=202612051100300
 DESCRIPTION:Agenda: 12/09/26 Site Walk Agenda\nhttps://sandwichnh.org/2026-
- 12-09 PB Site Walk.docx?t=202612051100300\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+ 12-09 PB Site Walk.docx?t=202612051100300\n\nMinutes: 12/09/26 Site Walk A
+ genda Minutes\nhttps://sandwichnh.org/2026-12-09 Site Walk.pdf?t=202612141
+ 407280\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:03b8f3c0f5b0e2455870@granite-docket
-DTSTAMP:20261207T090320Z
+DTSTAMP:20261215T105036Z
 DTSTART;TZID=America/New_York:20261210T180000
 DURATION:PT2H
 SUMMARY:Sandwich Zoning / ZBA
 LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/2026-12-10 ZBA Agenda.docx?t=202612051113040
 DESCRIPTION:Agenda: 12/10/26 Regular Meeting Agenda\nhttps://sandwichnh.org
- /2026-12-10 ZBA Agenda.docx?t=202612051113040\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ /2026-12-10 ZBA Agenda.docx?t=202612051113040\n\nMinutes: 12/10/26 Regular
+  Meeting Agenda Minutes\nhttps://sandwichnh.org/2026-12-10 ZBA Minutes Dra
+ ft .docx?t=202612141400330\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b9501728ac5c66615189@granite-docket
@@ -665,6 +654,18 @@ DESCRIPTION:Agenda: 12/14/26 Work Session & Regular Meeting Agenda More...\
  s.
 END:VEVENT
 BEGIN:VEVENT
+UID:96029ab43f6f6b485db4@granite-docket
+DTSTAMP:20261215T105233Z
+DTSTART;TZID=America/New_York:20261215T173000
+DURATION:PT2H
+SUMMARY:Sandwich Historic district
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2026-12-15HDC Agenda.docx?t=202612141734180
+DESCRIPTION:Agenda: 12/15/26 Regular Meeting Agenda\nhttps://sandwichnh.org
+ /2026-12-15HDC Agenda.docx?t=202612141734180\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bd6e0c9f448e458ffbd1@granite-docket
 DTSTAMP:20261201T115040Z
 DTSTART;VALUE=DATE:20261215
@@ -677,6 +678,19 @@ URL:https://sandwichnh.org/Documents/Departments/Tax Collector/TAX RATE HIS
 DESCRIPTION:Notice: Tax Rate History (1970 - current)\nhttps://sandwichnh.o
  rg/Documents/Departments/Tax Collector/TAX RATE HISTORY.pdf\n\nFrom the to
  wn's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7543ee1c486a4d9b9891@granite-docket
+DTSTAMP:20261215T105005Z
+DTSTART;TZID=America/New_York:20270107T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandwich Planning board
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2027-01-07 PB Agenda .docx?t=202612141401460
+DESCRIPTION:Agenda: 12/17/26 Work session Agenda\nhttps://sandwichnh.org/20
+ 27-01-07 PB Agenda .docx?t=202612141401460\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

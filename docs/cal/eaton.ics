@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad9e7509f3d0db9099df@granite-docket
-DTSTAMP:20261103T124223Z
-DTSTART;TZID=America/New_York:20261015T090000
-DURATION:PT2H
-SUMMARY:Public hearing: Eaton Select board / council
-LOCATION:Eaton\, NH
-URL:https://www.eatonnh.gov/wp-content/uploads/2026/10/BOS-October-15-2026.
- pdf
-DESCRIPTION:Notice: October 15\, 2026 · January 6\, 2026 January 20\, 2026
-  January 28\, 2026 February 3\, 2026 February 5\, 20\nhttps://www.eatonnh.
- gov/wp-content/uploads/2026/10/BOS-October-15-2026.pdf\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e1c2ceda82d361e978bc@granite-docket
 DTSTAMP:20261103T124223Z
 DTSTART;TZID=America/New_York:20261019T092100

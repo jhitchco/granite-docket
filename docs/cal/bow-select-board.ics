@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:faf2992a9a65a4519d41@granite-docket
-DTSTAMP:20261103T141417Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Bow Select board / council
-LOCATION:Bow\, NH
-URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_10152026-2783
-DESCRIPTION:Agenda: PDF\nhttp://bownh.gov/AgendaCenter/ViewFile/Agenda/_101
- 52026-2783\n\nAgenda: Trustees of the Trust Funds Meeting\nhttp://bownh.go
- v/AgendaCenter/ViewFile/Agenda/_10152026-2786\n\nAgenda: Packet\nhttp://bo
- wnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-2783?packet=true\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:963b52074bc917e1a380@granite-docket
 DTSTAMP:20261116T093858Z
 DTSTART;VALUE=DATE:20261020

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f4e73675921a7dce838@granite-docket
-DTSTAMP:20261103T092817Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Hooksett Planning board
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/9.28.2026 PB Minutes Official.pdf?t=2026102310
- 40250
-DESCRIPTION:Minutes: Planning Board Minutes document date 10-15-2026 9/28/2
- 026\nhttps://www.hooksett.gov/9.28.2026 PB Minutes Official.pdf?t=20261023
- 1040250\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1534641775a5348f6511@granite-docket
 DTSTAMP:20261109T070355Z
 DTSTART;TZID=America/New_York:20261019T180000

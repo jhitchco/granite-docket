@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c272970394abeab49f0e@granite-docket
-DTSTAMP:20261214T102939Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Town meeting / warrant
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/Archive.aspx?ADID=1500
-DESCRIPTION:Warrant: Oct 15\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/
- Archive.aspx?ADID=1500\n\nWarrant: Oct 15\, 2026 ES AP Check Warrant\nhttp
- s://bedfordnh.gov/Archive.aspx?ADID=1499\n\nWarrant: Oct 15\, 2026 MC AP C
- heck Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1511\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:727da100bfe3bec2586c@granite-docket
 DTSTAMP:20261103T092415Z
 DTSTART;VALUE=DATE:20261019
@@ -636,6 +621,21 @@ DESCRIPTION:Agenda: December 10\, 2026 Poles & Wires Committee Agenda\nhttp
   Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:fe7cca2751c7a2f54de5@granite-docket
+DTSTAMP:20261215T103121Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Bedford Dec 10\, 2026 December 10\, 2026 Poles & Wires Committee Ag
+ enda
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12102026-3040
+DESCRIPTION:Minutes: Dec 10\, 2026 December 10\, 2026 Poles & Wires Committ
+ ee Agenda\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12102026-3
+ 040\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1eb3ea753d0ce91b7d3c@granite-docket
 DTSTAMP:20261130T013007Z
 DTSTART;TZID=America/New_York:20261215T183000
@@ -670,6 +670,18 @@ URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-3046
 DESCRIPTION:Agenda: Trustees of the Trust Funds\nhttps://bedfordnh.gov/Agen
  daCenter/ViewFile/Agenda/_12162026-3046\n\nFrom the town's posted records 
  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b4c2674d2260117ae067@granite-docket
+DTSTAMP:20261215T103110Z
+DTSTART;TZID=America/New_York:20261221T183000
+DURATION:PT2H
+SUMMARY:Bedford Planning board
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-3047
+DESCRIPTION:Agenda: December 21\, 2026 Planning Board Agenda\nhttps://bedfo
+ rdnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-3047\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3d4a4f40f13cc0397f52@granite-docket

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0472cbcb22ae6c95f54a@granite-docket
-DTSTAMP:20261103T111754Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Gilmanton Budget / CIP
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-400
-DESCRIPTION:Agenda: Sawyer Lake Village District Agenda Oct 15\, 2026 Sawye
- r Lake Village District Meeting Agenda\nhttps://www.gilmantonnh.gov/Agenda
- Center/ViewFile/Agenda/_10152026-400\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8101c051517bc6768c6b@granite-docket
 DTSTAMP:20261103T111359Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -144,7 +131,7 @@ DESCRIPTION:Agenda: Sawyer Lake Village District Agenda Nov 19\, 2026 Sawye
 END:VEVENT
 BEGIN:VEVENT
 UID:d5f69369c02036b6e480@granite-docket
-DTSTAMP:20261103T111326Z
+DTSTAMP:20261215T103407Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Gilmanton Budget / CIP
@@ -152,8 +139,11 @@ LOCATION:Gilmanton\, NH
 URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_12022026-407
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 2\, 2026 Budget Committee M
  eeting Agenda - School Presentation - Complete\nhttps://www.gilmantonnh.go
- v/AgendaCenter/ViewFile/Agenda/_12022026-407\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12022026-407\n\nMinutes: Budget Committee 
+ Minutes Dec 2\, 2026 Budget Committee Meeting Agenda - School Presentation
+  - Complet\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Minutes/_120
+ 22026-407\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

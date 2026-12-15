@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fd384723b59bf5eacf96@granite-docket
-DTSTAMP:20261103T105343Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Newton Zoning / ZBA
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/DocumentCenter/View/4028
-DESCRIPTION:Other: 12-4-9 +12-4-9-1- 11 Merrimac Rd\, Lot Line Adjustment w
- ith the creation of NO new Lots\nhttps://www.newton-nh.gov/DocumentCenter/
- View/4028\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9179dc5cccca6cf252c1@granite-docket
 DTSTAMP:20261130T032255Z
 DTSTART;TZID=America/New_York:20261104T183000

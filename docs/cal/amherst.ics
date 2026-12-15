@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce62f77b4c308bf47742@granite-docket
-DTSTAMP:20261123T070642Z
-DTSTART;TZID=America/New_York:20261015T073000
-DURATION:PT2H
-SUMMARY:Amherst Town meeting / warrant
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-458
-DESCRIPTION:Agenda: Cemetery Trustee Special Meeting Agenda\nhttps://www.am
- herstnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-458\n\nMinutes: Oct 15\
- , 2026 Cemetery Trustee Special Meeting Agenda\nhttps://www.amherstnh.gov/
- AgendaCenter/ViewFile/Minutes/_10152026-458\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7e9731a109c2e9bb41bb@granite-docket
 DTSTAMP:20261103T094133Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -468,7 +454,7 @@ DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda
 END:VEVENT
 BEGIN:VEVENT
 UID:36f37f9b99a371faafe3@granite-docket
-DTSTAMP:20261203T103102Z
+DTSTAMP:20261215T103050Z
 DTSTART;TZID=America/New_York:20261130T183000
 DURATION:PT2H
 SUMMARY:Amherst Select board / council
@@ -479,8 +465,11 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda and Packet\nhttps://w
  s and Means Meeting Agenda\nhttps://www.amherstnh.gov/AgendaCenter/ViewFil
  e/Agenda/_11302026-492\n\nMinutes: Nov 30\, 2026 — Amended Dec 2\, 2026 
  2:43 PM Ways and Means Meeting Agenda\nhttps://www.amherstnh.gov/AgendaCen
- ter/ViewFile/Minutes/_11302026-492\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ ter/ViewFile/Minutes/_11302026-492\n\nMinutes: Nov 30\, 2026 — Amended D
+ ec 14\, 2026 11:13 AM Board of Selectmen Meeting Agenda and Packet\nhttps:
+ //www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_11302026-493\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 END:VEVENT
 BEGIN:VEVENT
 UID:a3d5293c3030ba322e36@granite-docket
@@ -606,6 +595,18 @@ DESCRIPTION:Agenda: Zoning Board Regular Meeting\nhttps://www.amherstnh.gov
  /AgendaCenter/ViewFile/Agenda/_12152026-494\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:cbd2b4a78de1307c2481@granite-docket
+DTSTAMP:20261215T103100Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Amherst Planning board
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-502
+DESCRIPTION:Agenda: Recreation Commission Regular Meeting Agenda\nhttps://w
+ ww.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-502\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ed7df5aabc0a2da81773@granite-docket

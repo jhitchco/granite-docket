@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6bbe69034be01fc42abf@granite-docket
-DTSTAMP:20261103T105746Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Greenland Planning board
-LOCATION:Greenland\, NH
-URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_10152026-140
-DESCRIPTION:Agenda: Planning Board\nhttps://greenland.nh.gov/AgendaCenter/V
- iewFile/Agenda/_10152026-140\n\nMinutes: Oct 15\, 2026 Planning Board\nhtt
- ps://greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_10152026-140\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5ea945f33c936bf222d2@granite-docket
 DTSTAMP:20261116T093806Z
 DTSTART;TZID=America/New_York:20261105T183000

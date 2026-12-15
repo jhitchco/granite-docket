@@ -127,7 +127,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 2\, 2026 — Amended Nov 2\
 END:VEVENT
 BEGIN:VEVENT
 UID:193946cf67969949fed6@granite-docket
-DTSTAMP:20261203T114417Z
+DTSTAMP:20261215T114545Z
 DTSTART;TZID=America/New_York:20261209T183500
 DURATION:PT2H
 SUMMARY:Sandown Budget / CIP
@@ -135,8 +135,10 @@ LOCATION:Sandown\, NH
 URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12092026-336
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 9\, 2026 Budget Committee A
  genda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12092026-336\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ \nMinutes: Budget Committee Minutes Dec 9\, 2026 Budget Committee Agenda\n
+ https://www.sandown.us/AgendaCenter/ViewFile/Minutes/_12092026-336\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 END:VEVENT
 BEGIN:VEVENT
 UID:f43c159d1a029eebb3e9@granite-docket
@@ -152,5 +154,18 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 16\, 2026 — Amended Nov 2
  ://www.sandown.us/AgendaCenter/ViewFile/ArchivedAgenda/_12162026-110\n\nFr
  om the town's posted records via Granite Docket. Check the town's site for
   changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8564097d26f618cfe697@granite-docket
+DTSTAMP:20261215T114615Z
+DTSTART;TZID=America/New_York:20270113T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandown Budget / CIP
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01132027-339
+DESCRIPTION:Agenda: Budget Committee Public Hearing\nhttps://www.sandown.us
+ /AgendaCenter/ViewFile/Agenda/_01132027-339\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

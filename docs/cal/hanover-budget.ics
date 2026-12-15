@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:e93dec1af352617e53a0@granite-docket
+DTSTAMP:20261215T115118Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Budget / CIP
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_11162026-1383
+DESCRIPTION:Minutes: Etna Library Board of Trustees Agenda Nov 16\, 2026 No
+ vember 2026 Etna Library Trustee Meeting Agenda\nhttps://www.hanovernh.org
+ /AgendaCenter/ViewFile/Agenda/_11162026-1383\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6526313a9ebcfb049137@granite-docket
 DTSTAMP:20261123T072548Z
 DTSTART;TZID=America/New_York:20261119T100000
@@ -49,5 +63,19 @@ DESCRIPTION:Agenda: Capital Improvement Program Committee Agenda Dec 10\, 2
  026 12/10/2026 CIPC Agenda\nhttps://www.hanovernh.org/AgendaCenter/ViewFil
  e/Agenda/_12102026-1374\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9469075c177354af59cf@granite-docket
+DTSTAMP:20261215T115108Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Hanover Budget / CIP
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_12142026-1384
+DESCRIPTION:Minutes: Etna Library Board of Trustees Agenda Dec 14\, 2026 De
+ cember 2026 Etna Library Trustee Meeting Agenda\nhttps://www.hanovernh.org
+ /AgendaCenter/ViewFile/Agenda/_12142026-1384\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,81 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:196914ed8ba7b327bf8e@granite-docket
-DTSTAMP:20261103T093008Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Laconia Laconia Putnam Fund Minutes Oct 15\, 2026 Laconia Putnam Fu
- nd
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_10152026-3243
-DESCRIPTION:Minutes: Laconia Putnam Fund Minutes Oct 15\, 2026 Laconia Putn
- am Fund\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_10152026
- -3243\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3e8fa425a627837fbe4b@granite-docket
-DTSTAMP:20261116T074021Z
-DTSTART;TZID=America/New_York:20261015T183000
-DURATION:PT2H
-SUMMARY:Laconia Budget / CIP
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10152026-3246
-DESCRIPTION:Agenda: Capital Improvement Committee Agenda Oct 15\, 2026 Capi
- tal Improvement Committee (PDF)\nhttps://www.laconianh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10152026-3246\n\nAgenda: Packet\nhttps://www.laconianh.gov/
- AgendaCenter/ViewFile/ArchivedAgenda/_10152026-8455?packet=true\n\nMinutes
- : Capital Improvement Committee Minutes Oct 15\, 2026 Capital Improvement 
- Committee (PDF)\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_
- 10152026-3246\n\nMinutes: Oct 15\, 2026 Capital Improvement Committee (PDF
- )\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_101520
- 26-8462\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8af07a045d048c922ee0@granite-docket
-DTSTAMP:20261103T143706Z
-DTSTART;TZID=America/New_York:20261015T120000
-DURATION:PT2H
-SUMMARY:Laconia Select board / council
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10152026-3244
-DESCRIPTION:Agenda: WRBP Study Commission Agenda Oct 15\, 2026 Winnipesauke
- e River Basin Program Commission Regular Meeti\nhttps://www.laconianh.gov/
- AgendaCenter/ViewFile/Agenda/_10152026-3244\n\nAgenda: Winnipesaukee River
-  Basin Program Commission Regular Meeting Agenda (PDF)\nhttps://www.laconi
- anh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-8386\n\nAgenda: Pac
- ket\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10152026-3246
- ?packet=true\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/Vie
- wFile/Agenda/_10152026-3244?packet=true\n\nAgenda: Packet\nhttps://www.lac
- onianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-8386?packet=true
- \n\nMinutes: WRBP Study Commission Minutes Oct 15\, 2026 Winnipesaukee Riv
- er Basin Program Commission Regular Meet\nhttps://www.laconianh.gov/Agenda
- Center/ViewFile/Minutes/_10152026-3244\n\nMinutes: Oct 15\, 2026 Winnipesa
- ukee River Basin Program Commission Regular Meeting Agenda (PDF)\nhttps://
- www.laconianh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10152026-8409\n\n
- Minutes: Oct 15\, 2026 Winnipesaukee River Basin Program Commission Regula
- r Meeting Agenda (PDF)\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ar
- chivedMinutes/_10152026-8397\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c48635689bad8f1d43d2@granite-docket
-DTSTAMP:20261103T093008Z
-DTSTART;TZID=America/New_York:20261015T083000
-DURATION:PT2H
-SUMMARY:Laconia Laconia Putnam Fund Agenda Oct 15\, 2026 Laconia Putnam Fun
- d
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10152026-3243
-DESCRIPTION:Agenda: Laconia Putnam Fund Agenda Oct 15\, 2026 Laconia Putnam
-  Fund\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10152026-32
- 43\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0989538e97053e5a22af@granite-docket
 DTSTAMP:20261123T075218Z
 DTSTART;VALUE=DATE:20261019
@@ -1205,8 +1130,21 @@ DESCRIPTION:Agenda: City Council Agenda Dec 3\, 2026 City Council Special M
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:92958a4802104d2faed7@granite-docket
+DTSTAMP:20261215T115932Z
+DTSTART;TZID=America/New_York:20261203T173000
+DURATION:PT2H
+SUMMARY:Laconia Budget / CIP
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12032026-3296
+DESCRIPTION:Agenda: Board of Library Trustees Agenda Dec 3\, 2026 Library B
+ oard of Trustees Regular Meeting\nhttps://www.laconianh.gov/AgendaCenter/V
+ iewFile/Agenda/_12032026-3296\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:db4808cd571f329e4a2d@granite-docket
-DTSTAMP:20261203T103158Z
+DTSTAMP:20261215T115942Z
 DTSTART;TZID=America/New_York:20261203T163000
 DURATION:PT2H
 SUMMARY:Public hearing: Laconia Select board / council
@@ -1214,8 +1152,10 @@ LOCATION:Laconia\, NH
 URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12032026-3289?p
  acket=true
 DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
- /Agenda/_12032026-3289?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ /Agenda/_12032026-3289?packet=true\n\nMinutes: Board of Library Trustees M
+ inutes Dec 3\, 2026 Library Board of Trustees Regular Meeting\nhttps://www
+ .laconianh.gov/AgendaCenter/ViewFile/Minutes/_12032026-3296\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1230,6 +1170,21 @@ DESCRIPTION:Agenda: Water Commission Agenda Dec 7\, 2026 Board of Water Com
  missioners Regular Meeting of December 7\, 2026\nhttps://www.laconianh.gov
  /AgendaCenter/ViewFile/Agenda/_12072026-3288\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:00359107cc1f6fdf87ac@granite-docket
+DTSTAMP:20261215T115952Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Laconia Laconia Putnam Fund Minutes Dec 8\, 2026 Laconia Putnam Fun
+ d
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12082026-3290
+DESCRIPTION:Minutes: Laconia Putnam Fund Minutes Dec 8\, 2026 Laconia Putna
+ m Fund\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12082026-
+ 3290\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a164df0b5d938d0e7e52@granite-docket
@@ -1295,6 +1250,21 @@ DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
  anges.
 END:VEVENT
 BEGIN:VEVENT
+UID:731490779add5852b592@granite-docket
+DTSTAMP:20261215T115922Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Laconia Board of Assessors Minutes Dec 10\, 2026 Board of Assessors
+  Regular Mee
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12102026-3292
+DESCRIPTION:Minutes: Board of Assessors Minutes Dec 10\, 2026 Board of Asse
+ ssors Regular Meeting (PDF)\nhttps://www.laconianh.gov/AgendaCenter/ViewFi
+ le/Minutes/_12102026-3292\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bcf749462a8247126075@granite-docket
 DTSTAMP:20261210T105543Z
 DTSTART;TZID=America/New_York:20261210T083000
@@ -1335,17 +1305,47 @@ DESCRIPTION:Agenda: Heritage Commission Meeting\nhttps://www.laconianh.gov/
  ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:1e9b4633538ec28bb043@granite-docket
+DTSTAMP:20261215T115912Z
+DTSTART;TZID=America/New_York:20261214T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12142026-3297
+DESCRIPTION:Agenda: City Council Agenda Dec 14\, 2026 Quorum of the City Co
+ uncil - Special Presentation\nhttps://www.laconianh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12142026-3297\n\nAgenda: City Council Agenda Dec 14\, 2026 Reg
+ ular City Council Meeting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
+ /Agenda/_12142026-3293\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9a066de5e27eaa4ec043@granite-docket
+DTSTAMP:20261215T120012Z
+DTSTART;TZID=America/New_York:20261215T100000
+DURATION:PT2H
+SUMMARY:Laconia Zoning / ZBA
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12152026-3295
+DESCRIPTION:Agenda: Technical Review Committee Agenda Dec 15\, 2026 Technic
+ al Review Committee Regular Meeting (PDF)\nhttps://www.laconianh.gov/Agend
+ aCenter/ViewFile/Agenda/_12152026-3295\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:529e139158c1146f898f@granite-docket
-DTSTAMP:20261210T105623Z
-DTSTART;TZID=America/New_York:20261216T170000
+DTSTAMP:20261215T120002Z
+DTSTART;TZID=America/New_York:20261216T140000
 DURATION:PT2H
 SUMMARY:Laconia Select board / council
 LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12162026-3294?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
- /Agenda/_12162026-3294?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12162026-3300
+DESCRIPTION:Agenda: Police Commission Agenda Dec 16\, 2026 LACONIA POLICE C
+ OMMISSION MEETING\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/
+ _12162026-3300\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/V
+ iewFile/Agenda/_12162026-3294?packet=true\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a0ed3103cc5845efa40f@granite-docket

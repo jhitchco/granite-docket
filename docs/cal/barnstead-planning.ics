@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0bc5f1053239b502d85d@granite-docket
-DTSTAMP:20261109T084915Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Barnstead Planning board
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10152026-237
-DESCRIPTION:Agenda: Planning Board Agenda\nhttps://www.barnstead.org/Agenda
- Center/ViewFile/Agenda/_10152026-237\n\nAgenda: Planning Board Agenda\nhtt
- ps://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_10152026-104\
- n\nMinutes: Oct 15\, 2026 Planning Board Agenda & Minutes\nhttps://www.bar
- nstead.org/AgendaCenter/ViewFile/Minutes/_10152026-237\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:197129e2688528df4282@granite-docket
 DTSTAMP:20261207T072148Z
 DTSTART;TZID=America/New_York:20261105T180000

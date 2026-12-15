@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c272970394abeab49f0e@granite-docket
-DTSTAMP:20261214T102939Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Town meeting / warrant
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/Archive.aspx?ADID=1500
-DESCRIPTION:Warrant: Oct 15\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/
- Archive.aspx?ADID=1500\n\nWarrant: Oct 15\, 2026 ES AP Check Warrant\nhttp
- s://bedfordnh.gov/Archive.aspx?ADID=1499\n\nWarrant: Oct 15\, 2026 MC AP C
- heck Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1511\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e3345a5adecd77a65cb2@granite-docket
 DTSTAMP:20261214T103019Z
 DTSTART;TZID=America/New_York:20261022T173000

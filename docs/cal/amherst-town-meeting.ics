@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce62f77b4c308bf47742@granite-docket
-DTSTAMP:20261123T070642Z
-DTSTART;TZID=America/New_York:20261015T073000
-DURATION:PT2H
-SUMMARY:Amherst Town meeting / warrant
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-458
-DESCRIPTION:Agenda: Cemetery Trustee Special Meeting Agenda\nhttps://www.am
- herstnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-458\n\nMinutes: Oct 15\
- , 2026 Cemetery Trustee Special Meeting Agenda\nhttps://www.amherstnh.gov/
- AgendaCenter/ViewFile/Minutes/_10152026-458\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0f51a8bcdc69debe66d7@granite-docket
 DTSTAMP:20261103T093923Z
 DTSTART;TZID=America/New_York:20261021T073000

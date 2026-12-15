@@ -27,43 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f57f12a389cbca1f20c@granite-docket
-DTSTAMP:20261103T092232Z
-DTSTART;TZID=America/New_York:20261015T100000
-DURATION:PT2H
-SUMMARY:Keene Minor Project Review Committee Not Scheduled Agendas for Octo
- ber 15\, 2
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/09/Meeting-Not-Scheduled_10
- -15-26.pdf
-DESCRIPTION:Agenda: Minor Project Review Committee Not Scheduled Agendas fo
- r October 15\, 2026 - Not Scheduled\nhttps://keenenh.gov/wp-content/upload
- s/2026/09/Meeting-Not-Scheduled_10-15-26.pdf\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:6fcefcbca882c452dded@granite-docket
-DTSTAMP:20261116T070941Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Select board / council
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_15_City_Council_
- Agenda_optimized.pdf
-DESCRIPTION:Agenda: City Council Agendas for October 15\, 2026\nhttps://kee
- nenh.gov/wp-content/uploads/2026/10/2026_10_15_City_Council_Agenda_optimiz
- ed.pdf\n\nAgenda: City Council Actions for October 15\, 2026\nhttps://keen
- enh.gov/wp-content/uploads/2026/10/2026_10_15_City-Council-Referral-Packet
- -with-Signature-line_optimized-1.pdf\n\nAgenda: City Council Actions for O
- ctober 15\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10_1
- 5_City-Council-Referral-Packet-with-Signature-line_optimized-2.pdf\n\nMinu
- tes: City Council Minutes for October 15\, 2026\nhttps://keenenh.gov/wp-co
- ntent/uploads/2026/11/2026_10_15_City_Council_Minutes_Adopted.pdf\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ef7a3ae5b6ce55634ad2@granite-docket
 DTSTAMP:20261130T070006Z
 DTSTART;TZID=America/New_York:20261019T163000
@@ -441,6 +404,21 @@ DESCRIPTION:Agenda: Conservation Commission Agendas for November 16\, 2026\
  nhttps://keenenh.gov/wp-content/uploads/2026/11/Agenda_Packet_2026_11_16.p
  df\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4854dcbf1e3854ce87b9@granite-docket
+DTSTAMP:20261215T103011Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Keene Library Board of Trustees Minutes for November 17\, 2026
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/KPL-Trustee-Meeting-1117
+ 2026.pdf
+DESCRIPTION:Minutes: Library Board of Trustees Minutes for November 17\, 20
+ 26\nhttps://keenenh.gov/wp-content/uploads/2026/12/KPL-Trustee-Meeting-111
+ 72026.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d71fa4ae077df0e6734a@granite-docket

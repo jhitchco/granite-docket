@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8669be075984f5a70b18@granite-docket
-DTSTAMP:20261103T121854Z
-DTSTART;TZID=America/New_York:20261015T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Dublin Planning board
-LOCATION:Dublin\, NH
-URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10152026-243
-DESCRIPTION:Agenda: Planning Board Agenda Oct 15\, 2026 Planning Board Agen
- da\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10152026-24
- 3\n\nMinutes: Planning Board Minutes Oct 15\, 2026 Planning Board Agenda\n
- https://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_10152026-243\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7d75f6c18d53eb47b72c@granite-docket
 DTSTAMP:20261201T104707Z
 DTSTART;TZID=America/New_York:20261110T160000

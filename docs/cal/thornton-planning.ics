@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cbd156ab415f4001b59e@granite-docket
-DTSTAMP:20261103T112732Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Thornton Planning board
-LOCATION:Thornton\, NH
-URL:https://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_10152026-255
-DESCRIPTION:Agenda: Planning Board Agenda Oct 15\, 2026 Planning Board Meet
- ing Agenda\nhttps://www.thorntonnh.gov/AgendaCenter/ViewFile/Agenda/_10152
- 026-255\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1f00372075980dfe553f@granite-docket
 DTSTAMP:20261109T100940Z
 DTSTART;TZID=America/New_York:20261119T180000

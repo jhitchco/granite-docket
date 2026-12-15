@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d92aad9f0b85cc4b1c07@granite-docket
-DTSTAMP:20261103T103102Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10152026-412
-DESCRIPTION:Agenda: Budget Review\nhttps://www.wolfeboronh.us/AgendaCenter/
- ViewFile/Agenda/_10152026-412\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:11018e24442b2a6c86c3@granite-docket
 DTSTAMP:20261103T103246Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -1029,6 +1017,18 @@ DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
  /ViewFile/Agenda/_12172026-440\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8c2127814d62a839d17b@granite-docket
+DTSTAMP:20261215T104716Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Wolfeboro Budget / CIP
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12172026-479
+DESCRIPTION:Agenda: budget meeting\nhttps://www.wolfeboronh.us/AgendaCenter
+ /ViewFile/Agenda/_12172026-479\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:93498d116cba91afbf23@granite-docket

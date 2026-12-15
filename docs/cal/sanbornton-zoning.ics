@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc31bb7abe646d8c9724@granite-docket
-DTSTAMP:20261103T114406Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Sanbornton Zoning / ZBA
-LOCATION:Sanbornton\, NH
-URL:https://www.sanborntonnh.org/DocumentCenter/View/1426/ADU-10-15-26-Publ
- ic-Hearing
-DESCRIPTION:Notice: Accessory Dwelling Unit\nhttps://www.sanborntonnh.org/D
- ocumentCenter/View/1426/ADU-10-15-26-Public-Hearing\n\nNotice: Home Occupa
- tion\nhttps://www.sanborntonnh.org/DocumentCenter/View/1425/Home-Occupatio
- n-10-15-26-Public-Hearing\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f14ec9fd1db39a53973f@granite-docket
 DTSTAMP:20261207T084713Z
 DTSTART;TZID=America/New_York:20261217T190000

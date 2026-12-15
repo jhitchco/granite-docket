@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9fb1406174b2ee6f4ad1@granite-docket
-DTSTAMP:20261103T131504Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Stoddard Zoning / ZBA
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10152026-359
-DESCRIPTION:Minutes: ZBA Meeting-Agenda & Minutes\nhttps://stoddardnh.org/A
- gendaCenter/ViewFile/Agenda/_10152026-359\n\nMinutes: Oct 15\, 2026 ZBA Me
- eting-Agenda & Minutes\nhttps://stoddardnh.org/AgendaCenter/ViewFile/Minut
- es/_10152026-359\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6993dc3237cc22f3d24e@granite-docket
 DTSTAMP:20261103T131431Z
 DTSTART;TZID=America/New_York:20261019T200000

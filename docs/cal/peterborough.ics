@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:138405a34af4bdca7e01@granite-docket
-DTSTAMP:20261103T102224Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Peterborough 10/15/26 Minutes
-LOCATION:Peterborough\, NH
-URL:https://www.peterboroughnh.gov/PTLTrusteeMeetingoct152026.pdf?t=2026110
- 21015320
-DESCRIPTION:Minutes: 10/15/26 Minutes\nhttps://www.peterboroughnh.gov/PTLTr
- usteeMeetingoct152026.pdf?t=202611021015320\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bd44e12ac4676b4c3dd4@granite-docket
 DTSTAMP:20261116T084110Z
 DTSTART;TZID=America/New_York:20261020T170000
@@ -172,5 +158,19 @@ DESCRIPTION:Agenda: 12/14/26 Meeting Packet Packet\nhttps://www.peterboroug
  hnh.gov/PB Packet 12-14-26.pdf?t=202612081514350\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ced429207f11e1a77445@granite-docket
+DTSTAMP:20261215T103015Z
+DTSTART;TZID=America/New_York:20261215T170000
+DURATION:PT2H
+SUMMARY:Peterborough Select board / council
+LOCATION:Peterborough\, NH
+URL:https://www.peterboroughnh.gov/SB Meeting Packet 12152026.pdf?t=2026121
+ 40826060
+DESCRIPTION:Agenda: 12/15/26 Select Board Meeting Packet\nhttps://www.peter
+ boroughnh.gov/SB Meeting Packet 12152026.pdf?t=202612140826060\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 END:VCALENDAR

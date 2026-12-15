@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ce0d9bc8cd10d45e9942@granite-docket
-DTSTAMP:20261103T095448Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-TRANSP:TRANSPARENT
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_10152026-510
-DESCRIPTION:Agenda: 10/15/2026 CIP Agenda (PDF)\nhttps://www.hampsteadnh.us
- /AgendaCenter/ViewFile/Agenda/_10152026-510\n\nMinutes: Oct 15\, 2026 10/1
- 5/2026 CIP Agenda (PDF)\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/
- Minutes/_10152026-510\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d2926d9f6552f616e50d@granite-docket
 DTSTAMP:20261116T071831Z
 DTSTART;TZID=America/New_York:20261020T180000
@@ -211,28 +196,32 @@ DESCRIPTION:Agenda: PDF\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/A
 END:VEVENT
 BEGIN:VEVENT
 UID:3ac5caaf75b631a22a24@granite-docket
-DTSTAMP:20261123T071929Z
+DTSTAMP:20261215T105403Z
 DTSTART;TZID=America/New_York:20261119T130000
 DURATION:PT2H
 SUMMARY:Hampstead Select board / council
 LOCATION:Hampstead\, NH
 URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11192026-526
 DESCRIPTION:Agenda: 11/19/2026 BOS agenda to set tax rate\nhttps://www.hamp
- steadnh.us/AgendaCenter/ViewFile/Agenda/_11192026-526\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ steadnh.us/AgendaCenter/ViewFile/Agenda/_11192026-526\n\nMinutes: Nov 19\,
+  2026 11/19/2026 BOS agenda to set tax rate\nhttps://www.hampsteadnh.us/Ag
+ endaCenter/ViewFile/Minutes/_11192026-526\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc46db2c09b69ffd082@granite-docket
-DTSTAMP:20261123T071920Z
+DTSTAMP:20261215T105353Z
 DTSTART;TZID=America/New_York:20261123T180000
 DURATION:PT2H
 SUMMARY:Hampstead Select board / council
 LOCATION:Hampstead\, NH
 URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11232026-527
 DESCRIPTION:Agenda: Selectboard Meeting Agenda for 11/23/2026 (PDF)\nhttps:
- //www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11232026-527\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
+ //www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11232026-527\n\nMinutes
+ : Nov 23\, 2026 — Amended Dec 11\, 2026 11:44 AM Selectboard Meeting Age
+ nda for 11/23/2026 (PDF)\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile
+ /Minutes/_11232026-527\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:21ca8ecc3683e8ce5e24@granite-docket

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:72ba2800ef33df499603@granite-docket
-DTSTAMP:20261103T100436Z
-DTSTART;TZID=America/New_York:20261015T180000
-DURATION:PT2H
-SUMMARY:Atkinson Budget / CIP
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10152026-
- 265
-DESCRIPTION:Agenda: Capital Improvement Program Committee Agenda Oct 15\, 2
- 026 Capital Improvement Program Committee Agen\nhttps://www.town-atkinsonn
- h.com/AgendaCenter/ViewFile/Agenda/_10152026-265\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2649023bf7a80b038dfa@granite-docket
 DTSTAMP:20261103T100424Z
 DTSTART;VALUE=DATE:20261020
@@ -189,6 +175,21 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 8\, 2026 Budget Committee A
  genda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/
  _12082026-297\n\nFrom the town's posted records via Granite Docket. Check 
  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bc9c14d7d719361fbf87@granite-docket
+DTSTAMP:20261215T114225Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Budget / CIP
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12152026-
+ 301
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
+ Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda
+ /_12152026-301\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:47f872ce00c57f61f4ca@granite-docket

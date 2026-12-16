@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ab7337adc03b8a9abe0b@granite-docket
-DTSTAMP:20261103T092248Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Zoning / ZBA
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/housing_ad
- visory_committee/meeting/63956/housing_advisory_committee_draft_minutes_10
- -16-26.pdf
-DESCRIPTION:Minutes: Housing Advisory Committee Draft Minutes 10-16-26\nhtt
- ps://www.exeternh.gov/sites/default/files/fileattachments/housing_advisory
- _committee/meeting/63956/housing_advisory_committee_draft_minutes_10-16-26
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f9fde46d2bfeb9d6658d@granite-docket
 DTSTAMP:20261130T073640Z
 DTSTART;TZID=America/New_York:20261020T190000

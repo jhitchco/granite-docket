@@ -91,7 +91,7 @@ DESCRIPTION:Agenda: Select Board Agenda Nov 20\, 2026 Select Board Meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:bef98696189d544d3db5@granite-docket
-DTSTAMP:20261130T104110Z
+DTSTAMP:20261216T114949Z
 DTSTART;TZID=America/New_York:20261130T170000
 DURATION:PT2H
 SUMMARY:Holderness Select board / council
@@ -100,8 +100,10 @@ URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11302026-16
  0
 DESCRIPTION:Agenda: Select Board Agenda Nov 30\, 2026 Select Board Agenda\n
  https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11302026-160\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ \nMinutes: Select Board Minutes Nov 30\, 2026 Select Board Agenda\nhttps:/
+ /www.holderness-nh.gov/AgendaCenter/ViewFile/Minutes/_11302026-160\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 END:VEVENT
 BEGIN:VEVENT
 UID:d5565e12533ad15da2f4@granite-docket
@@ -116,5 +118,19 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 10\, 2026 Select Board / Budget
   Committee Meeting\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Ag
  enda/_12102026-164\n\nFrom the town's posted records via Granite Docket. C
  heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:051e081ad07f3c38a7f6@granite-docket
+DTSTAMP:20261216T114939Z
+DTSTART;TZID=America/New_York:20261214T170000
+DURATION:PT2H
+SUMMARY:Holderness Select board / council
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_12142026-16
+ 5
+DESCRIPTION:Agenda: Select Board Agenda Dec 14\, 2026 Select Board Agenda 1
+ 2.14.2026\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_121
+ 42026-165\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 END:VCALENDAR

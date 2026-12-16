@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8204f010382bd19739ef@granite-docket
-DTSTAMP:20261103T113135Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Zoning / ZBA
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10162026-269
- ?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
- ile/Agenda/_10162026-269?packet=true\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0b8741d48051030fe503@granite-docket
 DTSTAMP:20261116T101730Z
 DTSTART;TZID=America/New_York:20261029T183000

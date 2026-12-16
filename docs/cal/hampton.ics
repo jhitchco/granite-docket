@@ -27,30 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:da0980a74d5ef7633831@granite-docket
-DTSTAMP:20261103T135433Z
-DTSTART;TZID=America/New_York:20261016T160300
-DURATION:PT2H
-SUMMARY:Public hearing: Hampton Zoning / ZBA
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/13243/32-26-63-Mooring-Dr-dec
- ision-1
-DESCRIPTION:Notice: 26-029 63 Mooring Drive ZBA Notice of Decision Updated 
- Plans 10.16.26 Map: 289 Lot: 41 Applicant: Jo\nhttps://hamptonnh.gov/Docum
- entCenter/View/13243/32-26-63-Mooring-Dr-decision-1\n\nNotice: 26-029 63 M
- ooring Drive ZBA Notice of Decision Updated Plans 10.16.26 Map: 289 Lot: 4
- 1 Applicant: Jo\nhttps://hamptonnh.gov/DocumentCenter/View/13329/63-Moorni
- ng-Drive-Updated-Plans-101626\n\nNotice: 26-029 63 Mooring Drive ZBA Notic
- e of Decision Updated Plans 10.16.26 Map: 289 Lot: 41 Applicant: Jo\nhttps
- ://hamptonnh.gov/DocumentCenter/View/13198/63-Mooring-Dr-Wetlands-Permit-a
- pplication\n\nNotice: Conservation Commission Letter · 26-029 63 Mooring 
- Drive ZBA Notice of Decision Updated Plans 10.16.\nhttps://hamptonnh.gov/D
- ocumentCenter/View/13333/63-Mooring-Drive-2026-TWP-PB-Recommendation-\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b06dc6a453caeb3ba3d0@granite-docket
 DTSTAMP:20261103T140211Z
 DTSTART;TZID=America/New_York:20261019T180000
@@ -724,15 +700,17 @@ DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
 END:VEVENT
 BEGIN:VEVENT
 UID:dcd6cb0d48d0e49d9ed6@granite-docket
-DTSTAMP:20261207T073025Z
+DTSTAMP:20261216T115322Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-2115
 DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_12082026-2115\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ ewFile/Agenda/_12082026-2115\n\nMinutes: Budget Committee Minutes Dec 8\, 
+ 2026 Budget Committee\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Min
+ utes/_12082026-2115\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5cecec1a0fcbf051cac6@granite-docket
@@ -771,6 +749,19 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 14\, 2026 Select Board\nhttps:/
  /www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-2120\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
+END:VEVENT
+BEGIN:VEVENT
+UID:d20043ef2688418a449c@granite-docket
+DTSTAMP:20261216T115312Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Hampton Budget / CIP
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2121
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee\
+ nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2121\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7b08679f73be7bc90ae2@granite-docket

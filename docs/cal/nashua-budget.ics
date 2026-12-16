@@ -224,4 +224,18 @@ DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-16 12. 16. 2026 Capi
  eStream(fileId=15258\,plainText=false)\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:46fb4183604db91adc03@granite-docket
+DTSTAMP:20261216T115735Z
+DTSTART;TZID=America/New_York:20261222T110000
+DURATION:PT2H
+SUMMARY:Nashua Budget / CIP
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15288,plainText=false)
+DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-22 NAC QR subcom mtg
+  122226 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
+ FileStream(fileId=15288\,plainText=false)\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

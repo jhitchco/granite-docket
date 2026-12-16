@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dd4d5644fd0c454d1b97@granite-docket
-DTSTAMP:20261103T101100Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Franklin Planning board
-LOCATION:Franklin\, NH
-URL:https://franklinnh.gov/DocumentCenter/View/3136/Site-Plan-Review-Regula
- tions
-DESCRIPTION:Other: Site Plan Review Regulations\nhttps://franklinnh.gov/Doc
- umentCenter/View/3136/Site-Plan-Review-Regulations\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:a490fbdd3a2213650be3@granite-docket
 DTSTAMP:20261103T104909Z
 DTSTART;TZID=America/New_York:20261028T180000

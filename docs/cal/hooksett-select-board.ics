@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4b00d581cb1625b0be78@granite-docket
-DTSTAMP:20261103T092258Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/2025 Driveway Permit Update 10.16.26.pdf
-DESCRIPTION:Minutes: Driveway Permit Application\nhttps://www.hooksett.gov/
- 2025 Driveway Permit Update 10.16.26.pdf\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:358b072b86e183133f56@granite-docket
 DTSTAMP:20261103T133133Z
 DTSTART;TZID=America/New_York:20261020T180000
@@ -198,7 +185,7 @@ DESCRIPTION:Agenda: TIF Agenda document date 11-25-2026 12/02/2026\nhttps:/
 END:VEVENT
 BEGIN:VEVENT
 UID:5376dc8acbdeb27ca631@granite-docket
-DTSTAMP:20261212T103235Z
+DTSTAMP:20261216T103048Z
 DTSTART;TZID=America/New_York:20261209T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Hooksett Select board / council
@@ -209,9 +196,11 @@ DESCRIPTION:Agenda: Town Council Agenda 12/9/2026 document seq 12.09\nhttps
  ://www.hooksett.gov/Town Council - 09 Dec 2026 - Agenda - Pdf.pdf?t=202612
  021517260\n\nAgenda: Town Council Agenda 12/9/2026 document seq 12.09\nhtt
  ps://www.hooksett.gov/Town Council - 09 Dec 2026 - Agenda - Pdf.pdf?t=2026
- 12070735100\n\nOther: December 9th\, 2026\nhttps://www.hooksett.gov/TC Rec
- ap 12-9-26.pdf?t=202612111127280\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ 12070735100\n\nMinutes: Town Council Minutes 12/9/2026 document seq 0.00\n
+ https://www.hooksett.gov/12.9.2026 TC Minutes.pdf?t=202612151430400\n\nOth
+ er: December 9th\, 2026\nhttps://www.hooksett.gov/TC Recap 12-9-26.pdf?t=2
+ 02612111127280\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

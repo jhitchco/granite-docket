@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31bf0928799cf0073771@granite-docket
-DTSTAMP:20261103T105053Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_10162026-2
- 13
-DESCRIPTION:Agenda: PDF\nhttps://www.townofdanville.org/AgendaCenter/ViewFi
- le/Agenda/_10162026-213\n\nAgenda: Packet\nhttps://www.townofdanville.org/
- AgendaCenter/ViewFile/Agenda/_10162026-213?packet=true\n\nMinutes: Oct 16\
- , 2026 Recreation Committee meeting\nhttps://www.townofdanville.org/Agenda
- Center/ViewFile/Minutes/_10162026-213\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c0018c6b11d239277c15@granite-docket
 DTSTAMP:20261103T104951Z
 DTSTART;TZID=America/New_York:20261019T190000

@@ -41,4 +41,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  hanges.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:881e401f39d649c9fb52@granite-docket
+DTSTAMP:20261216T103014Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bradford Planning board
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/428/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/428/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

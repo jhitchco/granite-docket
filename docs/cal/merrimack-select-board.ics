@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d9e51db7743222b6b122@granite-docket
-DTSTAMP:20261103T092535Z
-DTSTART;TZID=America/New_York:20261016T090000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10162026-376
-DESCRIPTION:Agenda: Trustees of Trust Funds Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10162026-376\n\nMinutes
- : Oct 16\, 2026 Trustees of Trust Funds Regular Meeting Agenda\nhttps://ww
- w.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_10162026-376\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:26e0f7de3c11801227ff@granite-docket
 DTSTAMP:20261103T092458Z
 DTSTART;TZID=America/New_York:20261021T180000
@@ -275,7 +260,7 @@ DESCRIPTION:Agenda: Wildcat Conservation Area Subcommittee Regular Meeting
 END:VEVENT
 BEGIN:VEVENT
 UID:4c31aa40c87ccaf26c5c@granite-docket
-DTSTAMP:20261209T103040Z
+DTSTAMP:20261216T103114Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Merrimack Select board / council
@@ -284,10 +269,13 @@ URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404
 DESCRIPTION:Agenda: Town Council Regular Meeting agenda\nhttps://www.merrim
  acknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404\n\nAgenda: Amended To
  wn Council Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCente
- r/ViewFile/Agenda/_12032026-406\n\nMinutes: Dec 3\, 2026 Amended Town Coun
- cil Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewF
- ile/Minutes/_12032026-406\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ r/ViewFile/Agenda/_12032026-406\n\nAgenda: PDF\nhttps://www.merrimacknh.go
+ v/AgendaCenter/ViewFile/Agenda/_12032026-415\n\nAgenda: Packet\nhttps://ww
+ w.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-415?packet=true\n
+ \nMinutes: Dec 3\, 2026 Amended Town Council Regular Meeting Agenda\nhttps
+ ://www.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_12032026-406\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

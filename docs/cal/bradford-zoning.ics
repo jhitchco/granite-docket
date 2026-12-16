@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:791d5161be08d898a52a@granite-docket
-DTSTAMP:20261103T120703Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Bradford Zoning / ZBA
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/412/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/412/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:60db70a07e3a3df9ff4e@granite-docket
 DTSTAMP:20261103T120651Z
 DTSTART;TZID=America/New_York:20261103T190000

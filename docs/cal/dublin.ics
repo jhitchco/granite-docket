@@ -453,7 +453,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:76e18c8e8ae8646e14f5@granite-docket
-DTSTAMP:20261203T103238Z
+DTSTAMP:20261216T104024Z
 DTSTART;TZID=America/New_York:20261207T163000
 DURATION:PT2H
 SUMMARY:Dublin Select board / council
@@ -461,8 +461,10 @@ LOCATION:Dublin\, NH
 URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12072026-272
 DESCRIPTION:Agenda: Select Board Agenda Dec 7\, 2026 Select Board Meeting\n
  https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12072026-272\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
+ nMinutes: Select Board Minutes Dec 7\, 2026 Select Board Meeting\nhttps://
+ www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_12072026-272\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:a06c191a6ac3205c7145@granite-docket
@@ -491,6 +493,20 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee
  's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:01f650bc20eadc28f143@granite-docket
+DTSTAMP:20261216T103913Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Dublin Planning board
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12172026-279
+DESCRIPTION:Agenda: Planning Board Agenda Dec 17\, 2026 Planning Board Agen
+ da\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12172026-27
+ 9\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:59a29ec8ea51df281c4b@granite-docket
 DTSTAMP:20261215T104234Z
 DTSTART;TZID=America/New_York:20261217T110000
@@ -516,5 +532,18 @@ URL:https://www.townofdublin.org/421/CIP-Spreadsheet-122026
 DESCRIPTION:Other: CIP Spreadsheet 12.2026\nhttps://www.townofdublin.org/42
  1/CIP-Spreadsheet-122026\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dbae50ad9ba9feaa5b9d@granite-docket
+DTSTAMP:20261216T104014Z
+DTSTART;TZID=America/New_York:20261228T163000
+DURATION:PT2H
+SUMMARY:Dublin Select board / council
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12282026-280
+DESCRIPTION:Agenda: Select Board Agenda Dec 28\, 2026 Select Board Agenda\n
+ https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12282026-280\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 END:VCALENDAR

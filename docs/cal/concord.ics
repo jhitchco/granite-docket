@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fcd5f067a28c3bf69159@granite-docket
-DTSTAMP:20261109T083952Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/DocumentCenter/View/26847/Employee-Survey-City-Ma
- nager-Search-10-2026
-DESCRIPTION:Minutes: Employee Survey-City Manager Search Request for Propos
- al (RFP) - Executive Recruitment Services - Ci\nhttps://concordnh.gov/Docu
- mentCenter/View/26847/Employee-Survey-City-Manager-Search-10-2026\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
 UID:1bf268df2dd6a2fad894@granite-docket
 DTSTAMP:20261103T095225Z
 DTSTART;TZID=America/New_York:20261020T090000
@@ -315,6 +299,21 @@ URL:https://www.concordnh.gov/Archive.aspx?ADID=9793
 DESCRIPTION:Agenda: Tue\, Dec. 15 Everett Arena Advisory Committee Meeting\
  nhttps://www.concordnh.gov/Archive.aspx?ADID=9793\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ef2cfef1bf6b046edd50@granite-docket
+DTSTAMP:20261216T112726Z
+DTSTART;TZID=America/New_York:20270105T083000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
+ n-Review-2027
+DESCRIPTION:Notice: 2027 Architectural Design Review Committee Meeting Date
+ s\nhttps://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
+ n-Review-2027\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8eef9f3220ba3e325116@granite-docket

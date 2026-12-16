@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:46f91ce9970e2014dbd6@granite-docket
-DTSTAMP:20261103T141042Z
-DTSTART;TZID=America/New_York:20261016T073000
-DURATION:PT2H
-SUMMARY:Portsmouth Budget / CIP
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Trustees of the Trust Funds
- /Agenda 10-16-26 - Trustees Meeting.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Tru
- stees of the Trust Funds/Agenda 10-16-26 - Trustees Meeting.pdf\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
-UID:7ff819572ba58b79b142@granite-docket
-DTSTAMP:20261123T071323Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth DRAFT Minutes 10.16.2026
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Trustees of the Trust Funds
- /10-16-26 Minutes Draft - Trustees of Trust Funds.pdf
-DESCRIPTION:Minutes: DRAFT Minutes 10.16.2026\nhttps://files.portsmouthnh.g
- ov/agendas/2026/Trustees of the Trust Funds/10-16-26 Minutes Draft - Trust
- ees of Trust Funds.pdf\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4e7605b54b40788322e7@granite-docket
 DTSTAMP:20261116T071012Z
 DTSTART;VALUE=DATE:20261018
@@ -1512,7 +1483,7 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/PHE
 END:VEVENT
 BEGIN:VEVENT
 UID:ece68f53b8a03d651408@granite-docket
-DTSTAMP:20261212T103506Z
+DTSTAMP:20261216T103951Z
 DTSTART;TZID=America/New_York:20261214T170000
 DURATION:PT2H
 SUMMARY:Portsmouth Agenda
@@ -1520,7 +1491,9 @@ LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/Seacoast Shuttle Loop/12-14
  -26 Agenda.pdf
 DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sea
- coast Shuttle Loop/12-14-26 Agenda.pdf\n\nFrom the town's posted records v
+ coast Shuttle Loop/12-14-26 Agenda.pdf\n\nAgenda: Agenda\nhttps://files.po
+ rtsmouthnh.gov/agendas/2026/Education%20Coalition%202.0/ECC2%20Joint%20Boa
+ rd%20Meeting%20Agenda%202026-12-14.pdf\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
@@ -1698,5 +1671,19 @@ DESCRIPTION:Agenda: Legal Notice - Updated\nhttps://files.portsmouthnh.gov/
  agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-202
  6 BOA LN_combined.pdf\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0e0f7b955693e197121f@granite-docket
+DTSTAMP:20261216T104003Z
+DTSTART;TZID=America/New_York:20270114T120000
+DURATION:PT2H
+SUMMARY:Portsmouth Agenda
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/Coakley Executive Committee
+ /Coakley Executive Committee meeting 1.14.2027.pdf
+DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Coa
+ kley Executive Committee/Coakley Executive Committee meeting 1.14.2027.pdf
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 END:VCALENDAR

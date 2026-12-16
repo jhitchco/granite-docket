@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:41f1761ccc05be3cf822@granite-docket
-DTSTAMP:20261103T114017Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Planning board
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/DocumentCenter/View/2074/PB-Case-Master
-DESCRIPTION:Minutes: PB Case Master\nhttps://www.eknh.org/DocumentCenter/Vi
- ew/2074/PB-Case-Master\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1c3556558da794554f7a@granite-docket
 DTSTAMP:20261109T101705Z
 DTSTART;TZID=America/New_York:20261104T180000

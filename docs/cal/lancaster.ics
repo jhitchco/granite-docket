@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fca95d0c34de2956dce6@granite-docket
-DTSTAMP:20261130T191808Z
-DTSTART;TZID=America/New_York:20261016T130000
-DURATION:PT2H
-SUMMARY:Public hearing: Lancaster https://lancasternh.org/wp-content/upload
- s/2026/10/emmons-notice-for-1
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/10/emmons-notice-for-10
- -16-26.pdf
-DESCRIPTION:Notice: https://lancasternh.org/wp-content/uploads/2026/10/emmo
- ns-notice-for-10-16-26.pdf\nhttps://lancasternh.org/wp-content/uploads/202
- 6/10/emmons-notice-for-10-16-26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:9ca535c242a8a4de47e0@granite-docket
 DTSTAMP:20261130T191751Z
 DTSTART;VALUE=DATE:20261019

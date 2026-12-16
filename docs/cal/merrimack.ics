@@ -27,64 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1b37e354ed88951ba691@granite-docket
-DTSTAMP:20261130T071925Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Merrimack Budget / CIP
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1016
- 2026-287
-DESCRIPTION:Minutes: Oct 16\, 2026 Trustees of Trust Funds Regular Meeting 
- Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedMinutes/
- _10162026-287\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a9610511e96f6e6bd0c8@granite-docket
-DTSTAMP:20261130T071915Z
-DTSTART;TZID=America/New_York:20261016T090000
-DURATION:PT2H
-SUMMARY:Merrimack Trustees of Trust Funds Regular Meeting Agenda
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10162
- 026-287
-DESCRIPTION:Agenda: Trustees of Trust Funds Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10162026-287\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d9e51db7743222b6b122@granite-docket
-DTSTAMP:20261103T092535Z
-DTSTART;TZID=America/New_York:20261016T090000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10162026-376
-DESCRIPTION:Agenda: Trustees of Trust Funds Regular Meeting Agenda\nhttps:/
- /www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10162026-376\n\nMinutes
- : Oct 16\, 2026 Trustees of Trust Funds Regular Meeting Agenda\nhttps://ww
- w.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_10162026-376\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:e8d813a60ad6240817a3@granite-docket
-DTSTAMP:20261103T093104Z
-DTSTART;TZID=America/New_York:20261016T090000
-DURATION:PT2H
-SUMMARY:Merrimack Trustees of Trust Funds Meeting Agenda
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10162
- 026-234
-DESCRIPTION:Agenda: Trustees of Trust Funds Meeting Agenda\nhttps://www.mer
- rimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10162026-234\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:3a66d779fb3fde3ef49a@granite-docket
 DTSTAMP:20261123T070605Z
 DTSTART;TZID=America/New_York:20261020T183000
@@ -540,7 +482,7 @@ DESCRIPTION:Agenda: Planning Board Regular Meeting - Cancelled\nhttps://www
 END:VEVENT
 BEGIN:VEVENT
 UID:4c31aa40c87ccaf26c5c@granite-docket
-DTSTAMP:20261209T103040Z
+DTSTAMP:20261216T103114Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Merrimack Select board / council
@@ -549,10 +491,13 @@ URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404
 DESCRIPTION:Agenda: Town Council Regular Meeting agenda\nhttps://www.merrim
  acknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404\n\nAgenda: Amended To
  wn Council Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCente
- r/ViewFile/Agenda/_12032026-406\n\nMinutes: Dec 3\, 2026 Amended Town Coun
- cil Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewF
- ile/Minutes/_12032026-406\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ r/ViewFile/Agenda/_12032026-406\n\nAgenda: PDF\nhttps://www.merrimacknh.go
+ v/AgendaCenter/ViewFile/Agenda/_12032026-415\n\nAgenda: Packet\nhttps://ww
+ w.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-415?packet=true\n
+ \nMinutes: Dec 3\, 2026 Amended Town Council Regular Meeting Agenda\nhttps
+ ://www.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_12032026-406\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -634,6 +579,20 @@ DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
  imacknh.gov/AgendaCenter/ViewFile/Agenda/_12152026-405\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7b9f843488dae836cab2@granite-docket
+DTSTAMP:20261216T104443Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Merrimack Planning board
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12162
+ 026-293
+DESCRIPTION:Agenda: Invasive Species Committee Regular Meeting Agenda\nhttp
+ s://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12162026-293
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:84a9b4b197391aea0bdb@granite-docket

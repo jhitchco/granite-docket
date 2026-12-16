@@ -26,108 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c63217d0eb85eb4c571@granite-docket
-DTSTAMP:20261103T110541Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Newton Planning board
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/DocumentCenter/View/4033/13-2-17-11-121-S-Mai
- n-ST-Conditional-Use-Home-Business
-DESCRIPTION:Notice: 13-2-17-11-121 S Main ST\, Conditional Use-Home Busines
- s\nhttps://www.newton-nh.gov/DocumentCenter/View/4033/13-2-17-11-121-S-Mai
- n-ST-Conditional-Use-Home-Business\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:791d5161be08d898a52a@granite-docket
-DTSTAMP:20261103T120703Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Bradford Zoning / ZBA
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/412/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/412/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:bd5ba3e8dbb3bb22452f@granite-docket
-DTSTAMP:20261130T085836Z
-DTSTART;TZID=America/New_York:20261016T083000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Nashua Housing and Redevelopment Authority N
- otice 2026-10-16 NHRA-Noti
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14703,plainText=false)
-DESCRIPTION:Notice: Nashua Housing and Redevelopment Authority Notice 2026-
- 10-16 NHRA-Notice-10.16.2026\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=14703\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:da0980a74d5ef7633831@granite-docket
-DTSTAMP:20261103T135433Z
-DTSTART;TZID=America/New_York:20261016T160300
-DURATION:PT2H
-SUMMARY:Public hearing: Hampton Zoning / ZBA
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/13243/32-26-63-Mooring-Dr-dec
- ision-1
-DESCRIPTION:Notice: 26-029 63 Mooring Drive ZBA Notice of Decision Updated 
- Plans 10.16.26 Map: 289 Lot: 41 Applicant: Jo\nhttps://hamptonnh.gov/Docum
- entCenter/View/13243/32-26-63-Mooring-Dr-decision-1\n\nNotice: 26-029 63 M
- ooring Drive ZBA Notice of Decision Updated Plans 10.16.26 Map: 289 Lot: 4
- 1 Applicant: Jo\nhttps://hamptonnh.gov/DocumentCenter/View/13329/63-Moorni
- ng-Drive-Updated-Plans-101626\n\nNotice: 26-029 63 Mooring Drive ZBA Notic
- e of Decision Updated Plans 10.16.26 Map: 289 Lot: 41 Applicant: Jo\nhttps
- ://hamptonnh.gov/DocumentCenter/View/13198/63-Mooring-Dr-Wetlands-Permit-a
- pplication\n\nNotice: Conservation Commission Letter · 26-029 63 Mooring 
- Drive ZBA Notice of Decision Updated Plans 10.16.\nhttps://hamptonnh.gov/D
- ocumentCenter/View/13333/63-Mooring-Drive-2026-TWP-PB-Recommendation-\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:dd4d5644fd0c454d1b97@granite-docket
-DTSTAMP:20261103T101100Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Franklin Planning board
-LOCATION:Franklin\, NH
-URL:https://franklinnh.gov/DocumentCenter/View/3136/Site-Plan-Review-Regula
- tions
-DESCRIPTION:Other: Site Plan Review Regulations\nhttps://franklinnh.gov/Doc
- umentCenter/View/3136/Site-Plan-Review-Regulations\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:fca95d0c34de2956dce6@granite-docket
-DTSTAMP:20261130T191808Z
-DTSTART;TZID=America/New_York:20261016T130000
-DURATION:PT2H
-SUMMARY:Public hearing: Lancaster https://lancasternh.org/wp-content/upload
- s/2026/10/emmons-notice-for-1
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/10/emmons-notice-for-10
- -16-26.pdf
-DESCRIPTION:Notice: https://lancasternh.org/wp-content/uploads/2026/10/emmo
- ns-notice-for-10-16-26.pdf\nhttps://lancasternh.org/wp-content/uploads/202
- 6/10/emmons-notice-for-10-16-26.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:570e71d3aac41d3dc4a8@granite-docket
 DTSTAMP:20261207T091408Z
 DTSTART;TZID=America/New_York:20261017T090000
@@ -9303,7 +9201,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3d6040a86a75b0fde490@granite-docket
-DTSTAMP:20261201T103453Z
+DTSTAMP:20261216T103127Z
 DTSTART;TZID=America/New_York:20261116T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Swanzey Zoning / ZBA
@@ -9316,8 +9214,11 @@ DESCRIPTION:Agenda: ZBA Packet 11 16 2026 Copy document link\nhttps://www.s
  ring Notice 106 Whitcomb Rd SE\nhttps://www.swanzeynh.gov/Public Hearing N
  otice - 106 Whitcomb Rd SE.pdf?t=202611051504160\n\nNotice: Public Hearing
   Notice 16 Fox Run Telecom SE\nhttps://www.swanzeynh.gov/Public Hearing No
- tice - 16 Fox Run Telecom SE.pdf?t=202611051503460\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ tice - 16 Fox Run Telecom SE.pdf?t=202611051503460\n\nMinutes: 11 16 2026 
+ ZBA Draft Minutes Copy document link\nhttps://www.swanzeynh.gov/Documents/
+ Government/Agendas and Minutes/Zoning Board of Adjustments/2026/Minutes/11
+  16 2026 ZBA Draft Minutes.pdf?t=202612151008470\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -9936,6 +9837,21 @@ DESCRIPTION:Agenda: Zoning Board Regular Meeting\nhttps://www.amherstnh.gov
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:7fb0803970513ac217c6@granite-docket
+DTSTAMP:20261216T103015Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bradford Energy committee
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/463/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/463/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7ff2c78e3c69cc2e2326@granite-docket
 DTSTAMP:20261116T071008Z
 DTSTART;VALUE=DATE:20261117
@@ -9985,6 +9901,21 @@ URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_11172026-391
 DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
  imacknh.gov/AgendaCenter/ViewFile/Agenda/_11172026-391\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:881e401f39d649c9fb52@granite-docket
+DTSTAMP:20261216T103014Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bradford Planning board
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/428/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/428/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -11564,7 +11495,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:cf4d0653c38960d4735f@granite-docket
-DTSTAMP:20261201T103020Z
+DTSTAMP:20261216T103127Z
 DTSTART;TZID=America/New_York:20261119T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Swanzey Planning board
@@ -11573,8 +11504,11 @@ URL:https://www.swanzeynh.gov/PB Packet - 11 19 2026.pdf?t=202611121558090
 DESCRIPTION:Agenda: PB Packet 11 19 2026 Copy document link\nhttps://www.sw
  anzeynh.gov/PB Packet - 11 19 2026.pdf?t=202611121558090\n\nMinutes: 11 19
   2026 DRAFT minutes Copy document link\nhttps://www.swanzeynh.gov/11 19 20
- 26 DRAFT minutes.pdf?t=202611301253380\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+ 26 DRAFT minutes.pdf?t=202611301253380\n\nMinutes: 11 19 2026 PB Approved 
+ Minutes Copy document link\nhttps://www.swanzeynh.gov/Documents/Government
+ /Agendas and Minutes/Planning Board/2026/11 19 2026 PB Approved Minutes.pd
+ f?t=202612081253440\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -13468,7 +13402,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:901949124472aff32875@granite-docket
-DTSTAMP:20261130T083615Z
+DTSTAMP:20261216T105101Z
 DTSTART;TZID=America/New_York:20261201T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Budget / CIP
@@ -13478,8 +13412,10 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_120120
 DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.wolfeboronh.us/Ag
  endaCenter/ViewFile/ArchivedAgenda/_12012026-507\n\nAgenda: Budget Committ
  ee Meeting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgend
- a/_12012026-504\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+ a/_12012026-504\n\nMinutes: Dec 1\, 2026 Budget Committee Meeting\nhttps:/
+ /www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_12012026-436\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -14664,7 +14600,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4c31aa40c87ccaf26c5c@granite-docket
-DTSTAMP:20261209T103040Z
+DTSTAMP:20261216T103114Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Merrimack Select board / council
@@ -14673,10 +14609,13 @@ URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404
 DESCRIPTION:Agenda: Town Council Regular Meeting agenda\nhttps://www.merrim
  acknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-404\n\nAgenda: Amended To
  wn Council Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCente
- r/ViewFile/Agenda/_12032026-406\n\nMinutes: Dec 3\, 2026 Amended Town Coun
- cil Regular Meeting Agenda\nhttps://www.merrimacknh.gov/AgendaCenter/ViewF
- ile/Minutes/_12032026-406\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ r/ViewFile/Agenda/_12032026-406\n\nAgenda: PDF\nhttps://www.merrimacknh.go
+ v/AgendaCenter/ViewFile/Agenda/_12032026-415\n\nAgenda: Packet\nhttps://ww
+ w.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12032026-415?packet=true\n
+ \nMinutes: Dec 3\, 2026 Amended Town Council Regular Meeting Agenda\nhttps
+ ://www.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_12032026-406\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -15277,6 +15216,20 @@ DESCRIPTION:Agenda: 12/7/2026 Agenda (PDF)\nhttps://www.hampsteadnh.us/Agen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:270d3c3b511fddee3f13@granite-docket
+DTSTAMP:20261216T110028Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Pembroke Dec 7\, 2026 Roads Committee Meeting
+LOCATION:Pembroke\, NH
+URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_12072026-446
+DESCRIPTION:Minutes: Dec 7\, 2026 Roads Committee Meeting\nhttps://www.pemb
+ roke-nh.com/AgendaCenter/ViewFile/Minutes/_12072026-446\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:31ccb20ae52a80e17057@granite-docket
 DTSTAMP:20261207T114526Z
 DTSTART;TZID=America/New_York:20261207T180000
@@ -15500,6 +15453,21 @@ DESCRIPTION:Notice: Mine Falls Park Advisory Committee Notice 2026-12-07 MF
  PAC Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
  Stream(fileId=15060\,plainText=false)\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:82ac433bae4ca4dee4f0@granite-docket
+DTSTAMP:20261216T103119Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Bedford Planning board
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-3039
+DESCRIPTION:Agenda: December 7\, 2026 Planning Board Agenda\nhttps://bedfor
+ dnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-3039\n\nMinutes: Dec 7\, 20
+ 26 December 7\, 2026 Planning Board Agenda\nhttps://bedfordnh.gov/AgendaCe
+ nter/ViewFile/Minutes/_12072026-3039\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -16392,7 +16360,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5376dc8acbdeb27ca631@granite-docket
-DTSTAMP:20261212T103235Z
+DTSTAMP:20261216T103048Z
 DTSTART;TZID=America/New_York:20261209T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Hooksett Select board / council
@@ -16403,9 +16371,11 @@ DESCRIPTION:Agenda: Town Council Agenda 12/9/2026 document seq 12.09\nhttps
  ://www.hooksett.gov/Town Council - 09 Dec 2026 - Agenda - Pdf.pdf?t=202612
  021517260\n\nAgenda: Town Council Agenda 12/9/2026 document seq 12.09\nhtt
  ps://www.hooksett.gov/Town Council - 09 Dec 2026 - Agenda - Pdf.pdf?t=2026
- 12070735100\n\nOther: December 9th\, 2026\nhttps://www.hooksett.gov/TC Rec
- ap 12-9-26.pdf?t=202612111127280\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ 12070735100\n\nMinutes: Town Council Minutes 12/9/2026 document seq 0.00\n
+ https://www.hooksett.gov/12.9.2026 TC Minutes.pdf?t=202612151430400\n\nOth
+ er: December 9th\, 2026\nhttps://www.hooksett.gov/TC Recap 12-9-26.pdf?t=2
+ 02612111127280\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -16441,7 +16411,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5e15e84f2d2efb86b63d@granite-docket
-DTSTAMP:20261123T100122Z
+DTSTAMP:20261216T103142Z
 DTSTART;TZID=America/New_York:20261209T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Goshen Zoning / ZBA
@@ -16452,8 +16422,26 @@ DESCRIPTION:Notice: ZBA Public Appeal Notice – 1849 Brook Rd\nhttps://gos
  hennh.org/wp-content/uploads/2026/11/ZBA-Public-Appeal-Notice-1849-Brook-R
  d.pdf\n\nNotice: ZBA Public Hearing Notice-319 Lempster Coach Rd\nhttps://
  goshennh.org/wp-content/uploads/2026/11/ZBA-Public-Hearing-Notice-319-Lemp
- ster-Coach-Rd.pdf\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
+ ster-Coach-Rd.pdf\n\nMinutes: ZBA Minutes of 12-9-26 Draft\nhttps://goshen
+ nh.org/wp-content/uploads/2026/12/ZBA-Minutes-of-12-9-26-Draft.pdf\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac4303e7331256a305e@granite-docket
+DTSTAMP:20261216T115040Z
+DTSTART;TZID=America/New_York:20261209T190500
+DURATION:PT2H
+SUMMARY:Public hearing: Chester Planning board
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12092026-385
+DESCRIPTION:Agenda: Planning Board Agenda Dec 9\, 2026 Planning Board Meeti
+ ng Agenda (Public Hearing)\nhttps://www.chesternh.org/AgendaCenter/ViewFil
+ e/Agenda/_12092026-385\n\nMinutes: Planning Board Minutes Dec 9\, 2026 Pla
+ nning Board Meeting Agenda (Public Hearing)\nhttps://www.chesternh.org/Age
+ ndaCenter/ViewFile/Minutes/_12092026-385\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -17044,6 +17032,26 @@ DESCRIPTION:Notice: NOTICE OF PUBLIC HEARING.pdf\nhttps://www.amherstnh.gov
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:de57dbd6a7cf41c4e7c0@granite-docket
+DTSTAMP:20261216T115450Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Chester Economic development
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12102026-397
+DESCRIPTION:Agenda: Business and Economic Development Committee Agenda Dec 
+ 10\, 2026 Business and Economic Development Co\nhttps://www.chesternh.org/
+ AgendaCenter/ViewFile/Agenda/_12102026-397\n\nAgenda: Business and Economi
+ c Committee Meeting\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Archi
+ vedAgenda/_12102026-427\n\nMinutes: Business and Economic Development Comm
+ ittee Minutes Dec 10\, 2026 Business and Economic Development C\nhttps://w
+ ww.chesternh.org/AgendaCenter/ViewFile/Minutes/_12102026-397\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:e94830aa4d9b9269578a@granite-docket
 DTSTAMP:20261214T083014Z
 DTSTART;TZID=America/New_York:20261210T183000
@@ -17463,6 +17471,20 @@ DESCRIPTION:Agenda: City Council Agenda Dec 14\, 2026 Quorum of the City Co
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:217b5157482e24ce311e@granite-docket
+DTSTAMP:20261216T115700Z
+DTSTART;TZID=America/New_York:20261214T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Sugar Hill Select board / council
+LOCATION:Sugar Hill\, NH
+URL:https://www.sugarhillnh.org/wp-content/uploads/2026/12/Agenda-12-14-202
+ 6.pdf
+DESCRIPTION:Agenda: Select Board Agenda 12-14-2026\nhttps://www.sugarhillnh
+ .org/wp-content/uploads/2026/12/Agenda-12-14-2026.pdf\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:3a1f475d90512d7f6653@granite-docket
 DTSTAMP:20261203T114047Z
 DTSTART;TZID=America/New_York:20261214T190000
@@ -17585,6 +17607,21 @@ DESCRIPTION:Agenda: Selectboard Agenda December 14\, 2026 Budget Committee
  will be in attendance as well\nhttps://www.hampsteadnh.us/AgendaCenter/Vie
  wFile/Agenda/_12142026-529\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:80b40a4104dc619e1470@granite-docket
+DTSTAMP:20261216T103010Z
+DTSTART;TZID=America/New_York:20261214T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Goshen Zoning / ZBA
+LOCATION:Goshen\, NH
+URL:https://goshennh.org/wp-content/uploads/2026/12/ZBA-Alternate-Members-N
+ eeded-12-14-26.pdf
+DESCRIPTION:Notice: ZBA Alternate Members Needed\, 12-14-26\nhttps://goshen
+ nh.org/wp-content/uploads/2026/12/ZBA-Alternate-Members-Needed-12-14-26.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -18003,15 +18040,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:824e6eccc33fb9f66f53@granite-docket
-DTSTAMP:20261202T103037Z
+DTSTAMP:20261216T104508Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Amherst Zoning / ZBA
 LOCATION:Amherst\, NH
 URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-494
 DESCRIPTION:Agenda: Zoning Board Regular Meeting\nhttps://www.amherstnh.gov
- /AgendaCenter/ViewFile/Agenda/_12152026-494\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ /AgendaCenter/ViewFile/Agenda/_12152026-494\n\nAgenda: Zoning Board Regula
+ r Meeting\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/
+ _12152026-260\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -18307,6 +18346,41 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Agen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:2d64f519ef1537c4214f@granite-docket
+DTSTAMP:20261216T103431Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVF7B5QLG4KLDMK
+ VN%2F20261216%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261216T08473
+ 0Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=7eaddba902
+ b6113eb4afebf38053cefb6114f5740f4b45f83c1bae0bc641754d
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Crede
+ ntial=AKIAVF7B5QLG4KLDMKVN%2F20261216%2Feu-central-1%2Fs3%2Faws4_request&X
+ -Amz-Date=20261216T084730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-
+ Amz-Signature=7eaddba902b6113eb4afebf38053cefb6114f5740f4b45f83c1bae0bc641
+ 754d\n\nNotice: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1
+ .amazonaws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950a25.pdf?
+ X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-A
+ mz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261216%2Feu-central-1%2Fs3%2Faws4_r
+ equest&X-Amz-Date=20261216T084730Z&X-Amz-SignedHeaders=host&X-Amz-Expires=
+ 10800&X-Amz-Signature=1965ce4d4ca40530d567644eb5c1e7adbdf8e6441b8f242b568e
+ 89f6872886a0\n\nOther: Meeting Documents\nhttps://coing-user-docs.s3.eu-ce
+ ntral-1.amazonaws.com/user_documents/745542/b184af71a3b7fb3dc36464f9cc6cd1
+ 20.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA
+ 256&X-Amz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261216%2Feu-central-1%2Fs3%2
+ Faws4_request&X-Amz-Date=20261216T084730Z&X-Amz-SignedHeaders=host&X-Amz-E
+ xpires=10800&X-Amz-Signature=d22c605a5d2f45be29d0d0102e4b83210f8101e416d3c
+ 8b9580d944510c9ed23\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:36188ca2dbf1bbd763e4@granite-docket
 DTSTAMP:20261123T094713Z
 DTSTART;VALUE=DATE:20261216
@@ -18349,6 +18423,23 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda (PDF)\nhttps:
  //chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-695\n\nFrom t
  he town's posted records via Granite Docket. Check the town's site for cha
  nges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:43469bb766e570f8eb9c@granite-docket
+DTSTAMP:20261212T105013Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Stratham Planning board
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
+ rd/Agendas and Minutes/2026/Agenda/2026.12.16 PB Agenda.pdf?t=202612110929
+ 450
+DESCRIPTION:Minutes: 12/16/2026 Regular Meeting Agenda\nhttps://www.stratha
+ mnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes
+ /2026/Agenda/2026.12.16 PB Agenda.pdf?t=202612110929450\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -18409,6 +18500,29 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 16\, 2026 Zoning
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:9a9906c7507c6cb33009@granite-docket
+DTSTAMP:20261216T105848Z
+DTSTART;TZID=America/New_York:20261216T163000
+DURATION:PT2H
+SUMMARY:Public hearing: Swanzey Select board / council
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Public & Non Public Hear
+ ing Notices/Non Public Notice BOS 26-12-16.pdf?t=202612151412360
+DESCRIPTION:Notice: Non Public Notice BOS 12 16-26\nhttps://www.swanzeynh.g
+ ov/Documents/Government/Public & Non Public Hearing Notices/Non Public Not
+ ice BOS 26-12-16.pdf?t=202612151412360\n\nMinutes: Agenda Copy document li
+ nk\nhttps://www.swanzeynh.gov/Documents/Government/Agendas and Minutes/Boa
+ rd of Selectmen/2026/Agenda/2026-12-16 BOS Agenda.pdf?t=202612141515060\n\
+ nMinutes: Agenda Packet Copy document link\nhttps://www.swanzeynh.gov/Docu
+ ments/Government/Agendas and Minutes/Board of Selectmen/2026/Minutes/2026-
+ 12-16 BOS Agenda Packet.pdf?t=202612141517070\n\nMinutes: BOS Packet Copy 
+ document link\nhttps://www.swanzeynh.gov/Documents/Government/Agendas and 
+ Minutes/Board of Selectmen/2026/Packets/2026-12-16 BOS Agenda Packet.pdf?t
+ =202612151342410\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:b47422821cb66447a878@granite-docket
 DTSTAMP:20261123T072731Z
 DTSTART;VALUE=DATE:20261216
@@ -18459,6 +18573,20 @@ DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-16 BoFC 1216202
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:da07ad0b50838a2a279f@granite-docket
+DTSTAMP:20261216T115030Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Chester Planning board
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12162026-395
+DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Meet
+ ing Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_121620
+ 26-395\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:dc4f06edd15653d7b489@granite-docket
 DTSTAMP:20261214T082954Z
 DTSTART;TZID=America/New_York:20261216T190000
@@ -18499,6 +18627,20 @@ URL:https://www.plaistow.com/AgendaCenter/ViewFile/Agenda/_12162026-326
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://www.plaistow.com/Agenda
  Center/ViewFile/Agenda/_12162026-326\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:01f650bc20eadc28f143@granite-docket
+DTSTAMP:20261216T103913Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Dublin Planning board
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12172026-279
+DESCRIPTION:Agenda: Planning Board Agenda Dec 17\, 2026 Planning Board Agen
+ da\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12172026-27
+ 9\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19028,17 +19170,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a6e666ea2826cf60e192@granite-docket
-DTSTAMP:20261210T103358Z
+DTSTAMP:20261216T103118Z
 DTSTART;TZID=America/New_York:20261221T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Hooksett Planning board
 LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/PUBLIC NOTICE for 12-21-26.pdf?t=2026120913492
- 10
-DESCRIPTION:Notice: Public Notice 12/21/2026 document _recordid 5752 12/21/
- 2026\nhttps://www.hooksett.gov/PUBLIC NOTICE for 12-21-26.pdf?t=2026120913
- 49210\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+URL:https://www.hooksett.gov/PB Agenda 12-21-26.pdf?t=202612151347190
+DESCRIPTION:Agenda: Planning Board Agenda 12/21/2026 document date 12-21-20
+ 26 12/21/2026\nhttps://www.hooksett.gov/PB Agenda 12-21-26.pdf?t=202612151
+ 347190\n\nNotice: Public Notice 12/21/2026 document _recordid 5752 12/21/2
+ 026\nhttps://www.hooksett.gov/PUBLIC NOTICE for 12-21-26.pdf?t=20261209134
+ 9210\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19216,6 +19359,21 @@ DESCRIPTION:Notice: View Document...\nhttps://www.hamptonnh.gov/DocumentCen
  ter/View/13430/Public-Hearing-Notice-Service-Road-Reclassification-to-Clas
  s-V-Highway\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d94942ae4fa7feda24@granite-docket
+DTSTAMP:20261216T103027Z
+DTSTART;TZID=America/New_York:20261228T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Planning board
+LOCATION:Claremont\, NH
+URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
+ recode/12 28 26 PB PN_1797343212.pdf
+DESCRIPTION:Notice: Planning Board Public Notice for December 28\, 2026\nht
+ tps://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/corecod
+ e/12 28 26 PB PN_1797343212.pdf\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19490,6 +19648,21 @@ URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-458
 DESCRIPTION:Agenda: Municipal Budget Committee Agenda\nhttps://deerfieldnh.
  gov/AgendaCenter/ViewFile/Agenda/_01052027-458\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ef2cfef1bf6b046edd50@granite-docket
+DTSTAMP:20261216T112726Z
+DTSTART;TZID=America/New_York:20270105T083000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
+ n-Review-2027
+DESCRIPTION:Notice: 2027 Architectural Design Review Committee Meeting Date
+ s\nhttps://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
+ n-Review-2027\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19817,6 +19990,21 @@ DESCRIPTION:Warrant: here · Article 5\, Section 5.6.C of the Charter requi
  mentCenter/View/7613/Submitttal-Guidelines-for-Citizen-Petition-Warrant-Ar
  ticles---2027-revised\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e5fcce3d3eb36d3ee23e@granite-docket
+DTSTAMP:20261216T115420Z
+DTSTART;TZID=America/New_York:20270113T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Bow Town meeting / warrant
+LOCATION:Bow\, NH
+URL:http://bownh.gov/AgendaCenter/ViewFile/Agenda/_01132027-2821
+DESCRIPTION:Agenda: Bow Drinking Water Protection Committee Agenda\nhttp://
+ bownh.gov/AgendaCenter/ViewFile/Agenda/_01132027-2821\n\nAgenda: Bow Drink
+ ing Water Protection Committee Agenda\nhttp://bownh.gov/AgendaCenter/ViewF
+ ile/ArchivedAgenda/_01132027-2712\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c63217d0eb85eb4c571@granite-docket
-DTSTAMP:20261103T110541Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Newton Planning board
-LOCATION:Newton\, NH
-URL:https://www.newton-nh.gov/DocumentCenter/View/4033/13-2-17-11-121-S-Mai
- n-ST-Conditional-Use-Home-Business
-DESCRIPTION:Notice: 13-2-17-11-121 S Main ST\, Conditional Use-Home Busines
- s\nhttps://www.newton-nh.gov/DocumentCenter/View/4033/13-2-17-11-121-S-Mai
- n-ST-Conditional-Use-Home-Business\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ced48a7ee62f34a7509f@granite-docket
 DTSTAMP:20261214T070237Z
 DTSTART;TZID=America/New_York:20261110T190000

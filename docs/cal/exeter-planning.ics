@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1c8a5b44314b1b09d4f3@granite-docket
-DTSTAMP:20261103T092248Z
-DTSTART;TZID=America/New_York:20261016T083000
-DURATION:PT2H
-SUMMARY:Exeter Planning board
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/housing_ad
- visory_committee/meeting/63956/housing_advisory_committee_agenda_10-16-26.
- pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/housing_advisory_committee/meeting/63956/housing_advisory_co
- mmittee_agenda_10-16-26.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5f85c47794f9c47c82e3@granite-docket
 DTSTAMP:20261207T070213Z
 DTSTART;TZID=America/New_York:20261020T100000

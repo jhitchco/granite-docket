@@ -424,7 +424,7 @@ DESCRIPTION:Agenda: Selectboard Agenda Dec 3\, 2026 Selectboard Meeting Age
 END:VEVENT
 BEGIN:VEVENT
 UID:0854deb53c4ce4558251@granite-docket
-DTSTAMP:20261210T114509Z
+DTSTAMP:20261216T115100Z
 DTSTART;TZID=America/New_York:20261207T180000
 DURATION:PT2H
 SUMMARY:Chester Conservation commission
@@ -432,8 +432,11 @@ LOCATION:Chester\, NH
 URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12072026-391
 DESCRIPTION:Agenda: Wason Pond Conservation Commission Agenda Dec 7\, 2026 
  Wason Pond Conservation Commission Meeting Age\nhttps://www.chesternh.org/
- AgendaCenter/ViewFile/Agenda/_12072026-391\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ AgendaCenter/ViewFile/Agenda/_12072026-391\n\nMinutes: Wason Pond Conserva
+ tion Commission Minutes Dec 7\, 2026 Wason Pond Conservation Commission Me
+ eting Ag\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_1207202
+ 6-391\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e65e87841bfdeb2043f6@granite-docket
@@ -478,16 +481,95 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6ac4303e7331256a305e@granite-docket
-DTSTAMP:20261130T024303Z
+DTSTAMP:20261216T115040Z
 DTSTART;TZID=America/New_York:20261209T190500
 DURATION:PT2H
-SUMMARY:Chester Planning board
+SUMMARY:Public hearing: Chester Planning board
 LOCATION:Chester\, NH
 URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12092026-385
 DESCRIPTION:Agenda: Planning Board Agenda Dec 9\, 2026 Planning Board Meeti
  ng Agenda (Public Hearing)\nhttps://www.chesternh.org/AgendaCenter/ViewFil
- e/Agenda/_12092026-385\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
+ e/Agenda/_12092026-385\n\nMinutes: Planning Board Minutes Dec 9\, 2026 Pla
+ nning Board Meeting Agenda (Public Hearing)\nhttps://www.chesternh.org/Age
+ ndaCenter/ViewFile/Minutes/_12092026-385\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9f0cfc49e4a32fd7b69f@granite-docket
+DTSTAMP:20261216T115501Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Chester Packet
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12102026-397?pa
+ cket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.chesternh.org/AgendaCenter/ViewFile
+ /Agenda/_12102026-397?packet=true\n\nAgenda: Packet\nhttps://www.chesternh
+ .org/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-427?packet=true\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:de57dbd6a7cf41c4e7c0@granite-docket
+DTSTAMP:20261216T115450Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Chester Economic development
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12102026-397
+DESCRIPTION:Agenda: Business and Economic Development Committee Agenda Dec 
+ 10\, 2026 Business and Economic Development Co\nhttps://www.chesternh.org/
+ AgendaCenter/ViewFile/Agenda/_12102026-397\n\nAgenda: Business and Economi
+ c Committee Meeting\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Archi
+ vedAgenda/_12102026-427\n\nMinutes: Business and Economic Development Comm
+ ittee Minutes Dec 10\, 2026 Business and Economic Development C\nhttps://w
+ ww.chesternh.org/AgendaCenter/ViewFile/Minutes/_12102026-397\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f324b34eb63f0d986e77@granite-docket
+DTSTAMP:20261216T114950Z
+DTSTART;TZID=America/New_York:20261214T190000
+DURATION:PT2H
+SUMMARY:Chester Budget / CIP
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12142026-396
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 14\, 2026 Budget Committee 
+ Meeting Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12
+ 142026-396\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:07b978631f88d8b3a847@granite-docket
+DTSTAMP:20261216T115020Z
+DTSTART;TZID=America/New_York:20261216T090000
+DURATION:PT2H
+SUMMARY:Chester Select board / council
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12162026-394
+DESCRIPTION:Agenda: Highway Safety Committee Agenda Dec 16\, 2026 Highway S
+ afety Committee Meeting Agenda\nhttps://www.chesternh.org/AgendaCenter/Vie
+ wFile/Agenda/_12162026-394\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:da07ad0b50838a2a279f@granite-docket
+DTSTAMP:20261216T115030Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Chester Planning board
+LOCATION:Chester\, NH
+URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_12162026-395
+DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Meet
+ ing Agenda\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_121620
+ 26-395\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:70d40663daa227b3405e@granite-docket

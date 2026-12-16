@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:791d5161be08d898a52a@granite-docket
-DTSTAMP:20261103T120703Z
-DTSTART;VALUE=DATE:20261016
-DTEND;VALUE=DATE:20261017
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Bradford Zoning / ZBA
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/412/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/412/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:bc5b942acab338aefdb3@granite-docket
-DTSTAMP:20261103T120604Z
-DTSTART;TZID=America/New_York:20261016T180000
-DURATION:PT2H
-SUMMARY:Bradford Agenda PDF
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/419/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /419/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f5ab51e74ed6b8da4301@granite-docket
-DTSTAMP:20261103T120651Z
-DTSTART;TZID=America/New_York:20261016T180000
-DURATION:PT2H
-SUMMARY:Bradford Packet PDF
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/419/pdf_packet/get_agenda_d
- ocument_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /419/pdf_packet/get_agenda_document_link\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ac1b95d5804ba7e1cce5@granite-docket
 DTSTAMP:20261103T120658Z
 DTSTART;VALUE=DATE:20261019
@@ -370,6 +329,36 @@ URL:https://towncloud.io/go/bradford-nh/agendas/461/PDF/get_agenda_document
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  /461/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gr
  anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7fb0803970513ac217c6@granite-docket
+DTSTAMP:20261216T103015Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bradford Energy committee
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/463/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/463/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:881e401f39d649c9fb52@granite-docket
+DTSTAMP:20261216T103014Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bradford Planning board
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/428/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/428/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:fceac38f626371dff6be@granite-docket

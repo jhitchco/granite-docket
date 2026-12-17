@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8e558ebd534ba5fc5d18@granite-docket
-DTSTAMP:20261109T070434Z
-DTSTART;TZID=America/New_York:20261017T130000
-DURATION:PT2H
-SUMMARY:Public hearing: Derry Conservation commission
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10172026-371
-DESCRIPTION:Agenda: Notice of Site Walk\nhttps://www.derrynh.gov/AgendaCent
- er/ViewFile/Agenda/_10172026-371\n\nMinutes: Oct 17\, 2026 Notice of Site 
- Walk\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Minutes/_10172026-371\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:715fff42f9e237e0c157@granite-docket
 DTSTAMP:20261116T070956Z
 DTSTART;TZID=America/New_York:20261019T190000

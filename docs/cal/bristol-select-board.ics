@@ -42,14 +42,16 @@ DESCRIPTION:Agenda: Select Board Agenda - Nonpublic 5:30PM / Public 6:00PM\
 END:VEVENT
 BEGIN:VEVENT
 UID:083fa3e2f682e58f102a@granite-docket
-DTSTAMP:20261130T035824Z
+DTSTAMP:20261217T103044Z
 DTSTART;TZID=America/New_York:20261119T173000
 DURATION:PT2H
 SUMMARY:Bristol Select board / council
 LOCATION:Bristol\, NH
 URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-264
 DESCRIPTION:Agenda: Select Board Agenda - 5:30PM Nonpublic / 6:00PM Public\
- nhttps://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-264\n\nFrom 
+ nhttps://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-264\n\nMinut
+ es: Nov 19\, 2026 Select Board Agenda - 5:30PM Nonpublic / 6:00PM Public\n
+ https://bristolnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-264\n\nFrom 
  the town's posted records via Granite Docket. Check the town's site for ch
  anges.
 END:VEVENT
@@ -77,5 +79,18 @@ URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-272
 DESCRIPTION:Agenda: Select Board Agenda - Nonpublic Session 9:00AM\nhttps:/
  /bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-272\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:73bac07752c5bde1ec5d@granite-docket
+DTSTAMP:20261217T103033Z
+DTSTART;TZID=America/New_York:20261217T170000
+DURATION:PT2H
+SUMMARY:Bristol Select board / council
+LOCATION:Bristol\, NH
+URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-283
+DESCRIPTION:Agenda: Select Board Agenda - 5:00PM Nonpublic / 6:00PM Public\
+ nhttps://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-283\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 END:VCALENDAR

@@ -2710,6 +2710,22 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 2026-12-08 agenda\nht
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:0a668bd6d021076067c3@granite-docket
+DTSTAMP:20261217T115821Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Board of Health Minutes 2026-12-09 Board of Health December 
+ 2026
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15298,plainText=false)
+DESCRIPTION:Minutes: Board of Health Minutes 2026-12-09 Board of Health Dec
+ ember 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFile
+ Stream(fileId=15298\,plainText=false)\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:0c446e8979124661ed62@granite-docket
 DTSTAMP:20261209T115103Z
 DTSTART;TZID=America/New_York:20261209T170000
@@ -2757,6 +2773,23 @@ DESCRIPTION:Notice: Greeley Park Advisory Committee Notice 2026-12-09 Greel
  om the town's posted records via Granite Docket. Check the town's site for
   changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3cf4c551d3ec18c5cc66@granite-docket
+DTSTAMP:20261217T115811Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Greeley Park Advisory Committee Minutes 2026-12-09 Greeley P
+ ark Adviso
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15305,plainText=false)
+DESCRIPTION:Minutes: Greeley Park Advisory Committee Minutes 2026-12-09 Gre
+ eley Park Advisory Committee Meeting Minutes\nhttps://nashuanh.api.civiccl
+ erk.com/v1/Meetings/GetMeetingFileStream(fileId=15305\,plainText=false)\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5608e7c383b9643620cc@granite-docket
@@ -2995,17 +3028,19 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6862faea31e60c459968@granite-docket
-DTSTAMP:20261215T115449Z
+DTSTAMP:20261217T115751Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Energy committee
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15285,plainText=false)
-DESCRIPTION:Notice: Environment and Energy Committee Notice 2026-12-17 Noti
- ce\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
- ileId=15285\,plainText=false)\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
+ leId=15302,plainText=false)
+DESCRIPTION:Agenda: Environment and Energy Committee Agenda 2026-12-17 Agen
+ da\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=15302\,plainText=false)\n\nNotice: Environment and Energy Committee 
+ Notice 2026-12-17 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=15285\,plainText=false)\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3123,6 +3158,22 @@ DESCRIPTION:Agenda: Board of Public Works Retirement System Trustees Agenda
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15286\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2347954fa30403b6b244@granite-docket
+DTSTAMP:20261217T115731Z
+DTSTART;TZID=America/New_York:20261221T130000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15306,plainText=false)
+DESCRIPTION:Notice: Public Health Advisory Council Notice 2026-12-21 Public
+  Health Advisory Council Meeting-December 202\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15306\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:46fb4183604db91adc03@granite-docket

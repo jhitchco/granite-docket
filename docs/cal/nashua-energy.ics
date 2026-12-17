@@ -42,17 +42,19 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6862faea31e60c459968@granite-docket
-DTSTAMP:20261215T115449Z
+DTSTAMP:20261217T115751Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Energy committee
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15285,plainText=false)
-DESCRIPTION:Notice: Environment and Energy Committee Notice 2026-12-17 Noti
- ce\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
- ileId=15285\,plainText=false)\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
+ leId=15302,plainText=false)
+DESCRIPTION:Agenda: Environment and Energy Committee Agenda 2026-12-17 Agen
+ da\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=15302\,plainText=false)\n\nNotice: Environment and Energy Committee 
+ Notice 2026-12-17 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=15285\,plainText=false)\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

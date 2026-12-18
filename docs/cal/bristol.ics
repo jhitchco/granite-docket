@@ -357,4 +357,16 @@ DESCRIPTION:Agenda: Select Board Agenda - 5:00PM Nonpublic / 6:00PM Public\
  the town's posted records via Granite Docket. Check the town's site for ch
  anges.
 END:VEVENT
+BEGIN:VEVENT
+UID:ab9c0f8aaec407863125@granite-docket
+DTSTAMP:20261218T103034Z
+DTSTART;TZID=America/New_York:20261217T170000
+DURATION:PT2H
+SUMMARY:Bristol Budget / CIP
+LOCATION:Bristol\, NH
+URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-284
+DESCRIPTION:Agenda: Library Trustees Agenda\nhttps://bristolnh.gov/AgendaCe
+ nter/ViewFile/Agenda/_12172026-284\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

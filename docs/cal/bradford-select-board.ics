@@ -86,6 +86,20 @@ DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:99dd30c8f209b13bf023@granite-docket
+DTSTAMP:20261218T103017Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Bradford Select board / council
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/464/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/464/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:94c30c91162656724a55@granite-docket
 DTSTAMP:20261211T103015Z
 DTSTART;TZID=America/New_York:20261210T180000

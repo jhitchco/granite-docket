@@ -211,6 +211,19 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:8ee5789044865ae07d8c@granite-docket
+DTSTAMP:20261218T115751Z
+DTSTART;TZID=America/New_York:20261215T100000
+DURATION:PT2H
+SUMMARY:Exeter Planning board
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12152026-702?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
+ Agenda/_12152026-702?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:09698f13efd323cac7e9@granite-docket
 DTSTAMP:20261210T115958Z
 DTSTART;TZID=America/New_York:20261216T100000

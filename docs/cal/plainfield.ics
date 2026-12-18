@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:89381e4dc4eb7a2ae679@granite-docket
-DTSTAMP:20261103T113621Z
-DTSTART;TZID=America/New_York:20261018T123000
-DURATION:PT2H
-SUMMARY:Plainfield Agenda
-LOCATION:Plainfield\, NH
-URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13404
-DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
- pe=agendaDoc&docid=13404\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1e5600a3233fe70a37eb@granite-docket
 DTSTAMP:20261103T113456Z
 DTSTART;TZID=America/New_York:20261019T190000

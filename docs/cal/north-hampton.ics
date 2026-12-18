@@ -1001,4 +1001,32 @@ DESCRIPTION:Agenda: Select Board Workshop Agenda\nhttps://www.northhampton-
  nh.gov/AgendaCenter/ViewFile/Agenda/_12232026-620\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:6bf0f15f2aeba8af13a5@granite-docket
+DTSTAMP:20261218T110952Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton Packet
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-
+ 622?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.northhampton-nh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12302026-622?packet=true\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:71bdfd29cd304a0440e3@granite-docket
+DTSTAMP:20261218T110942Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton PDF
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-
+ 622
+DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12302026-622\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

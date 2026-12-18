@@ -2857,6 +2857,22 @@ DESCRIPTION:Minutes: Nashua Public Library Board of Trustees Minutes 2026-1
  e for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e40ca14de7169c6de0fb@granite-docket
+DTSTAMP:20261218T115510Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Conservation commission
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15308,plainText=false)
+DESCRIPTION:Minutes: Greeley Park Advisory Committee Minutes 2026-12-09 Gre
+ eley Park Advisory Committee Meeting Minutes\nhttps://nashuanh.api.civiccl
+ erk.com/v1/Meetings/GetMeetingFileStream(fileId=15308\,plainText=false)\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:046d7578c5ecfe249905@granite-docket
 DTSTAMP:20261208T115106Z
 DTSTART;TZID=America/New_York:20261210T130000
@@ -3091,6 +3107,22 @@ DESCRIPTION:Notice: Pennichuck Corporation Notice 2026-12-18 Pennichuck Nom
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15269\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4f2e0d3fbe2dc1b4d2fb@granite-docket
+DTSTAMP:20261218T115450Z
+DTSTART;TZID=America/New_York:20261218T100000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Nashua Rail Committee Notice 2026-12-18 Rail
+  Committee Notice
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15307,plainText=false)
+DESCRIPTION:Notice: Nashua Rail Committee Notice 2026-12-18 Rail Committee 
+ Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStre
+ am(fileId=15307\,plainText=false)\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -1,0 +1,42 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Mont Vernon Conservation commission
+X-WR-CALDESC:Conservation commission meetings in Mont Vernon\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:379974b40158d63ad707@granite-docket
+DTSTAMP:20261218T115342Z
+DTSTART;TZID=America/New_York:20261209T193000
+DURATION:PT2H
+SUMMARY:Mont Vernon Conservation commission
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12092026-447
+DESCRIPTION:Agenda: Conservation Commission Mtg.\nhttps://www.montvernonnh.
+ us/AgendaCenter/ViewFile/Agenda/_12092026-447\n\nMinutes: Dec 9\, 2026 Con
+ servation Commission Mtg.\nhttps://www.montvernonnh.us/AgendaCenter/ViewFi
+ le/Minutes/_12092026-447\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

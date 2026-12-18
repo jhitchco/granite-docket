@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4e7605b54b40788322e7@granite-docket
-DTSTAMP:20261116T071012Z
-DTSTART;VALUE=DATE:20261018
-DTEND;VALUE=DATE:20261019
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Conservation commission
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Conservation Commission/Nov
- ember/175+Middle+Road+WCUP.pdf
-DESCRIPTION:Agenda: 175 Middle Road WCUP\nhttps://files.portsmouthnh.gov/ag
- endas/2026/Conservation Commission/November/175+Middle+Road+WCUP.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:446940e324572794b0fb@granite-docket
 DTSTAMP:20261103T141041Z
 DTSTART;TZID=America/New_York:20261019T130000
@@ -1350,19 +1335,22 @@ DESCRIPTION:Agenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2
 END:VEVENT
 BEGIN:VEVENT
 UID:26f4fca0bf9045a788e1@granite-docket
-DTSTAMP:20261210T103207Z
+DTSTAMP:20261218T103154Z
 DTSTART;TZID=America/New_York:20261209T183000
 DURATION:PT2H
-SUMMARY:Portsmouth Planning board
+SUMMARY:Public hearing: Portsmouth Planning board
 LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-
- 09-26_ag_HDC_2.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/HDC
- /December+09%2C+2026/12-09-26_ag_HDC_2.pdf\n\nAgenda: Agenda\nhttps://file
- s.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-09-26_ag_HDC_4.
- pdf\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026
- /HDC/December+09%2C+2026/PublicComment_HDC_120926.pdf\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ 09-26_HDC_as.pdf
+DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/HDC/December+09%2C+2026/12-09-26_HDC_as.pdf\n\nAgenda: Agenda\nhttps://
+ files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/12-09-26_ag_HD
+ C_2.pdf\n\nAgenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/HDC
+ /December+09%2C+2026/12-09-26_ag_HDC_4.pdf\n\nAgenda: Public Comment\nhttp
+ s://files.portsmouthnh.gov/agendas/2026/HDC/December+09%2C+2026/PublicComm
+ ent_HDC_120926.pdf\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4f0e673f398926f7b0dc@granite-docket
@@ -1456,6 +1444,20 @@ URL:https://files.portsmouthnh.gov/agendas/2026/SWAG/SWAG Meeting Notice De
 DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
  2026/SWAG/SWAG Meeting Notice Dec 10\, 2026 rev.pdf\n\nFrom the town's pos
  ted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7247b4b8f5513bbda018@granite-docket
+DTSTAMP:20261218T103841Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Portsmouth Meeting Presentations
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/minutes/2026/SWAG/SWAG Meeting Slides 12
+ -10-26.pdf
+DESCRIPTION:Minutes: Meeting Presentations\nhttps://files.portsmouthnh.gov/
+ minutes/2026/SWAG/SWAG Meeting Slides 12-10-26.pdf\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bdb1b7f2cea4e87a8632@granite-docket
@@ -1566,19 +1568,21 @@ DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff934aa5f7421bbda231@granite-docket
-DTSTAMP:20261215T103117Z
+DTSTAMP:20261218T103200Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
 LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/
- 12-15-2026 Meeting/12-15_12-22-2026 BOA LN.pdf
-DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
- 26/Zoning Board of Adjustment/12-15-2026 Meeting/12-15_12-22-2026 BOA LN.p
- df\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026/
- Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026_boa_public-commen
- t.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 12-15-2026 Meeting/12-15-2026 BOA AS.pdf
+DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
+ 26/Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026 BOA AS.pdf\n\n
+ Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning B
+ oard of Adjustment/12-15-2026 Meeting/12-15_12-22-2026 BOA LN.pdf\n\nAgend
+ a: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning Boar
+ d of Adjustment/12-15-2026 Meeting/12-15-2026_boa_public-comment.pdf\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1e611afea06246945290@granite-docket
@@ -1624,7 +1628,7 @@ DESCRIPTION:Agenda: Agenda and Meeting Packet\nhttps://files.portsmouthnh.g
 END:VEVENT
 BEGIN:VEVENT
 UID:047e548b6ac3ac76237c@granite-docket
-DTSTAMP:20261212T103127Z
+DTSTAMP:20261218T103154Z
 DTSTART;TZID=America/New_York:20261217T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Portsmouth Planning board
@@ -1636,17 +1640,17 @@ DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
  a\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17-2026+M
  eeting/12-17-2026+PB+AG.pdf\n\nAgenda: Staff Memo\nhttps://files.portsmout
  hnh.gov/agendas/2026/Planning+Board/12-17-2026+Meeting/12-17-2026_staff_me
- mo.pdf\n\nAgenda: FY28-33 CIP\nhttps://files.portsmouthnh.gov/agendas/2026
- /Planning+Board/12-17-2026+Meeting/FY28-33+CIP+for+Work+Session.pdf\n\nAge
- nda: Notice of Quorum\nhttps://files.portsmouthnh.gov/agendas/2026/Plannin
- g+Board/12-17-2026+Meeting/PB+Notice+of+Quorum_12092026_McIntyre.pdf\n\nAg
- enda: 175 Fleet St - Extension\nhttps://files.portsmouthnh.gov/agendas/202
- 6/Planning+Board/12-17-2026+Meeting/FleetSt_175_pb_12172026_Extension-SPR.
- pdf\n\nOther: 50 Whidden St\nhttps://files.portsmouthnh.gov/files/planning
- /apps/WhiddenSt_50/WhiddenSt_50_pb_12172026_WCUP.pdf\n\nOther: 175 Middle 
- Rd\nhttps://files.portsmouthnh.gov/files/planning/apps/MiddleRd_175/Middle
- Rd_175_pb_12172026_WCUP.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ mo.pdf\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2
+ 026/Planning+Board/12-17-2026+Meeting/12-17-2026_public_comment.pdf\n\nAge
+ nda: FY28-33 CIP\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Boa
+ rd/12-17-2026+Meeting/FY28-33+CIP+for+Work+Session.pdf\n\nAgenda: Notice o
+ f Quorum\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Board/12-17
+ -2026+Meeting/PB+Notice+of+Quorum_12092026_McIntyre.pdf\n\nAgenda: 175 Fle
+ et St - Extension\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Bo
+ ard/12-17-2026+Meeting/FleetSt_175_pb_12172026_Extension-SPR.pdf\n\nOther:
+  50 Whidden St\nhttps://files.portsmouthnh.gov/files/planning/apps/Whidden
+ St_50/WhiddenSt_50_pb_12172026_WCUP.pdf\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

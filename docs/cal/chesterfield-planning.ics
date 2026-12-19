@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7dfa513a6e0fa0d4b0da@granite-docket
-DTSTAMP:20261109T101941Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Chesterfield Planning board
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-668
-DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
- ld.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-668\n\nMinutes: Oct 19\, 
- 2026 Planning Board Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
- daCenter/ViewFile/Minutes/_10192026-668\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4decee7e7e2c37190113@granite-docket
 DTSTAMP:20261130T042245Z
 DTSTART;TZID=America/New_York:20261102T190000

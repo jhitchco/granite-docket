@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:38aa1998cc776377081d@granite-docket
-DTSTAMP:20261103T120416Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Fitzwilliam Conservation commission
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/Agenda_10192026.pdf
-DESCRIPTION:Agenda: CC Agenda - 10/19/26\nhttps://fitzwilliam-nh.gov/vertic
- al/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/Agenda_1019202
- 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:022336048befdb9d134f@granite-docket
 DTSTAMP:20261123T093620Z
 DTSTART;TZID=America/New_York:20261116T190000

@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:715fff42f9e237e0c157@granite-docket
-DTSTAMP:20261116T070956Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Derry Conservation commission
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10192026-375
-DESCRIPTION:Agenda: Conservation Commission Regular Meeting\nhttps://www.de
- rrynh.gov/AgendaCenter/ViewFile/Agenda/_10192026-375\n\nAgenda: Conservati
- on Commission Site Walk\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Age
- nda/_10192026-378\n\nMinutes: Oct 19\, 2026 Conservation Commission Regula
- r Meeting\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Minutes/_10192026
- -375\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:baf7f90d38f36f644be8@granite-docket
 DTSTAMP:20261130T070105Z
 DTSTART;TZID=America/New_York:20261020T181500
@@ -627,6 +611,18 @@ DESCRIPTION:Other: 2026-066 Adjust Elderly Exemptions\nhttps://www.derrynh.
  rynh.gov/DocumentCenter/View/7399/2026-065-Adjust-Veterans-Service-Connect
  ed-Total-Disability-Credit\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:09fecc51311834f8fa69@granite-docket
+DTSTAMP:20261219T103137Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Derry Conservation commission
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01042027-406
+DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
+ /www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01042027-406\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5f3cc0116ca8cb09e068@granite-docket

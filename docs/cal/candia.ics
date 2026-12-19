@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c0e40b2f567ab439bfe3@granite-docket
-DTSTAMP:20261103T110326Z
-DTSTART;TZID=America/New_York:20261019T183000
-DURATION:PT2H
-SUMMARY:Candia Budget / CIP
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10192026-618
-DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.candianh.org/Agend
- aCenter/ViewFile/Agenda/_10192026-618\n\nMinutes: Oct 19\, 2026 Budget Com
- mittee Agenda\nhttps://www.candianh.org/AgendaCenter/ViewFile/Minutes/_101
- 92026-618\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ecfc207664188cfcfe29@granite-docket
-DTSTAMP:20261103T110136Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Candia Select board / council
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10192026-617
-DESCRIPTION:Agenda: Board of Selectmen Agenda - NON-PUBLIC MEETING\nhttps:/
- /www.candianh.org/AgendaCenter/ViewFile/Agenda/_10192026-617\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:5b6f3c92857e713db31b@granite-docket
 DTSTAMP:20261116T095012Z
 DTSTART;TZID=America/New_York:20261020T190000

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d4b6ab93a081f4ba8ab8@granite-docket
-DTSTAMP:20261103T105723Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Greenland Select board / council
-LOCATION:Greenland\, NH
-URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-141
-DESCRIPTION:Agenda: Board of Selectmen\nhttps://greenland.nh.gov/AgendaCent
- er/ViewFile/Agenda/_10192026-141\n\nMinutes: Oct 19\, 2026 Board of Select
- men\nhttps://greenland.nh.gov/AgendaCenter/ViewFile/Minutes/_10192026-141\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3df2a7a1148ba093ccf7@granite-docket
 DTSTAMP:20261103T110345Z
 DTSTART;TZID=America/New_York:20261020T183000

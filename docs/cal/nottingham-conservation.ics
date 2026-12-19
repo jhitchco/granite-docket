@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd85841536c5aab56ccb@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nottingham Conservation commission
-LOCATION:Nottingham\, NH
-URL:inbox://Nottingham/Conservation-Commission__2026-10-19__Conservation-Co
- mmission-Minutes-10-19-20__1.pdf
-DESCRIPTION:Minutes: Conservation-Commission__2026-10-19__Conservation-Comm
- ission-Minutes-10-19-20__1\ninbox://Nottingham/Conservation-Commission__20
- 26-10-19__Conservation-Commission-Minutes-10-19-20__1.pdf\n\nMinutes: Cons
- ervation-Commission__2026-10-19__Conservation-Commission-Minutes-Public-H_
- _2\ninbox://Nottingham/Conservation-Commission__2026-10-19__Conservation-C
- ommission-Minutes-Public-H__2.pdf\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:49facbc8cf27bdf76fe5@granite-docket
 DTSTAMP:20261130T214321Z
 DTSTART;VALUE=DATE:20261109

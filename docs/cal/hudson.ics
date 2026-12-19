@@ -27,70 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:27361d08148d16994147@granite-docket
-DTSTAMP:20261214T101546Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Conservation commission
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026
- -445
-DESCRIPTION:Agenda: Conservation Commission Agenda and Packet\nhttps://www.
- hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-445\n\nAgenda:
-  Conservation Commission Agenda and Packet\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/ArchivedAgenda/_10192026-538\n\nAgenda: Conservation Comm
- ission Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10192026-537\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/ArchivedAgenda/_10192026-445?packet=true\n\nMinutes: C
- onservation Commission Agenda\, Packet and Minutes\nhttps://www.hudsonnh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-542\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:788945721f7427ebdef2@granite-docket
-DTSTAMP:20261214T101556Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Packet
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026
- -542?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_10192026-542?packet=true\n\nAgenda: Packet\nhttps://www.hu
- dsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-538?packet=true\
- n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Archived
- Agenda/_10192026-537?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c3de5eb65fa4cf66bd4a@granite-docket
-DTSTAMP:20261103T093545Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Hudson Zoning / ZBA
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-368
-DESCRIPTION:Agenda: Planning & Zoning Workshop\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10192026-368\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f3ed7162643640d86468@granite-docket
-DTSTAMP:20261103T093432Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-354
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10192026-354\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter
- /ViewFile/Agenda/_10192026-354?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0fac8bb803fdf3c5790d@granite-docket
 DTSTAMP:20261207T095441Z
 DTSTART;VALUE=DATE:20261020
@@ -722,11 +658,11 @@ DESCRIPTION:Agenda: Planning Board Agenda and Packet\nhttps://www.hudsonnh.
 END:VEVENT
 BEGIN:VEVENT
 UID:20894538b6d28c1dce66@granite-docket
-DTSTAMP:20261202T105737Z
+DTSTAMP:20261219T110320Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Hudson Zoning / ZBA
+SUMMARY:Public hearing: Hudson Zoning / ZBA
 LOCATION:Hudson\, NH
 URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-403
 DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
@@ -735,14 +671,32 @@ DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
  6\n\nAgenda: Zoning Boad of Adjustment Agenda and Packet\nhttps://www.huds
  onnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-495\n\nAgenda: Zon
  ing Boad of Adjustment Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaC
- enter/ViewFile/ArchivedAgenda/_12102026-494\n\nAgenda: Packet\nhttps://www
- .hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-403?packet=true\n\nAg
- enda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_12102026-496?packet=true\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/ArchivedAgenda/_12102026-495?packet=true\n\nAgenda: Pa
- cket\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102
- 026-494?packet=true\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ enter/ViewFile/ArchivedAgenda/_12102026-494\n\nAgenda: Zoning Boad of Adju
+ stment Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
+ rchivedAgenda/_12102026-555\n\nAgenda: Zoning Boad of Adjustment Agenda an
+ d Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 2102026-554\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12102026-403?packet=true\n\nAgenda: Packet\nhttps://www.hudson
+ nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-496?packet=true\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:68015772f68f995e3141@granite-docket
+DTSTAMP:20261219T110329Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Packet
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026
+ -555?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
+ ArchivedAgenda/_12102026-555?packet=true\n\nAgenda: Packet\nhttps://www.hu
+ dsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-554?packet=true\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f6182950eb638c11035b@granite-docket
@@ -788,7 +742,7 @@ DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
 END:VEVENT
 BEGIN:VEVENT
 UID:10475299ecef5fe5cbeb@granite-docket
-DTSTAMP:20261215T110021Z
+DTSTAMP:20261219T111020Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Hudson Budget / CIP
@@ -799,8 +753,9 @@ DESCRIPTION:Agenda: Budget Committee Agenda and Packet\nhttps://www.hudsonn
  ee Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Archi
  vedAgenda/_12152026-551\n\nAgenda: Budget Committee Agenda and Packet\nhtt
  ps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-550\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ \nAgenda: Budget Committee Agenda and Packet\nhttps://www.hudsonnh.gov/Age
+ ndaCenter/ViewFile/ArchivedAgenda/_12152026-553\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:946e4ee6f108c0c59176@granite-docket
@@ -851,6 +806,19 @@ URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-412
 DESCRIPTION:Agenda: Conservation Commission Workshop Agenda\nhttps://www.hu
  dsonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-412\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9a646e26592fe85ee61b@granite-docket
+DTSTAMP:20261219T110229Z
+DTSTART;TZID=America/New_York:20261230T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Planning board
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12302026-416
+DESCRIPTION:Agenda: Planning Board Hearing\nhttps://www.hudsonnh.gov/Agenda
+ Center/ViewFile/Agenda/_12302026-416\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0d245be23d5220b30c7d@granite-docket

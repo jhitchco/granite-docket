@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4830f6b814a8b0ec76cc@granite-docket
-DTSTAMP:20261103T122413Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Greenfield Oak Park Rental Contract (PDF)
-LOCATION:Greenfield\, NH
-URL:https://www.greenfield-nh.gov/1445/Oak-Park-Rental-Contract-PDF
-DESCRIPTION:Other: Oak Park Rental Contract (PDF)\nhttps://www.greenfield-n
- h.gov/1445/Oak-Park-Rental-Contract-PDF\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cc0228a12b4afb98ea6a@granite-docket
 DTSTAMP:20261103T120618Z
 DTSTART;TZID=America/New_York:20261020T183000

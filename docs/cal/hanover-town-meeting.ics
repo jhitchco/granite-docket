@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cbde457844b9deebb4f7@granite-docket
-DTSTAMP:20261103T094650Z
-DTSTART;TZID=America/New_York:20261019T134500
-DURATION:PT2H
-SUMMARY:Hanover Town meeting / warrant
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_10192026-1349
-DESCRIPTION:Agenda: 10-19-2026 Workforce Housing Taskforce\nhttps://hanover
- nh.org/AgendaCenter/ViewFile/Agenda/_10192026-1349\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:eb6bdf6c441be35e2db9@granite-docket
 DTSTAMP:20261123T072849Z
 DTSTART;TZID=America/New_York:20261021T100000

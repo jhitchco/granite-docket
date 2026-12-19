@@ -27,72 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b8e14bfca989b1b3f03@granite-docket
-DTSTAMP:20261130T085736Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Human Affairs Committee Minutes 2026-10-19 Human Affairs Com
- mittee - 1
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14838,plainText=false)
-DESCRIPTION:Minutes: Human Affairs Committee Minutes 2026-10-19 Human Affai
- rs Committee - 10/19/26 minutes\nhttps://nashuanh.api.civicclerk.com/v1/Me
- etings/GetMeetingFileStream(fileId=14838\,plainText=false)\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:55c9b3dc794f3de22f0a@granite-docket
-DTSTAMP:20261130T085726Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14809,plainText=false)
-DESCRIPTION:Agenda: Human Affairs Committee Agenda 2026-10-19 Human Affairs
-  Committee - 10/19/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=14809\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e335ad054b3ce7466a7f@granite-docket
-DTSTAMP:20261130T085816Z
-DTSTART;TZID=America/New_York:20261019T120000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Economic development
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14806,plainText=false)
-DESCRIPTION:Agenda: Economic Development Agenda 2026-10-19 RLF 101926 Agend
- a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14806\,plainText=false)\n\nNotice: Economic Development Notice 2026-1
- 0-19 RLF 101926 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
- tMeetingFileStream(fileId=14797\,plainText=false)\n\nMinutes: Economic Dev
- elopment Minutes 2026-10-19 RLF 101926 Minutes\nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14834\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:ff009c4666b4b621759a@granite-docket
-DTSTAMP:20261130T085746Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Human Affairs Committee Notice 2026-10-19 Hu
- man Affairs Committee - 10
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14823,plainText=false)
-DESCRIPTION:Notice: Human Affairs Committee Notice 2026-10-19 Human Affairs
-  Committee - 10/19/26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Get
- MeetingFileStream(fileId=14823\,plainText=false)\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2261e6ce9b3006df98a1@granite-docket
 DTSTAMP:20261130T085656Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -1745,7 +1679,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca0e81f6c454ea6a713@granite-docket
-DTSTAMP:20261130T083235Z
+DTSTAMP:20261219T115804Z
 DTSTART;TZID=America/New_York:20261120T120000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Budget / CIP
@@ -1757,9 +1691,11 @@ DESCRIPTION:Notice: Boards & Committees Notice 2026-11-20 Pennichuck Corpor
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14986\,plainText=false)\
  n\nMinutes: Board of Public Works Retirement System Trustees Minutes 2026-
  11-20 Board of Public Works Trustees R\nhttps://nashuanh.api.civicclerk.co
- m/v1/Meetings/GetMeetingFileStream(fileId=15125\,plainText=false)\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
+ m/v1/Meetings/GetMeetingFileStream(fileId=15125\,plainText=false)\n\nMinut
+ es: Board of Public Works Retirement System Trustees Minutes 2026-11-20 Bo
+ ard of Public Works Trustees R\nhttps://nashuanh.api.civicclerk.com/v1/Mee
+ tings/GetMeetingFileStream(fileId=15329\,plainText=false)\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3026,7 +2962,7 @@ DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-16 12. 16. 2026 Capi
 END:VEVENT
 BEGIN:VEVENT
 UID:ca41a16ba519748b4fdb@granite-docket
-DTSTAMP:20261211T115454Z
+DTSTAMP:20261219T115724Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Town meeting / warrant
@@ -3038,8 +2974,11 @@ DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-16 BoFC 1216202
  GetMeetingFileStream(fileId=15262\,plainText=false)\n\nNotice: Board of Fi
  re Commission Notice 2026-12-16 BoFC 12162026 Notice of Special Meeting\nh
  ttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId
- =15261\,plainText=false)\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ =15261\,plainText=false)\n\nMinutes: Board of Fire Commission Minutes 2026
+ -12-16 BoFC 12162026 Minutes of Special Meeting\nhttps://nashuanh.api.civi
+ cclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15326\,plainText=false)
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3058,6 +2997,23 @@ DESCRIPTION:Agenda: Environment and Energy Committee Agenda 2026-12-17 Agen
  GetMeetingFileStream(fileId=15285\,plainText=false)\n\nFrom the town's pos
  ted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:78764a0bfae3d3a7433f@granite-docket
+DTSTAMP:20261219T115714Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Homeless Services Gap Analysis Committee Minutes 2026-12-17 
+ Homeless S
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15313,plainText=false)
+DESCRIPTION:Minutes: Homeless Services Gap Analysis Committee Minutes 2026-
+ 12-17 Homeless Services Gap Analysis Committee\nhttps://nashuanh.api.civic
+ clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15313\,plainText=false)\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7c64f198bebb7f1044ec@granite-docket
@@ -3209,17 +3165,24 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:46fb4183604db91adc03@granite-docket
-DTSTAMP:20261216T115735Z
+DTSTAMP:20261219T115634Z
 DTSTART;TZID=America/New_York:20261222T110000
 DURATION:PT2H
-SUMMARY:Nashua Budget / CIP
+SUMMARY:Public hearing: Nashua Budget / CIP
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15288,plainText=false)
 DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-22 NAC QR subcom mtg
   122226 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=15288\,plainText=false)\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+ FileStream(fileId=15288\,plainText=false)\n\nAgenda: Budget Review Committ
+ ee Agenda 2026-12-22 Budget Review Committee - 12/22/26 agenda\nhttps://na
+ shuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15311\,p
+ lainText=false)\n\nNotice: Budget Review Committee Notice 2026-12-22 Budge
+ t Review Committee - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=15323\,plainText=false)\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:79c58ed5490c93e5885e@granite-docket
@@ -3238,17 +3201,139 @@ DESCRIPTION:Notice: Boards & Committees Notice 2026-12-22 NAC QR subcom mtg
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:a0d7aaa9cb11f45999c2@granite-docket
+DTSTAMP:20261219T115654Z
+DTSTART;TZID=America/New_York:20261222T130000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Boards & Committees Notice 2026-12-22 Homele
+ ss Services Gap Analysis C
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15334,plainText=false)
+DESCRIPTION:Notice: Boards & Committees Notice 2026-12-22 Homeless Services
+  Gap Analysis Committee Meeting-12-22-2026\nhttps://nashuanh.api.civiccler
+ k.com/v1/Meetings/GetMeetingFileStream(fileId=15334\,plainText=false)\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:b730e9b969a91f26e2f7@granite-docket
-DTSTAMP:20261212T115255Z
-DTSTART;TZID=America/New_York:20261222T190000
+DTSTAMP:20261219T115644Z
+DTSTART;TZID=America/New_York:20261222T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15271,plainText=false)
-DESCRIPTION:Notice: Board of Aldermen Notice 2026-12-22 Special Board of Al
- dermen - Public Hearing R-26-082 -12/22/26 No\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15271\,plainText=false)\n
+ leId=15327,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
+  12/22/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeti
+ ngFileStream(fileId=15327\,plainText=false)\n\nAgenda: Board of Aldermen A
+ genda 2026-12-22 Special Board of Aldermen - Public Hearing R-26-082 12-22
+ -26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=15309\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12
+ -22 Special Board of Aldermen - Public Hearing R-26-082 -12/22/26 No\nhttp
+ s://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15
+ 271\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12-22 Board
+  of Aldermen - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Mee
+ tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5d16e8cf0f9284527531@granite-docket
+DTSTAMP:20261219T115554Z
+DTSTART;TZID=America/New_York:20261229T130000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Homeless Services Gap Analysis Committee Not
+ ice 2026-12-29 Homeless Se
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15337,plainText=false)
+DESCRIPTION:Notice: Homeless Services Gap Analysis Committee Notice 2026-12
+ -29 Homeless Services Gap Analysis Committee \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15337\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f33d297d83fcc247d4ec@granite-docket
+DTSTAMP:20261219T115544Z
+DTSTART;TZID=America/New_York:20270105T130000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Homeless Services Gap Analysis Committee Not
+ ice 2027-01-05 Homeless Se
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15336,plainText=false)
+DESCRIPTION:Notice: Homeless Services Gap Analysis Committee Notice 2027-01
+ -05 Homeless Services Gap Analysis Committee \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15336\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2fc88859159e349ed27d@granite-docket
+DTSTAMP:20261219T115514Z
+DTSTART;TZID=America/New_York:20270106T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Board of Fire Commission Notice 2027-01-06 B
+ oFC 01062027 Notice of Mee
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15314,plainText=false)
+DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-06 BoFC 0106202
+ 7 Notice of Meeting\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=15314\,plainText=false)\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ad202e5a380184c5c7a4@granite-docket
+DTSTAMP:20261219T115524Z
+DTSTART;TZID=America/New_York:20270106T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Board of Fire Commission Notice 2027-01-06 B
+ oFC 01062027 Annual Notice
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15316,plainText=false)
+DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-06 BoFC 0106202
+ 7 Annual Notice of Meeting\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
+ s/GetMeetingFileStream(fileId=15316\,plainText=false)\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4652ee38e8d8e7f3e9d5@granite-docket
+DTSTAMP:20261219T115504Z
+DTSTART;TZID=America/New_York:20270112T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Zoning / ZBA
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15315,plainText=false)
+DESCRIPTION:Notice: Zoning Board of Adjustment Notice 2027-01-12 Affidavit\
+ nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(file
+ Id=15315\,plainText=false)\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e0e9491f8f58a8d1749a@granite-docket
+DTSTAMP:20261219T115444Z
+DTSTART;TZID=America/New_York:20270129T103000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Board of Public Works Retirement System Trus
+ tees Notice 2027-01-29 Boa
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15338,plainText=false)
+DESCRIPTION:Notice: Board of Public Works Retirement System Trustees Notice
+  2027-01-29 Board of Public Works Trustees Re\nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15338\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 CATEGORIES:Public hearing

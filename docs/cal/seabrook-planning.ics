@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:04ed0f4295c8a21de766@granite-docket
-DTSTAMP:20261103T132911Z
-DTSTART;TZID=America/New_York:20261019T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Seabrook Planning board
-LOCATION:Seabrook\, NH
-URL:https://seabrooknh.info/wp-content/uploads/2026/10/October-19th.pdf
-DESCRIPTION:Agenda: 11-02-2026 Planning Board Agenda 10-19-2026 Planning Bo
- ard Agenda 10-05-2026 Planning Board Agenda 0\nhttps://seabrooknh.info/wp-
- content/uploads/2026/10/October-19th.pdf\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c55c53dfbe9eaa7d4303@granite-docket
 DTSTAMP:20261103T132911Z
 DTSTART;TZID=America/New_York:20261102T183000

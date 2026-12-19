@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f37146803e5ee670a84@granite-docket
-DTSTAMP:20261116T072001Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Hampstead Planning board
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_10192026-511
-DESCRIPTION:Agenda: 10/19/2026 PB Workshop Agenda\nhttps://www.hampsteadnh.
- us/AgendaCenter/ViewFile/Agenda/_10192026-511\n\nMinutes: Oct 19\, 2026 10
- /19/2026 PB Workshop Agenda\nhttps://www.hampsteadnh.us/AgendaCenter/ViewF
- ile/Minutes/_10192026-511\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:176832ccae1ebe853767@granite-docket
 DTSTAMP:20261116T072601Z
 DTSTART;TZID=America/New_York:20261020T180000

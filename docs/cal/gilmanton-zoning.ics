@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2ab97639e987bb86e3dc@granite-docket
-DTSTAMP:20261103T113424Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Gilmanton Zoning / ZBA
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/DocumentCenter/View/3808/2027-Schedule-of-M
- eetings-and-Holidays
-DESCRIPTION:Agenda: 2027 Schedule of Meetings and Holidays\nhttps://www.gil
- mantonnh.gov/DocumentCenter/View/3808/2027-Schedule-of-Meetings-and-Holida
- ys\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:35086d856d5386db2834@granite-docket
 DTSTAMP:20261130T035914Z
 DTSTART;VALUE=DATE:20261119

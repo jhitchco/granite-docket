@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e3a6a824136588d95544@granite-docket
-DTSTAMP:20261103T112413Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Sanbornton Budget / CIP
-LOCATION:Sanbornton\, NH
-URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_10192026-459
-DESCRIPTION:Agenda: Capital Improvements Committee Agenda Oct 19\, 2026 CIP
-  Meeting Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/
- Agenda/_10192026-459\n\nMinutes: Capital Improvements Committee Minutes Oc
- t 19\, 2026 CIP Meeting Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaC
- enter/ViewFile/Minutes/_10192026-459\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fc1c43782cd50fdbe981@granite-docket
-DTSTAMP:20261109T102601Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Sanbornton Planning board
-LOCATION:Sanbornton\, NH
-URL:https://www.sanborntonnh.org/DocumentCenter/View/1526/Eversource_Sanbor
- nton-Scenic-Road-request-letter_Perkins
-DESCRIPTION:Other: Eversource Tree cutting-Perkins Road\nhttps://www.sanbor
- ntonnh.org/DocumentCenter/View/1526/Eversource_Sanbornton-Scenic-Road-requ
- est-letter_Perkins\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:024ae297d00b4710e738@granite-docket
 DTSTAMP:20261109T100240Z
 DTSTART;VALUE=DATE:20261020
@@ -415,7 +384,7 @@ DESCRIPTION:Agenda: Capital Improvements Committee Agenda Nov 30\, 2026 CIP
 END:VEVENT
 BEGIN:VEVENT
 UID:96a252b89045a9102ba0@granite-docket
-DTSTAMP:20261211T115110Z
+DTSTAMP:20261219T115643Z
 DTSTART;TZID=America/New_York:20261202T160000
 DURATION:PT2H
 SUMMARY:Sanbornton Select board / council
@@ -427,8 +396,11 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 2\, 2026 12.2.2026 Sanbor
   Agenda Dec 2\, 2026 Joint BC/BOS Meeting (PDF)\nhttps://www.sanborntonnh.
  org/AgendaCenter/ViewFile/Agenda/_12022026-484\n\nMinutes: Budget Committe
  e Minutes Dec 2\, 2026 Joint BC/BOS Meeting (PDF)\nhttps://www.sanborntonn
- h.org/AgendaCenter/ViewFile/Minutes/_12022026-484\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ h.org/AgendaCenter/ViewFile/Minutes/_12022026-484\n\nMinutes: Board of Sel
+ ectmen Minutes Dec 2\, 2026 — Amended Dec 17\, 2026 3:41 PM 12.2.2026 Sa
+ nbornton Selectboa\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/Min
+ utes/_12022026-478\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3f4efd32b55af55dd786@granite-docket
@@ -463,7 +435,7 @@ DESCRIPTION:Agenda: Capital Improvements Committee Agenda Dec 7\, 2026 CIP
 END:VEVENT
 BEGIN:VEVENT
 UID:c20de69c93bb72f3c1cc@granite-docket
-DTSTAMP:20261211T115140Z
+DTSTAMP:20261219T115703Z
 DTSTART;TZID=America/New_York:20261210T190000
 DURATION:PT2H
 SUMMARY:Sanbornton Conservation commission
@@ -471,12 +443,58 @@ LOCATION:Sanbornton\, NH
 URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12102026-486
 DESCRIPTION:Agenda: Conservation Commission Agenda Dec 10\, 2026 Conservati
  on Commission\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_
- 12102026-486\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
+ 12102026-486\n\nMinutes: Conservation Commission Minutes Dec 10\, 2026 Con
+ servation Commission\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/M
+ inutes/_12102026-486\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d830d9a3cff25158ef@granite-docket
+DTSTAMP:20261219T115723Z
+DTSTART;TZID=America/New_York:20261211T140000
+DURATION:PT2H
+SUMMARY:Sanbornton Trustees of the Trust Funds Agenda Dec 11\, 2026 Trustee
+ s of the Trust 
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12112026-489
+DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda Dec 11\, 2026 Truste
+ es of the Trust Funds Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCen
+ ter/ViewFile/Agenda/_12112026-489\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f299f075b620a87378a5@granite-docket
+DTSTAMP:20261219T115733Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Sanbornton Trustees of the Trust Funds Minutes Dec 11\, 2026 Truste
+ es of the Trust
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Minutes/_12112026-48
+ 9
+DESCRIPTION:Minutes: Trustees of the Trust Funds Minutes Dec 11\, 2026 Trus
+ tees of the Trust Funds Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaC
+ enter/ViewFile/Minutes/_12112026-489\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:63ab6b65ba675cd0ff6a@granite-docket
+DTSTAMP:20261219T115713Z
+DTSTART;TZID=America/New_York:20261215T103000
+DURATION:PT2H
+SUMMARY:Sanbornton Library Trustees Agenda Dec 15\, 2026 Library Trustees M
+ eeting Agenda [
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12152026-488
+DESCRIPTION:Agenda: Library Trustees Agenda Dec 15\, 2026 Library Trustees 
+ Meeting Agenda [PDF]\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/A
+ genda/_12152026-488\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bdf547dad3f3f52da438@granite-docket
-DTSTAMP:20261211T115050Z
+DTSTAMP:20261219T115653Z
 DTSTART;TZID=America/New_York:20261215T180000
 DURATION:PT2H
 SUMMARY:Sanbornton Budget / CIP
@@ -484,8 +502,10 @@ LOCATION:Sanbornton\, NH
 URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12152026-485
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
  Meeting Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCenter/ViewFile/A
- genda/_12152026-485\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ genda/_12152026-485\n\nMinutes: Budget Committee Minutes Dec 15\, 2026 Bud
+ get Committee Meeting Agenda (PDF)\nhttps://www.sanborntonnh.org/AgendaCen
+ ter/ViewFile/Minutes/_12152026-485\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0cf36e1ebcd5a898e25c@granite-docket
@@ -529,6 +549,20 @@ DESCRIPTION:Notice: /DocumentCenter/View/1572/Posted-Notice-December-17--20
  Zoning-Amendments-ADU-Floodplain-Signs\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:fa1ff6a52319bdd8ab1a@granite-docket
+DTSTAMP:20261219T115633Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Sanbornton Select board / council
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12222026-490
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 22\, 2026 12.22.2026 Sanb
+ ornton Selectboard Meeting\nhttps://www.sanborntonnh.org/AgendaCenter/View
+ File/Agenda/_12222026-490\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e3ccb075ce7d875e83ad@granite-docket

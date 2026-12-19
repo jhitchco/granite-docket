@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d2cad9ace521a09d3a7a@granite-docket
-DTSTAMP:20261123T072335Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Litchfield Zoning / ZBA
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-973
-DESCRIPTION:Agenda: Zoning Board Meeting\nhttps://litchfieldnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10192026-973\n\nMinutes: Oct 19\, 2026 Zoning Board 
- Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-
- 973\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cb50b10b36ecd8432dc2@granite-docket
 DTSTAMP:20261103T095609Z
 DTSTART;TZID=America/New_York:20261020T190000

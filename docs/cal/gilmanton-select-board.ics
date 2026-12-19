@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3db580ebdbb692e7ad47@granite-docket
-DTSTAMP:20261130T035624Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Gilmanton Select board / council
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-419
-DESCRIPTION:Minutes: Board of Selectmen Minutes Oct 19\, 2026 Board of Sele
- ctmen Meeting Agenda\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_10192026-419\n\nOther: 2027 Board of Selectmen Schedule\nhttps://ww
- w.gilmantonnh.gov/DocumentCenter/View/3809/2027-Board-of-Selectmen-Schedul
- e\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ee8a1a157782396e00c0@granite-docket
 DTSTAMP:20261103T111929Z
 DTSTART;TZID=America/New_York:20261026T100000

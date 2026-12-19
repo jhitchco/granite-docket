@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11018e24442b2a6c86c3@granite-docket
-DTSTAMP:20261103T103246Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Zoning / ZBA
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10192026-418
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://www.wolfebor
- onh.us/AgendaCenter/ViewFile/Agenda/_10192026-418\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:3f31600d6af9ad97c3ca@granite-docket
-DTSTAMP:20261109T083937Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10192026-419
-DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://www.wolfeboronh
- .us/AgendaCenter/ViewFile/Agenda/_10192026-419\n\nMinutes: Oct 19\, 2026 C
- onservation Commission Agenda\nhttps://www.wolfeboronh.us/AgendaCenter/Vie
- wFile/Minutes/_10192026-419\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:19e56f61da46633e7bfc@granite-docket
 DTSTAMP:20261214T101614Z
 DTSTART;TZID=America/New_York:20261020T130000
@@ -1033,7 +1006,7 @@ DESCRIPTION:Agenda: Select Board Special Meeting\nhttps://www.wolfeboronh.u
 END:VEVENT
 BEGIN:VEVENT
 UID:66086728b53522ef7566@granite-docket
-DTSTAMP:20261214T104838Z
+DTSTAMP:20261219T112248Z
 DTSTART;TZID=America/New_York:20261216T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Select board / council
@@ -1041,8 +1014,11 @@ LOCATION:Wolfeboro\, NH
 URL:https://www.wolfeboronh.us/DocumentCenter/View/1831/Meeting-Packet
 DESCRIPTION:Agenda: Meeting Packet\nhttps://www.wolfeboronh.us/DocumentCent
  er/View/1831/Meeting-Packet\n\nAgenda: Select Board Meeting\nhttps://www.w
- olfeboronh.us/AgendaCenter/ViewFile/Agenda/_12162026-477\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
+ olfeboronh.us/AgendaCenter/ViewFile/Agenda/_12162026-477\n\nOther: Letter 
+ Nathan Fennessy Esquire 12.16.26 - Libby Museum\nhttps://www.wolfeboronh.u
+ s/DocumentCenter/View/1836/Letter-Nathan-Fennessy-Esquire-121626---Libby-M
+ useum\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1081,6 +1057,22 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12282026-441
 DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
  /ViewFile/Agenda/_12282026-441\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bc60505f66a823d07902@granite-docket
+DTSTAMP:20261219T105152Z
+DTSTART;TZID=America/New_York:20261228T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Wolfeboro Budget / CIP
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_122820
+ 26-555
+DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
+ /ViewFile/ArchivedAgenda/_12282026-555\n\nAgenda: Budget Meeting\nhttps://
+ www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_12282026-554\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1e5600a3233fe70a37eb@granite-docket
-DTSTAMP:20261103T113456Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Plainfield Planning board
-LOCATION:Plainfield\, NH
-URL:https://www.plainfieldnh.gov/docview.aspx?doctype=agendaDoc&docid=13402
-DESCRIPTION:Agenda: Agenda\nhttps://www.plainfieldnh.gov/docview.aspx?docty
- pe=agendaDoc&docid=13402\n\nMinutes: Minutes\nhttps://www.plainfieldnh.gov
- /docview.aspx?doctype=minuteDoc&docid=13402\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:917d8a6cd1c99ca0b91d@granite-docket
 DTSTAMP:20261103T113651Z
 DTSTART;TZID=America/New_York:20261022T183000

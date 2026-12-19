@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ac1b95d5804ba7e1cce5@granite-docket
-DTSTAMP:20261103T120658Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Bradford Minutes PDF
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/417/minutes/get_agenda_docu
- ment_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
- as/417/minutes/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e769cf27a3d750777ead@granite-docket
 DTSTAMP:20261103T120654Z
 DTSTART;TZID=America/New_York:20261021T190000

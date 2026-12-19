@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cdc7b645e8a0f23edd75@granite-docket
-DTSTAMP:20261103T104732Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Chester Select board / council
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_10192026-364
-DESCRIPTION:Minutes: Spring Hill Farm Advisory Committee Minutes Oct 19\, 2
- 026 Spring Hill Farm Advisory Committee Meeting\nhttps://www.chesternh.org
- /AgendaCenter/ViewFile/Minutes/_10192026-364\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:804499a2ec009cc97898@granite-docket
 DTSTAMP:20261109T084656Z
 DTSTART;TZID=America/New_York:20261029T180000

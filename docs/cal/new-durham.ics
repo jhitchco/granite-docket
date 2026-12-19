@@ -645,6 +645,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e38dbac1f1da3b1ddc03@granite-docket
+DTSTAMP:20261219T120008Z
+DTSTART;TZID=America/New_York:20261215T090000
+DURATION:PT2H
+SUMMARY:New Durham Agenda PDF
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/832/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/832/PDF/get_agenda_document_link\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:e87dfc5fe1e74e90cd60@granite-docket
 DTSTAMP:20261203T115424Z
 DTSTART;TZID=America/New_York:20261216T163000

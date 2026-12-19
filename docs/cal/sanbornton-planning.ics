@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fc1c43782cd50fdbe981@granite-docket
-DTSTAMP:20261109T102601Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Sanbornton Planning board
-LOCATION:Sanbornton\, NH
-URL:https://www.sanborntonnh.org/DocumentCenter/View/1526/Eversource_Sanbor
- nton-Scenic-Road-request-letter_Perkins
-DESCRIPTION:Other: Eversource Tree cutting-Perkins Road\nhttps://www.sanbor
- ntonnh.org/DocumentCenter/View/1526/Eversource_Sanbornton-Scenic-Road-requ
- est-letter_Perkins\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:81d59d12c7ff5006026a@granite-docket
 DTSTAMP:20261109T102541Z
 DTSTART;TZID=America/New_York:20261105T190000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:64ef3089ab0a885ec705@granite-docket
-DTSTAMP:20261109T101717Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Hampton Falls Select board / council
-LOCATION:Hampton Falls\, NH
-URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Minutes/_10192026-18
- 5
-DESCRIPTION:Minutes: Recreation Commission Minutes Oct 19\, 2026 Recreation
-  Commission Agenda\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Min
- utes/_10192026-185\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:477ac517f1e6e3a74dde@granite-docket
 DTSTAMP:20261103T114042Z
 DTSTART;TZID=America/New_York:20261028T080000
@@ -129,6 +114,19 @@ URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12162026-204
 DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 Board of Select
  men Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12
  162026-204\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f8d015d2aabc78f48c@granite-docket
+DTSTAMP:20261219T114749Z
+DTSTART;TZID=America/New_York:20261221T080000
+DURATION:PT2H
+SUMMARY:Hampton Falls Select board / council
+LOCATION:Hampton Falls\, NH
+URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12212026-209
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 21\, 2026 Board of Select
+ men Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_12
+ 212026-209\n\nFrom the town's posted records via Granite Docket. Check the
   town's site for changes.
 END:VEVENT
 END:VCALENDAR

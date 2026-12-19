@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7e9731a109c2e9bb41bb@granite-docket
-DTSTAMP:20261103T094133Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-466
-DESCRIPTION:Agenda: BOS Meeting Agenda and Packet\nhttps://www.amherstnh.go
- v/AgendaCenter/ViewFile/Agenda/_10192026-466\n\nAgenda: Ways & Means Agend
- a\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-464\n\
- nAgenda: BOS Meeting Agenda and Packet\nhttps://www.amherstnh.gov/AgendaCe
- nter/ViewFile/ArchivedAgenda/_10192026-208\n\nMinutes: Oct 19\, 2026 — A
- mended Oct 30\, 2026 9:02 AM BOS Meeting Agenda and Packet\nhttps://www.am
- herstnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-466\n\nMinutes: Oct 19
- \, 2026 — Amended Oct 21\, 2026 8:38 AM Ways & Means Agenda\nhttps://www
- .amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-464\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:44f80ff9ae157206933d@granite-docket
 DTSTAMP:20261103T094002Z
 DTSTART;TZID=America/New_York:20261022T183000
@@ -305,14 +286,16 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5486aaef3c86766c906a@granite-docket
-DTSTAMP:20261211T103048Z
+DTSTAMP:20261219T103046Z
 DTSTART;TZID=America/New_York:20261221T180000
 DURATION:PT2H
 SUMMARY:Amherst Select board / council
 LOCATION:Amherst\, NH
 URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-501
 DESCRIPTION:Agenda: Ways and Means Meeting Agenda\nhttps://www.amherstnh.go
- v/AgendaCenter/ViewFile/Agenda/_12212026-501\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12212026-501\n\nAgenda: Board of Selectmen
+  Meeting Agenda and Packet\nhttps://www.amherstnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_12212026-505\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

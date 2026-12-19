@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b8e047249a4d1961eb3@granite-docket
-DTSTAMP:20261207T080259Z
-DTSTART;TZID=America/New_York:20261019T173000
-DURATION:PT2H
-SUMMARY:Webster Select board / council
-LOCATION:Webster\, NH
-URL:https://webster-nh.gov/Documents/Boards/Select Board Office/2026/Agenda
- s/SB AGENDA 101926.pdf?t=202610160959410
-DESCRIPTION:Agenda: Select Board Agenda 10/19/26 document seq 0.00\nhttps:/
- /webster-nh.gov/Documents/Boards/Select Board Office/2026/Agendas/SB AGEND
- A 101926.pdf?t=202610160959410\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a65a08c38c0863f61a26@granite-docket
 DTSTAMP:20261214T101300Z
 DTSTART;VALUE=DATE:20261103

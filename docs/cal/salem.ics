@@ -27,41 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6557ea6834c8d49e0a44@granite-docket
-DTSTAMP:20261123T082742Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-1820
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_10192026-1820\n\nAgenda: Town Council Meeting Mate
- rials\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-1823\n\n
- Notice: here. · The Salem Town Council will hold a public hearing pursuan
- t to NH RSA 31:95(b) on Monday\, Oct\nhttps://salemnh.gov/DocumentCenter/V
- iew/7453/Police---NH-Office-of-Highway-Safety--October-19-2026---21200\n\n
- Minutes: Oct 19\, 2026 Town Council Meeting Agenda\nhttps://salemnh.gov/Ag
- endaCenter/ViewFile/Minutes/_10192026-1820\n\nMinutes: Oct 19\, 2026 Town 
- Council Meeting Materials\nhttps://salemnh.gov/AgendaCenter/ViewFile/Archi
- vedMinutes/_10192026-2740\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:de700edd80780dec744e@granite-docket
-DTSTAMP:20261103T152108Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5172
-DESCRIPTION:Agenda: Salem Fire Station 3 NHDES Minimum Impact EXP Applicati
- on Package.pdf\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fi
- leID=5172\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4fec22f83e94ceecaced@granite-docket
 DTSTAMP:20261103T152110Z
 DTSTART;VALUE=DATE:20261020

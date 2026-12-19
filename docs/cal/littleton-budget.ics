@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5336c4d5f8c5c30e7509@granite-docket
-DTSTAMP:20261130T024642Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Littleton Budget / CIP
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_10192026-
- 221?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.townoflittleton.org/AgendaCenter/Vi
- ewFile/Agenda/_10192026-221?packet=true\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0b62bf33e30b2f10fce2@granite-docket
 DTSTAMP:20261103T103051Z
 DTSTART;TZID=America/New_York:20261022T190000

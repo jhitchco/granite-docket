@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:715fff42f9e237e0c157@granite-docket
-DTSTAMP:20261116T070956Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Derry Conservation commission
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_10192026-375
-DESCRIPTION:Agenda: Conservation Commission Regular Meeting\nhttps://www.de
- rrynh.gov/AgendaCenter/ViewFile/Agenda/_10192026-375\n\nAgenda: Conservati
- on Commission Site Walk\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Age
- nda/_10192026-378\n\nMinutes: Oct 19\, 2026 Conservation Commission Regula
- r Meeting\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Minutes/_10192026
- -375\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6a89792877d20e58cff0@granite-docket
 DTSTAMP:20261103T092617Z
 DTSTART;TZID=America/New_York:20261026T150000
@@ -173,6 +157,18 @@ LOCATION:Derry\, NH
 URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12142026-401
 DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
  /www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_12142026-401\n\nFrom the to
+ wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:09fecc51311834f8fa69@granite-docket
+DTSTAMP:20261219T103137Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Derry Conservation commission
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01042027-406
+DESCRIPTION:Agenda: Conservation Commission Regular Meeting Agenda\nhttps:/
+ /www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01042027-406\n\nFrom the to
  wn's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

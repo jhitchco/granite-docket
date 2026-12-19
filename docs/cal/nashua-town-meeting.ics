@@ -61,7 +61,7 @@ DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-02 BoFC 1202202
 END:VEVENT
 BEGIN:VEVENT
 UID:ca41a16ba519748b4fdb@granite-docket
-DTSTAMP:20261211T115454Z
+DTSTAMP:20261219T115724Z
 DTSTART;TZID=America/New_York:20261216T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Town meeting / warrant
@@ -73,8 +73,11 @@ DESCRIPTION:Agenda: Board of Fire Commission Agenda 2026-12-16 BoFC 1216202
  GetMeetingFileStream(fileId=15262\,plainText=false)\n\nNotice: Board of Fi
  re Commission Notice 2026-12-16 BoFC 12162026 Notice of Special Meeting\nh
  ttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId
- =15261\,plainText=false)\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ =15261\,plainText=false)\n\nMinutes: Board of Fire Commission Minutes 2026
+ -12-16 BoFC 12162026 Minutes of Special Meeting\nhttps://nashuanh.api.civi
+ cclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15326\,plainText=false)
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

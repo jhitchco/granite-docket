@@ -130,7 +130,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:9ca0e81f6c454ea6a713@granite-docket
-DTSTAMP:20261130T083235Z
+DTSTAMP:20261219T115804Z
 DTSTART;TZID=America/New_York:20261120T120000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Budget / CIP
@@ -142,9 +142,11 @@ DESCRIPTION:Notice: Boards & Committees Notice 2026-11-20 Pennichuck Corpor
  clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14986\,plainText=false)\
  n\nMinutes: Board of Public Works Retirement System Trustees Minutes 2026-
  11-20 Board of Public Works Trustees R\nhttps://nashuanh.api.civicclerk.co
- m/v1/Meetings/GetMeetingFileStream(fileId=15125\,plainText=false)\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
+ m/v1/Meetings/GetMeetingFileStream(fileId=15125\,plainText=false)\n\nMinut
+ es: Board of Public Works Retirement System Trustees Minutes 2026-11-20 Bo
+ ard of Public Works Trustees R\nhttps://nashuanh.api.civicclerk.com/v1/Mee
+ tings/GetMeetingFileStream(fileId=15329\,plainText=false)\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -226,16 +228,23 @@ DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-16 12. 16. 2026 Capi
 END:VEVENT
 BEGIN:VEVENT
 UID:46fb4183604db91adc03@granite-docket
-DTSTAMP:20261216T115735Z
+DTSTAMP:20261219T115634Z
 DTSTART;TZID=America/New_York:20261222T110000
 DURATION:PT2H
-SUMMARY:Nashua Budget / CIP
+SUMMARY:Public hearing: Nashua Budget / CIP
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15288,plainText=false)
 DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-22 NAC QR subcom mtg
   122226 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeting
- FileStream(fileId=15288\,plainText=false)\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+ FileStream(fileId=15288\,plainText=false)\n\nAgenda: Budget Review Committ
+ ee Agenda 2026-12-22 Budget Review Committee - 12/22/26 agenda\nhttps://na
+ shuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15311\,p
+ lainText=false)\n\nNotice: Budget Review Committee Notice 2026-12-22 Budge
+ t Review Committee - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/
+ v1/Meetings/GetMeetingFileStream(fileId=15323\,plainText=false)\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

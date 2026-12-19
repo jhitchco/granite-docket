@@ -26,31 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d45c050af87f960e8961@granite-docket
-DTSTAMP:20261214T100734Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026
- -213
-DESCRIPTION:Agenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCe
- nter/ViewFile/ArchivedAgenda/_10192026-213\n\nAgenda: Town Council Meeting
- \nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-
- 212\n\nAgenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/ArchivedAgenda/_10192026-211\n\nAgenda: Town Council Meeting\nht
- tps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-261\
- n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Archived
- Agenda/_10192026-213?packet=true\n\nAgenda: Packet\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-212?packet=true\n\nAgend
- a: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
- 10192026-211?packet=true\n\nMinutes: Oct 19\, 2026 Town Council Meeting\nh
- ttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-416\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:973414468ba8f60bdbcd@granite-docket
 DTSTAMP:20261103T092255Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -288,6 +263,19 @@ DESCRIPTION:Agenda: Land Stewardship Subcommittee Meeting\nhttps://www.durh
  ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:c598703baf69575f0947@granite-docket
+DTSTAMP:20261219T103052Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:Durham Select board / council
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_12162026-456
+DESCRIPTION:Minutes: Dec 16\, 2026 IWMAC Meeting\nhttps://www.durhamnh.gov/
+ AgendaCenter/ViewFile/Minutes/_12162026-456\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7f254851809250279f2a@granite-docket
 DTSTAMP:20261218T104717Z
 DTSTART;TZID=America/New_York:20261221T190000
@@ -312,15 +300,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c5fb4cce4d75019fdfdd@granite-docket
-DTSTAMP:20261218T103133Z
+DTSTAMP:20261219T103101Z
 DTSTART;TZID=America/New_York:20261222T083000
 DURATION:PT2H
 SUMMARY:Durham Select board / council
 LOCATION:Durham\, NH
 URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12222026-457
 DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting\nhttps://www.durhamn
- h.gov/AgendaCenter/ViewFile/Agenda/_12222026-457\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
+ h.gov/AgendaCenter/ViewFile/Agenda/_12222026-457\n\nAgenda: Parks & Recrea
+ tion Committee Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12222026-458\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a6872ad1f79503559eaf@granite-docket

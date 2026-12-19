@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:86f30b2719e1eb8b0620@granite-docket
-DTSTAMP:20261103T122159Z
-DTSTART;TZID=America/New_York:20261019T160000
-DURATION:PT2H
-SUMMARY:Franconia Select board / council
-LOCATION:Franconia\, NH
-URL:https://www.franconianh.gov/uploads/1/1/6/8/11680191/october_19_2026_se
- lectmens_agenda.pdf
-DESCRIPTION:Agenda: 10/19/2026\nhttps://www.franconianh.gov/uploads/1/1/6/8
- /11680191/october_19_2026_selectmens_agenda.pdf\n\nMinutes: October 19\, 2
- 026\nhttps://www.franconianh.gov/uploads/1/1/6/8/11680191/october_19_2026_
- selectmen_minutes.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4e20522df6c08aab31a0@granite-docket
 DTSTAMP:20261123T095641Z
 DTSTART;TZID=America/New_York:20261026T160000
@@ -184,6 +169,19 @@ URL:https://www.franconianh.gov/uploads/1/1/6/8/11680191/december_14_2026_s
  electmens_agenda.pdf
 DESCRIPTION:Agenda: 12/14/2026\nhttps://www.franconianh.gov/uploads/1/1/6/8
  /11680191/december_14_2026_selectmens_agenda.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6c7edfec0d8606417f5d@granite-docket
+DTSTAMP:20261219T104658Z
+DTSTART;TZID=America/New_York:20261221T160000
+DURATION:PT2H
+SUMMARY:Franconia Select board / council
+LOCATION:Franconia\, NH
+URL:https://www.franconianh.gov/uploads/1/1/6/8/11680191/december_21_2026_s
+ electmens_agenda.pdf
+DESCRIPTION:Agenda: 12/21/2026\nhttps://www.franconianh.gov/uploads/1/1/6/8
+ /11680191/december_21_2026_selectmens_agenda.pdf\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT

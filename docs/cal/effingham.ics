@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:009ee99a69d1d3802e78@granite-docket
-DTSTAMP:20261103T120544Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Effingham Select board / council
-LOCATION:Effingham\, NH
-URL:https://towncloud.io/go/effingham-nh/agendas/671/minutes/get_agenda_doc
- ument_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/effingham-nh/agen
- das/671/minutes/get_agenda_document_link\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:682faf2460c7d2a9e28e@granite-docket
-DTSTAMP:20261103T120541Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Effingham Budget / CIP
-LOCATION:Effingham\, NH
-URL:https://towncloud.io/go/effingham-nh/agendas/680/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/effingham-nh/agenda
- s/680/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/effingham-nh/agendas/680/pdf_packet/get_agenda_document_link\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:32d33535c0593a1c9d8d@granite-docket
 DTSTAMP:20261103T120540Z
 DTSTART;TZID=America/New_York:20261026T180000

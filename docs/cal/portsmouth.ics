@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:446940e324572794b0fb@granite-docket
-DTSTAMP:20261103T141041Z
-DTSTART;TZID=America/New_York:20261019T130000
-DURATION:PT2H
-SUMMARY:Portsmouth Agenda
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Arts and Cultural Commissio
- n/Arts & Cultural Commission Agenda 10.19.26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Art
- s and Cultural Commission/Arts & Cultural Commission Agenda 10.19.26.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3089c1b3ea039886db2b@granite-docket
 DTSTAMP:20261123T070519Z
 DTSTART;TZID=America/New_York:20261020T190000
@@ -1568,7 +1554,7 @@ DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
 END:VEVENT
 BEGIN:VEVENT
 UID:ff934aa5f7421bbda231@granite-docket
-DTSTAMP:20261218T103200Z
+DTSTAMP:20261219T103159Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
@@ -1579,10 +1565,12 @@ DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
  26/Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026 BOA AS.pdf\n\n
  Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning B
  oard of Adjustment/12-15-2026 Meeting/12-15_12-22-2026 BOA LN.pdf\n\nAgend
- a: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning Boar
- d of Adjustment/12-15-2026 Meeting/12-15-2026_boa_public-comment.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
+ a: Letters of Decision with Findings of Fact\nhttps://files.portsmouthnh.g
+ ov/agendas/2026/Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026_L
+ OD_FOF_Combined.pdf\n\nAgenda: Public Comment\nhttps://files.portsmouthnh.
+ gov/agendas/2026/Zoning Board of Adjustment/12-15-2026 Meeting/12-15-2026_
+ boa_public-comment.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1e611afea06246945290@granite-docket
@@ -1667,18 +1655,38 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sus
  n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2168e25a0ba3500b29da@granite-docket
+DTSTAMP:20261219T103029Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Select board / council
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2026/City%20Council/City%20Counc
+ il%20Regular%20Meeting%20-%20December%2021%2C%202026%20-%20Agenda.pdf
+DESCRIPTION:Agenda: 12-21-2026 - AGENDA - City Council\nhttps://files.ports
+ mouthnh.gov/agendas/2026/City%20Council/City%20Council%20Regular%20Meeting
+ %20-%20December%2021%2C%202026%20-%20Agenda.pdf\n\nAgenda: Agenda and Pack
+ et\nhttps://files.portsmouthnh.gov/agendas/2026/City%20Council/City%20Coun
+ cil%20Regular%20Meeting%20-%20December%2021%2C%202026%20-%20Agenda%20Packe
+ t.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:4996d65ba437c7b06e7f@granite-docket
-DTSTAMP:20261210T103136Z
+DTSTAMP:20261219T103033Z
 DTSTART;TZID=America/New_York:20261222T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
 LOCATION:Portsmouth\, NH
 URL:https://files.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/
- 12-22-2026 Meeting/12-15_12-22-2026 BOA LN_combined.pdf
-DESCRIPTION:Agenda: Legal Notice - Updated\nhttps://files.portsmouthnh.gov/
- agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-202
- 6 BOA LN_combined.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
+ 12-22-2026 Meeting/12-22-2026_boa_public-comment.pdf
+DESCRIPTION:Agenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/
+ 2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-22-2026_boa_public-c
+ omment.pdf\n\nAgenda: Legal Notice - Updated\nhttps://files.portsmouthnh.g
+ ov/agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-
+ 2026 BOA LN_combined.pdf\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0e0f7b955693e197121f@granite-docket

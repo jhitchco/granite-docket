@@ -27,46 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:25da1c1698b1dd34bc84@granite-docket
-DTSTAMP:20261103T110649Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Boscawen Budget / CIP
-LOCATION:Boscawen\, NH
-URL:https://boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10192026-346
-DESCRIPTION:Agenda: Old Home Day Committee (PDF)\nhttps://boscawennh.gov/Ag
- endaCenter/ViewFile/Agenda/_10192026-346\n\nMinutes: Oct 19\, 2026 Old Hom
- e Day Committee (PDF)\nhttps://boscawennh.gov/AgendaCenter/ViewFile/Minute
- s/_10192026-346\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5d71f0fdc2ffc04119a2@granite-docket
-DTSTAMP:20261103T114255Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Boscawen Oct 19\, 2026 Old Home Day Committee (PDF)
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10192026-346
-DESCRIPTION:Minutes: Oct 19\, 2026 Old Home Day Committee (PDF)\nhttps://ww
- w.boscawennh.gov/AgendaCenter/ViewFile/Minutes/_10192026-346\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:94b06598be73fae66ce1@granite-docket
-DTSTAMP:20261103T114255Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Boscawen Old Home Day Committee (PDF)
-LOCATION:Boscawen\, NH
-URL:https://www.boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10192026-346
-DESCRIPTION:Agenda: Old Home Day Committee (PDF)\nhttps://www.boscawennh.go
- v/AgendaCenter/ViewFile/Agenda/_10192026-346\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:38bc349a0f9e2e24a2e3@granite-docket
 DTSTAMP:20261109T102057Z
 DTSTART;TZID=America/New_York:20261021T180000

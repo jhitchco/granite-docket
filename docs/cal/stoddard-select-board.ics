@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6993dc3237cc22f3d24e@granite-docket
-DTSTAMP:20261103T131431Z
-DTSTART;TZID=America/New_York:20261019T200000
-DURATION:PT2H
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10192026-357
-DESCRIPTION:Agenda: BOT regular meeting\nhttps://stoddardnh.org/AgendaCente
- r/ViewFile/Agenda/_10192026-357\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3f812ae24727d79ed791@granite-docket
 DTSTAMP:20261103T131456Z
 DTSTART;VALUE=DATE:20261023

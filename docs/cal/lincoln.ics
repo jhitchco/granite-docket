@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3713377c16fd06af108f@granite-docket
-DTSTAMP:20261103T121736Z
-DTSTART;TZID=America/New_York:20261019T173000
-DURATION:PT2H
-SUMMARY:Lincoln Select board / council
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-21
- 6
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/ArchivedAgenda/_10192026-216\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e0cd41c52db32e69302f@granite-docket
-DTSTAMP:20261103T120912Z
-DTSTART;TZID=America/New_York:20261019T173000
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-239
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/Agenda/_10192026-239\n\nMinutes: Oct 19\, 2026 Select Board Mee
- ting\nhttps://lincolnnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-239\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b42610daa5171da178e2@granite-docket
 DTSTAMP:20261103T120952Z
 DTSTART;TZID=America/New_York:20261021T180000

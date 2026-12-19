@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b111f63fd5a0c8c22ac7@granite-docket
-DTSTAMP:20261109T105745Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Rumney Select board / council
-LOCATION:Rumney\, NH
-URL:https://www.rumneynh.org/AgendaCenter/ViewFile/Agenda/_10192026-112
-DESCRIPTION:Agenda: PDF\nhttps://www.rumneynh.org/AgendaCenter/ViewFile/Age
- nda/_10192026-112\n\nAgenda: Packet\nhttps://www.rumneynh.org/AgendaCenter
- /ViewFile/Agenda/_10192026-112?packet=true\n\nMinutes: Oct 19\, 2026 Board
-  of Selectmen Meeting Minutes\nhttps://www.rumneynh.org/AgendaCenter/ViewF
- ile/Minutes/_10192026-112\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:22cce16cb7d2d604bac8@granite-docket
 DTSTAMP:20261123T095431Z
 DTSTART;VALUE=DATE:20261102

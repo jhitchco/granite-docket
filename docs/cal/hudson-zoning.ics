@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c3de5eb65fa4cf66bd4a@granite-docket
-DTSTAMP:20261103T093545Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Hudson Zoning / ZBA
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-368
-DESCRIPTION:Agenda: Planning & Zoning Workshop\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10192026-368\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1976a55da5d177fab833@granite-docket
 DTSTAMP:20261214T104130Z
 DTSTART;TZID=America/New_York:20261022T190000
@@ -62,11 +50,11 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:20894538b6d28c1dce66@granite-docket
-DTSTAMP:20261202T105737Z
+DTSTAMP:20261219T110320Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 TRANSP:TRANSPARENT
-SUMMARY:Hudson Zoning / ZBA
+SUMMARY:Public hearing: Hudson Zoning / ZBA
 LOCATION:Hudson\, NH
 URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-403
 DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
@@ -75,13 +63,15 @@ DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
  6\n\nAgenda: Zoning Boad of Adjustment Agenda and Packet\nhttps://www.huds
  onnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-495\n\nAgenda: Zon
  ing Boad of Adjustment Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaC
- enter/ViewFile/ArchivedAgenda/_12102026-494\n\nAgenda: Packet\nhttps://www
- .hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12102026-403?packet=true\n\nAg
- enda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_12102026-496?packet=true\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/ArchivedAgenda/_12102026-495?packet=true\n\nAgenda: Pa
- cket\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102
- 026-494?packet=true\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ enter/ViewFile/ArchivedAgenda/_12102026-494\n\nAgenda: Zoning Boad of Adju
+ stment Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
+ rchivedAgenda/_12102026-555\n\nAgenda: Zoning Boad of Adjustment Agenda an
+ d Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 2102026-554\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewF
+ ile/Agenda/_12102026-403?packet=true\n\nAgenda: Packet\nhttps://www.hudson
+ nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12102026-496?packet=true\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

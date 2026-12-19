@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9a7ed01ee3670fe21f87@granite-docket
-DTSTAMP:20261103T112044Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Haverhill Select board / council
-LOCATION:Haverhill\, NH
-URL:https://www.haverhill-nh.com/vertical/sites/%7B7B636F77-2058-47A7-A817-
- 81AAD9EE8E62%7D/uploads/BP-70C55_20261019_102700.pdf
-DESCRIPTION:Notice: Public Hearing 10/26/2026\nhttps://www.haverhill-nh.com
- /vertical/sites/%7B7B636F77-2058-47A7-A817-81AAD9EE8E62%7D/uploads/BP-70C5
- 5_20261019_102700.pdf\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ad4389a12f5c53ffecab@granite-docket
 DTSTAMP:20261123T090055Z
 DTSTART;TZID=America/New_York:20261026T180000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:261fd4325dcd143d0830@granite-docket
-DTSTAMP:20261103T120304Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Newfields Conservation commission
-LOCATION:Newfields\, NH
-URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-206
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 19\, 2026 Conservati
- on Commission Agenda 10-19-2026\nhttps://www.newfieldsnh.gov/AgendaCenter/
- ViewFile/Agenda/_10192026-206\n\nMinutes: Conservation Commission Minutes 
- Oct 19\, 2026 Conservation Commission Agenda 10-19-2026\nhttps://www.newfi
- eldsnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-206\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d7636747e348dd9f2a24@granite-docket
 DTSTAMP:20261109T103633Z
 DTSTART;VALUE=DATE:20261109
@@ -69,7 +54,7 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 16\, 2026 Conservati
 END:VEVENT
 BEGIN:VEVENT
 UID:e22ac37429ef07e44112@granite-docket
-DTSTAMP:20261205T112725Z
+DTSTAMP:20261219T115603Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Newfields Conservation commission
@@ -77,7 +62,9 @@ LOCATION:Newfields\, NH
 URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-232
 DESCRIPTION:Agenda: Conservation Commission Agenda Dec 14\, 2026 Conservati
  on Commission Agenda 12.14.2026\nhttps://www.newfieldsnh.gov/AgendaCenter/
- ViewFile/Agenda/_12142026-232\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
+ ViewFile/Agenda/_12142026-232\n\nMinutes: Conservation Commission Minutes 
+ Dec 14\, 2026 Conservation Commission Agenda 12.14.2026\nhttps://www.newfi
+ eldsnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-232\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

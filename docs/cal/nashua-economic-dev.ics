@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e335ad054b3ce7466a7f@granite-docket
-DTSTAMP:20261130T085816Z
-DTSTART;TZID=America/New_York:20261019T120000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Economic development
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14806,plainText=false)
-DESCRIPTION:Agenda: Economic Development Agenda 2026-10-19 RLF 101926 Agend
- a\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14806\,plainText=false)\n\nNotice: Economic Development Notice 2026-1
- 0-19 RLF 101926 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
- tMeetingFileStream(fileId=14797\,plainText=false)\n\nMinutes: Economic Dev
- elopment Minutes 2026-10-19 RLF 101926 Minutes\nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14834\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4c25e23a56c404b8c3f3@granite-docket
 DTSTAMP:20261130T083926Z
 DTSTART;TZID=America/New_York:20261116T120000

@@ -27,16 +27,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:f5a1e01ec04d1f8e2611@granite-docket
-DTSTAMP:20261208T103043Z
+DTSTAMP:20261219T103105Z
 DTSTART;TZID=America/New_York:20261209T190000
 DURATION:PT2H
 SUMMARY:Amherst Conservation commission
 LOCATION:Amherst\, NH
 URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499
 DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
- nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+ nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-499\n\nM
+ inutes: Dec 9\, 2026 Amherst Conservation Commission Regular Meeting Agend
+ a\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_12092026-499\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bdea72675cbf0dc07575@granite-docket
+DTSTAMP:20261219T103056Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Amherst Conservation commission
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_12232026-503
+DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda 
+ CANCELLED\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_1223202
+ 6-503\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:49abf25fbda05664feec@granite-docket

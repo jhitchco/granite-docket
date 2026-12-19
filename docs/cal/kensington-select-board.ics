@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:497abf40924a820b057e@granite-docket
-DTSTAMP:20261103T115856Z
-DTSTART;TZID=America/New_York:20261019T183000
-DURATION:PT2H
-SUMMARY:Kensington Select board / council
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-324
-DESCRIPTION:Agenda: BOARD OF SELECTMEN MEETING\nhttps://kensingtonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10192026-324\n\nMinutes: Oct 19\, 2026 BOARD O
- F SELECTMEN MEETING\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Minute
- s/_10192026-324\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7238eb74fdf47cfa000d@granite-docket
 DTSTAMP:20261103T120018Z
 DTSTART;TZID=America/New_York:20261022T163000
@@ -320,6 +306,19 @@ DESCRIPTION:Agenda: PDF\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Age
  nda/_12142026-342\n\nAgenda: Packet\nhttps://kensingtonnh.gov/AgendaCenter
  /ViewFile/Agenda/_12142026-342?packet=true\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1016bc47b6427a856e15@granite-docket
+DTSTAMP:20261219T115551Z
+DTSTART;TZID=America/New_York:20261221T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-348
+DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://kensingtonnh.gov/Age
+ ndaCenter/ViewFile/Agenda/_12212026-348\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:be3fb52f2cfa53788d6f@granite-docket

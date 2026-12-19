@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:55c9b3dc794f3de22f0a@granite-docket
-DTSTAMP:20261130T085726Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14809,plainText=false)
-DESCRIPTION:Agenda: Human Affairs Committee Agenda 2026-10-19 Human Affairs
-  Committee - 10/19/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=14809\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a0efb563d0a65a0c6623@granite-docket
 DTSTAMP:20261130T085717Z
 DTSTART;TZID=America/New_York:20261020T093000
@@ -348,18 +334,25 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b730e9b969a91f26e2f7@granite-docket
-DTSTAMP:20261212T115255Z
-DTSTART;TZID=America/New_York:20261222T190000
+DTSTAMP:20261219T115644Z
+DTSTART;TZID=America/New_York:20261222T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
 LOCATION:Nashua\, NH
 URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15271,plainText=false)
-DESCRIPTION:Notice: Board of Aldermen Notice 2026-12-22 Special Board of Al
- dermen - Public Hearing R-26-082 -12/22/26 No\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15271\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ leId=15327,plainText=false)
+DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
+  12/22/26 agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeeti
+ ngFileStream(fileId=15327\,plainText=false)\n\nAgenda: Board of Aldermen A
+ genda 2026-12-22 Special Board of Aldermen - Public Hearing R-26-082 12-22
+ -26\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=15309\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12
+ -22 Special Board of Aldermen - Public Hearing R-26-082 -12/22/26 No\nhttp
+ s://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15
+ 271\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12-22 Board
+  of Aldermen - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Mee
+ tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

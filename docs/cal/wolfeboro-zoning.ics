@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11018e24442b2a6c86c3@granite-docket
-DTSTAMP:20261103T103246Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Zoning / ZBA
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10192026-418
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://www.wolfebor
- onh.us/AgendaCenter/ViewFile/Agenda/_10192026-418\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3959f6f943b709660fba@granite-docket
 DTSTAMP:20261116T091600Z
 DTSTART;VALUE=DATE:20261104

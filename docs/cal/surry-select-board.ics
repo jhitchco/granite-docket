@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c261dc6ecc0c1f3c0335@granite-docket
-DTSTAMP:20261123T100046Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Surry Select board / council
-LOCATION:Surry\, NH
-URL:https://surry.nh.gov/wp-content/uploads/2026/10/10192026-Meeting-Agenda
- -PDF.pdf
-DESCRIPTION:Agenda: 10192026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
- ntent/uploads/2026/10/10192026-Meeting-Agenda-PDF.pdf\n\nMinutes: 10192026
-  Meeting Minutes\nhttps://surry.nh.gov/wp-content/uploads/2026/10/10192026
- -Meeting-Minutes.docx\n\nMinutes: 10192026 Meeting minutes\nhttps://surry.
- nh.gov/wp-content/uploads/2026/11/10192026-Meeting-Minutes-1.pdf\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f2356e418c9d19f820ac@granite-docket
 DTSTAMP:20261123T100045Z
 DTSTART;TZID=America/New_York:20261026T190000

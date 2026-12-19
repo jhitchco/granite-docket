@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6e1f805418eb27a1a7de@granite-docket
-DTSTAMP:20261103T115850Z
-DTSTART;TZID=America/New_York:20261019T173000
-DURATION:PT2H
-SUMMARY:Ashland Planning board
-LOCATION:Ashland\, NH
-URL:https://towncloud.io/go/ashland-nh/agendas/324/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
- 324/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/ashland-nh/agendas/324/pdf_packet/get_agenda_document_link\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
-UID:ea703e1ab20212057eae@granite-docket
-DTSTAMP:20261109T102444Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Ashland Select board / council
-LOCATION:Ashland\, NH
-URL:https://towncloud.io/go/ashland-nh/agendas/324/minutes/get_agenda_docum
- ent_link
-DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/ashland-nh/agenda
- s/324/minutes/get_agenda_document_link\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6f8dff53735a6b1d7fd1@granite-docket
 DTSTAMP:20261103T115849Z
 DTSTART;TZID=America/New_York:20261029T173000

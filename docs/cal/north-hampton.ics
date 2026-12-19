@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4cd0bfcf4afe83efb487@granite-docket
-DTSTAMP:20261123T084345Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:North Hampton Budget / CIP
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-
- 526
-DESCRIPTION:Agenda: PDF\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
- ile/Agenda/_10192026-526\n\nAgenda: Packet\nhttps://www.northhampton-nh.go
- v/AgendaCenter/ViewFile/Agenda/_10192026-526?packet=true\n\nMinutes: Oct 1
- 9\, 2026 Budget Committee Meeting\nhttps://www.northhampton-nh.gov/AgendaC
- enter/ViewFile/Minutes/_10192026-526\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2128d6c0a7148954289a@granite-docket
 DTSTAMP:20261109T091539Z
 DTSTART;TZID=America/New_York:20261020T173000

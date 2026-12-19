@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ef7a3ae5b6ce55634ad2@granite-docket
-DTSTAMP:20261130T070006Z
-DTSTART;TZID=America/New_York:20261019T163000
-DURATION:PT2H
-SUMMARY:Keene Conservation commission
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/Agenda-Packet_2026_10.pd
- f
-DESCRIPTION:Agenda: Conservation Commission Agendas for October 19\, 2026\n
- https://keenenh.gov/wp-content/uploads/2026/10/Agenda-Packet_2026_10.pdf\n
- \nMinutes: Conservation Commission Minutes for October 19\, 2026\nhttps://
- keenenh.gov/wp-content/uploads/2026/11/2026_10_19_CONS_Minutes_Adopted.pdf
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4eee8c7e5288d766e48d@granite-docket
 DTSTAMP:20261116T070927Z
 DTSTART;TZID=America/New_York:20261021T180000
@@ -656,7 +640,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a04e2edaa548675c0324@granite-docket
-DTSTAMP:20261205T103021Z
+DTSTAMP:20261219T103010Z
 DTSTART;TZID=America/New_York:20261203T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Keene Select board / council
@@ -667,8 +651,10 @@ DESCRIPTION:Agenda: City Council Agendas for December 3\, 2026\nhttps://kee
  nenh.gov/wp-content/uploads/2026/12/2026_12_03_City_Council_Agenda_optimiz
  ed.pdf\n\nAgenda: City Council Actions for December 3\, 2026\nhttps://keen
  enh.gov/wp-content/uploads/2026/12/2026_12_03_City-Council-Referral-Packet
- -with-Signature-line_optimized.pdf\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
+ -with-Signature-line_optimized.pdf\n\nMinutes: City Council Minutes for De
+ cember 3\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/12/2026_12_03
+ _City_Council_Minutes_Adopted.pdf\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -729,7 +715,7 @@ DESCRIPTION:Agenda: Ashuelot River Park Advisory Board Agendas for December
 END:VEVENT
 BEGIN:VEVENT
 UID:82989dad985d931f7878@granite-docket
-DTSTAMP:20261209T103008Z
+DTSTAMP:20261219T103010Z
 DTSTART;TZID=America/New_York:20261209T093000
 DURATION:PT2H
 SUMMARY:Keene Planning board
@@ -739,8 +725,11 @@ DESCRIPTION:Agenda: Bicycle/Pedestrian Path Advisory Committee Agendas for
  December 9\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/12/BPPAC-Ag
  enda_12_9_26.pdf\n\nAgenda: Planning\, Licenses\, and Development Committe
  e Agendas for December 9\, 2026\nhttps://keenenh.gov/wp-content/uploads/20
- 26/12/2026_12_09_PLD_Committee_Agenda_Packet_optimized.pdf\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
+ 26/12/2026_12_09_PLD_Committee_Agenda_Packet_optimized.pdf\n\nMinutes: Pla
+ nning\, Licenses\, and Development Committee Minutes for December 9\, 2026
+ \nhttps://keenenh.gov/wp-content/uploads/2026/12/2026_12_09_PLD_Meeting_Ad
+ opted.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:dca67fc00e05bec4c752@granite-docket
@@ -773,7 +762,7 @@ DESCRIPTION:Agenda: Special Committee for City Manager Recruitment Agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:4aa09216e422ebf0d80f@granite-docket
-DTSTAMP:20261209T103008Z
+DTSTAMP:20261219T103010Z
 DTSTART;TZID=America/New_York:20261210T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Keene Budget / CIP
@@ -782,8 +771,11 @@ URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_10_FOP_Committee
  _Agenda_Packet_optimized.pdf
 DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Agendas 
  for December 10\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/12/202
- 6_12_10_FOP_Committee_Agenda_Packet_optimized.pdf\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ 6_12_10_FOP_Committee_Agenda_Packet_optimized.pdf\n\nMinutes: Finance\, Or
+ ganization and Personnel Committee Minutes for December 10\, 2026\nhttps:/
+ /keenenh.gov/wp-content/uploads/2026/12/2026_12_10_FOP_Minutes_Adopted.pdf
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -892,7 +884,7 @@ DESCRIPTION:Agenda: Trustees Of Trust Funds And Cemetery Trustees Agendas f
 END:VEVENT
 BEGIN:VEVENT
 UID:19fedddb2481930fe46e@granite-docket
-DTSTAMP:20261217T103010Z
+DTSTAMP:20261219T103021Z
 DTSTART;TZID=America/New_York:20261217T190000
 DURATION:PT2H
 SUMMARY:Keene Select board / council
@@ -901,8 +893,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_17_City_Council_
  Agenda_optimized.pdf
 DESCRIPTION:Agenda: City Council Agendas for December 17\, 2026\nhttps://ke
  enenh.gov/wp-content/uploads/2026/12/2026_12_17_City_Council_Agenda_optimi
- zed.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+ zed.pdf\n\nAgenda: City Council Actions for December 17\, 2026\nhttps://ke
+ enenh.gov/wp-content/uploads/2026/12/2026_12_17_City-Council-Referral-Pack
+ et-with-Signature-line_optimized.pdf\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d7286f04ede2df5fbb6f@granite-docket
@@ -935,7 +929,7 @@ DESCRIPTION:Agenda: Planning Board Agendas for December 21\, 2026\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:fc03ecd05825ba798889@granite-docket
-DTSTAMP:20261218T103009Z
+DTSTAMP:20261219T103010Z
 DTSTART;TZID=America/New_York:20261221T163000
 DURATION:PT2H
 SUMMARY:Keene Energy committee
@@ -944,8 +938,10 @@ URL:https://keenenh.gov/wp-content/uploads/2026/12/Agenda-Packet_12-21-26.p
  df
 DESCRIPTION:Agenda: Energy and Climate Committee Agendas for December 21\, 
  2026\nhttps://keenenh.gov/wp-content/uploads/2026/12/Agenda-Packet_12-21-2
- 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 6.pdf\n\nAgenda: Energy and Climate Committee Revised Agendas for December
+  21\, 2026 - Revised\nhttps://keenenh.gov/wp-content/uploads/2026/12/Agend
+ a-Packet_12-21-26_AMENDED.pdf\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:211cc33287c7303e383f@granite-docket

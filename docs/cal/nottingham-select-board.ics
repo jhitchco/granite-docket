@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:10ff8b9f96bb71c427ce@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nottingham Select board / council
-LOCATION:Nottingham\, NH
-URL:inbox://Nottingham/Select-Board__2026-10-19__Select-Board-Meeting-Minut
- es-10-19-2026__5.pdf
-DESCRIPTION:Minutes: Select-Board__2026-10-19__Select-Board-Meeting-Minutes
- -10-19-2026__5\ninbox://Nottingham/Select-Board__2026-10-19__Select-Board-
- Meeting-Minutes-10-19-2026__5.pdf\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:820fc484347ae8777587@granite-docket
 DTSTAMP:20261130T214320Z
 DTSTART;VALUE=DATE:20261026

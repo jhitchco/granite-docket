@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9f09548d6148f66d08be@granite-docket
-DTSTAMP:20261109T075814Z
-DTSTART;TZID=America/New_York:20261019T180000
-DURATION:PT2H
-SUMMARY:Windham Select board / council
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-3064
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://windhamnh.gov/AgendaCente
- r/ViewFile/Agenda/_10192026-3064\n\nMinutes: Oct 19\, 2026 Select Board Me
- eting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/Minutes/_10192026-3064\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b4d51ca3fefd032dd3fd@granite-docket
 DTSTAMP:20261103T140436Z
 DTSTART;VALUE=DATE:20261021

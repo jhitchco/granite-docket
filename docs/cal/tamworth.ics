@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:87da076ba82cf684bfa8@granite-docket
-DTSTAMP:20261130T040724Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Conservation commission
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_101920
- 26-167?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/ArchivedAgenda/_10192026-167?packet=true\n\nMinutes: Conservation Commis
- sion Agenda Oct 19\, 2026 Conservation Commission Meeting - Minutes Draft\
- nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-315\n\n
- Minutes: Conservation Commission Minutes Oct 19\, 2026 Conservation Commis
- sion Meeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/View
- File/Minutes/_10192026-315\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:fd31fa2f855c145144f0@granite-docket
-DTSTAMP:20261103T113333Z
-DTSTART;VALUE=DATE:20261019
-DTEND;VALUE=DATE:20261020
-TRANSP:TRANSPARENT
-SUMMARY:Tamworth Budget / CIP
-LOCATION:Tamworth\, NH
-URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_10192026-315?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10192026-315?packet=true\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7442db5bbfc1925f9167@granite-docket
 DTSTAMP:20261207T084904Z
 DTSTART;VALUE=DATE:20261027
@@ -341,6 +308,50 @@ DESCRIPTION:Agenda: Planning Board Agenda Nov 18\, 2026 Planning Board Meet
  wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:3224ec18e058d7db1c5e@granite-docket
+DTSTAMP:20261219T115631Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Packet
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-331?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Agenda/_11232026-331?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:636bd5e5dfedab2f8162@granite-docket
+DTSTAMP:20261219T115511Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Sewer Commission Minutes Nov 23\, 2026 Sewer Commission Me
+ eting - Minut
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Minutes/_11232026-331
+DESCRIPTION:Minutes: Sewer Commission Minutes Nov 23\, 2026 Sewer Commissio
+ n Meeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFil
+ e/Minutes/_11232026-331\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:764a95d8d613651d3fb3@granite-docket
+DTSTAMP:20261219T115521Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Tamworth Sewer Commission Agenda Nov 23\, 2026 Sewer Commission Mee
+ ting - Minute
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-331
+DESCRIPTION:Minutes: Sewer Commission Agenda Nov 23\, 2026 Sewer Commission
+  Meeting - Minutes Draft\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile
+ /Agenda/_11232026-331\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b557409254230ab76b77@granite-docket
 DTSTAMP:20261211T115223Z
 DTSTART;TZID=America/New_York:20261124T163000
@@ -400,5 +411,31 @@ DESCRIPTION:Warrant: Petition Warrant Article: 2027 Funding Request General
   Assistance Application\nhttps://www.tamworthnh.gov/DocumentCenter/View/39
  91\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:68ba8690fca1978d1d61@granite-docket
+DTSTAMP:20261219T115451Z
+DTSTART;TZID=America/New_York:20261216T173000
+DURATION:PT2H
+SUMMARY:Tamworth Planning board
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-333
+DESCRIPTION:Agenda: Planning Board Agenda Dec 16\, 2026 Planning Board Meet
+ ing Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_12162
+ 026-333\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:472c3bc86e996acefad7@granite-docket
+DTSTAMP:20261219T115501Z
+DTSTART;TZID=America/New_York:20261221T160000
+DURATION:PT2H
+SUMMARY:Tamworth Select board / council
+LOCATION:Tamworth\, NH
+URL:https://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-332
+DESCRIPTION:Agenda: Select Board Agenda Dec 21\, 2026 Select Board Meeting 
+ Agenda\nhttps://www.tamworthnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-
+ 332\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 END:VCALENDAR

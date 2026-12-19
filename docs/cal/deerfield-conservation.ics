@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:57b44fc35cdcd990fa6c@granite-docket
-DTSTAMP:20261116T090414Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Deerfield Conservation commission
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10192026-
- 190
-DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://deerfieldnh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10192026-190\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7ff82568d0f0ae0dcd94@granite-docket
 DTSTAMP:20261116T090354Z
 DTSTART;VALUE=DATE:20261029

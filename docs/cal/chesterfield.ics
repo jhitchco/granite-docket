@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7dfa513a6e0fa0d4b0da@granite-docket
-DTSTAMP:20261109T101941Z
-DTSTART;TZID=America/New_York:20261019T190000
-DURATION:PT2H
-SUMMARY:Chesterfield Planning board
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-668
-DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
- ld.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-668\n\nMinutes: Oct 19\, 
- 2026 Planning Board Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/Agen
- daCenter/ViewFile/Minutes/_10192026-668\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e435d7bbebb7ce3721bb@granite-docket
-DTSTAMP:20261103T113640Z
-DTSTART;TZID=America/New_York:20261019T163000
-DURATION:PT2H
-SUMMARY:Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10192026-663
-DESCRIPTION:Agenda: Chesterfield Fire & Rescue Precinct Commissioners Agend
- a (PDF)\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_1019202
- 6-663\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:66b955dbe51d43f35a59@granite-docket
 DTSTAMP:20261130T035624Z
 DTSTART;TZID=America/New_York:20261020T190000

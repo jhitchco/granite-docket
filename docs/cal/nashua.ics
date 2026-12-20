@@ -27,45 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2261e6ce9b3006df98a1@granite-docket
-DTSTAMP:20261130T085656Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Planning board
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14811,plainText=false)
-DESCRIPTION:Agenda: Planning & Economic Development Committee Agenda 2026-1
- 0-20 Planning and Economic Development Commit\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14811\,plainText=false)\n
- \nNotice: Planning & Economic Development Committee Notice 2026-10-20 Plan
- ning and Economic Development Commit\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=14824\,plainText=false)\n\nMinutes
- : Planning & Economic Development Committee Minutes 2026-10-20 Planning an
- d Economic Development - 10/\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=14841\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:a0efb563d0a65a0c6623@granite-docket
-DTSTAMP:20261130T085717Z
-DTSTART;TZID=America/New_York:20261020T093000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14819,plainText=false)
-DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-10-20 Mayor's Opio
- id Task Force-October 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
- s/GetMeetingFileStream(fileId=14819\,plainText=false)\n\nMinutes: Mayor's 
- Opioid Taskforce Minutes 2026-10-20 Mayor's Opioid Task Force-October 2026
- \nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fil
- eId=14901\,plainText=false)\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4b20765f4c57196f520e@granite-docket
 DTSTAMP:20261130T085616Z
 DTSTART;VALUE=DATE:20261021

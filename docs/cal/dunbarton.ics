@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ef407d4f936402b0d03d@granite-docket
-DTSTAMP:20261109T102322Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Dunbarton October 2026
-LOCATION:Dunbarton\, NH
-URL:https://www.dunbartonnh.org/DocumentCenter/View/1542
-DESCRIPTION:Minutes: October 2026\nhttps://www.dunbartonnh.org/DocumentCent
- er/View/1542\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:faec77e72e843580e2d8@granite-docket
 DTSTAMP:20261103T112514Z
 DTSTART;TZID=America/New_York:20261021T190000

@@ -27,31 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0f1ce9cdb06c6e8d1a49@granite-docket
-DTSTAMP:20261103T133136Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett 10/20/2026 document date 10-28-2026 Meeting Minutes
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/102026prm.pdf?t=202610280724010
-DESCRIPTION:Minutes: 10/20/2026 document date 10-28-2026 Meeting Minutes\nh
- ttps://www.hooksett.gov/102026prm.pdf?t=202610280724010\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:358b072b86e183133f56@granite-docket
-DTSTAMP:20261103T133133Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/10202026.pdf?t=202610151004190
-DESCRIPTION:Agenda: 10/20/2026 document date 10-15-2026 Meeting Agenda\nhtt
- ps://www.hooksett.gov/10202026.pdf?t=202610151004190\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:02c4a0fdbab0bba02dbc@granite-docket
 DTSTAMP:20261103T135653Z
 DTSTART;TZID=America/New_York:20261021T180000
@@ -1077,6 +1052,21 @@ DESCRIPTION:Agenda: Budget Committee Agenda December 17\, 2026 document seq
  tt.gov/Documents/Government/Board & Committees/Budget Committee/Agendas & 
  Minutes/BC 12-17-26 agenda.pdf?t=202612140857270\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2cc730f77a0e5d351058@granite-docket
+DTSTAMP:20261123T070459Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Budget / CIP
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/Documents/Government/Board & Committees/Budget
+  Committee/Agendas & Minutes/2026/11.122026bcm.pdf?t=202611171046440
+DESCRIPTION:Minutes: November 12\, 2026 Minutes document seq 11.12\nhttps:/
+ /www.hooksett.gov/Documents/Government/Board & Committees/Budget Committee
+ /Agendas & Minutes/2026/11.122026bcm.pdf?t=202611171046440\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a6e666ea2826cf60e192@granite-docket

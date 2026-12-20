@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:caa3ec391f36500dc329@granite-docket
-DTSTAMP:20261207T105655Z
-DTSTART;TZID=America/New_York:20261020T173000
-DURATION:PT2H
-SUMMARY:Newington Select board / council
-LOCATION:Newington\, NH
-URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-231
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 20\, 2026 BOS Agenda 10-2
- 0-26\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-2
- 31\n\nMinutes: Board of Selectmen Minutes Oct 20\, 2026 BOS Agenda 10-20-2
- 6\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-231
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cb7d60d3ee0276a31759@granite-docket
 DTSTAMP:20261214T085939Z
 DTSTART;TZID=America/New_York:20261026T100000
@@ -134,5 +119,24 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 1\, 2026 Board of Selectm
  en at Town Hall\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/
  _12012026-250\n\nFrom the town's posted records via Granite Docket. Check 
  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c2b0445e1746229509@granite-docket
+DTSTAMP:20261220T115853Z
+DTSTART;TZID=America/New_York:20261215T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Newington Select board / council
+LOCATION:Newington\, NH
+URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-255
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 15\, 2026 Board of Select
+ men at Town Hall\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agenda
+ /_12152026-255\n\nAgenda: Board of Selectmen Agenda Dec 15\, 2026 Board of
+  Selectmen Meeting\nhttps://www.newingtonnh.gov/AgendaCenter/ViewFile/Agen
+ da/_12152026-254\n\nAgenda: Board of Selectmen Meeting\nhttps://www.newing
+ tonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-83\n\nAgenda: Boa
+ rd of Selectmen at Town Hall\nhttps://www.newingtonnh.gov/AgendaCenter/Vie
+ wFile/ArchivedAgenda/_12152026-84\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5e0b9181fdeb56830afb@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;TZID=America/New_York:20261020T185000
-DURATION:PT2H
-SUMMARY:Public hearing: Rochester Select board / council
-LOCATION:Rochester\, NH
-URL:inbox://Rochester/City-Council__2026-10-20__City-Council-Public-Hearing
- .pdf
-DESCRIPTION:Notice: City-Council__2026-10-20__City-Council-Public-Hearing\n
- inbox://Rochester/City-Council__2026-10-20__City-Council-Public-Hearing.pd
- f\n\nOther: City-Council__2026-10-20__City-Council-Workshop\ninbox://Roche
- ster/City-Council__2026-10-20__City-Council-Workshop.pdf\n\nOther: City-Co
- uncil__2026-10-20__Special-City-Council-Meeting-REVISED\ninbox://Rochester
- /City-Council__2026-10-20__Special-City-Council-Meeting-REVISED-.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2fd940573465bf0e53f5@granite-docket
 DTSTAMP:20261130T214321Z
 DTSTART;VALUE=DATE:20261104

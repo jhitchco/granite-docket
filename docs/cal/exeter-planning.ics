@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f85c47794f9c47c82e3@granite-docket
-DTSTAMP:20261207T070213Z
-DTSTART;TZID=America/New_York:20261020T100000
-DURATION:PT2H
-SUMMARY:Exeter Planning board
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10202026-629?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
- Agenda/_10202026-629?packet=true\n\nAgenda: Agenda\nhttps://www.exeternh.g
- ov/sites/default/files/fileattachments/exeter_250_celebration_commission/m
- eeting/63928/250_celebration_commission_agenda_10-20-26.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fe7baebb2d0a22861a3d@granite-docket
 DTSTAMP:20261207T071934Z
 DTSTART;TZID=America/New_York:20261022T190000

@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1f66c17c6a97fb31dd04@granite-docket
-DTSTAMP:20261123T080237Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Windham Packet
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-3080?packe
- t=true
-DESCRIPTION:Agenda: Packet\nhttps://windhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10202026-3080?packet=true\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9678557f8ad384c5f932@granite-docket
-DTSTAMP:20261123T075958Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Windham School
-LOCATION:Windham\, NH
-URL:https://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-3080
-DESCRIPTION:Agenda: Searles Trustees Agenda Oct 20\, 2026 Searles School an
- d Chapel Trustee Meeting (no agenda)\nhttps://www.windhamnh.gov/AgendaCent
- er/ViewFile/Agenda/_10202026-3080\n\nMinutes: Oct 20\, 2026 Searles School
-  and Chapel Trustee Meeting (no agenda)\nhttps://windhamnh.gov/AgendaCente
- r/ViewFile/Minutes/_10202026-3080\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b4d51ca3fefd032dd3fd@granite-docket
 DTSTAMP:20261103T140436Z
 DTSTART;VALUE=DATE:20261021

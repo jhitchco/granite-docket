@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3758a7e3947c1a926402@granite-docket
-DTSTAMP:20261123T100304Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Brookfield Select board / council
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-156
-DESCRIPTION:Agenda: Agenda SB for 10-20-2026\nhttps://www.brookfieldnh.gov/
- AgendaCenter/ViewFile/Agenda/_10202026-156\n\nMinutes: Oct 20\, 2026 Agend
- a SB for 10-20-2026\nhttps://www.brookfieldnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_10202026-156\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9c08fd859f31fbc74b8f@granite-docket
 DTSTAMP:20261207T110725Z
 DTSTART;VALUE=DATE:20261022
@@ -395,6 +381,35 @@ DESCRIPTION:Warrant: In addition to the Public Hearing on Proposed 2027 War
  s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:919eea771dd86669c6e0@granite-docket
+DTSTAMP:20261220T115335Z
+DTSTART;TZID=America/New_York:20261211T100000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12112026-186
+DESCRIPTION:Agenda: Select Board Working Session Agenda - 12/11/2026\nhttps
+ ://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12112026-186\n\nMinu
+ tes: Dec 11\, 2026 Select Board Working Session Agenda - 12/11/2026\nhttps
+ ://www.brookfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12112026-186\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:55afc40c6d1135475059@granite-docket
+DTSTAMP:20261220T115345Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Brookfield Dec 14\, 2026 Supervisor Session
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-16
+ 9
+DESCRIPTION:Minutes: Dec 14\, 2026 Supervisor Session\nhttps://www.brookfie
+ ldnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-169\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:f47d2634800f91653156@granite-docket
 DTSTAMP:20261123T100434Z
 DTSTART;TZID=America/New_York:20261214T110000
@@ -418,5 +433,17 @@ DESCRIPTION:Agenda: Planning Board Agenda 12-14-2026\nhttps://www.brookfiel
  dnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-184\n\nFrom the town's post
  ed records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:783237d4b2ce4efa13f5@granite-docket
+DTSTAMP:20261220T115315Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-185
+DESCRIPTION:Agenda: Select Board Meeting Agenda - 12/15/2026\nhttps://www.b
+ rookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-185\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

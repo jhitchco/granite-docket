@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9e34a557428f4aeca521@granite-docket
-DTSTAMP:20261103T121825Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Salisbury Budget / CIP
-LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10202026-183
-DESCRIPTION:Agenda: Library Trustees Agendas Agenda Oct 20\, 2026 Library T
- rustees Agenda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_
- 10202026-183\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:116f064f7c3d830083c6@granite-docket
 DTSTAMP:20261201T103938Z
 DTSTART;TZID=America/New_York:20261109T190000

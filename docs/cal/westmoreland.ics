@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cfcfdd248ecfca3b0d26@granite-docket
-DTSTAMP:20261103T120605Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Westmoreland Select board / council
-LOCATION:Westmoreland\, NH
-URL:https://img1.wsimg.com/blobby/go/c493d398-36b9-49b7-be40-6a5c541a4796/d
- ownloads/54512710-d095-4df7-9f1c-b44bf7412c0a/October%2020%2C%202026.pdf?v
- er=1793655658903
-DESCRIPTION:Minutes: Board of Selectmen October 20\, 2026 (pdf) Download\nh
- ttps://img1.wsimg.com/blobby/go/c493d398-36b9-49b7-be40-6a5c541a4796/downl
- oads/54512710-d095-4df7-9f1c-b44bf7412c0a/October%2020%2C%202026.pdf?ver=1
- 793655658903\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d2b8320499ef943d96cf@granite-docket
 DTSTAMP:20261103T120533Z
 DTSTART;VALUE=DATE:20261021
@@ -251,5 +234,24 @@ DESCRIPTION:Minutes: Planning Board December 7\, 2026.docx (pdf) Download\n
  loads/13ea3aa9-724b-4db3-ac40-94b6b65431d0/Planning%20Board%20December%207
  %2C%202026.docx.pdf?ver=1796929455146\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6904c1e911f4ea670883@granite-docket
+DTSTAMP:20261220T115957Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Westmoreland Select board / council
+LOCATION:Westmoreland\, NH
+URL:https://img1.wsimg.com/blobby/go/c493d398-36b9-49b7-be40-6a5c541a4796/d
+ ownloads/28216739-45fe-4871-8aeb-9ba530ed4503/Select%20Board%20%26%20Budge
+ t%20Committee%20December%208%2C%2020.pdf?ver=1797542619543
+DESCRIPTION:Other: Select Board & Budget Committee December 8\, 2026 (pdf) 
+ Download\nhttps://img1.wsimg.com/blobby/go/c493d398-36b9-49b7-be40-6a5c541
+ a4796/downloads/28216739-45fe-4871-8aeb-9ba530ed4503/Select%20Board%20%26%
+ 20Budget%20Committee%20December%208%2C%2020.pdf?ver=1797542619543\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

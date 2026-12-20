@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1abdd02275b9cc35a80a@granite-docket
-DTSTAMP:20261116T095635Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton Cemetery Trustees Minutes Oct 20\, 2026 Cemetery Trustees
-  October Meeti
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-418
-DESCRIPTION:Minutes: Cemetery Trustees Minutes Oct 20\, 2026 Cemetery Trust
- ees October Meeting\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Min
- utes/_10202026-418\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8101c051517bc6768c6b@granite-docket
-DTSTAMP:20261103T111359Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Gilmanton Budget / CIP
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-418
-DESCRIPTION:Agenda: Cemetery Trustees Agenda Oct 20\, 2026 Cemetery Trustee
- s October Meeting\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agend
- a/_10202026-418\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:40bcafc35277eb1f937b@granite-docket
 DTSTAMP:20261103T111529Z
 DTSTART;TZID=America/New_York:20261021T180000

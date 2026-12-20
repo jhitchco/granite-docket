@@ -26,37 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a3b6d77b4e71da903db7@granite-docket
-DTSTAMP:20261123T072756Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Manchester Select board / council
-LOCATION:Manchester\, NH
-URL:https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
- m(fileId=5351,plainText=false)
-DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-10-20 10-20-26 
- BMA\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
- eam(fileId=5351\,plainText=false)\n\nAgenda: Board of Mayor and Aldermen A
- genda 2026-10-20 10-20-26 FIN\nhttps://manchesternh.api.civicclerk.com/v1/
- Meetings/GetMeetingFileStream(fileId=5318\,plainText=false)\n\nAgenda: Boa
- rd of Mayor and Aldermen Agenda 2026-10-20 10-20-26 Admin\nhttps://manches
- ternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5329\,pla
- inText=false)\n\nAgenda: Board of Mayor and Aldermen Agenda 2026-10-20 10-
- 20-26 L&B\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingF
- ileStream(fileId=5339\,plainText=false)\n\nAgenda: Board of Mayor and Alde
- rmen Agenda 2026-10-20 10-20-26 CIP\nhttps://manchesternh.api.civicclerk.c
- om/v1/Meetings/GetMeetingFileStream(fileId=5336\,plainText=false)\n\nAgend
- a: Board of Mayor and Aldermen Agenda 2026-10-20 10-20-26 Accts\nhttps://m
- anchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=535
- 4\,plainText=false)\n\nAgenda: Board of Mayor and Aldermen Agenda 2026-10-
- 20 10-20-26 Airport\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/G
- etMeetingFileStream(fileId=5312\,plainText=false)\n\nMinutes: Board of May
- or and Aldermen Minutes 2026-10-20 10-20-26 ADMIN MIN\nhttps://manchestern
- h.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5370\,plainTe
- xt=false)\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f59b2c8e7e0b1a78a54e@granite-docket
 DTSTAMP:20261123T072752Z
 DTSTART;TZID=America/New_York:20261110T170000

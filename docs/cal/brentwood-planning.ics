@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b4255c400085243bbece@granite-docket
-DTSTAMP:20261123T084230Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Brentwood Planning board
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14891
-DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
- ype=minuteDoc&docid=14891\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3acd0f373388377e4891@granite-docket
 DTSTAMP:20261130T091355Z
 DTSTART;VALUE=DATE:20261105

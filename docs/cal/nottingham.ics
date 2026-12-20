@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:58db91b92fcfd5b9dca3@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Nottingham Zoning / ZBA
-LOCATION:Nottingham\, NH
-URL:inbox://Nottingham/ZBA__2026-10-20__ZBA-Meeting-Minutes-10-20-26__1.pdf
-DESCRIPTION:Minutes: ZBA__2026-10-20__ZBA-Meeting-Minutes-10-20-26__1\ninbo
- x://Nottingham/ZBA__2026-10-20__ZBA-Meeting-Minutes-10-20-26__1.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:820fc484347ae8777587@granite-docket
 DTSTAMP:20261130T214320Z
 DTSTART;VALUE=DATE:20261026

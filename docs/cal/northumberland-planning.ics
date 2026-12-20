@@ -1,0 +1,44 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Northumberland Planning board
+X-WR-CALDESC:Planning board meetings in Northumberland\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:629355887f75a3d4d68d@granite-docket
+DTSTAMP:20261220T115544Z
+DTSTART;TZID=America/New_York:20261201T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Northumberland Planning board
+LOCATION:Northumberland\, NH
+URL:https://northumberlandnh.gov/wp-content/uploads/sites/28/2026/12/01.06.
+ 27-PB-Public-Hearing-Agenda.pdf
+DESCRIPTION:Agenda: 01.06.27 PB Public Hearing Agenda Document posted: Dece
+ mber 14\, 2026 Download the Agenda\nhttps://northumberlandnh.gov/wp-conten
+ t/uploads/sites/28/2026/12/01.06.27-PB-Public-Hearing-Agenda.pdf\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

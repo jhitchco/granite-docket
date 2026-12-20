@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cbf94d96a32570af75b9@granite-docket
-DTSTAMP:20261116T093030Z
-DTSTART;TZID=America/New_York:20261020T173000
-DURATION:PT2H
-SUMMARY:Pittsfield Select board / council
-LOCATION:Pittsfield\, NH
-URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-239
-DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
- ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-239\n\nMinutes: Oct 
- 20\, 2026 Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pittsfieldn
- h.gov/AgendaCenter/ViewFile/Minutes/_10202026-239\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a9eeec56df2bd68b3813@granite-docket
 DTSTAMP:20261207T101832Z
 DTSTART;TZID=America/New_York:20261026T180000
@@ -179,15 +165,31 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://www.pitt
   posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:223259cbaeade14236ed@granite-docket
+DTSTAMP:20261220T115035Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Pittsfield Select board / council
+LOCATION:Pittsfield\, NH
+URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1215
+ 2026-30
+DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
+ ttsfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-30\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
 UID:c209a183f1d011b1f252@granite-docket
-DTSTAMP:20261214T085659Z
+DTSTAMP:20261220T114954Z
 DTSTART;TZID=America/New_York:20261216T170000
 DURATION:PT2H
 SUMMARY:Pittsfield Select board / council
 LOCATION:Pittsfield\, NH
 URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-262
 DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
- ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-262\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-262\n\nAgenda: Board
+  of Selectmen Meeting Agenda (PDF)\nhttps://www.pittsfieldnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12162026-263\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

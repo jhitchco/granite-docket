@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:32959ca5025ab47cf31e@granite-docket
-DTSTAMP:20261116T073722Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampton Budget / CIP
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-2085
-DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10202026-2085\n\nMinutes: Oct 20\, 2026 Budget Committee\nh
- ttps://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-2085\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:818da7c583350203458e@granite-docket
 DTSTAMP:20261109T073604Z
 DTSTART;TZID=America/New_York:20261022T180000

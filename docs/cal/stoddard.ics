@@ -365,7 +365,7 @@ DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://stod
 END:VEVENT
 BEGIN:VEVENT
 UID:e46eea21fa9bd431002b@granite-docket
-DTSTAMP:20261207T115037Z
+DTSTAMP:20261220T114930Z
 DTSTART;TZID=America/New_York:20261201T190000
 DURATION:PT2H
 SUMMARY:Stoddard Planning board
@@ -373,9 +373,11 @@ LOCATION:Stoddard\, NH
 URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12012026-379
 DESCRIPTION:Agenda: Planning Board Agenda\nhttps://stoddardnh.org/AgendaCen
  ter/ViewFile/Agenda/_12012026-379\n\nAgenda: Planning Board Agenda\nhttps:
- //stoddardnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12012026-250\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
+ //stoddardnh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12012026-250\n\nMin
+ utes: Planning Board Minutes Dec 1\, 2026 Planning Board Agenda\nhttps://w
+ ww.stoddardnh.org/AgendaCenter/ViewFile/Minutes/_12012026-379\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:31ccb20ae52a80e17057@granite-docket
@@ -415,5 +417,43 @@ URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-383
 DESCRIPTION:Agenda: Board of Selectmen Regular Meeting Agenda\nhttps://stod
  dardnh.org/AgendaCenter/ViewFile/Agenda/_12142026-383\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:67ba02611bae9bb4dcf2@granite-docket
+DTSTAMP:20261220T114940Z
+DTSTART;TZID=America/New_York:20261217T193000
+DURATION:PT2H
+SUMMARY:Stoddard Zoning / ZBA
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_12172026-385
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 17\, 2026 ZBA Mee
+ ting-Agenda\nhttps://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_1217
+ 2026-385\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7854a288598990c260b3@granite-docket
+DTSTAMP:20261220T115010Z
+DTSTART;TZID=America/New_York:20270104T160000
+DURATION:PT2H
+SUMMARY:Stoddard Budget / CIP
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_01042027-386
+DESCRIPTION:Agenda: Stoddard School Board Budget Work Session\nhttps://www.
+ stoddardnh.org/AgendaCenter/ViewFile/Agenda/_01042027-386\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dcf5f0f1bb6b0f331f08@granite-docket
+DTSTAMP:20261220T115020Z
+DTSTART;TZID=America/New_York:20270104T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Stoddard School
+LOCATION:Stoddard\, NH
+URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_01042027-387
+DESCRIPTION:Agenda: Stoddard School Board Meeting\nhttps://www.stoddardnh.o
+ rg/AgendaCenter/ViewFile/Agenda/_01042027-387\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

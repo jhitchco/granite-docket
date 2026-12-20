@@ -26,27 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2261e6ce9b3006df98a1@granite-docket
-DTSTAMP:20261130T085656Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Planning board
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14811,plainText=false)
-DESCRIPTION:Agenda: Planning & Economic Development Committee Agenda 2026-1
- 0-20 Planning and Economic Development Commit\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14811\,plainText=false)\n
- \nNotice: Planning & Economic Development Committee Notice 2026-10-20 Plan
- ning and Economic Development Commit\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=14824\,plainText=false)\n\nMinutes
- : Planning & Economic Development Committee Minutes 2026-10-20 Planning an
- d Economic Development - 10/\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=14841\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c274f71b48fc4a666552@granite-docket
 DTSTAMP:20261130T084506Z
 DTSTART;TZID=America/New_York:20261105T190000

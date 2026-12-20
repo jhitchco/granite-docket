@@ -27,44 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0fac8bb803fdf3c5790d@granite-docket
-DTSTAMP:20261207T095441Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Hudson October 20\, 2026 Minutes
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-405
-DESCRIPTION:Minutes: October 20\, 2026 Minutes\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10202026-405\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3ad42589b13ffb8e8472@granite-docket
-DTSTAMP:20261116T073742Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-398
-DESCRIPTION:Agenda: Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCenter/
- ViewFile/Agenda/_10202026-398\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8af4bfd3ec88085bc7bb@granite-docket
-DTSTAMP:20261207T095451Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Oct 20\, 2026 October 20\, 2026 Minutes
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-405
-DESCRIPTION:Minutes: Oct 20\, 2026 October 20\, 2026 Minutes\nhttps://www.h
- udsonnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-405\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2795bd6d96938da7d8d8@granite-docket
 DTSTAMP:20261214T100124Z
 DTSTART;TZID=America/New_York:20261021T171500

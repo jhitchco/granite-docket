@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f109470743b61a0e5f4a@granite-docket
-DTSTAMP:20261103T103238Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Auburn Zoning / ZBA
-LOCATION:Auburn\, NH
-URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-190
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting 10-20-26\nhttps://au
- burnnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-190\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:97bde3abd7dddd6744fd@granite-docket
 DTSTAMP:20261130T024402Z
 DTSTART;TZID=America/New_York:20261021T190000

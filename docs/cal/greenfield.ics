@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cc0228a12b4afb98ea6a@granite-docket
-DTSTAMP:20261103T120618Z
-DTSTART;TZID=America/New_York:20261020T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Greenfield Zoning / ZBA
-LOCATION:Greenfield\, NH
-URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10202026-18
- 0
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 20\, 2026 The ZBA
-  will hold an administrative work session.\nhttps://www.greenfield-nh.gov/
- AgendaCenter/ViewFile/Agenda/_10202026-180\n\nMinutes: Zoning Board of Adj
- ustment Minutes Oct 20\, 2026 The ZBA will hold an administrative work ses
- sion.\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Minutes/_102020
- 26-180\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:af4c5130e99a37575cc6@granite-docket
 DTSTAMP:20261103T120540Z
 DTSTART;VALUE=DATE:20261021
@@ -226,21 +208,25 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:9fe795110dede9cd43aa@granite-docket
-DTSTAMP:20261130T105547Z
+DTSTAMP:20261220T114329Z
 DTSTART;TZID=America/New_York:20261130T183000
 DURATION:PT2H
-SUMMARY:Greenfield Planning board
+SUMMARY:Public hearing: Greenfield Planning board
 LOCATION:Greenfield\, NH
 URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_11302026-19
  6
 DESCRIPTION:Agenda: Planning Board Agenda Nov 30\, 2026 Planning Board Spec
  ial Work Meeting\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agen
- da/_11302026-196\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
+ da/_11302026-196\n\nMinutes: Planning Board Minutes Nov 30\, 2026 — Amen
+ ded Dec 14\, 2026 7:41 PM Planning Board Special Work Meeti\nhttps://www.g
+ reenfield-nh.gov/AgendaCenter/ViewFile/Minutes/_11302026-196\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:80d33067585415b0fd35@granite-docket
-DTSTAMP:20261205T114837Z
+DTSTAMP:20261220T114349Z
 DTSTART;TZID=America/New_York:20261202T173000
 DURATION:PT2H
 SUMMARY:Greenfield Select board / council
@@ -248,9 +234,11 @@ LOCATION:Greenfield\, NH
 URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-19
  7
 DESCRIPTION:Agenda: Select Board Agenda Dec 2\, 2026 12/2/2026 Agenda\nhttp
- s://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-197\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
+ s://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-197\n\nMi
+ nutes: Select Board Minutes Dec 2\, 2026 12/02/2026 Agenda & Minutes\nhttp
+ s://www.greenfield-nh.gov/AgendaCenter/ViewFile/Minutes/_12022026-197\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1e66eaa29b222d77934b@granite-docket
@@ -280,6 +268,20 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 14\, 2026 Planning Board Meet
  142026-199\n\nFrom the town's posted records via Granite Docket. Check the
   town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:4e706e57a024b0af4467@granite-docket
+DTSTAMP:20261220T114339Z
+DTSTART;TZID=America/New_York:20261216T173000
+DURATION:PT2H
+SUMMARY:Greenfield Select board / council
+LOCATION:Greenfield\, NH
+URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-20
+ 5
+DESCRIPTION:Agenda: Select Board Agenda Dec 16\, 2026 12/16/2026 Agenda\nht
+ tps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-205\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:19a93cdc465d4669cc0e@granite-docket

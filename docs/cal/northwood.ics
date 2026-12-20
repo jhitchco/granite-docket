@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1ea4fd71fd0501a19095@granite-docket
-DTSTAMP:20261130T214320Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Northwood Select board / council
-LOCATION:Northwood\, NH
-URL:inbox://Northwood/Select-Board__2026-10-20__BOS-10-20-26-Draft.pdf
-DESCRIPTION:Minutes: Select-Board__2026-10-20__BOS-10-20-26-Draft\ninbox://
- Northwood/Select-Board__2026-10-20__BOS-10-20-26-Draft.pdf\n\nMinutes: Sel
- ect-Board__2026-10-20__BOS-10-20-26-Official\ninbox://Northwood/Select-Boa
- rd__2026-10-20__BOS-10-20-26-Official.pdf\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8e3059b9764726d4b170@granite-docket
 DTSTAMP:20261130T214320Z
 DTSTART;VALUE=DATE:20261021

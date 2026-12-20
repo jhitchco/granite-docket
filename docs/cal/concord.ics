@@ -27,44 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1bf268df2dd6a2fad894@granite-docket
-DTSTAMP:20261103T095225Z
-DTSTART;TZID=America/New_York:20261020T090000
-DURATION:PT2H
-SUMMARY:Concord Most Recent Agenda
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=77&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=77&Type=Recent\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:846e164f8e6700eece75@granite-docket
-DTSTAMP:20261103T095229Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Concord Most Recent Minutes
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=78&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=78&Type=Recent\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:85db5186d996702b5cfb@granite-docket
-DTSTAMP:20261103T094542Z
-DTSTART;TZID=America/New_York:20261020T173000
-DURATION:PT2H
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=214&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=214&Type=Recent\n\nAgenda: Most Recent Agenda\nhttps://www.concordnh.
- gov/Archive.aspx?AMID=81&Type=Recent\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:74f4e955bf44c131b7a8@granite-docket
 DTSTAMP:20261103T094616Z
 DTSTART;TZID=America/New_York:20261022T080000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:af2dbc95f414106fd4ab@granite-docket
-DTSTAMP:20261207T081915Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Newmarket Select board / council
-LOCATION:Newmarket\, NH
-URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
- (fileId=7909,plainText=false)
-DESCRIPTION:Agenda: Arts\, Culture\, & Tourism Commission Agenda 2026-10-20
-  Arts\, Culture & Tourism Commission Subcommitte\nhttps://newmarketnh.api.
- civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7909\,plainText=fal
- se)\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bf7d275bd1626349cdcb@granite-docket
 DTSTAMP:20261130T082735Z
 DTSTART;TZID=America/New_York:20261021T190000

@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d4f3e611bf1a7cf9dda2@granite-docket
-DTSTAMP:20261103T100432Z
-DTSTART;TZID=America/New_York:20261020T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Pembroke Planning board
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10202026-418
-DESCRIPTION:Agenda: Planning Board Workshop Agenda\nhttps://www.pembroke-nh
- .com/AgendaCenter/ViewFile/Agenda/_10202026-418\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:41a303060e169e458f4f@granite-docket
 DTSTAMP:20261130T082817Z
 DTSTART;TZID=America/New_York:20261021T180000

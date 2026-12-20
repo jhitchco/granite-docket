@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2651c8763e3d4c5af68d@granite-docket
-DTSTAMP:20261103T132311Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Canterbury Zoning / ZBA
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/10/2026-Agricultur
- al-Commission-By-Laws.pdf
-DESCRIPTION:Minutes: Agricultural Commission\nhttps://www.canterburynh.gov/
- wp-content/uploads/2026/10/2026-Agricultural-Commission-By-Laws.pdf\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0727c8175e7e5a556c4d@granite-docket
 DTSTAMP:20261109T104554Z
 DTSTART;TZID=America/New_York:20261028T190000

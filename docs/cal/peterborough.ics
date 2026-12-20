@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bd44e12ac4676b4c3dd4@granite-docket
-DTSTAMP:20261116T084110Z
-DTSTART;TZID=America/New_York:20261020T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Peterborough Select board / council
-LOCATION:Peterborough\, NH
-URL:https://www.peterboroughnh.gov/SB Meeting Packet 10202026.pdf?t=2026101
- 51548370
-DESCRIPTION:Agenda: 10/20/26 Select Board Meeting Packet Video\nhttps://www
- .peterboroughnh.gov/SB Meeting Packet 10202026.pdf?t=202610151548370\n\nMi
- nutes: 10/20/26 Select Board Meeting Packet Minutes Video\nhttps://www.pet
- erboroughnh.gov/10202026 SB Meeting Minutes Approved.pdf?t=202611121455560
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f0c3d3345cbae860e369@granite-docket
 DTSTAMP:20261103T102945Z
 DTSTART;TZID=America/New_York:20261026T180000

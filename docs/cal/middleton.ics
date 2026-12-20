@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b8b22e1fc1d450d48a5d@granite-docket
-DTSTAMP:20261103T115854Z
-DTSTART;TZID=America/New_York:20261020T183000
-DURATION:PT2H
-SUMMARY:Middleton Select board / council
-LOCATION:Middleton\, NH
-URL:https://towncloud.io/go/middleton-nh/agendas/455/PDF/get_agenda_documen
- t_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
- s/455/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclou
- d.io/go/middleton-nh/agendas/455/pdf_packet/get_agenda_document_link\n\nMi
- nutes: Minutes PDF\nhttps://towncloud.io/go/middleton-nh/agendas/455/minut
- es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:cf3b08d7a7141a80a0cc@granite-docket
 DTSTAMP:20261116T105312Z
 DTSTART;VALUE=DATE:20261026
@@ -133,6 +117,20 @@ DESCRIPTION:Notice: Download\nhttps://middletonnh.gov/uploads/stock-notice-
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:2643ded343658ec22622@granite-docket
+DTSTAMP:20261220T115629Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Middleton Select board / council
+LOCATION:Middleton\, NH
+URL:https://middletonnh.gov/uploads/2026.11.23-bos-regular-meeting-minutes.
+ pdf
+DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.11.23-b
+ os-regular-meeting-minutes.pdf\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:112bf9050bf4d67c8591@granite-docket
 DTSTAMP:20261204T114927Z
 DTSTART;TZID=America/New_York:20261130T183000
@@ -147,5 +145,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/middleton-nh/agenda
  nutes: Minutes PDF\nhttps://towncloud.io/go/middleton-nh/agendas/460/minut
  es/get_agenda_document_link\n\nFrom the town's posted records via Granite 
  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7848bd01c6a6d987b06@granite-docket
+DTSTAMP:20261220T115629Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Middleton Conservation commission
+LOCATION:Middleton\, NH
+URL:https://middletonnh.gov/uploads/2026.12.08-conservation-committee-meeti
+ ng-minutes.docx
+DESCRIPTION:Minutes: Download\nhttps://middletonnh.gov/uploads/2026.12.08-c
+ onservation-committee-meeting-minutes.docx\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b57f35f2417715bbda55@granite-docket
-DTSTAMP:20261214T070243Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Newbury Planning board
-LOCATION:Newbury\, NH
-URL:https://www.newbury.nh.gov/AgendaCenter/ViewFile/Agenda/_10202026-44
-DESCRIPTION:Agenda: Planning Board Agenda\nhttps://www.newbury.nh.gov/Agend
- aCenter/ViewFile/Agenda/_10202026-44\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b687be0c77e5a18711da@granite-docket
 DTSTAMP:20261214T070023Z
 DTSTART;VALUE=DATE:20261027

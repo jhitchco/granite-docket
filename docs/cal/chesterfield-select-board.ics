@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6c4cd2fe65731ec0a070@granite-docket
-DTSTAMP:20261130T042155Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Chesterfield Select board / council
-LOCATION:Chesterfield\, NH
-URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_10202026-665
-DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://chesterf
- ield.nh.gov/AgendaCenter/ViewFile/Agenda/_10202026-665\n\nMinutes: Oct 20\
- , 2026 Budget Committee Meeting Agenda (PDF)\nhttps://chesterfield.nh.gov/
- AgendaCenter/ViewFile/Minutes/_10202026-665\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:11cec2966807fade26b6@granite-docket
 DTSTAMP:20261130T042215Z
 DTSTART;TZID=America/New_York:20261022T180000
@@ -167,15 +153,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:12d6930002c7ea1de4cf@granite-docket
-DTSTAMP:20261130T042015Z
+DTSTAMP:20261220T114206Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Chesterfield Select board / council
 LOCATION:Chesterfield\, NH
 URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-685
 DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://chesterfield.nh.gov
- /AgendaCenter/ViewFile/Agenda/_12022026-685\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ /AgendaCenter/ViewFile/Agenda/_12022026-685\n\nMinutes: Board of Selectmen
+  Minutes Dec 2\, 2026 Board of Selectmen Regular Meeting Agenda (PDF)\nhtt
+ ps://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Minutes/_12022026-685\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -204,5 +193,19 @@ DESCRIPTION:Agenda: Spofford Fire & Rescue Commissioners Meeting Agenda (PD
  F)\nhttps://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-690
  \n\nFrom the town's posted records via Granite Docket. Check the town's si
  te for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ac42ce6006a0e9b889@granite-docket
+DTSTAMP:20261220T114226Z
+DTSTART;TZID=America/New_York:20261218T163000
+DURATION:PT2H
+SUMMARY:Chesterfield Select board / council
+LOCATION:Chesterfield\, NH
+URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12182026-
+ 696
+DESCRIPTION:Agenda: Chesterfield Fire & Rescue Commissioners Agenda Dec 18\
+ , 2026 Chesterfield Fire & Rescue Commissioner\nhttps://www.chesterfield.n
+ h.gov/AgendaCenter/ViewFile/Agenda/_12182026-696\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

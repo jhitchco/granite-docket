@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4fec22f83e94ceecaced@granite-docket
-DTSTAMP:20261103T152110Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5171
-DESCRIPTION:Agenda: Salem Fire Station 3 - Wetlands Permitting Letter.pdf\n
- https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5171\n\nAge
- nda: Salem Fire Station 3 - Site Redevelopment Plans 10-20-26.pdf\nhttps:/
- /www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5170\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:31a32bd1d016036d389f@granite-docket
 DTSTAMP:20261103T152112Z
 DTSTART;TZID=America/New_York:20261026T141700

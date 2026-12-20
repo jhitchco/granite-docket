@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a0efb563d0a65a0c6623@granite-docket
-DTSTAMP:20261130T085717Z
-DTSTART;TZID=America/New_York:20261020T093000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Select board / council
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14819,plainText=false)
-DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-10-20 Mayor's Opio
- id Task Force-October 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meeting
- s/GetMeetingFileStream(fileId=14819\,plainText=false)\n\nMinutes: Mayor's 
- Opioid Taskforce Minutes 2026-10-20 Mayor's Opioid Task Force-October 2026
- \nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fil
- eId=14901\,plainText=false)\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8405323b3ff539e1b7ea@granite-docket
 DTSTAMP:20261130T085536Z
 DTSTART;VALUE=DATE:20261022

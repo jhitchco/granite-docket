@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ee6ed7ead7a921e50539@granite-docket
-DTSTAMP:20261103T101523Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Rindge Planning board
-LOCATION:Rindge\, NH
-URL:https://rindgenh.gov/2026-10-20  PB Agenda-1.pdf?t=202610141235350
-DESCRIPTION:Agenda: 10/20/26 PB Agenda Agenda\nhttps://rindgenh.gov/2026-10
- -20  PB Agenda-1.pdf?t=202610141235350\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e7512d1188d5bffca1bd@granite-docket
 DTSTAMP:20261109T083845Z
 DTSTART;TZID=America/New_York:20261110T190000
@@ -75,5 +63,20 @@ URL:https://rindgenh.gov/2026-12-01 PB Agenda-1.pdf?t=202611251222480
 DESCRIPTION:Agenda: 12/01/26 PB Agenda Agenda\nhttps://rindgenh.gov/2026-12
  -01 PB Agenda-1.pdf?t=202611251222480\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e8e424e8bcb56148d60d@granite-docket
+DTSTAMP:20261220T115516Z
+DTSTART;TZID=America/New_York:20261214T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Rindge Planning board
+LOCATION:Rindge\, NH
+URL:https://rindgenh.gov/2026-12-14   Notice of Public Hearing Planning Boa
+ rd meeting January 5, 2027-1.pdf?t=202612141002140
+DESCRIPTION:Agenda: 01/05/27 Public Hearing Notice Agenda\nhttps://rindgenh
+ .gov/2026-12-14   Notice of Public Hearing Planning Board meeting January 
+ 5\, 2027-1.pdf?t=202612141002140\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

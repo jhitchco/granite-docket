@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:91869a92aec03ec24ea6@granite-docket
-DTSTAMP:20261103T103645Z
-DTSTART;TZID=America/New_York:20261020T154500
-DURATION:PT2H
-SUMMARY:Jaffrey Budget / CIP
-LOCATION:Jaffrey\, NH
-URL:https://townofjaffrey.com/AgendaCenter/ViewFile/Agenda/_10202026-294
-DESCRIPTION:Agenda: Jaffrey Public Library Trustees' Meeting agenda\nhttps:
- //townofjaffrey.com/AgendaCenter/ViewFile/Agenda/_10202026-294\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:e8e7a8f14dff9fadfa55@granite-docket
-DTSTAMP:20261103T104435Z
-DTSTART;TZID=America/New_York:20261020T154500
-DURATION:PT2H
-SUMMARY:Jaffrey Jaffrey Public Library Trustees' Meeting
-LOCATION:Jaffrey\, NH
-URL:https://townofjaffrey.com/AgendaCenter/ViewFile/ArchivedAgenda/_1020202
- 6-156
-DESCRIPTION:Agenda: Jaffrey Public Library Trustees' Meeting\nhttps://towno
- fjaffrey.com/AgendaCenter/ViewFile/ArchivedAgenda/_10202026-156\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:d4eb75e7a8746f0264ab@granite-docket
 DTSTAMP:20261130T024343Z
 DTSTART;VALUE=DATE:20261022

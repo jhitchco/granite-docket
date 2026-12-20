@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:283e2c4b5dd45d93f002@granite-docket
-DTSTAMP:20261130T024253Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Chester Chester Public Library Board of Trustees Minutes Oct 20\, 2
- 026 Chester 
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Minutes/_10202026-384
-DESCRIPTION:Minutes: Chester Public Library Board of Trustees Minutes Oct 2
- 0\, 2026 Chester Public Library Board of Truste\nhttps://www.chesternh.org
- /AgendaCenter/ViewFile/Minutes/_10202026-384\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2c6d6a57ac6fabbfefff@granite-docket
-DTSTAMP:20261130T024243Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Chester Budget / CIP
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_10202026-384
-DESCRIPTION:Agenda: Chester Public Library Board of Trustees Agenda Oct 20\
- , 2026 Chester Public Library Board of Trustee\nhttps://www.chesternh.org/
- AgendaCenter/ViewFile/Agenda/_10202026-384\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:118dc23ae724eba591bc@granite-docket
 DTSTAMP:20261103T104452Z
 DTSTART;TZID=America/New_York:20261028T190000

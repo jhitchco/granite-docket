@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b6f3c92857e713db31b@granite-docket
-DTSTAMP:20261116T095012Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Candia Conservation commission
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10202026-620
-DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://www.candianh.or
- g/AgendaCenter/ViewFile/Agenda/_10202026-620\n\nMinutes: Oct 20\, 2026 Con
- servation Commission Agenda\nhttps://www.candianh.org/AgendaCenter/ViewFil
- e/Minutes/_10202026-620\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d0b6aa34cd7dacd35cd9@granite-docket
 DTSTAMP:20261103T110551Z
 DTSTART;TZID=America/New_York:20261021T183000

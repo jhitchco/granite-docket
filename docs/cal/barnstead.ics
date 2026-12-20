@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:afc078f0d59472ad252f@granite-docket
-DTSTAMP:20261103T104358Z
-DTSTART;TZID=America/New_York:20261020T180000
-DURATION:PT2H
-SUMMARY:Barnstead Select board / council
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10202026-241
-DESCRIPTION:Agenda: Selectboard Meeting Agenda\nhttps://www.barnstead.org/A
- gendaCenter/ViewFile/Agenda/_10202026-241\n\nMinutes: Oct 20\, 2026 Select
- board Meeting Agenda\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Minu
- tes/_10202026-241\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3f3202d4328508f881c9@granite-docket
 DTSTAMP:20261207T072159Z
 DTSTART;VALUE=DATE:20261026

@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5cb6de6107ecb42e4b42@granite-docket
-DTSTAMP:20261214T071910Z
-DTSTART;VALUE=DATE:20261020
-DTEND;VALUE=DATE:20261021
-TRANSP:TRANSPARENT
-SUMMARY:Newport Select board / council
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-256
-DESCRIPTION:Minutes: Oct 20\, 2026 Parlin Field Airport Advisory Board Regu
- lar Meeting Agenda\nhttps://newportnh.gov/AgendaCenter/ViewFile/Minutes/_1
- 0202026-256\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:65139aa7cc290caa2f88@granite-docket
-DTSTAMP:20261214T071900Z
-DTSTART;TZID=America/New_York:20261020T183000
-DURATION:PT2H
-SUMMARY:Newport Parlin Field Airport Advisory Board Regular Meeting Agenda
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-256
-DESCRIPTION:Agenda: Parlin Field Airport Advisory Board Regular Meeting Age
- nda\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-256\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9e79662e4d17164cb90d@granite-docket
 DTSTAMP:20261103T102951Z
 DTSTART;TZID=America/New_York:20261021T183000

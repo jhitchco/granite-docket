@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fe5cfe8dbea8903c274a@granite-docket
-DTSTAMP:20261123T090805Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10202026-415
-DESCRIPTION:Agenda: Library Trustees Monthly Meeting\nhttps://www.montverno
- nnh.us/AgendaCenter/ViewFile/Agenda/_10202026-415\n\nMinutes: Oct 20\, 202
- 6 Library Trustees Monthly Meeting\nhttps://www.montvernonnh.us/AgendaCent
- er/ViewFile/Minutes/_10202026-415\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5b24a218134f0e914893@granite-docket
 DTSTAMP:20261103T113255Z
 DTSTART;TZID=America/New_York:20261021T190000

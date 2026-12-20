@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4edbff1eb13c52cb9852@granite-docket
-DTSTAMP:20261103T100248Z
-DTSTART;TZID=America/New_York:20261020T190000
-DURATION:PT2H
-SUMMARY:Epping Select board / council
-LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_10202026-163
-DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
- ter/ViewFile/Agenda/_10202026-163\n\nMinutes: Oct 20\, 2026 Select Board A
- genda\nhttps://www.eppingnh.gov/AgendaCenter/ViewFile/Minutes/_10202026-16
- 3\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:91ad528eb81d4960190e@granite-docket
 DTSTAMP:20261123T083337Z
 DTSTART;TZID=America/New_York:20261021T180000

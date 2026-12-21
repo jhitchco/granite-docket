@@ -8,6 +8,7 @@ Each pilot town gets
 Called from site.py; writes docs/civic/index.html, docs/civic/<town>/index.html and docs/civic/<town>/records.json.
 """
 import datetime as dt, hashlib, json, os, re
+import links
 
 CFG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "civic.json")
 SEARCH_DAYS = 365          # how far back the search index reaches
@@ -62,7 +63,7 @@ def town_data(conn, town, today):
         if used + len(body) > MAX_CHARS: break
         used += len(body)
         draft = int(typ == "minutes" and bool(DRAFT.search(text[:300])))  # the header, not "approve the draft minutes of..."
-        docs.append([date, board, typ, clean_title(title), url, draft])
+        docs.append([date, board, typ, clean_title(title), links.public(url, town), draft])
         ps.extend([len(docs) - 1, p] for p in passages(body))
     return {"town": town, "from": lo, "docs": docs, "p": ps}
 
@@ -86,7 +87,7 @@ def week(conn, town, today):
             AND d.error IS NULL ORDER BY d.meeting_date DESC, length(d.url)""", (town, lo, hi)):
         if sha in seen: continue
         seen.add(sha)
-        out.append(dict(board=board, type=typ, date=date, title=title, url=url,
+        out.append(dict(board=board, type=typ, date=date, title=title, url=links.public(url, town),
                         draft=typ == "minutes" and bool(DRAFT.search(head or ""))))
     return out
 

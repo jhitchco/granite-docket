@@ -7,6 +7,7 @@ least 8 with land-use words near the match). Called from site.py.
 """
 import datetime as dt, json, os, re
 import dates
+import links
 from report import shown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -56,7 +57,7 @@ def records(conn, subs, today):
         if not shown(topic, score, z, terms): continue
         if (town, topic, sha) in seen: continue  # one file posted at several URLs
         seen.add((town, topic, sha))
-        recs.setdefault(town, []).append(dict(s=topic, board=board, type=typ, date=dates.meeting(date, typ, today), title=title, url=url,
+        recs.setdefault(town, []).append(dict(s=topic, board=board, type=typ, date=dates.meeting(date, typ, today), title=title, url=links.public(url, town),
                                               snip=(json.loads(snips or "[]") or [None])[0]))
     return recs
 

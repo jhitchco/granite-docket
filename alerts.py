@@ -14,6 +14,7 @@ Each item's found date is the day the crawler found the record; date is the meet
 import argparse, datetime as dt, hashlib, json, os, re, sqlite3
 from report import compile_cfg, snippets, normalize, shown, CTX, NEAR
 import dates
+import links
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://granitedocket.starcube.tech"
@@ -64,7 +65,7 @@ def items(conn, today, clean_title):
             if ek in seen: continue  # same passage in an agenda and its packet, or two postings of one notice
             seen.update({(sha, t), (key, t), ek})
             out.append(dict(id=f"{doc_id}-{t}", topic=t, label=tp["label"], town=town, board=board, type=typ, date=date,
-                            found=(fetched or date)[:10], title=clean_title(title)[:140], url=url, score=r[0], terms=r[3], moratorium=r[4],
+                            found=(fetched or date)[:10], title=clean_title(title)[:140], url=links.public(url, town), score=r[0], terms=r[3], moratorium=r[4],
                             excerpt=(sn["pre"][-200:], sn["hit"], sn["post"][:200])))
     out.sort(key=lambda x: (x["date"], x["id"]), reverse=True)
     return out, {k: v["label"] for k, v in topics.items()}

@@ -10,6 +10,7 @@ source and says the reading is automatic. Called from site.py.
   python warrants.py Bow     # print the parse for one town (debugging)
 """
 import datetime as dt, json, os, re, sqlite3, sys
+import links
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 NOISE = re.compile(r"overvote|undervote|election results|accounts payable|check warrant|payroll|manifest|capital improvement plan|newsletter|sample ballot|results of|MS[- ]?(636|737|DTB)", re.I)
@@ -106,6 +107,7 @@ def pick(conn, town, year):
         if not best or key > best[0]: best = (key, doc_id, date, title, url, text, arts)
     if not best: return None
     _, doc_id, date, title, url, text, arts = best
+    url = links.public(url, town)
     dates = sorted({dt.date(int(y), ["january", "february", "march", "april", "may", "june"].index(mo.lower()) + 1, int(d))
                     for mo, d, y in DATE.findall(text[:6000]) if int(y) == year and 1 <= int(d) <= 31 and mo.lower() in ("january", "february", "march", "april", "may")})
     return dict(town=town, year=year, doc_id=doc_id, date=date, title=title, url=url, dates=[f"{d:%B} {d.day}" for d in dates][:4],

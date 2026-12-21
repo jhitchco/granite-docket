@@ -5,6 +5,7 @@ Pages: docs/index.html, docs/topics/<topic>/index.html, docs/towns/<town>/index.
 """
 import datetime as dt, html, json, os, re, shutil, sqlite3
 import dates, maps
+import links
 from report import shown
 from layout import page
 from collections import defaultdict
@@ -83,7 +84,7 @@ def main():
         if (r[0], r[10]) in seen_sha: continue
         seen_sha.add((r[0], r[10]))
         events.append(dict(topic=r[0], town=r[1], board=r[2], type=r[3], date=dates.meeting(r[4], r[3], today),
-                           found=dates.found(r[11], r[1], first), title=r[5], url=r[6], terms=r[7], score=r[8], snippets=json.loads(r[9])))
+                           found=dates.found(r[11], r[1], first), title=r[5], url=links.public(r[6], r[1]), terms=r[7], score=r[8], snippets=json.loads(r[9])))
     fbp = os.path.join(ROOT, "search_fallback.json")
     if os.path.exists(fbp):
         for f in json.load(open(fbp, encoding="utf8"))["findings"]:

@@ -12,6 +12,7 @@ Called from site.py.
 """
 import datetime as dt, hashlib, os, re
 import dates
+import links
 from collections import defaultdict
 
 BASE = "https://granitedocket.starcube.tech"
@@ -86,7 +87,7 @@ def events(conn, today, BOARD, clean_title):
             WHERE d.meeting_date BETWEEN ? AND ? AND d.error IS NULL ORDER BY length(d.url)""", (lo, hi)):
         if not dates.meeting(date, typ, today): continue  # minutes dated ahead are misread file names
         key = (town, board, date) if board != "other" else (town, board, date, clean_title(title).lower()[:60])
-        groups[key].append((typ, title, url, sha, fetched or "", head or ""))
+        groups[key].append((typ, title, links.public(url, town), sha, fetched or "", head or ""))
     out = []
     for key, docs in groups.items():
         town, board, date = key[:3]

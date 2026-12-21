@@ -8,6 +8,7 @@ Called from site.py after the rest of the site is written. Inputs:
 """
 import datetime as dt, json, os, re, shutil
 import dates
+import links
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 MD = os.path.join(ROOT, "mapdata")
@@ -35,7 +36,7 @@ def topic_events(conn, topic):
                FROM hits h JOIN documents d ON d.id=h.doc_id WHERE h.topic=? ORDER BY length(d.url)""", (topic,)):
         if (town, sha) in seen: continue
         seen.add((town, sha))
-        evs.setdefault(town, []).append(dict(board=board, type=typ, date=dates.meeting(date, typ), title=title, url=url, terms=terms, snippets=json.loads(snips or "[]")))
+        evs.setdefault(town, []).append(dict(board=board, type=typ, date=dates.meeting(date, typ), title=title, url=links.public(url, town), terms=terms, snippets=json.loads(snips or "[]")))
     for v in evs.values(): v.sort(key=lambda x: x.get("date") or "", reverse=True)
     return evs
 

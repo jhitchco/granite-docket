@@ -1,6 +1,7 @@
 """Housing & new construction pages for Granite Docket. Called from site.py (build(out, towns, page, write, slug, e))."""
 import datetime as dt, json, os, re, sqlite3
 from collections import defaultdict
+import links
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FEATURED = ["Londonderry", "Salem", "Manchester"]
@@ -85,6 +86,7 @@ def cluster_projects(rows):
     """Collapse repeated mentions of the same project (same town + unit count) across meetings."""
     g = {}
     for r in rows:
+        r = dict(r, url=links.public(r["url"], r["town"]))
         key = (r["town"], r["units"])
         c = g.setdefault(key, dict(r, first=r["date"], last=r["date"], n=0, boards=set(), urls=[]))
         c["n"] += 1; c["boards"].add(r["board"])

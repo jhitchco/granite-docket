@@ -12,13 +12,12 @@ Alert items are computed here over a recent window and never written to the hits
 Each item's found date is the day the crawler found the record; date is the meeting date. Called from site.py.
 """
 import argparse, datetime as dt, hashlib, json, os, re, sqlite3
-from report import compile_cfg, snippets, CTX, NEAR
+from report import compile_cfg, snippets, normalize, shown, CTX, NEAR
 import dates
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://granitedocket.starcube.tech"
 PAST, AHEAD = 60, 60       # meeting dates the alerts cover
-MIN_SCORE = 8              # same bar as the site's topic pages
 MORATORIUM = re.compile(r"\bmoratori(um|a)\b", re.I)
 
 
@@ -31,6 +30,7 @@ def load_topics():
 
 def score_doc(text, tp, zrx):
     """The report.py scoring rule, for one document and topic. Returns (score, zoning_terms, excerpt) or None."""
+    text = normalize(text)
     body = tp["exclude"].sub(" ", text) if tp["exclude"] else text
     strong = list(tp["strong"].finditer(body))
     if not strong: return None
@@ -58,7 +58,7 @@ def items(conn, today, clean_title):
         for t, tp in topics.items():
             if (sha, t) in seen or (key, t) in seen: continue
             r = score_doc(text, tp, zrx)
-            if not r or r[0] < MIN_SCORE or r[1] == 0 or not r[2]: continue
+            if not r or not r[2] or not shown(t, r[0], r[1], ", ".join(r[3])): continue
             sn = r[2]
             ek = (town, t, re.sub(r"\W+", "", (sn["hit"] + sn["post"][:120]).lower()))
             if ek in seen: continue  # same passage in an agenda and its packet, or two postings of one notice

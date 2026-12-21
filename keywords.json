@@ -6,6 +6,10 @@
       "strong": [
         "micro[- ]?nuclear",
         "micro[- ]?reactors?",
+        "mini[- ]?nuclear",
+        "pocket nuclear",
+        "small[- ]scale nuclear",
+        "small nuclear (power )?(plants?|reactors?)",
         "small modular reactors?",
         "modular (nuclear )?reactors?",
         "advanced (nuclear )?reactors?",
@@ -36,7 +40,12 @@
         "location of a nuclear generating facility in Seabrook",
         "Audubon Society of New Hampshire appeal",
         "polynuclear",
-        "nuclear[- ](war|weapons?|arsenals?|missiles?|disarmament|non-?proliferation|freeze)\\w*"
+        "nuclear[- ](war|weapons?|arsenals?|missiles?|disarmament|non-?proliferation|freeze|winter|devices?|detonations?|bombs?|holocaust)\\w*",
+        "improvised nuclear",
+        "\\bNRC:? Nuclear Regulatory Commission",
+        "\\(?nuclear (methods?|densit\\w*|gauges?|moisture)\\)?",
+        "nuclear households?",
+        "\\b(?!micro|mini)[a-z]+nuclear\\w*"
       ],
       "group": "energy"
     },

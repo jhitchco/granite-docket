@@ -7,6 +7,7 @@ least 8 with land-use words near the match). Called from site.py.
 """
 import datetime as dt, json, os, re
 import dates
+from report import shown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 ORDER = ["solar", "battery_storage", "wind", "transmission", "community_power", "gas", "hydro", "nuclear", "ev_charging", "efficiency"]
@@ -46,11 +47,13 @@ def subtopics():
     return subs, {k: re.sub(r"\s*/.*", "", kw[k]["label"]) for k in subs}
 
 
-def records(conn, subs, today, min_score=8):
+def records(conn, subs, today):
     recs, seen = {}, set()
-    q = f"""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.snippets,d.sha256 FROM hits h JOIN documents d ON d.id=h.doc_id
-            WHERE h.topic IN ({",".join("?" * len(subs))}) AND h.score>=? AND h.zoning_context>0 AND d.error IS NULL ORDER BY length(d.url)"""
-    for topic, town, board, typ, date, title, url, snips, sha in conn.execute(q, subs + [min_score]):
+    q = f"""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.snippets,d.sha256,h.score,h.zoning_context,h.terms
+            FROM hits h JOIN documents d ON d.id=h.doc_id
+            WHERE h.topic IN ({",".join("?" * len(subs))}) AND d.error IS NULL ORDER BY length(d.url)"""
+    for topic, town, board, typ, date, title, url, snips, sha, score, z, terms in conn.execute(q, subs):
+        if not shown(topic, score, z, terms): continue
         if (town, topic, sha) in seen: continue  # one file posted at several URLs
         seen.add((town, topic, sha))
         recs.setdefault(town, []).append(dict(s=topic, board=board, type=typ, date=dates.meeting(date, typ, today), title=title, url=url,

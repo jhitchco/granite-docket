@@ -263,6 +263,22 @@ class Town:
                         kind = "Minutes" if "/Minutes/" in h else "Agenda"
                         self.save_doc(urljoin(root, h), f"{cname} {kind} {when}", root + "/AgendaCenter", f"{cname} {kind}")
 
+    def civicplus_archive(self):
+        """CivicPlus Archive Center (/Archive.aspx): each board's recent items sit in a drop-down, not in links, so the
+        general walk only reaches the few linked as "most recent" (Concord's Oct 21, 2026 planning minutes, GD-41)."""
+        root = f"{urlparse(self.base).scheme}://{urlparse(self.base).netloc}"
+        if not self.allowed(root + "/Archive.aspx"): return
+        try: r = self.get(root + "/Archive.aspx")
+        except Exception: return
+        if r.status_code != 200 or "ViewArchive(" not in r.text: return
+        labels = {i: BeautifulSoup(t, "lxml").get_text(" ", strip=True).rstrip(":") for i, t in re.findall(r'<label for="amidDDN(\d+)">(.*?)</label>', r.text, re.S)}
+        for i, body in re.findall(r'<select[^>]*id="amidDDN(\d+)"[^>]*>(.*?)</select>', r.text, re.S):
+            for val, txt in re.findall(r'<option value="\d+_\d+_0_(\d+)"[^>]*>([^<]*)', body):
+                title = f"{labels.get(i, '')} {txt.strip()}"
+                d = find_date(title)
+                if not d or d < self.since: continue
+                self.save_doc(f"{root}/Archive.aspx?ADID={val}", title, root + "/Archive.aspx", labels.get(i, ""))
+
     def towncloud(self, html_blobs):
         slugs = set(re.findall(r"towncloud\.io/go/([\w-]+)/agendas/(\d+)", html_blobs))
         by = {}
@@ -378,7 +394,7 @@ class Town:
 
     def run(self):
         plat = self.t.get("platform") or []
-        if "civicplus" in plat or "civicplus" in self.base: self.civicplus()
+        if "civicplus" in plat or "civicplus" in self.base: self.civicplus(); self.civicplus_archive()
         blobs = self.crawl()
         if "towncloud.io/go/" in blobs or "towncloud.com?utm" in blobs: self.towncloud(blobs)
         if ".portal.civicclerk.com" in blobs: self.civicclerk(blobs)

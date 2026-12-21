@@ -58,20 +58,22 @@ DESCRIPTION:Agenda: Board of Assessors Agenda Nov 25\, 2026 Board of Assess
 END:VEVENT
 BEGIN:VEVENT
 UID:47b48de2cd53fdcd909e@granite-docket
-DTSTAMP:20261205T104927Z
+DTSTAMP:20261221T072055Z
 DTSTART;TZID=America/New_York:20261203T163000
 DURATION:PT2H
-SUMMARY:Laconia Town meeting / warrant
+SUMMARY:Public hearing: Laconia Town meeting / warrant
 LOCATION:Laconia\, NH
 URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12032026-3289
 DESCRIPTION:Agenda: City Council Agenda Dec 3\, 2026 City Council Special M
  eeting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12032026-3
- 289\n\nMinutes: City Council Minutes Dec 3\, 2026 City Council Special Mee
- ting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12032026-32
- 89\n\nMinutes: Dec 3\, 2026 City Council Special Meeting\nhttps://www.laco
- nianh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_12032026-8527\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
+ 289\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Arc
+ hivedAgenda/_12032026-8549?packet=true\n\nMinutes: City Council Minutes De
+ c 3\, 2026 City Council Special Meeting\nhttps://www.laconianh.gov/AgendaC
+ enter/ViewFile/Minutes/_12032026-3289\n\nMinutes: Dec 3\, 2026 City Counci
+ l Special Meeting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Archive
+ dMinutes/_12032026-8527\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:bcf749462a8247126075@granite-docket
@@ -86,5 +88,19 @@ DESCRIPTION:Agenda: Board of Assessors Agenda Dec 10\, 2026 Board of Assess
  /Agenda/_12102026-3292\n\nAgenda: Packet\nhttps://www.laconianh.gov/Agenda
  Center/ViewFile/Agenda/_12102026-3292?packet=true\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:942745373f1f9dd9fd0f@granite-docket
+DTSTAMP:20261221T070601Z
+DTSTART;TZID=America/New_York:20261214T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Laconia Town meeting / warrant
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12142026-3293?p
+ acket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
+ /Agenda/_12142026-3293?packet=true\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

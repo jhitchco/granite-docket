@@ -27,22 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f9486012a6d64b11ada7@granite-docket
-DTSTAMP:20261103T130811Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Brookline Planning board
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
- Melendy Pond Planning Comm/MPPC Agenda 102126 v 0 00.pdf?t=202610191536230
-DESCRIPTION:Agenda: 10/21/26 Agenda\nhttps://www.brooklinenh.gov/Documents/
- Government/Boards and Committees/Melendy Pond Planning Comm/MPPC Agenda 10
- 2126 v 0 00.pdf?t=202610191536230\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e151e7db97b7a986b9d0@granite-docket
-DTSTAMP:20261103T131608Z
+DTSTAMP:20261221T105001Z
 DTSTART;VALUE=DATE:20261022
 DTEND;VALUE=DATE:20261023
 TRANSP:TRANSPARENT
@@ -53,9 +39,11 @@ URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
   10.22.26.pdf?t=202610201626410
 DESCRIPTION:Minutes: 10/22/26 Agenda\nhttps://www.brooklinenh.gov/Documents
  /Government/Boards and Committees/Finance Committee/Agenda and Minutes/202
- 6/Finance committee agenda 10.21 & 10.22.26.pdf?t=202610201626410\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
+ 6/Finance committee agenda 10.21 & 10.22.26.pdf?t=202610201626410\n\nMinut
+ es: 10/22/26 Agenda Minutes\nhttps://www.brooklinenh.gov/Documents/Governm
+ ent/Boards and Committees/Finance Committee/Agenda and Minutes/2026/APPROV
+ ED Finn Comm Minutes for 10.22.2026.pdf?t=202612191122460\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -747,5 +735,37 @@ DESCRIPTION:Notice: Public Hearing Notice for December 17\, 2026\nhttps://w
  pdf?t=202612141159210\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:296ceaa9164f671882fc@granite-docket
+DTSTAMP:20261220T115616Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Select board / council
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Selectboard/Agenda and
+  Minutes/2026/2026.21.12 SB Agenda.pdf?t=202612171042530
+DESCRIPTION:Minutes: 12/21/26 Selectboard Meeting Agenda\nhttps://www.brook
+ linenh.gov/Documents/Government/Selectboard/Agenda and Minutes/2026/2026.2
+ 1.12 SB Agenda.pdf?t=202612171042530\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:87b0f81f7afa289d9263@granite-docket
+DTSTAMP:20261220T115957Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Brookline 12/21/26 Trust Funds Meeting Agenda
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Trustees of the Trust Funds/Agenda and Minutes/2026/December 21 2026 ToTF 
+ Agenda.pdf?t=202612161003420
+DESCRIPTION:Minutes: 12/21/26 Trust Funds Meeting Agenda\nhttps://www.brook
+ linenh.gov/Documents/Government/Boards and Committees/Trustees of the Trus
+ t Funds/Agenda and Minutes/2026/December 21 2026 ToTF Agenda.pdf?t=2026121
+ 61003420\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 END:VCALENDAR

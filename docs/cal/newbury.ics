@@ -27,6 +27,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1174cc576326189e9ca7@granite-docket
+DTSTAMP:20261221T082803Z
+DTSTART;TZID=America/New_York:20261026T180000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2245,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2026-10-26 October 26\, 2026\nhttps:
+ //newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=224
+ 5\,plainText=false)\n\nMinutes: Selectboard Minutes 2026-10-26 October 26\
+ , 2026\nhttps://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
+ eam(fileId=2252\,plainText=false)\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b687be0c77e5a18711da@granite-docket
 DTSTAMP:20261214T070023Z
 DTSTART;VALUE=DATE:20261027
@@ -53,6 +69,22 @@ DESCRIPTION:Minutes: Oct 27\, 2026 BSUAC Meeting Minutes\nhttps://www.newbu
  sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e6cad2ef3a79e565bf7c@granite-docket
+DTSTAMP:20261221T082743Z
+DTSTART;TZID=America/New_York:20261109T180000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2250,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2026-11-09 November 9\, 2026\nhttps:
+ //newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=225
+ 0\,plainText=false)\n\nMinutes: Selectboard Minutes 2026-11-09 November 9\
+ , 2026\nhttps://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
+ eam(fileId=2260\,plainText=false)\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1182149c464a901f0549@granite-docket
 DTSTAMP:20261214T070233Z
 DTSTART;TZID=America/New_York:20261117T190000
@@ -66,6 +98,33 @@ DESCRIPTION:Agenda: PDF\nhttps://www.newbury.nh.gov/AgendaCenter/ViewFile/A
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:9e8e19413cb8d70ff286@granite-docket
+DTSTAMP:20261221T082723Z
+DTSTART;TZID=America/New_York:20261123T180000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2257,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2026-11-23 November 23\, 2026\nhttps
+ ://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=22
+ 57\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8334225ae6052b72226d@granite-docket
+DTSTAMP:20261221T074124Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:Newbury School
+LOCATION:Newbury\, NH
+URL:https://www.newbury.nh.gov/1556/2026-December-Tax-Bills
+DESCRIPTION:Other: 2026 December Tax Bills\nhttps://www.newbury.nh.gov/1556
+ /2026-December-Tax-Bills\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:cb0d1a664c67da14ed4e@granite-docket
 DTSTAMP:20261214T070433Z
 DTSTART;TZID=America/New_York:20261202T190500
@@ -77,6 +136,20 @@ DESCRIPTION:Agenda: PDF\nhttps://www.newbury.nh.gov/AgendaCenter/ViewFile/A
  genda/_12022026-60\n\nAgenda: Packet\nhttps://www.newbury.nh.gov/AgendaCen
  ter/ViewFile/Agenda/_12022026-60?packet=true\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ed0c4c929c2be84adf0a@granite-docket
+DTSTAMP:20261221T082713Z
+DTSTART;TZID=America/New_York:20261207T173000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2258,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2026-12-07 December 7\, 2026\nhttps:
+ //newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=225
+ 8\,plainText=false)\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:dd2d89da7107e9cfa5a3@granite-docket
@@ -102,5 +175,19 @@ DESCRIPTION:Agenda: Planning Board Agenda\nhttps://www.newbury.nh.gov/Agend
  aCenter/ViewFile/Agenda/_12152026-61\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bb6757e447b2b15a4ad5@granite-docket
+DTSTAMP:20261221T082704Z
+DTSTART;TZID=America/New_York:20261221T180000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2261,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2026-12-21 December 21\, 2026\nhttps
+ ://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=22
+ 61\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

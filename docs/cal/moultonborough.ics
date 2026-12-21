@@ -27,86 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:218b641d68353eb07194@granite-docket
-DTSTAMP:20261207T104655Z
-DTSTART;TZID=America/New_York:20261021T093000
-DURATION:PT2H
-SUMMARY:Moultonborough Trustees of the Trust Funds Meeting Notice 10.21.26
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-110
- 5
-DESCRIPTION:Agenda: Trustees of the Trust Funds Meeting Notice 10.21.26\nht
- tps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-1105\n\n
- Agenda: Trustees of the Trust Funds Meeting Notice 10.21.26\nhttps://moult
- onboroughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-880\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
-UID:4f88ed57223512866d66@granite-docket
-DTSTAMP:20261130T193524Z
-DTSTART;TZID=America/New_York:20261021T080000
-DURATION:PT2H
-SUMMARY:Moultonborough Select board / council
-LOCATION:Moultonborough\, NH
-URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026
- -1109
-DESCRIPTION:Agenda: ABC Meeting Notice to attend the School Board Budget Me
- eting 10.21.26\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Age
- nda/_10212026-1109\n\nAgenda: Trustees of the Trust Funds Meeting Notice 1
- 0.21.26\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10
- 212026-1105\n\nMinutes: Oct 21\, 2026 Trustees of the Trust Funds Meeting 
- Notice 10.21.26\nhttps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_10212026-1105\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7f5951f5c877bcee5ff1@granite-docket
-DTSTAMP:20261207T101334Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Moultonborough Zoning / ZBA
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-110
- 3
-DESCRIPTION:Agenda: CANCELED: Zoning Board of Adjustment Agenda 10/21/2026 
- (PDF)\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026
- -1103\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dcc0a2454d94920ba759@granite-docket
-DTSTAMP:20261207T095614Z
-DTSTART;TZID=America/New_York:20261021T080000
-DURATION:PT2H
-SUMMARY:Moultonborough Budget / CIP
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-110
- 9
-DESCRIPTION:Agenda: ABC Meeting Notice to attend the School Board Budget Me
- eting 10.21.26\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/
- _10212026-1109\n\nMinutes: Oct 21\, 2026 ABC Meeting Notice to attend the 
- School Board Budget Meeting 10.21.26\nhttps://moultonboroughnh.gov/AgendaC
- enter/ViewFile/Minutes/_10212026-1109\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f9576306c179548e565d@granite-docket
-DTSTAMP:20261207T101224Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Moultonborough Oct 21\, 2026 Trustees of the Trust Funds Meeting No
- tice 10.21.26
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_10212026-11
- 05
-DESCRIPTION:Minutes: Oct 21\, 2026 Trustees of the Trust Funds Meeting Noti
- ce 10.21.26\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_1
- 0212026-1105\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7b7c23f3bbec17dee7ac@granite-docket
 DTSTAMP:20261207T102144Z
 DTSTART;TZID=America/New_York:20261023T080000
@@ -553,7 +473,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:43b1cd4a4f9ca8783eba@granite-docket
-DTSTAMP:20261207T100534Z
+DTSTAMP:20261221T074227Z
 DTSTART;TZID=America/New_York:20261207T100000
 DURATION:PT2H
 SUMMARY:Public hearing: Moultonborough Conservation commission
@@ -563,8 +483,10 @@ URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-113
 DESCRIPTION:Agenda: Conservation Commission Public Notice (PDF)\nhttps://mo
  ultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1134\n\nAgenda: 
  Conservation Commission Agenda 12.07.26 (PDF)\nhttps://moultonboroughnh.go
- v/AgendaCenter/ViewFile/Agenda/_12072026-1135\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12072026-1135\n\nMinutes: Dec 7\, 2026 Con
+ servation Commission Agenda 12.07.26 (PDF)\nhttps://moultonboroughnh.gov/A
+ gendaCenter/ViewFile/Minutes/_12072026-1135\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -601,6 +523,21 @@ DESCRIPTION:Agenda: Milfoil Committee Public Meeting 12.08.2026\nhttps://mo
  ultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1140\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e90353bd7e06037a18@granite-docket
+DTSTAMP:20261221T074237Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Moultonborough Conservation commission
+LOCATION:Moultonborough\, NH
+URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-11
+ 40
+DESCRIPTION:Minutes: Dec 8\, 2026 Milfoil Committee Public Meeting 12.08.20
+ 26\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-1
+ 140\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a99b61784eddac14189d@granite-docket
@@ -661,5 +598,21 @@ DESCRIPTION:Agenda: CANCELED: Zoning Board of Adjustment Agenda 12/16/2026
  (PDF)\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12162026
  -1141\n\nFrom the town's posted records via Granite Docket. Check the town
  's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2674cfafbce31f3bb36a@granite-docket
+DTSTAMP:20261221T074307Z
+DTSTART;TZID=America/New_York:20261217T080000
+DURATION:PT2H
+SUMMARY:Moultonborough Budget / CIP
+LOCATION:Moultonborough\, NH
+URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-114
+ 5
+DESCRIPTION:Agenda: Advisory Budget Committee Meeting Notice 12.17.26\nhttp
+ s://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-1145\n\nAg
+ enda: Advisory Budget Committee Meeting Notice 12.17.26\nhttps://moultonbo
+ roughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-934\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 END:VCALENDAR

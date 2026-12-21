@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:c0c7ef895e6fb5212adb@granite-docket
+DTSTAMP:20261221T114136Z
+DTSTART;TZID=America/New_York:20261102T180000
+DURATION:PT2H
+SUMMARY:Wolfeboro Budget / CIP
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_110220
+ 26-541
+DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
+ /ViewFile/ArchivedAgenda/_11022026-541\n\nMinutes: Nov 2\, 2026 Budget Mee
+ ting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_11022026-4
+ 29\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:84321ef88e6360d6a806@granite-docket
 DTSTAMP:20261116T093240Z
 DTSTART;VALUE=DATE:20261103

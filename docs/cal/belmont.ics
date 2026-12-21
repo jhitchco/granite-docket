@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11c50ebb70ddf38f909a@granite-docket
-DTSTAMP:20261109T083441Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Belmont Select board / council
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BOSAgenda2610
- 21.pdf
-DESCRIPTION:Agenda: Selectmen’s Agenda 10/21/2026 Download the Agenda\nht
- tps://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BOSAgenda261021.pd
- f\n\nMinutes: Selectmen’s Minutes 10/21/2026 Document posted: November 0
- 4\, 2026 Download the minutes\nhttps://belmontnh.gov/wp-content/uploads/si
- tes/38/2026/10/BOSMinutes-261021.pdf\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2fb037d95147df3ea9a1@granite-docket
 DTSTAMP:20261116T083625Z
 DTSTART;VALUE=DATE:20261026
@@ -89,7 +73,7 @@ DESCRIPTION:Minutes: Selectmen’s Minutes 10/27/2026 Budget Workshop Docum
 END:VEVENT
 BEGIN:VEVENT
 UID:730391a36886b0c67c78@granite-docket
-DTSTAMP:20261103T102654Z
+DTSTAMP:20261221T070316Z
 DTSTART;TZID=America/New_York:20261028T180000
 DURATION:PT2H
 SUMMARY:Belmont Zoning / ZBA
@@ -98,8 +82,9 @@ URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/06/261028ZBAAgen
  da-revised.pdf
 DESCRIPTION:Agenda: 261028ZBAAgenda revised Download the Agenda\nhttps://be
  lmontnh.gov/wp-content/uploads/sites/38/2026/06/261028ZBAAgenda-revised.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ f\n\nAgenda: ZBA Meeting Schedule 2027\nhttps://belmontnh.gov/wp-content/u
+ ploads/sites/38/2026/12/ZBA-Meeting-schedule-2027-1.pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d03294fb0c5499861e7@granite-docket
@@ -194,6 +179,21 @@ DESCRIPTION:Agenda: 2611118 PBAgenda Document posted: November 10\, 2026 Do
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:54ee360cac3b827af0e6@granite-docket
+DTSTAMP:20261221T071659Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:Belmont Zoning / ZBA
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/ARC-Meeting-S
+ chedule-2027-3.pdf
+DESCRIPTION:Agenda: Application Review Committee 2027 Meeting Schedule\nhtt
+ ps://belmontnh.gov/wp-content/uploads/sites/38/2026/12/ARC-Meeting-Schedul
+ e-2027-3.pdf\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:feb713f35396628751d4@granite-docket
 DTSTAMP:20261130T083830Z
 DTSTART;TZID=America/New_York:20261112T180000
@@ -229,17 +229,20 @@ DESCRIPTION:Agenda: Selectmen’s Agenda 11/18/2026 Document posted: Novemb
 END:VEVENT
 BEGIN:VEVENT
 UID:66a9315fc026a2f3e8eb@granite-docket
-DTSTAMP:20261103T105638Z
+DTSTAMP:20261221T072238Z
 DTSTART;TZID=America/New_York:20261119T180000
 DURATION:PT2H
-SUMMARY:Belmont Budget / CIP
+SUMMARY:Public hearing: Belmont Budget / CIP
 LOCATION:Belmont\, NH
 URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BCAgenda26111
  9.pdf
 DESCRIPTION:Agenda: Budget Committee Agenda 11/19/2026 Download the Agenda\
  nhttps://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BCAgenda261119.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ pdf\n\nMinutes: Budget Committee Minutes 11/19/2026 Document posted: Decem
+ ber 14\, 2026 Download the minutes\nhttps://belmontnh.gov/wp-content/uploa
+ ds/sites/38/2026/10/BCMinutes261119.pdf\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f30ed3da5b3eb8d5a3de@granite-docket
@@ -345,6 +348,22 @@ DESCRIPTION:Agenda: Trustees of Trust Funds Agenda 12/08/2026 Document post
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:7de47029bb3a53e98846@granite-docket
+DTSTAMP:20261221T070357Z
+DTSTART;TZID=America/New_York:20261208T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Belmont Zoning / ZBA
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/2027-Amend-ZO
+ -Notice-Newspaper-2nd-hearing.pdf
+DESCRIPTION:Agenda: 2027 Amend ZO Notice Newspaper – 2nd hearing Document
+  posted: December 8\, 2026 Download the Agenda\nhttps://belmontnh.gov/wp-c
+ ontent/uploads/sites/38/2026/12/2027-Amend-ZO-Notice-Newspaper-2nd-hearing
+ .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:675a7337a3c64b5eff7b@granite-docket
 DTSTAMP:20261103T105634Z
 DTSTART;TZID=America/New_York:20261210T180000
@@ -373,6 +392,51 @@ DESCRIPTION:Agenda: Cemetery Trustees Agenda 12/11/2026 Document posted: De
  via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:43dc8b2a214bb79e30f3@granite-docket
+DTSTAMP:20261221T072211Z
+DTSTART;TZID=America/New_York:20261214T080000
+DURATION:PT2H
+SUMMARY:Public hearing: Belmont Planning board
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/05/261217-ARC-Ag
+ enda.pdf
+DESCRIPTION:Agenda: 261217 ARC Agenda Document posted: December 14\, 2026 D
+ ownload the Agenda\nhttps://belmontnh.gov/wp-content/uploads/sites/38/2026
+ /05/261217-ARC-Agenda.pdf\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c5a34e42a776907709de@granite-docket
+DTSTAMP:20261221T070402Z
+DTSTART;TZID=America/New_York:20261215T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Belmont Planning board
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/PUBLIC-NOTICE
+ -Floodplain.pdf
+DESCRIPTION:Agenda: PUBLIC NOTICE – Floodplain Document posted: December 
+ 15\, 2026 Download the Agenda\nhttps://belmontnh.gov/wp-content/uploads/si
+ tes/38/2026/12/PUBLIC-NOTICE-Floodplain.pdf\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:837802a12ff57bed789e@granite-docket
+DTSTAMP:20261221T070400Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Belmont Planning board
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/261228-PBAgen
+ daamended.pdf
+DESCRIPTION:Agenda: 261228 PBAgendaamended Document posted: December 16\, 2
+ 026 Download the Agenda\nhttps://belmontnh.gov/wp-content/uploads/sites/38
+ /2026/12/261228-PBAgendaamended.pdf\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:e86094d669124c068e46@granite-docket
 DTSTAMP:20261214T070053Z
 DTSTART;TZID=America/New_York:20261216T180000
@@ -388,6 +452,34 @@ DESCRIPTION:Agenda: Selectmen’s Agenda 12/16/2026 Document posted: Decemb
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:eb0c4915f62a3a72f0de@granite-docket
+DTSTAMP:20261221T071942Z
+DTSTART;TZID=America/New_York:20261221T180000
+DURATION:PT2H
+SUMMARY:Belmont Budget / CIP
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/BCAgenda26122
+ 1.pdf
+DESCRIPTION:Agenda: Budget Committee Agenda 12/21/2026 Document posted: Dec
+ ember 16\, 2026 Download the Agenda\nhttps://belmontnh.gov/wp-content/uplo
+ ads/sites/38/2026/12/BCAgenda261221.pdf\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea9c2d0cc4d3c837893@granite-docket
+DTSTAMP:20261221T070334Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Belmont Select board / council
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/BOSAgenda2612
+ 22.pdf
+DESCRIPTION:Agenda: Selectmen’s Agenda 12/22/2026 Document posted: Decemb
+ er 17\, 2026 Download the Agenda\nhttps://belmontnh.gov/wp-content/uploads
+ /sites/38/2026/12/BOSAgenda261222.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4b255e144ccf782df65e@granite-docket
 DTSTAMP:20261214T070756Z
 DTSTART;TZID=America/New_York:20261226T150000
@@ -400,6 +492,22 @@ DESCRIPTION:Notice: 2026-2027 Library Open Houses\nhttps://belmontnh.gov/wp
  -content/uploads/sites/38/2026/12/26-27-Library-Open-Houses.pdf\n\nFrom th
  e town's posted records via Granite Docket. Check the town's site for chan
  ges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e62be79934e1439d61df@granite-docket
+DTSTAMP:20261221T070305Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Belmont Zoning / ZBA
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/2026-Zoning-A
+ mendments-Second-PH-1.pdf
+DESCRIPTION:Notice: 2027 Zoning Amendments\nhttps://belmontnh.gov/wp-conten
+ t/uploads/sites/38/2026/12/2026-Zoning-Amendments-Second-PH-1.pdf\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

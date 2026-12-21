@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:66315fe313fd9b1e49f0@granite-docket
-DTSTAMP:20261103T101322Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Sandown Recreation Minutes Oct 21\, 2026 This is the agenda for our
-  10/21/2026 
-LOCATION:Sandown\, NH
-URL:https://www.sandown.us/AgendaCenter/ViewFile/Minutes/_10212026-315
-DESCRIPTION:Minutes: Recreation Minutes Oct 21\, 2026 This is the agenda fo
- r our 10/21/2026 meeting\nhttps://www.sandown.us/AgendaCenter/ViewFile/Min
- utes/_10212026-315\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b452488f0d303d005d55@granite-docket
-DTSTAMP:20261103T101322Z
-DTSTART;TZID=America/New_York:20261021T183500
-DURATION:PT2H
-SUMMARY:Sandown Budget / CIP
-LOCATION:Sandown\, NH
-URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_10212026-311
-DESCRIPTION:Agenda: Budget Committee Agenda Oct 21\, 2026 Budget Committee 
- Meeting\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_10212026-311
- \n\nAgenda: Recreation Agenda Oct 21\, 2026 This is the agenda for our 10/
- 21/2026 meeting\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1021
- 2026-315\n\nMinutes: Budget Committee Minutes Oct 21\, 2026 Budget Committ
- ee Meeting\nhttps://www.sandown.us/AgendaCenter/ViewFile/Minutes/_10212026
- -311\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4020816b4b70c127a06d@granite-docket
 DTSTAMP:20261103T100802Z
 DTSTART;TZID=America/New_York:20261022T190000
@@ -243,6 +211,20 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 5\, 2026 Conservatio
  026 Conservation Commission Meeting Agenda\nhttps://www.sandown.us/AgendaC
  enter/ViewFile/Minutes/_11052026-322\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:212926e326bb786307cd@granite-docket
+DTSTAMP:20261221T073953Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sandown Zoning / ZBA
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/DocumentCenter/View/3859/11-09-2026
+DESCRIPTION:Notice: 11-09-2026\nhttps://www.sandown.us/DocumentCenter/View/
+ 3859/11-09-2026\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8aeaf9c1e314a221b416@granite-docket
@@ -529,7 +511,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 9\, 2026 Budget Committee A
 END:VEVENT
 BEGIN:VEVENT
 UID:c47cd51201f15b359c64@granite-docket
-DTSTAMP:20261214T070020Z
+DTSTAMP:20261221T070327Z
 DTSTART;TZID=America/New_York:20261214T183000
 DURATION:PT2H
 SUMMARY:Sandown Select board / council
@@ -537,12 +519,14 @@ LOCATION:Sandown\, NH
 URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12142026-338
 DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 14\, 2026 Board of Select
  men Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1
- 2142026-338\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+ 2142026-338\n\nMinutes: Board of Selectmen Minutes Dec 14\, 2026 Board of 
+ Selectmen Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Min
+ utes/_12142026-338\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a493ebee53249120ca28@granite-docket
-DTSTAMP:20261215T115415Z
+DTSTAMP:20261221T074313Z
 DTSTART;TZID=America/New_York:20261215T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Sandown Planning board
@@ -553,8 +537,10 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 15\, 2026 Planning Board Meet
  334\n\nAgenda: Planning Board Meeting Agenda\nhttps://www.sandown.us/Agend
  aCenter/ViewFile/ArchivedAgenda/_12152026-133\n\nAgenda: Planning Board Me
  eting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/ArchivedAgenda/
- _12152026-125\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
+ _12152026-125\n\nNotice: 12-15-26 - Public Hearing for 40 Little Mill Road
+  (M3 L15-5)\nhttps://www.sandown.us/DocumentCenter/View/3857/12-15-26---Pu
+ blic-Hearing-for-40-Little-Mill-Road-M3-L15-5\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -574,7 +560,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 16\, 2026 — Amended Nov 2
 END:VEVENT
 BEGIN:VEVENT
 UID:fa3b0eb36ef08e11e1c0@granite-docket
-DTSTAMP:20261203T114527Z
+DTSTAMP:20261221T074753Z
 DTSTART;TZID=America/New_York:20261217T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Sandown Zoning / ZBA
@@ -582,8 +568,24 @@ LOCATION:Sandown\, NH
 URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12172026-337
 DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 17\, 2026 Zoning 
  Board of Adjustment Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/Vi
- ewFile/Agenda/_12172026-337\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ ewFile/Agenda/_12172026-337\n\nNotice: 12-17-26 - 116 Main Street (M3 L7)\
+ nhttps://www.sandown.us/DocumentCenter/View/3858/12-17-26---116-Main-Stree
+ t-M3-L7\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:fdfdee2e3b72bbf6a57c@granite-docket
+DTSTAMP:20261221T070411Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandown Zoning / ZBA
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01052027-340
+DESCRIPTION:Agenda: Public Hearing for Review of 2027 Zoning Amendments\nht
+ tps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01052027-340\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -597,6 +599,35 @@ URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01132027-339
 DESCRIPTION:Agenda: Budget Committee Public Hearing\nhttps://www.sandown.us
  /AgendaCenter/ViewFile/Agenda/_01132027-339\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:76589ae752ecaf4d2d1c@granite-docket
+DTSTAMP:20261221T073403Z
+DTSTART;TZID=America/New_York:20270119T120000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandown Planning board
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/1657/2027-Meeting-Schedule-and-Submission-Dea
+DESCRIPTION:Notice: 2027 Meeting Schedule and Submission Deadlines\nhttps:/
+ /www.sandown.us/1657/2027-Meeting-Schedule-and-Submission-Dea\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ca6ed59a2fb07cbd288e@granite-docket
+DTSTAMP:20261221T073213Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sandown Zoning / ZBA
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/1659/2027-Zoning-Board-Meeting-Schedule-and-S
+DESCRIPTION:Other: 2027 Zoning Board Meeting Schedule and Submission Deadli
+ nes\nhttps://www.sandown.us/1659/2027-Zoning-Board-Meeting-Schedule-and-S\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

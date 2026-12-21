@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:88bef064d5be1ccb9d0c@granite-docket
-DTSTAMP:20261103T121923Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Salisbury Select board / council
-LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10212
- 026-226
-DESCRIPTION:Agenda: BOS Meeting Agenda\nhttps://www.salisburynh.org/AgendaC
- enter/ViewFile/ArchivedAgenda/_10212026-226\n\nMinutes: Board of Selectmen
-  Agenda Oct 21\, 2026 BOS Meeting Agenda and Draft Minutes\nhttps://www.sa
- lisburynh.org/AgendaCenter/ViewFile/Agenda/_10212026-184\n\nMinutes: Board
-  of Selectmen Minutes Oct 21\, 2026 BOS Meeting Agenda and Draft Minutes\n
- https://www.salisburynh.org/AgendaCenter/ViewFile/Minutes/_10212026-184\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c64c6d526e9697577280@granite-docket
 DTSTAMP:20261201T104230Z
 DTSTART;TZID=America/New_York:20261104T190000
@@ -97,7 +79,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 2\, 2026 BOS Meeting Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:16ce3b6dcb0466a90479@granite-docket
-DTSTAMP:20261209T104339Z
+DTSTAMP:20261221T075715Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -108,7 +90,11 @@ DESCRIPTION:Minutes: Board of Selectmen Agenda Dec 8\, 2026 BOS - Emergency
   Meeting and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewF
  ile/Agenda/_12082026-198\n\nMinutes: Board of Selectmen Minutes Dec 8\, 20
  26 BOS - Emergency Meeting and Draft Minutes\nhttps://www.salisburynh.org/
- AgendaCenter/ViewFile/Minutes/_12082026-198\n\nFrom the town's posted reco
+ AgendaCenter/ViewFile/Minutes/_12082026-198\n\nMinutes: Dec 8\, 2026 BOS -
+  Emergency Meeting and Draft Minutes\nhttps://www.salisburynh.org/AgendaCe
+ nter/ViewFile/ArchivedMinutes/_12082026-277\n\nMinutes: Dec 8\, 2026 BOS -
+  Emergency Meeting and Draft Minutes\nhttps://www.salisburynh.org/AgendaCe
+ nter/ViewFile/ArchivedMinutes/_12082026-276\n\nFrom the town's posted reco
  rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
@@ -126,7 +112,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 9\, 2026 BOS Meeting Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:5e6dadb5a8e88e92f410@granite-docket
-DTSTAMP:20261216T105820Z
+DTSTAMP:20261221T075516Z
 DTSTART;TZID=America/New_York:20261216T190000
 DURATION:PT2H
 SUMMARY:Salisbury Select board / council
@@ -134,7 +120,9 @@ LOCATION:Salisbury\, NH
 URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_12162026-200
 DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 BOS Meeting Age
  nda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_12162026-20
- 0\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ 0\n\nMinutes: Board of Selectmen Minutes Dec 16\, 2026 BOS Meeting Agenda 
+ and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Minut
+ es/_12162026-200\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0ea2848c79ab9e95d38b@granite-docket
-DTSTAMP:20261103T100643Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Atkinson Planning board
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10212026-
- 268
-DESCRIPTION:Agenda: Planning Board Agenda Oct 21\, 2026 Planning Board Agen
- da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10
- 212026-268\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7f5ccfb4d31b2d609ce0@granite-docket
 DTSTAMP:20261103T100849Z
 DTSTART;TZID=America/New_York:20261022T180000
@@ -162,7 +148,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 3\, 2026 Budget Committee A
 END:VEVENT
 BEGIN:VEVENT
 UID:2d601bee1b6496af0c09@granite-docket
-DTSTAMP:20261103T100643Z
+DTSTAMP:20261221T070707Z
 DTSTART;TZID=America/New_York:20261104T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Atkinson Planning board
@@ -171,8 +157,10 @@ URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11042026-
  280
 DESCRIPTION:Agenda: Planning Board Agenda Nov 4\, 2026 Planning Board Agend
  a (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_110
- 42026-280\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ 42026-280\n\nMinutes: Planning Board Minutes Nov 4\, 2026 Planning Board A
+ genda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Minutes
+ /_11042026-280\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -281,7 +269,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 17\, 2026 Budget Committee
 END:VEVENT
 BEGIN:VEVENT
 UID:108030a15e6cfc4a4bde@granite-docket
-DTSTAMP:20261130T024433Z
+DTSTAMP:20261221T070657Z
 DTSTART;TZID=America/New_York:20261118T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Atkinson Planning board
@@ -290,8 +278,10 @@ URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11182026-
  285
 DESCRIPTION:Agenda: Planning Board Agenda Nov 18\, 2026 Planning Board Agen
  da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11
- 182026-285\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
+ 182026-285\n\nMinutes: Planning Board Minutes Nov 18\, 2026 Planning Board
+  Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Minut
+ es/_11182026-285\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -566,6 +556,65 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 17\, 2026 Conservati
  on Commission Regular Meeting Agenda (PDF)\nhttps://www.town-atkinsonnh.co
  m/AgendaCenter/ViewFile/Agenda/_12172026-302\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bc2da55588b4913ccee0@granite-docket
+DTSTAMP:20261221T070728Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Atkinson Budget / CIP
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12172026-
+ 305
+DESCRIPTION:Agenda: Recreation Commission Agenda Dec 17\, 2026 Recreation C
+ ommission Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewF
+ ile/Agenda/_12172026-305\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bd31917c18fd96f2534e@granite-docket
+DTSTAMP:20261221T070748Z
+DTSTART;TZID=America/New_York:20261218T090000
+DURATION:PT2H
+SUMMARY:Atkinson Trustees of the Trust Funds Agenda Dec 18\, 2026 Trustees 
+ of the Trust 
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12182026-
+ 306
+DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda Dec 18\, 2026 Truste
+ es of the Trust Funds Agenda (PDF)\nhttps://www.town-atkinsonnh.com/Agenda
+ Center/ViewFile/Agenda/_12182026-306\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:66437971f830f14c4106@granite-docket
+DTSTAMP:20261221T070645Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Budget / CIP
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12222026-
+ 304
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 22\, 2026 Budget Committee 
+ Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda
+ /_12222026-304\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed805222bfe116d209b@granite-docket
+DTSTAMP:20261221T070623Z
+DTSTART;TZID=America/New_York:20261228T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Atkinson Select board / council
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12282026-
+ 307
+DESCRIPTION:Agenda: Atkinson Public Notices Agenda Dec 28\, 2026 Public Hea
+ ring - Board of Selectmen\nhttps://www.town-atkinsonnh.com/AgendaCenter/Vi
+ ewFile/Agenda/_12282026-307\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:e7dbe67a557cc7258a4b@granite-docket

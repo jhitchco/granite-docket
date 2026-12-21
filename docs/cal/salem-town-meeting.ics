@@ -26,20 +26,22 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:899112ed54cf2f31c79d@granite-docket
-DTSTAMP:20261214T095825Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
+UID:31645bf90bc39f41c263@granite-docket
+DTSTAMP:20261221T082405Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
 TRANSP:TRANSPARENT
-SUMMARY:Salem Town meeting / warrant
+SUMMARY:Public hearing: Salem Town meeting / warrant
 LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/DocumentCenter/View/7519/TC-Version-10212026
-DESCRIPTION:Other: Please click here to view the Town Council's Proposed 20
- 27 Budget and supporting documents.\nhttps://www.salemnh.gov/DocumentCente
- r/View/7519/TC-Version-10212026\n\nOther: Town Council's 2027 Recommended 
- Budget\nhttps://salemnh.gov/DocumentCenter/View/7534/Town-Council-Budget-1
- 0-21-26\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+URL:https://salemnh.gov/DocumentCenter/View/7708/Public-Hearing-Notice----B
+ udget-Committee---2027-Warrant-Articles---January-14-2027-published-12-22-
+ 26
+DESCRIPTION:Warrant: here. · The Salem Municipal Budget Committee will hol
+ d a public hearing on Thursday\, January 14\, 202\nhttps://salemnh.gov/Doc
+ umentCenter/View/7708/Public-Hearing-Notice----Budget-Committee---2027-War
+ rant-Articles---January-14-2027-published-12-22-26\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:9f43752ae55b71e1c7ea@granite-docket
@@ -56,6 +58,20 @@ DESCRIPTION:Warrant: here · Article 5\, Section 5.6.C of the Charter requi
  mentCenter/View/7613/Submitttal-Guidelines-for-Citizen-Petition-Warrant-Ar
  ticles---2027-revised\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a2b3385e3903a76915e4@granite-docket
+DTSTAMP:20261221T074104Z
+DTSTART;TZID=America/New_York:20270114T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Salem Town meeting / warrant
+LOCATION:Salem\, NH
+URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_01142027-1858
+DESCRIPTION:Agenda: Budget Committee - Public Hearing Notice - Town Warrant
+  Articles\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_01142027-1858
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f1437f55cf88274bffa2@granite-docket
-DTSTAMP:20261103T143631Z
-DTSTART;TZID=America/New_York:20261021T140000
-DURATION:PT2H
-SUMMARY:Laconia Budget / CIP
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10212026-3250
-DESCRIPTION:Agenda: Weirs TIF Advisory Board Agenda Oct 21\, 2026 — Amend
- ed Oct 21\, 2026 2:51 PM City of Laconia Weirs TI\nhttps://www.laconianh.g
- ov/AgendaCenter/ViewFile/Agenda/_10212026-3250\n\nAgenda: City of Laconia 
- Weirs TIF Advisory Board\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_10212026-8403\n\nAgenda: City of Laconia Weirs TIF Advisor
- y Board\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0212026-8384\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/Vie
- wFile/ArchivedAgenda/_10212026-8403?packet=true\n\nAgenda: Packet\nhttps:/
- /www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-8384?pac
- ket=true\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:edcb09c1b6a437411983@granite-docket
 DTSTAMP:20261116T073941Z
 DTSTART;TZID=America/New_York:20261022T173000
@@ -124,6 +104,19 @@ URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12072026-3288
 DESCRIPTION:Agenda: Water Commission Agenda Dec 7\, 2026 Board of Water Com
  missioners Regular Meeting of December 7\, 2026\nhttps://www.laconianh.gov
  /AgendaCenter/ViewFile/Agenda/_12072026-3288\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:df8301c20350f3f3b872@granite-docket
+DTSTAMP:20261221T070458Z
+DTSTART;TZID=America/New_York:20261221T173000
+DURATION:PT2H
+SUMMARY:Laconia Budget / CIP
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12212026-3299
+DESCRIPTION:Agenda: Water Commission Agenda Dec 21\, 2026 Board of Water Co
+ mmissioners Regular Meeting of December 21\, 20\nhttps://www.laconianh.gov
+ /AgendaCenter/ViewFile/Agenda/_12212026-3299\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

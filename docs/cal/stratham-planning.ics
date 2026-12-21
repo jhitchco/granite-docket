@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1fc739225177fb4eab83@granite-docket
-DTSTAMP:20261109T083326Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Stratham Planning board
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
- rd/Agendas and Minutes/2026/Agenda/2026.10.21 Agenda.pdf?t=202610191452030
-DESCRIPTION:Minutes: 10/21/2026 Regular Meeting Agenda\nhttps://www.stratha
- mnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes
- /2026/Agenda/2026.10.21 Agenda.pdf?t=202610191452030\n\nMinutes: 10/21/202
- 6 Regular Meeting Agenda Minutes\nhttps://www.strathamnh.gov/Documents/Boa
- rds and Committees/Planning Board/Agendas and Minutes/2026/Minutes/2026.10
- .21 approved minutes.pdf?t=202611051149280\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:266281f44025a2c7582f@granite-docket
 DTSTAMP:20261103T102452Z
 DTSTART;VALUE=DATE:20261022
@@ -192,7 +173,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a05472126ba4997fe63b@granite-docket
-DTSTAMP:20261130T082611Z
+DTSTAMP:20261221T075122Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 TRANSP:TRANSPARENT
@@ -203,13 +184,16 @@ URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
  450
 DESCRIPTION:Minutes: 12/02/2026 Regular Meeting Agenda\nhttps://www.stratha
  mnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes
- /2026/Agenda/2026.12.02 PB Agenda.pdf?t=202611241304450\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
+ /2026/Agenda/2026.12.02 PB Agenda.pdf?t=202611241304450\n\nMinutes: 12/02/
+ 2026 Regular Meeting Agenda Minutes\nhttps://www.strathamnh.gov/Documents/
+ Boards and Committees/Planning Board/Agendas and Minutes/2026/Minutes/2026
+ .12.02 approved minutes.pdf?t=202612171105110\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:43469bb766e570f8eb9c@granite-docket
-DTSTAMP:20261212T105013Z
+DTSTAMP:20261221T075121Z
 DTSTART;VALUE=DATE:20261216
 DTEND;VALUE=DATE:20261217
 TRANSP:TRANSPARENT
@@ -220,8 +204,27 @@ URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
  450
 DESCRIPTION:Minutes: 12/16/2026 Regular Meeting Agenda\nhttps://www.stratha
  mnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes
- /2026/Agenda/2026.12.16 PB Agenda.pdf?t=202612110929450\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
+ /2026/Agenda/2026.12.16 PB Agenda.pdf?t=202612110929450\n\nOther: 2027 Pla
+ nning Board meeting schedule\nhttps://www.strathamnh.gov/Documents/Boards 
+ and Committees/Planning Board/Meeting Schedule/2027 PB Meeting Schedule.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3fd4d7e19cbbb05872bb@granite-docket
+DTSTAMP:20261221T075127Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Stratham Planning board
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Library Boar
+ d of Trustees/Agendas Minutes/2026/agendas 2026/WML BoT Agenda 12_21_26.pd
+ f?t=202612180812420
+DESCRIPTION:Minutes: 12/21/2026 Agenda\nhttps://www.strathamnh.gov/Document
+ s/Boards and Committees/Library Board of Trustees/Agendas Minutes/2026/age
+ ndas 2026/WML BoT Agenda 12_21_26.pdf?t=202612180812420\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

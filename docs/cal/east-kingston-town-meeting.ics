@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Lancaster Conservation commission
-X-WR-CALDESC:Conservation commission meetings in Lancaster\, NH.
+X-WR-CALNAME:East Kingston Town meeting / warrant
+X-WR-CALDESC:Town meeting / warrant meetings in East Kingston\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,17 +26,16 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d6ca6fd3eab5db7924b4@granite-docket
-DTSTAMP:20261130T191758Z
-DTSTART;TZID=America/New_York:20261021T173000
+UID:523b4835a91acf314362@granite-docket
+DTSTAMP:20261221T070645Z
+DTSTART;TZID=America/New_York:20261109T170000
 DURATION:PT2H
-SUMMARY:Public hearing: Lancaster Conservation commission
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/10/LCC-Agenda-10212026.
- pdf
-DESCRIPTION:Agenda: 10/21/2026 Agenda\nhttps://lancasternh.org/wp-content/u
- ploads/2026/10/LCC-Agenda-10212026.pdf\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
+SUMMARY:Public hearing: East Kingston Town meeting / warrant
+LOCATION:East Kingston\, NH
+URL:https://www.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11092026-102
+DESCRIPTION:Agenda: EKCC Regular Meeting Agenda\nhttps://www.eknh.org/Agend
+ aCenter/ViewFile/ArchivedAgenda/_11092026-102\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

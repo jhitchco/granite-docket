@@ -27,15 +27,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:e7512d1188d5bffca1bd@granite-docket
-DTSTAMP:20261109T083845Z
+DTSTAMP:20261221T104555Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
-SUMMARY:Rindge Planning board
+SUMMARY:Public hearing: Rindge Planning board
 LOCATION:Rindge\, NH
 URL:https://rindgenh.gov/2026-11-10 PB Agenda.pdf?t=202611050941330
 DESCRIPTION:Agenda: 11/10/26 PB Agenda Agenda\nhttps://rindgenh.gov/2026-11
- -10 PB Agenda.pdf?t=202611050941330\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ -10 PB Agenda.pdf?t=202611050941330\n\nMinutes: 11/10/26 PB Agenda Agenda 
+ Minutes\nhttps://rindgenh.gov/2026-11-10 Approved Minutes.pdf?t=2026121410
+ 05280\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:ad08e96f6b037748be8c@granite-docket

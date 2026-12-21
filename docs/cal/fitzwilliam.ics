@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c5dee4651a0b8c6671f@granite-docket
-DTSTAMP:20261103T115939Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Fitzwilliam Select board / council
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/AGEN102126_draft.pdf
-DESCRIPTION:Agenda: AGENDA 10/21/26 draft\nhttps://fitzwilliam-nh.gov/verti
- cal/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/AGEN102126_dr
- aft.pdf\n\nMinutes: BOS Minutes 10-21-26\nhttps://fitzwilliam-nh.gov/verti
- cal/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/BOS_Minutes_1
- 0-21-26_draft.pdf\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:8b6f718abd5eb4e2c5a5@granite-docket
 DTSTAMP:20261214T074859Z
 DTSTART;VALUE=DATE:20261022
@@ -235,6 +218,21 @@ DESCRIPTION:Agenda: AGENDA 12/02/26 draft\nhttps://fitzwilliam-nh.gov/verti
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:6959bb651fb8aa43569a@granite-docket
+DTSTAMP:20261221T085910Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Fitzwilliam Budget / CIP
+LOCATION:Fitzwilliam\, NH
+URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
+ 3DC8413E4B%7D/uploads/12-3-26_budget_minutes_(003).pdf
+DESCRIPTION:Minutes: 12-3-26 budget minutes\nhttps://fitzwilliam-nh.gov/ver
+ tical/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/12-3-26_bud
+ get_minutes_(003).pdf\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c64c91958b9f17dfc80f@granite-docket
 DTSTAMP:20261123T092230Z
 DTSTART;VALUE=DATE:20261203
@@ -295,6 +293,20 @@ DESCRIPTION:Agenda: AGENDA 12/16/26 draft\nhttps://fitzwilliam-nh.gov/verti
  aft.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
  wn's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ea920ca6eeb63eb74cb2@granite-docket
+DTSTAMP:20261221T085840Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Fitzwilliam Conservation commission
+LOCATION:Fitzwilliam\, NH
+URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
+ 3DC8413E4B%7D/uploads/Agenda_12212026.pdf
+DESCRIPTION:Agenda: CC Agenda - 12/21/26\nhttps://fitzwilliam-nh.gov/vertic
+ al/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/Agenda_1221202
+ 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0a9b2dbf447b7f8bab8c@granite-docket

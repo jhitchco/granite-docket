@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f2b72b2231b0c2d23f06@granite-docket
-DTSTAMP:20261103T092828Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Goffstown Budget / CIP
-LOCATION:Goffstown\, NH
-URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-1590
-DESCRIPTION:Agenda: Parks & Recreation Commission Agenda Oct 21\, 2026 Park
- s and Recreation Commission 10/21/26 Agenda (p\nhttps://goffstownnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10212026-1590\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fd3872a26de0ac60a7c8@granite-docket
 DTSTAMP:20261123T070450Z
 DTSTART;TZID=America/New_York:20261110T190000
@@ -195,6 +182,22 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee
  Meeting Agenda - Town Deliberations 12/15/26 (\nhttps://goffstownnh.gov/Ag
  endaCenter/ViewFile/Agenda/_12152026-1622\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e9d50a8a156bb9640cc7@granite-docket
+DTSTAMP:20261221T070301Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Goffstown Budget / CIP
+LOCATION:Goffstown\, NH
+URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-1644
+DESCRIPTION:Agenda: Library Board of Trustees Agenda Dec 16\, 2026 Agenda f
+ or the December 16\, 2026\, LBT Business Meeting\nhttps://goffstownnh.gov/
+ AgendaCenter/ViewFile/Agenda/_12162026-1644\n\nAgenda: Parks & Recreation 
+ Commission Agenda Dec 16\, 2026 — Amended Dec 15\, 2026 1:05 PM Parks an
+ d Recreatio\nhttps://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_1216202
+ 6-1641\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b88521d37a2843cff5d4@granite-docket

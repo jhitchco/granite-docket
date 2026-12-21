@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d0b6aa34cd7dacd35cd9@granite-docket
-DTSTAMP:20261103T110551Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Candia Planning board
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10212026-619
-DESCRIPTION:Agenda: Planning Board Agenda - MEETING CANCELLED\nhttps://www.
- candianh.org/AgendaCenter/ViewFile/Agenda/_10212026-619\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:081148ba8434cfedc5de@granite-docket
 DTSTAMP:20261116T095201Z
 DTSTART;VALUE=DATE:20261022
@@ -296,6 +284,24 @@ DESCRIPTION:Agenda: Cemetery Trustees November Meeting is Cancelled.\nhttps
  es.
 END:VEVENT
 BEGIN:VEVENT
+UID:9b9b1e71d3205547fdab@granite-docket
+DTSTAMP:20261221T084757Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Candia Trustees of Trust Funds - No Agenda
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11192026
+ -515
+DESCRIPTION:Agenda: Trustees of Trust Funds - No Agenda\nhttps://www.candia
+ nh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11192026-515\n\nAgenda: Trust
+ ees of Trust Funds - No Agenda\nhttps://www.candianh.org/AgendaCenter/View
+ File/ArchivedAgenda/_11192026-514\n\nAgenda: Trustees of Trust Funds - No 
+ Agenda\nhttps://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_111
+ 92026-511\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b8203ac45423c910be20@granite-docket
 DTSTAMP:20261123T084835Z
 DTSTART;VALUE=DATE:20261119
@@ -311,7 +317,7 @@ DESCRIPTION:Minutes: Nov 19\, 2026 Trustees of Trust Funds - No Agenda\nhtt
 END:VEVENT
 BEGIN:VEVENT
 UID:eb70d5ad0402ac709182@granite-docket
-DTSTAMP:20261130T094530Z
+DTSTAMP:20261221T084747Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 TRANSP:TRANSPARENT
@@ -321,8 +327,11 @@ URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_11192026-631?pac
  ket=true
 DESCRIPTION:Agenda: Packet\nhttps://www.candianh.org/AgendaCenter/ViewFile/
  Agenda/_11192026-631?packet=true\n\nAgenda: Packet\nhttps://www.candianh.o
- rg/AgendaCenter/ViewFile/Agenda/_11192026-635?packet=true\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ rg/AgendaCenter/ViewFile/Agenda/_11192026-635?packet=true\n\nAgenda: Packe
+ t\nhttps://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_11192026
+ -515?packet=true\n\nAgenda: Packet\nhttps://www.candianh.org/AgendaCenter/
+ ViewFile/ArchivedAgenda/_11192026-514?packet=true\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ae74822092b26a6ff0b4@granite-docket
@@ -363,6 +372,47 @@ URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12032026-637
 DESCRIPTION:Agenda: Agricultural Commission Agenda\nhttps://www.candianh.or
  g/AgendaCenter/ViewFile/Agenda/_12032026-637\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0aea3aa70f98f2a22e6e@granite-docket
+DTSTAMP:20261221T082817Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Candia School
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Minutes/_12082026-644
+DESCRIPTION:Minutes: Dec 8\, 2026 Smyth Memorial Building Trustees Regular 
+ Meeting No Agenda (PDF)\nhttps://www.candianh.org/AgendaCenter/ViewFile/Mi
+ nutes/_12082026-644\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4df204ab18a3446857bb@granite-docket
+DTSTAMP:20261221T082827Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Candia PDF
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12082026-644
+DESCRIPTION:Agenda: PDF\nhttps://www.candianh.org/AgendaCenter/ViewFile/Age
+ nda/_12082026-644\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9ee3ae47efdae1235e48@granite-docket
+DTSTAMP:20261221T082837Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Candia Packet
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12082026-644?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.candianh.org/AgendaCenter/ViewFile/
+ Agenda/_12082026-644?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c230c42f831d36e97a88@granite-docket
@@ -454,5 +504,80 @@ URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12172026-646
 DESCRIPTION:Agenda: Cemetery Trustees Agenda Meeting Agenda\nhttps://www.ca
  ndianh.org/AgendaCenter/ViewFile/Agenda/_12172026-646\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5215526665a6476e7fe7@granite-docket
+DTSTAMP:20261221T084627Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Candia No Agenda
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12172026
+ -508
+DESCRIPTION:Agenda: No Agenda\nhttps://www.candianh.org/AgendaCenter/ViewFi
+ le/ArchivedAgenda/_12172026-508\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b6f87335269f754911e7@granite-docket
+DTSTAMP:20261221T084607Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Candia Trustees of the Trust Fund - No Agenda
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12172026
+ -513
+DESCRIPTION:Agenda: Trustees of the Trust Fund - No Agenda\nhttps://www.can
+ dianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-513\n\nAgenda: Tr
+ ustees of the Trust Fund - No Agenda\nhttps://www.candianh.org/AgendaCente
+ r/ViewFile/ArchivedAgenda/_12172026-512\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bffe01fe02c8f2ab4a3d@granite-docket
+DTSTAMP:20261221T084637Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Candia Packet
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12172026-647?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.candianh.org/AgendaCenter/ViewFile/
+ Agenda/_12172026-647?packet=true\n\nAgenda: Packet\nhttps://www.candianh.o
+ rg/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-513?packet=true\n\nAgend
+ a: Packet\nhttps://www.candianh.org/AgendaCenter/ViewFile/ArchivedAgenda/_
+ 12172026-512?packet=true\n\nAgenda: Packet\nhttps://www.candianh.org/Agend
+ aCenter/ViewFile/ArchivedAgenda/_12172026-508?packet=true\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:dc40674772ad0d6412b4@granite-docket
+DTSTAMP:20261221T082907Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Candia PDF
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_12172026-647
+DESCRIPTION:Agenda: PDF\nhttps://www.candianh.org/AgendaCenter/ViewFile/Age
+ nda/_12172026-647\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e54725487b9280c336ab@granite-docket
+DTSTAMP:20261221T082857Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Candia Dec 17\, 2026 Trustees of the Trust Fund - No Agenda
+LOCATION:Candia\, NH
+URL:https://www.candianh.org/AgendaCenter/ViewFile/Minutes/_12172026-647
+DESCRIPTION:Minutes: Dec 17\, 2026 Trustees of the Trust Fund - No Agenda\n
+ https://www.candianh.org/AgendaCenter/ViewFile/Minutes/_12172026-647\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
 END:VEVENT
 END:VCALENDAR

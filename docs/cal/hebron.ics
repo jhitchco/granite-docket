@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e5c1b38d5a7c5d627e0a@granite-docket
-DTSTAMP:20261207T112316Z
-DTSTART;TZID=America/New_York:20261021T191500
-DURATION:PT2H
-SUMMARY:Hebron Conservation commission
-LOCATION:Hebron\, NH
-URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-159
-DESCRIPTION:Agenda: Conservation Commission Meeting Agenda (pdf)\nhttps://h
- ebronnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-159\n\nMinutes: Oct 21\
- , 2026 Conservation Commission Meeting Agenda (pdf)\nhttps://hebronnh.gov/
- AgendaCenter/ViewFile/Minutes/_10212026-159\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:24001636dc1c49979b1c@granite-docket
 DTSTAMP:20261207T105454Z
 DTSTART;VALUE=DATE:20261026
@@ -353,57 +339,66 @@ DESCRIPTION:Agenda: Library Trustees Agenda Dec 14\, 2026 Library Trustees
  town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:68776cd92a2d3e09b825@granite-docket
+DTSTAMP:20261221T120308Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Hebron Library Trustees Meeting Agenda
+LOCATION:Hebron\, NH
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12142026-174
+DESCRIPTION:Agenda: Library Trustees Meeting Agenda\nhttps://hebronnh.gov/A
+ gendaCenter/ViewFile/Agenda/_12142026-174\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6a2ad53eba3ef0e547b6@granite-docket
-DTSTAMP:20261220T115612Z
+DTSTAMP:20261221T120318Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
 SUMMARY:Hebron Zoning / ZBA
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-174
-DESCRIPTION:Minutes: Library Trustees Minutes Dec 14\, 2026 Library Trustee
- s Meeting Agenda\nhttps://www.hebronnh.gov/AgendaCenter/ViewFile/Minutes/_
- 12142026-174\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-174
+DESCRIPTION:Minutes: Dec 14\, 2026 Library Trustees Meeting Agenda\nhttps:/
+ /hebronnh.gov/AgendaCenter/ViewFile/Minutes/_12142026-174\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7e7fcc71f41bd127a9dd@granite-docket
-DTSTAMP:20261220T115953Z
+DTSTAMP:20261221T120648Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261215
 TRANSP:TRANSPARENT
 SUMMARY:Hebron Library Trustees Meeting
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12142026
- -126
-DESCRIPTION:Agenda: Library Trustees Meeting\nhttps://www.hebronnh.gov/Agen
- daCenter/ViewFile/ArchivedAgenda/_12142026-126\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12142026-126
+DESCRIPTION:Agenda: Library Trustees Meeting\nhttps://hebronnh.gov/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_12142026-126\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:af92663092a24eaaea03@granite-docket
-DTSTAMP:20261220T115552Z
+DTSTAMP:20261221T120258Z
 DTSTART;TZID=America/New_York:20261216T190000
 DURATION:PT2H
 SUMMARY:Hebron Conservation commission
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172
-DESCRIPTION:Agenda: Conservation Commission Agenda Dec 16\, 2026 Hebron Con
- servation Commission Agenda (pdf)\nhttps://www.hebronnh.gov/AgendaCenter/V
- iewFile/Agenda/_12162026-172\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172
+DESCRIPTION:Agenda: Hebron Conservation Commission Agenda (pdf)\nhttps://he
+ bronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9f66fb36793b53703c1d@granite-docket
-DTSTAMP:20261220T115622Z
+DTSTAMP:20261221T120328Z
 DTSTART;TZID=America/New_York:20261217T143000
 DURATION:PT2H
 SUMMARY:Hebron Select board / council
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-173
-DESCRIPTION:Agenda: Select Board Agenda Dec 17\, 2026 Select Board Meeting 
- Agenda\nhttps://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-17
- 3\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-173
+DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://hebronnh.gov/Agend
+ aCenter/ViewFile/Agenda/_12172026-173\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

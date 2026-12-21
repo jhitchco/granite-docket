@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:466bcb8eeec138fdb1ab@granite-docket
-DTSTAMP:20261130T191759Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Sutton Zoning / ZBA
-LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/10/zba-meeting-agenda-oct-
- 21-2026.pdf
-DESCRIPTION:Agenda: ZBA Meeting Agenda – Oct 21\, 2026 (PDF\, 173 KB)\nht
- tps://suttonnh.gov/wp-content/uploads/2026/10/zba-meeting-agenda-oct-21-20
- 26.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:12a32c251214c40cc990@granite-docket
 DTSTAMP:20261130T191856Z
 DTSTART;VALUE=DATE:20261026

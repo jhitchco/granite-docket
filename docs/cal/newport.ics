@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9e79662e4d17164cb90d@granite-docket
-DTSTAMP:20261103T102951Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Newport Zoning / ZBA
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-232
-DESCRIPTION:Agenda: ZBA Public Notice\nhttps://newportnh.gov/AgendaCenter/V
- iewFile/Agenda/_10212026-232\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:277bba3ac2300fe32e44@granite-docket
 DTSTAMP:20261116T084812Z
 DTSTART;TZID=America/New_York:20261024T113000

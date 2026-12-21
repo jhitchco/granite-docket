@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:be8503c250066d5173d0@granite-docket
-DTSTAMP:20261103T120618Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Kensington Planning board
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-316
-DESCRIPTION:Agenda: Planning Board Monthly Meeting\nhttps://kensingtonnh.go
- v/AgendaCenter/ViewFile/Agenda/_10212026-316\n\nAgenda: Planning Board Mon
- thly Meeting\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/ArchivedAgend
- a/_10212026-351\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7548e5630926c44eeb48@granite-docket
 DTSTAMP:20261103T115959Z
 DTSTART;TZID=America/New_York:20261104T183000

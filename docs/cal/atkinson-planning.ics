@@ -26,22 +26,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0ea2848c79ab9e95d38b@granite-docket
-DTSTAMP:20261103T100643Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Atkinson Planning board
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10212026-
- 268
-DESCRIPTION:Agenda: Planning Board Agenda Oct 21\, 2026 Planning Board Agen
- da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10
- 212026-268\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2d601bee1b6496af0c09@granite-docket
-DTSTAMP:20261103T100643Z
+DTSTAMP:20261221T070707Z
 DTSTART;TZID=America/New_York:20261104T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Atkinson Planning board
@@ -50,13 +36,15 @@ URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11042026-
  280
 DESCRIPTION:Agenda: Planning Board Agenda Nov 4\, 2026 Planning Board Agend
  a (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_110
- 42026-280\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ 42026-280\n\nMinutes: Planning Board Minutes Nov 4\, 2026 Planning Board A
+ genda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Minutes
+ /_11042026-280\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:108030a15e6cfc4a4bde@granite-docket
-DTSTAMP:20261130T024433Z
+DTSTAMP:20261221T070657Z
 DTSTART;TZID=America/New_York:20261118T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Atkinson Planning board
@@ -65,8 +53,10 @@ URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11182026-
  285
 DESCRIPTION:Agenda: Planning Board Agenda Nov 18\, 2026 Planning Board Agen
  da (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11
- 182026-285\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
+ 182026-285\n\nMinutes: Planning Board Minutes Nov 18\, 2026 Planning Board
+  Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Minut
+ es/_11182026-285\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

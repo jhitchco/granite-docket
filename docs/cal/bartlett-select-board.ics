@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0610dfd3b1a0b48f7eaf@granite-docket
-DTSTAMP:20261103T112119Z
-DTSTART;TZID=America/New_York:20261021T160000
-DURATION:PT2H
-SUMMARY:Bartlett Select board / council
-LOCATION:Bartlett\, NH
-URL:https://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Agenda/_1021202
- 6-208
-DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.townofbartlett.nh.gov/
- AgendaCenter/ViewFile/Agenda/_10212026-208\n\nMinutes: Oct 21\, 2026 Selec
- tmen's Meeting\nhttps://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Mi
- nutes/_10212026-208\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4fe82a707c2598e76bf6@granite-docket
 DTSTAMP:20261123T085344Z
 DTSTART;TZID=America/New_York:20261104T160000
@@ -98,5 +83,18 @@ DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.townofbartlett.nh.gov/
  men's Meeting\nhttps://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Min
  utes/_12022026-213\n\nFrom the town's posted records via Granite Docket. C
  heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2b9c8ae2a589a51030a9@granite-docket
+DTSTAMP:20261221T070901Z
+DTSTART;TZID=America/New_York:20261216T160000
+DURATION:PT2H
+SUMMARY:Bartlett Select board / council
+LOCATION:Bartlett\, NH
+URL:https://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Agenda/_1216202
+ 6-215
+DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.townofbartlett.nh.gov/
+ AgendaCenter/ViewFile/Agenda/_12162026-215\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

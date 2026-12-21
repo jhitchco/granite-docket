@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e5c1b38d5a7c5d627e0a@granite-docket
-DTSTAMP:20261207T112316Z
-DTSTART;TZID=America/New_York:20261021T191500
-DURATION:PT2H
-SUMMARY:Hebron Conservation commission
-LOCATION:Hebron\, NH
-URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-159
-DESCRIPTION:Agenda: Conservation Commission Meeting Agenda (pdf)\nhttps://h
- ebronnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-159\n\nMinutes: Oct 21\
- , 2026 Conservation Commission Meeting Agenda (pdf)\nhttps://hebronnh.gov/
- AgendaCenter/ViewFile/Minutes/_10212026-159\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d299dd51aadc69b85312@granite-docket
 DTSTAMP:20261103T124838Z
 DTSTART;TZID=America/New_York:20261026T150000
@@ -53,15 +39,14 @@ DESCRIPTION:Agenda: Hebron Space Needs Committee Agenda\nhttps://hebronnh.g
 END:VEVENT
 BEGIN:VEVENT
 UID:af92663092a24eaaea03@granite-docket
-DTSTAMP:20261220T115552Z
+DTSTAMP:20261221T120258Z
 DTSTART;TZID=America/New_York:20261216T190000
 DURATION:PT2H
 SUMMARY:Hebron Conservation commission
 LOCATION:Hebron\, NH
-URL:https://www.hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172
-DESCRIPTION:Agenda: Conservation Commission Agenda Dec 16\, 2026 Hebron Con
- servation Commission Agenda (pdf)\nhttps://www.hebronnh.gov/AgendaCenter/V
- iewFile/Agenda/_12162026-172\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+URL:https://hebronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172
+DESCRIPTION:Agenda: Hebron Conservation Commission Agenda (pdf)\nhttps://he
+ bronnh.gov/AgendaCenter/ViewFile/Agenda/_12162026-172\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

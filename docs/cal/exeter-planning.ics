@@ -222,20 +222,32 @@ DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5c6e007fc417f939318f@granite-docket
+DTSTAMP:20261221T085025Z
+DTSTART;TZID=America/New_York:20261217T110000
+DURATION:PT2H
+SUMMARY:Exeter Planning board
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-710
+DESCRIPTION:Agenda: Train Station Committee Agenda and Packet 12-17-26\nhtt
+ ps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-710\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
 UID:e19e0a7f0d2f553eb599@granite-docket
-DTSTAMP:20261103T092319Z
+DTSTAMP:20261221T091025Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Public hearing: Exeter Planning board
 LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/planning_b
- oard/page/14051/2027_meeting_schedule_-_final.pdf
-DESCRIPTION:Other: 2027 Land Use Board Meeting Schedule\, Deadlines & Submi
- ssion Requirements\nhttps://www.exeternh.gov/sites/default/files/fileattac
- hments/planning_board/page/14051/2027_meeting_schedule_-_final.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
+URL:https://www.exeternh.gov/DocumentCenter/View/11289/2027-LAND-USE-BOARD-
+ MEETING-SCHEDULE-
+DESCRIPTION:Other: 2027 LAND USE BOARD MEETING SCHEDULE\nhttps://www.exeter
+ nh.gov/DocumentCenter/View/11289/2027-LAND-USE-BOARD-MEETING-SCHEDULE-\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:41a303060e169e458f4f@granite-docket
-DTSTAMP:20261130T082817Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10212026-420
-DESCRIPTION:Agenda: Select Board Meeting Agenda\nhttps://www.pembroke-nh.co
- m/AgendaCenter/ViewFile/Agenda/_10212026-420\n\nMinutes: Oct 21\, 2026 Sel
- ect Board Meeting Agenda\nhttps://www.pembroke-nh.com/AgendaCenter/ViewFil
- e/Minutes/_10212026-420\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:454f823e921c740c9ffe@granite-docket
 DTSTAMP:20261103T100509Z
 DTSTART;TZID=America/New_York:20261022T180000
@@ -176,6 +162,21 @@ URL:https://www.pembroke-nh.com/1309/2026-Tax-Rate-Breakdown
 DESCRIPTION:Other: 2026 Tax Rate Breakdown\nhttps://www.pembroke-nh.com/130
  9/2026-Tax-Rate-Breakdown\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:008a4f70edcda2cf4aec@granite-docket
+DTSTAMP:20261221T112616Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Pembroke Nov 9\, 2026 Agenda Roads Committee
+LOCATION:Pembroke\, NH
+URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/ArchivedMinutes/_1109
+ 2026-208
+DESCRIPTION:Minutes: Nov 9\, 2026 Agenda Roads Committee\nhttps://www.pembr
+ oke-nh.com/AgendaCenter/ViewFile/ArchivedMinutes/_11092026-208\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:3322033903b23cf72314@granite-docket

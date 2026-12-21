@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a6fd9ec7b4db9356d647@granite-docket
-DTSTAMP:20261103T104952Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10212026-420
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://www.wolfeboronh.us/Agenda
- Center/ViewFile/Agenda/_10212026-420\n\nAgenda: Select Board Meeting\nhttp
- s://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-472\
- n\nMinutes: Oct 21\, 2026 — Amended Oct 19\, 2026 10:30 AM Select Board 
- Meeting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_1021202
- 6-420\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0ea79c6651a4e08c8706@granite-docket
 DTSTAMP:20261103T110010Z
 DTSTART;TZID=America/New_York:20261022T180000
@@ -140,6 +123,21 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11022026-429
 DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
  /ViewFile/Agenda/_11022026-429\n\nFrom the town's posted records via Grani
  te Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c0c7ef895e6fb5212adb@granite-docket
+DTSTAMP:20261221T114136Z
+DTSTART;TZID=America/New_York:20261102T180000
+DURATION:PT2H
+SUMMARY:Wolfeboro Budget / CIP
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/ArchivedAgenda/_110220
+ 26-541
+DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
+ /ViewFile/ArchivedAgenda/_11022026-541\n\nMinutes: Nov 2\, 2026 Budget Mee
+ ting\nhttps://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_11022026-4
+ 29\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:84321ef88e6360d6a806@granite-docket
@@ -270,17 +268,19 @@ DESCRIPTION:Agenda: Energy Committee\nhttps://www.wolfeboronh.us/AgendaCent
 END:VEVENT
 BEGIN:VEVENT
 UID:343afe86e954f33640d3@granite-docket
-DTSTAMP:20261116T084429Z
+DTSTAMP:20261221T115438Z
 DTSTART;TZID=America/New_York:20261109T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Zoning / ZBA
 LOCATION:Wolfeboro\, NH
 URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11092026-426
 DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting Agenda\nhttps://www.
- wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11092026-426\n\nMinutes: Nov 
- 9\, 2026 Zoning Board of Adjustment Meeting Agenda\nhttps://www.wolfeboron
- h.us/AgendaCenter/ViewFile/Minutes/_11092026-426\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
+ wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11092026-426\n\nAgenda: Zonin
+ g Board of Adjustment Meeting Agenda\nhttps://www.wolfeboronh.us/AgendaCen
+ ter/ViewFile/ArchivedAgenda/_11092026-542\n\nMinutes: Nov 9\, 2026 Zoning 
+ Board of Adjustment Meeting Agenda\nhttps://www.wolfeboronh.us/AgendaCente
+ r/ViewFile/Minutes/_11092026-426\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

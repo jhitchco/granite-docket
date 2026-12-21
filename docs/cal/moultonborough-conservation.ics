@@ -43,7 +43,7 @@ DESCRIPTION:Agenda: Conservation Commission Agenda 11.02.26 (PDF)\nhttps://
 END:VEVENT
 BEGIN:VEVENT
 UID:43b1cd4a4f9ca8783eba@granite-docket
-DTSTAMP:20261207T100534Z
+DTSTAMP:20261221T074227Z
 DTSTART;TZID=America/New_York:20261207T100000
 DURATION:PT2H
 SUMMARY:Public hearing: Moultonborough Conservation commission
@@ -53,8 +53,25 @@ URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-113
 DESCRIPTION:Agenda: Conservation Commission Public Notice (PDF)\nhttps://mo
  ultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12072026-1134\n\nAgenda: 
  Conservation Commission Agenda 12.07.26 (PDF)\nhttps://moultonboroughnh.go
- v/AgendaCenter/ViewFile/Agenda/_12072026-1135\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ v/AgendaCenter/ViewFile/Agenda/_12072026-1135\n\nMinutes: Dec 7\, 2026 Con
+ servation Commission Agenda 12.07.26 (PDF)\nhttps://moultonboroughnh.gov/A
+ gendaCenter/ViewFile/Minutes/_12072026-1135\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:e4e90353bd7e06037a18@granite-docket
+DTSTAMP:20261221T074237Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Moultonborough Conservation commission
+LOCATION:Moultonborough\, NH
+URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-11
+ 40
+DESCRIPTION:Minutes: Dec 8\, 2026 Milfoil Committee Public Meeting 12.08.20
+ 26\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-1
+ 140\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 END:VCALENDAR

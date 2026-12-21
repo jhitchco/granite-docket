@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b875e903587e44958d59@granite-docket
-DTSTAMP:20261103T101422Z
-DTSTART;TZID=America/New_York:20261021T160000
-DURATION:PT2H
-SUMMARY:Meredith Planning board
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-1430
-DESCRIPTION:Agenda: CIP Advisory Committee Agenda Oct 21\, 2026 This meetin
- g will be to review the Department requests an\nhttps://www.meredithnh.gov
- /AgendaCenter/ViewFile/Agenda/_10212026-1430\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:95575d9fde4c8b09a8c4@granite-docket
 DTSTAMP:20261103T103703Z
 DTSTART;TZID=America/New_York:20261027T173000
@@ -81,5 +68,19 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 8\, 2026 Meredith Planning Bo
  6\n\nAgenda: Meredith Planning Board\nhttps://www.meredithnh.gov/AgendaCen
  ter/ViewFile/ArchivedAgenda/_12082026-588\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2c7947387584335710a6@granite-docket
+DTSTAMP:20261221T084013Z
+DTSTART;TZID=America/New_York:20261229T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Meredith Planning board
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12292026-1472
+DESCRIPTION:Agenda: Planning Board Agenda Dec 29\, 2026 Planning Board Meet
+ ing\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12292026-147
+ 2\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

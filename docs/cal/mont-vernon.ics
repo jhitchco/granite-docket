@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b24a218134f0e914893@granite-docket
-DTSTAMP:20261103T113255Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10212026-418
-DESCRIPTION:Agenda: America 250 Agenda\nhttps://www.montvernonnh.us/AgendaC
- enter/ViewFile/Agenda/_10212026-418\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4133eee9da1a031b0679@granite-docket
 DTSTAMP:20261109T101348Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -411,6 +399,19 @@ URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12102026-440
 DESCRIPTION:Agenda: SRLD Meeting Agenda\nhttps://www.montvernonnh.us/Agenda
  Center/ViewFile/Agenda/_12102026-440\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b9ec69c979641a2d9b@granite-docket
+DTSTAMP:20261221T094405Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Mont Vernon Budget / CIP
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/1504/SRLD-2027-Approved-Budget
+DESCRIPTION:Other: SRLD 2027 Approved Budget\nhttps://www.montvernonnh.us/1
+ 504/SRLD-2027-Approved-Budget\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e5a9cb28b642194709@granite-docket

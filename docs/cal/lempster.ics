@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:30d0a22a6f37e170e736@granite-docket
-DTSTAMP:20261103T122151Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Lempster Conservation commission
-LOCATION:Lempster\, NH
-URL:https://lempsternh.org/wp-content/uploads/2026/10/LCC.26-10-21.Minutesf
- inal.pdf
-DESCRIPTION:Minutes: October 21\, 2026\nhttps://lempsternh.org/wp-content/u
- ploads/2026/10/LCC.26-10-21.Minutesfinal.pdf\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2f7eae586274026f42f9@granite-docket
 DTSTAMP:20261103T122307Z
 DTSTART;VALUE=DATE:20261027
@@ -55,6 +41,20 @@ DESCRIPTION:Notice: October 27\, 2026 Meeting Cancelled\nhttps://lempsternh
  ed.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
  n's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:29b87565fbae4b19d00f@granite-docket
+DTSTAMP:20261221T081247Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Lempster 11/04/2026 Minutes
+LOCATION:Lempster\, NH
+URL:https://lempsternh.org/wp-content/uploads/2026/12/2026-11-04.Fire-Rescu
+ e.Minutes.pdf
+DESCRIPTION:Minutes: 11/04/2026 Minutes\nhttps://lempsternh.org/wp-content/
+ uploads/2026/12/2026-11-04.Fire-Rescue.Minutes.pdf\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2af84fdbe55f0311fc4f@granite-docket
@@ -73,7 +73,7 @@ DESCRIPTION:Minutes: November 9\, 2026 Library Director’s Report\nhttps:/
 END:VEVENT
 BEGIN:VEVENT
 UID:8759adcd33f72b6336e9@granite-docket
-DTSTAMP:20261123T095629Z
+DTSTAMP:20261221T081140Z
 DTSTART;TZID=America/New_York:20261109T190000
 DURATION:PT2H
 SUMMARY:Lempster Planning board
@@ -81,12 +81,14 @@ LOCATION:Lempster\, NH
 URL:https://lempsternh.org/wp-content/uploads/2026/11/PB.2026-11-09.Agenda.
  pdf
 DESCRIPTION:Agenda: PB Agenda 11/09/2026\nhttps://lempsternh.org/wp-content
- /uploads/2026/11/PB.2026-11-09.Agenda.pdf\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
+ /uploads/2026/11/PB.2026-11-09.Agenda.pdf\n\nMinutes: PB Draft Minutes 11/
+ 9/2026\nhttps://lempsternh.org/wp-content/uploads/2026/12/PB.2026-11-09.Dr
+ aftMinutes.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d097c584c4433146adbe@granite-docket
-DTSTAMP:20261123T095832Z
+DTSTAMP:20261221T081254Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 TRANSP:TRANSPARENT
@@ -95,8 +97,10 @@ LOCATION:Lempster\, NH
 URL:https://lempsternh.org/wp-content/uploads/2026/11/Library.2026-11-09.Dr
  aftMinutes.pdf
 DESCRIPTION:Minutes: November 9\, 2026\nhttps://lempsternh.org/wp-content/u
- ploads/2026/11/Library.2026-11-09.DraftMinutes.pdf\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ ploads/2026/11/Library.2026-11-09.DraftMinutes.pdf\n\nMinutes: November 9\
+ , 2026\nhttps://lempsternh.org/wp-content/uploads/2026/12/Library.2026-11-
+ 09.ApprovedMinutes.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9441b5c763613d83c68c@granite-docket
@@ -157,6 +161,21 @@ DESCRIPTION:Minutes: December 9\, 2026\nhttps://lempsternh.org/wp-content/u
  s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:151508a94305f4b4e6b4@granite-docket
+DTSTAMP:20261221T081254Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Lempster December 14\, 2026 Library Director’s Report
+LOCATION:Lempster\, NH
+URL:https://lempsternh.org/wp-content/uploads/2026/12/LibraryDirector.2026-
+ 12-14.Report.pdf
+DESCRIPTION:Minutes: December 14\, 2026 Library Director’s Report\nhttps:
+ //lempsternh.org/wp-content/uploads/2026/12/LibraryDirector.2026-12-14.Rep
+ ort.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:be0b11e0a093923abeb0@granite-docket
 DTSTAMP:20261217T115638Z
 DTSTART;TZID=America/New_York:20261214T190000
@@ -168,6 +187,20 @@ URL:https://lempsternh.org/wp-content/uploads/2026/12/PB.2026-12-14.Agenda.
 DESCRIPTION:Agenda: PB Agenda 12/14/2026\nhttps://lempsternh.org/wp-content
  /uploads/2026/12/PB.2026-12-14.Agenda.pdf\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d5b06cc5466110414700@granite-docket
+DTSTAMP:20261221T081253Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Lempster Select board / council
+LOCATION:Lempster\, NH
+URL:https://lempsternh.org/wp-content/uploads/2026/12/Library.2026-12-14.Dr
+ aftMinutes.pdf
+DESCRIPTION:Minutes: December 14\, 2026\nhttps://lempsternh.org/wp-content/
+ uploads/2026/12/Library.2026-12-14.DraftMinutes.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:4f4bf107e321d0d122fa@granite-docket

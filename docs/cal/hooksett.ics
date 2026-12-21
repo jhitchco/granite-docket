@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:02c4a0fdbab0bba02dbc@granite-docket
-DTSTAMP:20261103T135653Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Hooksett Land Use Subcommittee Agenda document seq 0.00 10/21/2026
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/SubCom Public Notice 10-21.pdf?t=2026101910404
- 20
-DESCRIPTION:Agenda: Land Use Subcommittee Agenda document seq 0.00 10/21/20
- 26\nhttps://www.hooksett.gov/SubCom Public Notice 10-21.pdf?t=202610191040
- 420\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:1e4b66bf1fc7f20935d7@granite-docket
-DTSTAMP:20261103T094735Z
-DTSTART;TZID=America/New_York:20261021T163000
-DURATION:PT2H
-SUMMARY:Hooksett Economic development
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/EDAC October 21, 2026.pdf?t=202610151513530
-DESCRIPTION:Agenda: EDAC Agenda document _recordid 5602 10/21/2026\nhttps:/
- /www.hooksett.gov/EDAC October 21\, 2026.pdf?t=202610151513530\n\nMinutes:
-  EDAC Minutes document _recordid 5626 10/21/2026\nhttps://www.hooksett.gov
- /Economic Development Committee Minutes 10.21.26 DRAFT.pdf?t=2026102209000
- 20\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7b259917692ae6ee9c8f@granite-docket
 DTSTAMP:20261103T094942Z
 DTSTART;VALUE=DATE:20261022
@@ -472,7 +443,7 @@ DESCRIPTION:Minutes: Highway Safety Advisory Board document seq 0.00 11/6/2
 END:VEVENT
 BEGIN:VEVENT
 UID:ea6bf124d64d58db78f3@granite-docket
-DTSTAMP:20261116T070950Z
+DTSTAMP:20261221T095101Z
 DTSTART;TZID=America/New_York:20261109T163000
 DURATION:PT2H
 SUMMARY:Hooksett Conservation commission
@@ -482,9 +453,11 @@ URL:https://www.hooksett.gov/Conservation Commission Agenda 11.9.2026.pdf?t
 DESCRIPTION:Agenda: HCC Agenda document _recordid 5664 11/9/2026\nhttps://w
  ww.hooksett.gov/Conservation Commission Agenda 11.9.2026.pdf?t=20261105161
  0120\n\nMinutes: 11/9/2026 document _recordid 5681 HCC Minutes\nhttps://ww
- w.hooksett.gov/11.9.2026 ConComm Minutes DRAFT.pdf?t=202611130855010\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
+ w.hooksett.gov/11.9.2026 ConComm Minutes DRAFT.pdf?t=202611130855010\n\nMi
+ nutes: 11/9/2026 document _recordid 5681 HCC Minutes\nhttps://www.hooksett
+ .gov/11.9.2026 ConComm Minutes Official.pdf?t=202612151428080\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:7e178ffd35f1558914f2@granite-docket

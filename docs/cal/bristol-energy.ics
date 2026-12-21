@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b05fdebbd6fed04d32ec@granite-docket
+DTSTAMP:20261221T101414Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Bristol Energy committee
+LOCATION:Bristol\, NH
+URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-282
+DESCRIPTION:Agenda: Energy Committee Agenda\nhttps://bristolnh.gov/AgendaCe
+ nter/ViewFile/Agenda/_10272026-282\n\nAgenda: Energy Committee Agenda\nhtt
+ ps://bristolnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-156\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:02736692a707f70fa4f6@granite-docket
 DTSTAMP:20261130T035734Z
 DTSTART;VALUE=DATE:20261124

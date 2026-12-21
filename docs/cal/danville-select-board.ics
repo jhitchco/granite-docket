@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:639292d5012597e1f661@granite-docket
-DTSTAMP:20261103T105052Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_10212026-2
- 12
-DESCRIPTION:Agenda: PDF\nhttps://www.townofdanville.org/AgendaCenter/ViewFi
- le/Agenda/_10212026-212\n\nAgenda: Packet\nhttps://www.townofdanville.org/
- AgendaCenter/ViewFile/Agenda/_10212026-212?packet=true\n\nMinutes: Oct 21\
- , 2026 Recreation Committee meeting\nhttps://www.townofdanville.org/Agenda
- Center/ViewFile/Minutes/_10212026-212\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:99904fe72bd9e0674ec0@granite-docket
 DTSTAMP:20261103T105109Z
 DTSTART;VALUE=DATE:20261022
@@ -193,6 +176,19 @@ URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_12142026-2
  26
 DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
  org/AgendaCenter/ViewFile/Agenda/_12142026-226\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a3e6a5f6698ac37e294@granite-docket
+DTSTAMP:20261221T082954Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Danville Select board / council
+LOCATION:Danville\, NH
+URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_12212026-2
+ 27
+DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
+ org/AgendaCenter/ViewFile/Agenda/_12212026-227\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

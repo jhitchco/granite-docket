@@ -27,6 +27,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:3a3b31fae09f799a21a5@granite-docket
+DTSTAMP:20261221T105213Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Colebrook Planning board
+LOCATION:Colebrook\, NH
+URL:https://colebrooknh.org/?fbdl_file=FTsOg8QaDbEp011UrVhbq41IEsWOP7mkEw5y
+ CMJ8cDo
+DESCRIPTION:Minutes: Planning Board 11-2-26\nhttps://colebrooknh.org/?fbdl_
+ file=FTsOg8QaDbEp011UrVhbq41IEsWOP7mkEw5yCMJ8cDo\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:c6a50c684ae18b6c047d@granite-docket
 DTSTAMP:20261204T114406Z
 DTSTART;TZID=America/New_York:20261105T130000

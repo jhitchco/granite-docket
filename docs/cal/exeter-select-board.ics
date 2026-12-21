@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ad21233866938cdc5f4a@granite-docket
-DTSTAMP:20261130T071158Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Select board / council
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10212026-586
-DESCRIPTION:Minutes: Oct 21\, 2026 Swasey Parkway Trustees\nhttps://www.exe
- ternh.gov/AgendaCenter/ViewFile/Minutes/_10212026-586\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:df56759993cb526d8c6b@granite-docket
 DTSTAMP:20261103T092240Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -196,6 +183,20 @@ DESCRIPTION:Minutes: SEL120326.pdf\nhttps://www.exeternh.gov/sites/default/
  files/archives/Meeting Minutes/Board of Selectman/2012/Minutes/SEL120326.p
  df\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:38856bc53636cdf1c7f9@granite-docket
+DTSTAMP:20261221T085215Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Select board / council
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_12092026-690
+DESCRIPTION:Minutes: Dec 9\, 2026 Water and Sewer Advisory Committee\nhttps
+ ://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_12092026-690\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 END:VEVENT
 BEGIN:VEVENT
 UID:5a10e371efd9031043a9@granite-docket

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0fee900664a93c498f9c@granite-docket
-DTSTAMP:20261103T125722Z
-DTSTART;TZID=America/New_York:20261021T174500
-DURATION:PT2H
-SUMMARY:Loudon Maxfield Public Library Agenda Oct 21\, 2026 Board of Truste
- es Meeting
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10212026-216
-DESCRIPTION:Agenda: Maxfield Public Library Agenda Oct 21\, 2026 Board of T
- rustees Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_10
- 212026-216\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:73b9f53da74d4c0ca20f@granite-docket
 DTSTAMP:20261103T125811Z
 DTSTART;TZID=America/New_York:20261022T190000
@@ -174,5 +160,33 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 17\, 2026 Planning Board Publ
  ic Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_1217202
  6-231\n\nFrom the town's posted records via Granite Docket. Check the town
  's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5741a39d688d99582250@granite-docket
+DTSTAMP:20261221T074555Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12222026-233?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_12222026-233?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7e62b3f67283a6da6602@granite-docket
+DTSTAMP:20261221T074515Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12222026-233
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 22\, 2026 Board of Select
+ men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_12222026-233\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 END:VCALENDAR

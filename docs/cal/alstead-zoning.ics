@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Alstead Zoning / ZBA
+X-WR-CALDESC:Zoning / ZBA meetings in Alstead\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:197fbe70a01bab0b8bb3@granite-docket
+DTSTAMP:20261221T070534Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Alstead Zoning / ZBA
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5c506e_a2b8eb7fcce94b33864869410ec
+ 0b5db.pdf
+DESCRIPTION:Minutes: Mon Nov 2\nhttps://www.alsteadnh.org/_files/ugd/5c506e
+ _a2b8eb7fcce94b33864869410ec0b5db.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:45b6c06c2e780efca748@granite-docket
+DTSTAMP:20261221T070535Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Alstead Zoning / ZBA
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5c506e_d6a71271714549649977e6276b9
+ 7ab74.pdf
+DESCRIPTION:Minutes: Mon Nov 9 PH\nhttps://www.alsteadnh.org/_files/ugd/5c5
+ 06e_d6a71271714549649977e6276b97ab74.pdf\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:dba46a065ae0448cd509@granite-docket
+DTSTAMP:20261221T070535Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Alstead Zoning / ZBA
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5c506e_a6a796321c0c4eac8c31ffa3330
+ 72827.pdf
+DESCRIPTION:Minutes: Mon Nov 23 PH\nhttps://www.alsteadnh.org/_files/ugd/5c
+ 506e_a6a796321c0c4eac8c31ffa333072827.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

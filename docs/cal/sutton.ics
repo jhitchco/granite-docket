@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:466bcb8eeec138fdb1ab@granite-docket
-DTSTAMP:20261130T191759Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Sutton Zoning / ZBA
-LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/10/zba-meeting-agenda-oct-
- 21-2026.pdf
-DESCRIPTION:Agenda: ZBA Meeting Agenda – Oct 21\, 2026 (PDF\, 173 KB)\nht
- tps://suttonnh.gov/wp-content/uploads/2026/10/zba-meeting-agenda-oct-21-20
- 26.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:a936068f45679ba02014@granite-docket
-DTSTAMP:20261130T191736Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Sutton Planning board
-LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/10/21__sutton_master_plan_
- update_2021.pdf
-DESCRIPTION:Other: Sutton Master Plan Update 2021 (PDF\, 7 MB)\nhttps://sut
- tonnh.gov/wp-content/uploads/2026/10/21__sutton_master_plan_update_2021.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bcd1e72f43c0ef6877f2@granite-docket
 DTSTAMP:20261130T191750Z
 DTSTART;VALUE=DATE:20261022
@@ -650,5 +620,19 @@ DESCRIPTION:Agenda: ZBA Meeting Agenda – Dec 16\, 2026 (PDF\, 168 KB)\nht
  n\nFrom the town's posted records via Granite Docket. Check the town's sit
  e for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:29550d013d63d45f5fb9@granite-docket
+DTSTAMP:20261221T070147Z
+DTSTART;TZID=America/New_York:20261221T180000
+DURATION:PT2H
+SUMMARY:Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026-PDF-A
+ .pdf
+DESCRIPTION:Agenda: 12/21/2026 Select Board Meeting Agenda (PDF\, 416 KB)\n
+ https://suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026-PDF-A.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 END:VEVENT
 END:VCALENDAR

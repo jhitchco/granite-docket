@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:34b280a06d1becc6c1e5@granite-docket
-DTSTAMP:20261130T191751Z
-DTSTART;TZID=America/New_York:20261021T170000
-DURATION:PT2H
-SUMMARY:Lancaster Select board / council
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/10/Select-Board-Non-Pub
- lic-Meeting-10.21.2026.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://lancasternh.org/wp-content/uploads/2026
- /10/Select-Board-Non-Public-Meeting-10.21.2026.pdf\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a5410bd2225fd6c1e50a@granite-docket
 DTSTAMP:20261130T191758Z
 DTSTART;VALUE=DATE:20261028
@@ -112,5 +99,18 @@ DESCRIPTION:Agenda: Selectmen agenda 2026-12-07\nhttps://lancasternh.org/wp
  /2026/12/Select-Board-work-session-2026-12-07.pdf\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7f40f69b4f4bec8f42be@granite-docket
+DTSTAMP:20261221T070009Z
+DTSTART;TZID=America/New_York:20261221T183000
+DURATION:PT2H
+SUMMARY:Lancaster Select board / council
+LOCATION:Lancaster\, NH
+URL:https://lancasternh.org/wp-content/uploads/2026/12/Selectmen-agenda-202
+ 6-12-21.pdf
+DESCRIPTION:Agenda: Selectmen agenda 2026-12-21\nhttps://lancasternh.org/wp
+ -content/uploads/2026/12/Selectmen-agenda-2026-12-21.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

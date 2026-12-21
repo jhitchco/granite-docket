@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:67f886d20858bfdc4b57@granite-docket
-DTSTAMP:20261130T032544Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Fremont Planning board
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-279
-DESCRIPTION:Agenda: Planning Board Agenda Oct 21\, 2026 Planning Board Meet
- ing\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-279
- \n\nMinutes: Planning Board Minutes Oct 21\, 2026 Planning Board Meeting\n
- https://www.fremont.nh.gov/AgendaCenter/ViewFile/Minutes/_10212026-279\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:be1d81f55436224c5ce8@granite-docket
 DTSTAMP:20261103T104610Z
 DTSTART;TZID=America/New_York:20261104T190000

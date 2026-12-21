@@ -27,49 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cf553d4cee282efac861@granite-docket
-DTSTAMP:20261130T083220Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Rindge Budget / CIP
-LOCATION:Rindge\, NH
-URL:https://rindgenh.gov/Documents/Boards Commission/Capital Improvement Pr
- ogram Committee/Agenda Minutes/2026/03-Minutes/10.21.2026_CIP Committee_Me
- eting Minutes-Draft.pdf?t=202611231659470
-DESCRIPTION:Minutes: 10/21/26 Capital Improvement Program Committee Meeting
-  Minutes More...\nhttps://rindgenh.gov/Documents/Boards Commission/Capital
-  Improvement Program Committee/Agenda Minutes/2026/03-Minutes/10.21.2026_C
- IP Committee_Meeting Minutes-Draft.pdf?t=202611231659470\n\nMinutes: 10.21
- .2026_Public Notice_Capital Improvement Program Committee Meeting\nhttps:/
- /rindgenh.gov/Documents/Boards Commission/Capital Improvement Program Comm
- ittee/Agenda Minutes/2026/01-Public Notices/10.21.2026_Public Notice_Capit
- al Improvement Program Committee Meeting.pdf?t=202610201243220\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:f2d0ca7e8b8d70446688@granite-docket
-DTSTAMP:20261103T102108Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Rindge Select board / council
-LOCATION:Rindge\, NH
-URL:https://rindgenh.gov/Documents/Boards Commission/Board of Selectmen/Age
- ndas Minutes/2026/02 Agendas/10.21.2026_Board of Selectmen_Agenda.pdf?t=20
- 2610201234410
-DESCRIPTION:Minutes: 10/21/26 Board of Selectmen Meeting & Joint Session wi
- th the Budget Advisory Committee Agenda Video \nhttps://rindgenh.gov/Docum
- ents/Boards Commission/Board of Selectmen/Agendas Minutes/2026/02 Agendas/
- 10.21.2026_Board of Selectmen_Agenda.pdf?t=202610201234410\n\nMinutes: 10.
- 21.2026_Public Notice_Board of Selectmen Meeting\nhttps://rindgenh.gov/Doc
- uments/Boards Commission/Board of Selectmen/Agendas Minutes/2026/01 Public
-  Notices/10.21.2026_Public Notice_Board of Selectmen.pdf?t=202610201235290
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:438cc2df286408b702ef@granite-docket
 DTSTAMP:20261116T084102Z
 DTSTART;VALUE=DATE:20261022
@@ -192,15 +149,18 @@ DESCRIPTION:Minutes: 11/09/26 Regular Meeting Agenda\nhttps://rindgenh.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:e7512d1188d5bffca1bd@granite-docket
-DTSTAMP:20261109T083845Z
+DTSTAMP:20261221T104555Z
 DTSTART;TZID=America/New_York:20261110T190000
 DURATION:PT2H
-SUMMARY:Rindge Planning board
+SUMMARY:Public hearing: Rindge Planning board
 LOCATION:Rindge\, NH
 URL:https://rindgenh.gov/2026-11-10 PB Agenda.pdf?t=202611050941330
 DESCRIPTION:Agenda: 11/10/26 PB Agenda Agenda\nhttps://rindgenh.gov/2026-11
- -10 PB Agenda.pdf?t=202611050941330\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
+ -10 PB Agenda.pdf?t=202611050941330\n\nMinutes: 11/10/26 PB Agenda Agenda 
+ Minutes\nhttps://rindgenh.gov/2026-11-10 Approved Minutes.pdf?t=2026121410
+ 05280\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3e31201fac8284cad6fb@granite-docket

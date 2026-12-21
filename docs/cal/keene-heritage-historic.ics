@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cb053b8c366a5a5d5aa9@granite-docket
-DTSTAMP:20261130T070006Z
-DTSTART;TZID=America/New_York:20261021T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Historic district
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_21_HDC_Agenda.pd
- f
-DESCRIPTION:Agenda: Historic District Commission Agendas for October 21\, 2
- 026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026_10_21_HDC_Agenda.
- pdf\n\nMinutes: Historic District Commission Minutes for October 21\, 2026
- \nhttps://keenenh.gov/wp-content/uploads/2026/11/2026_10_21_HDC_Minutes_Ad
- opted.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:14c2b94980d0c90ac64d@granite-docket
 DTSTAMP:20261103T134933Z
 DTSTART;TZID=America/New_York:20261111T163000

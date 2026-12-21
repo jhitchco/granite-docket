@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4739034771be0b4f0546@granite-docket
-DTSTAMP:20261103T101150Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-373
-DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
- _10212026-373\n\nAgenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10212026-373?packet=true\n\nNotice: Public Hearing - 7pm\, Octob
- er 21\, 2026\nhttps://hollisnh.gov/DocumentCenter/View/6031/20261021-Budge
- t-Committee-Public-Hearing-on-HB-1300-PDF\n\nMinutes: Oct 21\, 2026 Joint 
- Loss Management Committee Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter
- /ViewFile/Minutes/_10212026-373\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:042348d7b0fcbd32ca61@granite-docket
 DTSTAMP:20261103T101150Z
 DTSTART;TZID=America/New_York:20261026T180000
@@ -190,15 +172,17 @@ DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
 END:VEVENT
 BEGIN:VEVENT
 UID:44e429f26c951a77facc@granite-docket
-DTSTAMP:20261207T070327Z
+DTSTAMP:20261221T070411Z
 DTSTART;TZID=America/New_York:20261208T190000
 DURATION:PT2H
 SUMMARY:Hollis Budget / CIP
 LOCATION:Hollis\, NH
 URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-397
 DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://hollisnh.gov/Ag
- endaCenter/ViewFile/Agenda/_12082026-397\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ endaCenter/ViewFile/Agenda/_12082026-397\n\nMinutes: Dec 8\, 2026 Budget C
+ ommittee Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes
+ /_12082026-397\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:3154a2f3436a036ae651@granite-docket

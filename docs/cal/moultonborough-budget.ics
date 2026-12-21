@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dcc0a2454d94920ba759@granite-docket
-DTSTAMP:20261207T095614Z
-DTSTART;TZID=America/New_York:20261021T080000
-DURATION:PT2H
-SUMMARY:Moultonborough Budget / CIP
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-110
- 9
-DESCRIPTION:Agenda: ABC Meeting Notice to attend the School Board Budget Me
- eting 10.21.26\nhttps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/
- _10212026-1109\n\nMinutes: Oct 21\, 2026 ABC Meeting Notice to attend the 
- School Board Budget Meeting 10.21.26\nhttps://moultonboroughnh.gov/AgendaC
- enter/ViewFile/Minutes/_10212026-1109\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:defeccedf4c807da92de@granite-docket
 DTSTAMP:20261207T103335Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -119,5 +103,21 @@ DESCRIPTION:Agenda: Advisory Budget Committee Meeting 12.15.26\nhttps://mou
  dvisory Budget Committee Agenda 12.15.26\nhttps://moultonboroughnh.gov/Age
  ndaCenter/ViewFile/Agenda/_12152026-1142\n\nFrom the town's posted records
   via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2674cfafbce31f3bb36a@granite-docket
+DTSTAMP:20261221T074307Z
+DTSTART;TZID=America/New_York:20261217T080000
+DURATION:PT2H
+SUMMARY:Moultonborough Budget / CIP
+LOCATION:Moultonborough\, NH
+URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-114
+ 5
+DESCRIPTION:Agenda: Advisory Budget Committee Meeting Notice 12.17.26\nhttp
+ s://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-1145\n\nAg
+ enda: Advisory Budget Committee Meeting Notice 12.17.26\nhttps://moultonbo
+ roughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-934\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 END:VCALENDAR

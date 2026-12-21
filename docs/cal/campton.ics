@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:02410408f37063e7acd0@granite-docket
-DTSTAMP:20261214T094152Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Campton 10/21/26 Minutes
-LOCATION:Campton\, NH
-URL:https://www.camptonnh.gov/Documents/Government/Agendas And Minutes/2026
- /SOC/SOC MEETING MINUTES Oct. 21 2026.pdf?t=202612101450400
-DESCRIPTION:Minutes: 10/21/26 Minutes\nhttps://www.camptonnh.gov/Documents/
- Government/Agendas And Minutes/2026/SOC/SOC MEETING MINUTES Oct. 21 2026.p
- df?t=202612101450400\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:29f50fc71ea32f252e4a@granite-docket
 DTSTAMP:20261103T112231Z
 DTSTART;VALUE=DATE:20261023
@@ -240,6 +225,22 @@ URL:https://www.camptonnh.gov/PB Meeting Agenda 12.15.2026.pdf?t=2026121513
 DESCRIPTION:Agenda: 12/15/26 Agenda\nhttps://www.camptonnh.gov/PB Meeting A
  genda 12.15.2026.pdf?t=202612151355060\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:203e70b996747e9b5d6e@granite-docket
+DTSTAMP:20261219T115936Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Campton Select board / council
+LOCATION:Campton\, NH
+URL:https://www.camptonnh.gov/Documents/Government/Agendas And Minutes/2026
+ /Board of Selectmen/BOS Agenda/12.21.26 BOS AGENDA.pdf?t=202612180950360
+DESCRIPTION:Minutes: 12/21/26 Agenda\nhttps://www.camptonnh.gov/Documents/G
+ overnment/Agendas And Minutes/2026/Board of Selectmen/BOS Agenda/12.21.26 
+ BOS AGENDA.pdf?t=202612180950360\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0071e2cf781258989d2e@granite-docket

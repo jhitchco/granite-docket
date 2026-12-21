@@ -27,99 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1fa6b3201b5a1ed6dd3d@granite-docket
-DTSTAMP:20261130T071208Z
-DTSTART;TZID=America/New_York:20261021T170000
-DURATION:PT2H
-SUMMARY:Exeter PDF
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10212026-586
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10212026-586\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ad21233866938cdc5f4a@granite-docket
-DTSTAMP:20261130T071158Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Select board / council
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10212026-586
-DESCRIPTION:Minutes: Oct 21\, 2026 Swasey Parkway Trustees\nhttps://www.exe
- ternh.gov/AgendaCenter/ViewFile/Minutes/_10212026-586\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c853afb3263b35659d2b@granite-docket
-DTSTAMP:20261103T092244Z
-DTSTART;TZID=America/New_York:20261021T183000
-DURATION:PT2H
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/budget_rec
- ommendations_committee/meeting/64325/brc_public_works_general_agenda_10-21
- -26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/budget_recommendations_committee/meeting/64325/brc_public_wo
- rks_general_agenda_10-21-26.pdf\n\nAgenda: Agenda\nhttps://www.exeternh.go
- v/sites/default/files/fileattachments/budget_recommendations_committee/mee
- ting/64453/brc_parks_and_recreation_subcommittee_agenda_10-21-26.pdf\n\nMi
- nutes: BRC Public Works General Minutes 10-21-26\nhttps://www.exeternh.gov
- /sites/default/files/fileattachments/budget_recommendations_committee/meet
- ing/64325/brc_public_works_general_minutes_10-21-26.pdf\n\nMinutes: 10/21/
- 2026 - 6:30pm Budget Recommendations Committee - DPW General Agenda BRC Pu
- blic Works General M\nhttps://www.exeternh.gov/sites/default/files/fileatt
- achments/budget_recommendations_committee/meeting/packets/64325/brc_public
- _works_general_packet_10-21-26.pdf\n\nMinutes: BRC Parks and Recreation Su
- bcommittee Minutes 10-21-26\nhttps://www.exeternh.gov/sites/default/files/
- fileattachments/budget_recommendations_committee/meeting/64453/brc_parks_a
- nd_recreation_subcommittee_minutes_10-21-26.pdf\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:daccea17563b720e66dd@granite-docket
-DTSTAMP:20261103T092244Z
-DTSTART;TZID=America/New_York:20261021T100000
-DURATION:PT2H
-SUMMARY:Exeter Historic district
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/heritage_c
- ommission/meeting/64040/ehc_agenda_october_2026_1.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/heritage_commission/meeting/64040/ehc_agenda_october_2026_1.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:dde2b41b7d732b24be45@granite-docket
-DTSTAMP:20261130T071218Z
-DTSTART;TZID=America/New_York:20261021T170000
-DURATION:PT2H
-SUMMARY:Exeter Packet
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10212026-586?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
- Agenda/_10212026-586?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f3e33fbfb0308df0cd7b@granite-docket
-DTSTAMP:20261103T092243Z
-DTSTART;TZID=America/New_York:20261021T170000
-DURATION:PT2H
-SUMMARY:Exeter Agenda
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/swasey_par
- kway/meeting/63968/swasey_parkway_trustees_agenda_10-21-26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/swasey_parkway/meeting/63968/swasey_parkway_trustees_agenda_
- 10-21-26.pdf\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fe7baebb2d0a22861a3d@granite-docket
 DTSTAMP:20261207T071934Z
 DTSTART;TZID=America/New_York:20261022T190000
@@ -390,6 +297,19 @@ URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_11042026-484
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  nda/_11042026-484\n\nFrom the town's posted records via Granite Docket. Ch
  eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0cad1c62fc3132e859a6@granite-docket
+DTSTAMP:20261221T084335Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Nov 5\, 2026 Exeter Housing Authority
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_11052026-638
+DESCRIPTION:Minutes: Nov 5\, 2026 Exeter Housing Authority\nhttps://www.exe
+ ternh.gov/AgendaCenter/ViewFile/Minutes/_11052026-638\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2cb87ae8adf41c5e011e@granite-docket
@@ -736,6 +656,19 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  terials\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_11162026-
  554\n\nFrom the town's posted records via Granite Docket. Check the town's
   site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:43e9bd5b612b5cd0eec9@granite-docket
+DTSTAMP:20261221T085325Z
+DTSTART;TZID=America/New_York:20261117T100000
+DURATION:PT2H
+SUMMARY:Exeter 250 Celebration Commission
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11172026
+ -472
+DESCRIPTION:Agenda: 250 Celebration Commission\nhttps://www.exeternh.gov/Ag
+ endaCenter/ViewFile/ArchivedAgenda/_11172026-472\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:940517646c1ed44ae708@granite-docket
@@ -1537,6 +1470,20 @@ DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:38856bc53636cdf1c7f9@granite-docket
+DTSTAMP:20261221T085215Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Select board / council
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_12092026-690
+DESCRIPTION:Minutes: Dec 9\, 2026 Water and Sewer Advisory Committee\nhttps
+ ://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_12092026-690\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
+BEGIN:VEVENT
 UID:544aaf019b88207db543@granite-docket
 DTSTAMP:20261207T074454Z
 DTSTART;TZID=America/New_York:20261209T153000
@@ -1616,19 +1563,25 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
 END:VEVENT
 BEGIN:VEVENT
 UID:0f83f78d439a33afd2b5@granite-docket
-DTSTAMP:20261214T074348Z
+DTSTAMP:20261221T090817Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Exeter Zoning / ZBA
 LOCATION:Exeter\, NH
 URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12152026-687
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_12152026-687\n\nAgenda: Zoning Board of Adjustments Meeting\nhttps://
- www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-441\n\nAge
- nda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_121520
- 26-687?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCente
- r/ViewFile/ArchivedAgenda/_12152026-441?packet=true\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
+ nda/_12152026-687\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_12152026-704\n\nAgenda: Zoning Board of Adjustments Meeting
+ \nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-
+ 441\n\nAgenda: Zoning Board of Adjustments Meeting\nhttps://www.exeternh.g
+ ov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-467\n\nAgenda: Zoning Bo
+ ard of Adjustments Meeting\nhttps://www.exeternh.gov/AgendaCenter/ViewFile
+ /ArchivedAgenda/_12152026-465\n\nAgenda: Zoning Board of Adjustments Meeti
+ ng\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1215202
+ 6-464\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Ag
+ enda/_12152026-687?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.gov
+ /AgendaCenter/ViewFile/Agenda/_12152026-704?packet=true\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:57f7ad2919c2458a3071@granite-docket
@@ -1723,6 +1676,44 @@ DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
  nda/_12162026-645\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
  ewFile/Agenda/_12162026-691\n\nFrom the town's posted records via Granite 
  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d545478d1ab2bc98f17a@granite-docket
+DTSTAMP:20261221T084645Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Exeter School
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12162026-649
+DESCRIPTION:Agenda: Recreation Advisory Board Agenda and Packet 12-16-26\nh
+ ttps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12162026-649\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:4bbf748716e42eb148ec@granite-docket
+DTSTAMP:20261221T084655Z
+DTSTART;TZID=America/New_York:20261217T150000
+DURATION:PT2H
+SUMMARY:Exeter River Advisory Committee Agenda 12-17-26
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-706
+DESCRIPTION:Agenda: River Advisory Committee Agenda 12-17-26\nhttps://www.e
+ xeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-706\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5c6e007fc417f939318f@granite-docket
+DTSTAMP:20261221T085025Z
+DTSTART;TZID=America/New_York:20261217T110000
+DURATION:PT2H
+SUMMARY:Exeter Planning board
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-710
+DESCRIPTION:Agenda: Train Station Committee Agenda and Packet 12-17-26\nhtt
+ ps://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_12172026-710\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:a4f995314bc43de49bdf@granite-docket
@@ -1823,19 +1814,18 @@ DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
 END:VEVENT
 BEGIN:VEVENT
 UID:e19e0a7f0d2f553eb599@granite-docket
-DTSTAMP:20261103T092319Z
+DTSTAMP:20261221T091025Z
 DTSTART;VALUE=DATE:20261230
 DTEND;VALUE=DATE:20261231
 TRANSP:TRANSPARENT
 SUMMARY:Public hearing: Exeter Planning board
 LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/planning_b
- oard/page/14051/2027_meeting_schedule_-_final.pdf
-DESCRIPTION:Other: 2027 Land Use Board Meeting Schedule\, Deadlines & Submi
- ssion Requirements\nhttps://www.exeternh.gov/sites/default/files/fileattac
- hments/planning_board/page/14051/2027_meeting_schedule_-_final.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
+URL:https://www.exeternh.gov/DocumentCenter/View/11289/2027-LAND-USE-BOARD-
+ MEETING-SCHEDULE-
+DESCRIPTION:Other: 2027 LAND USE BOARD MEETING SCHEDULE\nhttps://www.exeter
+ nh.gov/DocumentCenter/View/11289/2027-LAND-USE-BOARD-MEETING-SCHEDULE-\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -1920,6 +1910,18 @@ URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_01142027-692?pac
 DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  Agenda/_01142027-692?packet=true\n\nFrom the town's posted records via Gra
  nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6a3994d8db6412770c1d@granite-docket
+DTSTAMP:20261221T085155Z
+DTSTART;TZID=America/New_York:20270114T090000
+DURATION:PT2H
+SUMMARY:Exeter School
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_01142027-711
+DESCRIPTION:Agenda: Trustees of Trust Funds Agenda 1-14-27\nhttps://www.exe
+ ternh.gov/AgendaCenter/ViewFile/Agenda/_01142027-711\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:71ea09b9629d9ef70ed9@granite-docket

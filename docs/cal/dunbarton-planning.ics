@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:faec77e72e843580e2d8@granite-docket
-DTSTAMP:20261103T112514Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Dunbarton Planning board
-LOCATION:Dunbarton\, NH
-URL:https://www.dunbartonnh.org/AgendaCenter/ViewFile/Agenda/_10212026-215
-DESCRIPTION:Agenda: Planning Board meeting agenda\nhttps://www.dunbartonnh.
- org/AgendaCenter/ViewFile/Agenda/_10212026-215\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d113bd232a8fb9fea4d4@granite-docket
 DTSTAMP:20261217T115648Z
 DTSTART;TZID=America/New_York:20261119T190000

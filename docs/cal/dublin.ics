@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b9114be8172f9c2638a@granite-docket
-DTSTAMP:20261207T092805Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Dublin Conservation commission
-LOCATION:Dublin\, NH
-URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10212026-273
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 21\, 2026 Conservati
- on Commission Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/A
- genda/_10212026-273\n\nMinutes: Conservation Commission Minutes Oct 21\, 2
- 026 Conservation Commission Agenda\nhttps://www.townofdublin.org/AgendaCen
- ter/ViewFile/Minutes/_10212026-273\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a63cfa900cb070456487@granite-docket
-DTSTAMP:20261207T093758Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Dublin Zoning / ZBA
-LOCATION:Dublin\, NH
-URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10212026-261
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Oct 21\, 2026 ZBA Age
- nda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10212026-2
- 61\n\nMinutes: Zoning Board of Adjustment Minutes Oct 21\, 2026 ZBA Agenda
- \nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_10212026-261
- \n\nMinutes: Oct 21\, 2026 ZBA Agenda\nhttps://www.townofdublin.org/Agenda
- Center/ViewFile/ArchivedMinutes/_10212026-77\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:81afe99c166531803c43@granite-docket
 DTSTAMP:20261207T092925Z
 DTSTART;TZID=America/New_York:20261026T163000
@@ -73,6 +40,21 @@ DESCRIPTION:Agenda: Select Board Agenda Oct 26\, 2026 Select Board Meeting\
  //www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_10262026-249\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:3fdfbf6387391e7db765@granite-docket
+DTSTAMP:20261221T100256Z
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+TRANSP:TRANSPARENT
+SUMMARY:Dublin Oct 27\, 2026 Library Trustee Agenda
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/ArchivedMinutes/_102
+ 72026-85
+DESCRIPTION:Minutes: Oct 27\, 2026 Library Trustee Agenda\nhttps://www.town
+ ofdublin.org/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-85\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
 END:VEVENT
 BEGIN:VEVENT
 UID:88b74116f88d1a09ffb0@granite-docket
@@ -423,7 +405,7 @@ DESCRIPTION:Agenda: Capital Improvement Committee Agenda Dec 2\, 2026 — A
 END:VEVENT
 BEGIN:VEVENT
 UID:9c287dd33b7aeeaa8d3d@granite-docket
-DTSTAMP:20261203T103137Z
+DTSTAMP:20261221T095822Z
 DTSTART;TZID=America/New_York:20261203T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Dublin Planning board
@@ -431,8 +413,10 @@ LOCATION:Dublin\, NH
 URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12032026-271
 DESCRIPTION:Agenda: Planning Board Agenda Dec 3\, 2026 Planning Board Agend
  a\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12032026-271
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
+ \n\nMinutes: Planning Board Minutes Dec 3\, 2026 Planning Board Agenda\nht
+ tps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_12032026-271\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

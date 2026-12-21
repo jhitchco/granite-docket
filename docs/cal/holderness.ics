@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bb2dd539a19abb242049@granite-docket
-DTSTAMP:20261103T115954Z
-DTSTART;TZID=America/New_York:20261021T170000
-DURATION:PT2H
-SUMMARY:Holderness Select board / council
-LOCATION:Holderness\, NH
-URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-15
- 0
-DESCRIPTION:Agenda: Select Board Agenda Oct 21\, 2026 Select Board Agenda\n
- https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-150\n
- \nMinutes: Select Board Minutes Oct 21\, 2026 Select Board Agenda\nhttps:/
- /www.holderness-nh.gov/AgendaCenter/ViewFile/Minutes/_10212026-150\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:e3dee60335243e263b11@granite-docket
 DTSTAMP:20261130T104130Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -89,7 +73,7 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Nov 10\, 2026 Conservati
 END:VEVENT
 BEGIN:VEVENT
 UID:bde4ed6160b5d8fbf001@granite-docket
-DTSTAMP:20261103T120131Z
+DTSTAMP:20261221T071735Z
 DTSTART;TZID=America/New_York:20261110T181500
 DURATION:PT2H
 SUMMARY:Holderness Zoning / ZBA
@@ -100,8 +84,10 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Nov 10\, 2026 Zoning
  Board of Appeals Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFi
  le/Agenda/_11102026-154\n\nAgenda: Zoning Board of Appeals Agenda\nhttps:/
  /www.holderness-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11102026-26\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ \nMinutes: Zoning Board of Adjustment Minutes Nov 10\, 2026 Zoning Board o
+ f Appeals Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Minu
+ tes/_11102026-154\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a8dcaec714a7d0933a98@granite-docket
@@ -136,7 +122,7 @@ DESCRIPTION:Other: ZBA NOD Case# 535-10-01 Blanchette Children's Trust\nhtt
 END:VEVENT
 BEGIN:VEVENT
 UID:25b4230a7b8020d67076@granite-docket
-DTSTAMP:20261103T120119Z
+DTSTAMP:20261221T071725Z
 DTSTART;TZID=America/New_York:20261117T173000
 DURATION:PT2H
 SUMMARY:Holderness Planning board
@@ -146,8 +132,11 @@ URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11172026-15
 DESCRIPTION:Agenda: Planning Board Agenda Nov 17\, 2026 Planning Board Meet
  ing Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11
  172026-156\n\nAgenda: Planning Board Meeting Agenda\nhttps://www.holdernes
- s-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11172026-27\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
+ s-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11172026-27\n\nMinutes: Pla
+ nning Board Minutes Nov 17\, 2026 Planning Board Meeting Agenda\nhttps://w
+ ww.holderness-nh.gov/AgendaCenter/ViewFile/Minutes/_11172026-156\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 BEGIN:VEVENT
 UID:8d42c94830d4d146245d@granite-docket
@@ -197,7 +186,7 @@ DESCRIPTION:Agenda: Select Board Agenda Nov 30\, 2026 Select Board Agenda\n
 END:VEVENT
 BEGIN:VEVENT
 UID:4c03acc8e4ebaa28598c@granite-docket
-DTSTAMP:20261210T115637Z
+DTSTAMP:20261221T073527Z
 DTSTART;TZID=America/New_York:20261208T181500
 DURATION:PT2H
 SUMMARY:Holderness Zoning / ZBA
@@ -207,9 +196,9 @@ URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_12082026-16
 DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 8\, 2026 Zoning B
  oard Meeting Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/A
  genda/_12082026-162\n\nOther: 2027 Meeting Schedule and Application Deadli
- ne\nhttps://www.holderness-nh.gov/DocumentCenter/View/1869/Land-Use-Board-
- Meeting-Schedule-2027\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
+ ne\nhttps://www.holderness-nh.gov/1365/2027-Meeting-Schedule-and-Applicati
+ on-De\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d5565e12533ad15da2f4@granite-docket

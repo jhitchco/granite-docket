@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:08989a58aa87677ed770@granite-docket
-DTSTAMP:20261103T124239Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Nelson Town meeting / warrant
-LOCATION:Nelson\, NH
-URL:http://minutes.townofnelson.org/documents/10-21-2026-Selectmens-Minutes
- -1.pdf
-DESCRIPTION:Minutes: 10-21-2026 Selectmen’s Minutes\nhttp://minutes.towno
- fnelson.org/documents/10-21-2026-Selectmens-Minutes-1.pdf\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:833595d2382b9cca5c6d@granite-docket
-DTSTAMP:20261103T124948Z
-DTSTART;TZID=America/New_York:20261021T133000
-DURATION:PT2H
-SUMMARY:Public hearing: Nelson Posting for supervisors meeting Oct212026
-LOCATION:Nelson\, NH
-URL:http://www.townofnelson.org/wp-content/uploads/2026/05/Posting-for-supe
- rvisors-meeting-Oct212026.pdf
-DESCRIPTION:Notice: Posting for supervisors meeting Oct212026\nhttp://www.t
- ownofnelson.org/wp-content/uploads/2026/05/Posting-for-supervisors-meeting
- -Oct212026.pdf\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4252a3d1fa95e74a5816@granite-docket
 DTSTAMP:20261103T124238Z
 DTSTART;VALUE=DATE:20261028

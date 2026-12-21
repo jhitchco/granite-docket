@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b42610daa5171da178e2@granite-docket
-DTSTAMP:20261103T120952Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Lincoln Zoning / ZBA
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-240
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting\nhttps://lincolnnh.g
- ov/AgendaCenter/ViewFile/Agenda/_10212026-240\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6f84b9688ae8475b952b@granite-docket
 DTSTAMP:20261207T091234Z
 DTSTART;TZID=America/New_York:20261026T171500

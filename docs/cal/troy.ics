@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5d34f0e9448149997280@granite-docket
-DTSTAMP:20261207T100603Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Troy Planning board
-LOCATION:Troy\, NH
-URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
- 5B4%7D/uploads/PB_Meeting_Agenda_10.21.2026.pdf
-DESCRIPTION:Agenda: Planning Board Meeting Agenda 10.21.2026\nhttps://troy.
- nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
- B_Meeting_Agenda_10.21.2026.pdf\n\nMinutes: Planning Board Meeting Minutes
-  10.21.2026\nhttps://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA
- -1A7C616335B4%7D/uploads/PB_Minutes_10.21.2026_DRAFT_jg.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d585205f130e601c1549@granite-docket
 DTSTAMP:20261207T100613Z
 DTSTART;TZID=America/New_York:20261104T190000
@@ -148,6 +131,21 @@ DESCRIPTION:Agenda: BOS Agenda 12.03.2026.pdf\nhttps://troy.nh.gov/vertical
  ical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/1._BOS_Agend
  a_12.03.2026.pdf\n\nFrom the town's posted records via Granite Docket. Che
  ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:81172d5a263c6d56ff00@granite-docket
+DTSTAMP:20261221T102100Z
+DTSTART;TZID=America/New_York:20261216T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Troy Planning board
+LOCATION:Troy\, NH
+URL:https://troy.nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C61633
+ 5B4%7D/uploads/PB_Meeting_Agenda_12.16.2026(1).pdf
+DESCRIPTION:Agenda: Planning Board Meeting Agenda 12.16.2026\nhttps://troy.
+ nh.gov/vertical/sites/%7B9201E33A-EFFC-40B3-ACBA-1A7C616335B4%7D/uploads/P
+ B_Meeting_Agenda_12.16.2026(1).pdf\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5d89b39117e28a7f63d2@granite-docket

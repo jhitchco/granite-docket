@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b40d5483177a51adf982@granite-docket
-DTSTAMP:20261103T124108Z
-DTSTART;TZID=America/New_York:20261021T163000
-DURATION:PT2H
-SUMMARY:Groton School
-LOCATION:Groton\, NH
-URL:https://grotonnh.gov/Public%20Info%20Session%2010.21.26.pdf
-DESCRIPTION:Agenda: The Pasquaney School District will be meeting on Wednes
- day\, October 21\, 2026 at 4:30pm at the BHVS L\nhttps://grotonnh.gov/Publ
- ic%20Info%20Session%2010.21.26.pdf\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6a675a14c16abcaefd1b@granite-docket
 DTSTAMP:20261214T074933Z
 DTSTART;VALUE=DATE:20261028

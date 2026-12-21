@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b5a05fdebe09cfb1c7d@granite-docket
-DTSTAMP:20261214T075042Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Surry Zoning / ZBA
-LOCATION:Surry\, NH
-URL:https://surry.nh.gov/wp-content/uploads/2026/11/2026-October-21.pdf
-DESCRIPTION:Minutes: 2026 October 21\nhttps://surry.nh.gov/wp-content/uploa
- ds/2026/11/2026-October-21.pdf\n\nMinutes: 2026 October 21\nhttps://surry.
- nh.gov/wp-content/uploads/2026/12/2026-October-21-1.docx\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:2328a70d49618f00dcef@granite-docket
-DTSTAMP:20261103T131234Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Surry Planning board
-LOCATION:Surry\, NH
-URL:https://surry.nh.gov/wp-content/uploads/2026/10/2026-October-21-Agenda.
- pdf
-DESCRIPTION:Agenda: 2026 October 21 Agenda\nhttps://surry.nh.gov/wp-content
- /uploads/2026/10/2026-October-21-Agenda.pdf\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f2356e418c9d19f820ac@granite-docket
 DTSTAMP:20261123T100045Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -178,6 +150,20 @@ DESCRIPTION:Agenda: 11162026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:6212b1e07326859581c5@granite-docket
+DTSTAMP:20261221T080705Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Surry Zoning / ZBA
+LOCATION:Surry\, NH
+URL:https://surry.nh.gov/wp-content/uploads/2026/12/2026-November-18.pdf
+DESCRIPTION:Minutes: 2026 November 18\nhttps://surry.nh.gov/wp-content/uplo
+ ads/2026/12/2026-November-18.pdf\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:e17d509bf02c7f7a4488@granite-docket
 DTSTAMP:20261206T115048Z
 DTSTART;VALUE=DATE:20261123
@@ -214,7 +200,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:34776ae075e79b373932@granite-docket
-DTSTAMP:20261206T115047Z
+DTSTAMP:20261221T080704Z
 DTSTART;TZID=America/New_York:20261207T190000
 DURATION:PT2H
 SUMMARY:Surry Select board / council
@@ -222,8 +208,25 @@ LOCATION:Surry\, NH
 URL:https://surry.nh.gov/wp-content/uploads/2026/12/12072026-Meeting-Agenda
  -PDF.pdf
 DESCRIPTION:Agenda: 12072026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
- ntent/uploads/2026/12/12072026-Meeting-Agenda-PDF.pdf\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ ntent/uploads/2026/12/12072026-Meeting-Agenda-PDF.pdf\n\nMinutes: 12072026
+  Meeting minutes\nhttps://surry.nh.gov/wp-content/uploads/2026/12/12072026
+ -Meeting-minutes-1.pdf\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b350be51f529eeb9b9cb@granite-docket
+DTSTAMP:20261221T080705Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Surry Zoning / ZBA
+LOCATION:Surry\, NH
+URL:https://surry.nh.gov/wp-content/uploads/2026/12/2026-December-9-Worksho
+ p.pdf
+DESCRIPTION:Minutes: 2026 December 9 Workshop\nhttps://surry.nh.gov/wp-cont
+ ent/uploads/2026/12/2026-December-9-Workshop.pdf\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:44571482e85f5e91eff6@granite-docket
@@ -251,5 +254,18 @@ DESCRIPTION:Agenda: 2026 December 16 Agenda\nhttps://surry.nh.gov/wp-conten
  t/uploads/2026/12/2026-December-16-Agenda.pdf\n\nFrom the town's posted re
  cords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f616519baccb17c57e1c@granite-docket
+DTSTAMP:20261221T080703Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Surry Select board / council
+LOCATION:Surry\, NH
+URL:https://surry.nh.gov/wp-content/uploads/2026/12/12212026-Meeting-Agenda
+ -PDF.pdf
+DESCRIPTION:Agenda: 12212026 Meeting Agenda PDF\nhttps://surry.nh.gov/wp-co
+ ntent/uploads/2026/12/12212026-Meeting-Agenda-PDF.pdf\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

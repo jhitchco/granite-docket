@@ -421,6 +421,35 @@ DESCRIPTION:Agenda: Selectmen's Office Agenda Dec 9\, 2026 Selectmen's Offi
  . Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5679de2ba3d4a354d90f@granite-docket
+DTSTAMP:20261221T094630Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Packet
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1211
+ 2026-201?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
+ ile/ArchivedAgenda/_12112026-201?packet=true\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fb6e2b962ad04df93c0a@granite-docket
+DTSTAMP:20261221T094620Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Select board / council
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1211
+ 2026-201
+DESCRIPTION:Agenda: Fire Chief Interviews - All Selectmen present\nhttps://
+ www.chichesternh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12112026-201\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:22d04124806649972109@granite-docket
 DTSTAMP:20261219T115500Z
 DTSTART;VALUE=DATE:20261214
@@ -452,7 +481,7 @@ DESCRIPTION:Agenda: Road Advisory Committee Agenda Dec 14\, 2026 Road Advis
 END:VEVENT
 BEGIN:VEVENT
 UID:9903d1570ac9d3b33698@granite-docket
-DTSTAMP:20261219T115510Z
+DTSTAMP:20261221T094650Z
 DTSTART;TZID=America/New_York:20261215T180000
 DURATION:PT2H
 SUMMARY:Chichester Select board / council
@@ -460,7 +489,37 @@ LOCATION:Chichester\, NH
 URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12152026-291
 DESCRIPTION:Agenda: Selectmen's Office Agenda Dec 15\, 2026 Selectmen's Off
  ice Regular Meeting Agenda\nhttps://www.chichesternh.org/AgendaCenter/View
- File/Agenda/_12152026-291\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ File/Agenda/_12152026-291\n\nAgenda: Selectmen's Office Regular Meeting Ag
+ enda\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 2152026-197\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:636d7704b6afa9b2cfde@granite-docket
+DTSTAMP:20261221T093810Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Select board / council
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12212026-295
+DESCRIPTION:Agenda: Selectmen's Office Agenda Dec 21\, 2026 Fire Chief Inte
+ rviews - All Selectmen present\nhttps://www.chichesternh.org/AgendaCenter/
+ ViewFile/Agenda/_12212026-295\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bb76af4b88dd4607838b@granite-docket
+DTSTAMP:20261221T094000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Chichester Packet
+LOCATION:Chichester\, NH
+URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_12212026-295
+ ?packet=true
+DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
+ ile/Agenda/_12212026-295?packet=true\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

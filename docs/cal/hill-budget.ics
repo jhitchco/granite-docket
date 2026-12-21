@@ -26,35 +26,25 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1e290e368999866a4bf3@granite-docket
-DTSTAMP:20261103T124827Z
-DTSTART;TZID=America/New_York:20261021T093000
-DURATION:PT2H
-SUMMARY:Hill Budget / CIP
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2020/11/2026.10.21-Hill-Pub
- lic-Library-Agenda.pdf
-DESCRIPTION:Agenda: Agenda: 2026.10.21 Hill Public Library Agenda\nhttps://
- townofhillnh.org/wp-content/uploads/2020/11/2026.10.21-Hill-Public-Library
- -Agenda.pdf\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:865b8da4a1cafebe3371@granite-docket
-DTSTAMP:20261214T070751Z
+DTSTAMP:20261221T070343Z
 DTSTART;TZID=America/New_York:20261118T093000
 DURATION:PT2H
-SUMMARY:Hill Budget / CIP
+SUMMARY:Public hearing: Hill Budget / CIP
 LOCATION:Hill\, NH
 URL:https://townofhillnh.org/wp-content/uploads/2026/11/2026.11.18-Hill-Pub
  lic-Library-Agenda-1.pdf
 DESCRIPTION:Agenda: Meeting Agenda: 2026.11.18 Hill Public Library Agenda (
  1)\nhttps://townofhillnh.org/wp-content/uploads/2026/11/2026.11.18-Hill-Pu
- blic-Library-Agenda-1.pdf\n\nMinutes: December 9\, 2026 Budget Committee M
- ember Roster December 2\, 2026 budget-committee-meeting20261202-AP\nhttps:
- //townofhillnh.org/wp-content/uploads/2026/12/budget-committee-meetingmin2
- 0261118-APPROVED.pdf\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+ blic-Library-Agenda-1.pdf\n\nNotice: December 16\, 2026 DRAFT December 9\,
+  2026 December 9\, 2026 Budget Committee Member Roster December 2\,\nhttps
+ ://townofhillnh.org/wp-content/uploads/2026/12/budget-committee-meeting-20
+ 261118APPROVED.pdf\n\nMinutes: December 9\, 2026 Budget Committee Member R
+ oster December 2\, 2026 budget-committee-meeting20261202-AP\nhttps://towno
+ fhillnh.org/wp-content/uploads/2026/12/budget-committee-meetingmin20261118
+ -APPROVED.pdf\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1cc904cb430d168054@granite-docket
@@ -85,17 +75,37 @@ DESCRIPTION:Minutes: December 9\, 2026 Budget Committee Member Roster Decem
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:8707cd0b14ee04c2b176@granite-docket
+DTSTAMP:20261221T070343Z
+DTSTART;TZID=America/New_York:20261209T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Hill Budget / CIP
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/12/budget-committee-me
+ etingmin20261209APPROVED.pdf
+DESCRIPTION:Notice: December 16\, 2026 DRAFT December 9\, 2026 December 9\,
+  2026 Budget Committee Member Roster December 2\,\nhttps://townofhillnh.or
+ g/wp-content/uploads/2026/12/budget-committee-meetingmin20261209APPROVED.p
+ df\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:1e1c89921ed88411cfe6@granite-docket
-DTSTAMP:20261214T070900Z
+DTSTAMP:20261221T070342Z
 DTSTART;TZID=America/New_York:20261216T093000
 DURATION:PT2H
-SUMMARY:Hill Budget / CIP
+SUMMARY:Public hearing: Hill Budget / CIP
 LOCATION:Hill\, NH
 URL:https://townofhillnh.org/wp-content/uploads/2020/11/Hill-Public-Library
  -Agenda20261216.pdf
 DESCRIPTION:Agenda: Agenda: Hill Public Library Agenda20261216\nhttps://tow
  nofhillnh.org/wp-content/uploads/2020/11/Hill-Public-Library-Agenda2026121
- 6.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 6.pdf\n\nNotice: December 16\, 2026 DRAFT December 9\, 2026 December 9\, 2
+ 026 Budget Committee Member Roster December 2\,\nhttps://townofhillnh.org/
+ wp-content/uploads/2026/12/budget-committee-meeting-notes-dec16-DRAFT-revi
+ sed-full-school.pdf\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

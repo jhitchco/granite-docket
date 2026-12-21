@@ -62,7 +62,7 @@ DESCRIPTION:Minutes: Special Events Review Committee Minutes Nov 4\, 2026 S
 END:VEVENT
 BEGIN:VEVENT
 UID:8e7f2dcbaa4d67bab9ba@granite-docket
-DTSTAMP:20261130T070125Z
+DTSTAMP:20261221T080059Z
 DTSTART;TZID=America/New_York:20261117T100000
 DURATION:PT2H
 SUMMARY:Laconia Planning board
@@ -72,14 +72,17 @@ DESCRIPTION:Agenda: Technical Review Committee Agenda Nov 17\, 2026 Technic
  al Review Committee Regular Meeting (PDF)\nhttps://www.laconianh.gov/Agend
  aCenter/ViewFile/Agenda/_11172026-3271\n\nAgenda: Technical Review Committ
  ee Regular Meeting (PDF)\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_11172026-8481\n\nAgenda: Packet\nhttps://www.laconianh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_11172026-8481?packet=true\n\nAgenda
- : Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_
- 11172026-8479?packet=true\n\nMinutes: Technical Review Committee Minutes N
- ov 17\, 2026 — Amended Nov 16\, 2026 11:42 AM Technical Review Com\nhttp
- s://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_11172026-3271\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
+ ArchivedAgenda/_11172026-8481\n\nAgenda: Technical Review Committee Regula
+ r Meeting (PDF)\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedA
+ genda/_11172026-8554\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_11172026-8481?packet=true\n\nAgenda: Packet\
+ nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11172026-
+ 8479?packet=true\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter
+ /ViewFile/ArchivedAgenda/_11172026-8554?packet=true\n\nMinutes: Technical 
+ Review Committee Minutes Nov 17\, 2026 — Amended Nov 16\, 2026 11:42 AM 
+ Technical Review Com\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minu
+ tes/_11172026-3271\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:8f7f10813cc951500c19@granite-docket
@@ -152,5 +155,19 @@ URL:https://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1212202
 DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
  /ArchivedAgenda/_12122026-8529?packet=true\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4486735fd1c1b4be89f0@granite-docket
+DTSTAMP:20261221T070448Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Laconia Planning board
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12152026-3295
+DESCRIPTION:Minutes: Technical Review Committee Minutes Dec 15\, 2026 Techn
+ ical Review Committee Regular Meeting (PDF)\nhttps://www.laconianh.gov/Age
+ ndaCenter/ViewFile/Minutes/_12152026-3295\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

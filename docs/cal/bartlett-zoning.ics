@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:fd4ea1a91a6bf2789175@granite-docket
+DTSTAMP:20261221T071022Z
+DTSTART;TZID=America/New_York:20261109T180000
+DURATION:PT2H
+SUMMARY:Bartlett Zoning / ZBA
+LOCATION:Bartlett\, NH
+URL:https://www.townofbartlett.nh.gov/AgendaCenter/ViewFile/Agenda/_1109202
+ 6-216
+DESCRIPTION:Agenda: ZBA Meeting\nhttps://www.townofbartlett.nh.gov/AgendaCe
+ nter/ViewFile/Agenda/_11092026-216\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d00fa607d09fa64fdb23@granite-docket
 DTSTAMP:20261214T070034Z
 DTSTART;TZID=America/New_York:20261214T180000

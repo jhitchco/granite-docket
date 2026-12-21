@@ -39,4 +39,22 @@ DESCRIPTION:Agenda: Conservation Commission Agenda 2026-11-10 Conservation
  etingFileStream(fileId=408\,plainText=false)\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:b1aa0f6722d280719a38@granite-docket
+DTSTAMP:20261221T110109Z
+DTSTART;TZID=America/New_York:20261217T191500
+DURATION:PT2H
+SUMMARY:Public hearing: Franklin Conservation commission
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=470,plainText=false)
+DESCRIPTION:Agenda: General Agenda 2026-12-17 2026-12-17_Conservation_Commi
+ ssion_Meeting\nhttps://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetin
+ gFileStream(fileId=470\,plainText=false)\n\nNotice: 12/17/2026 Conservatio
+ n Committee Meeting Notice Click to Open\nhttps://www.franklinnh.gov/Docum
+ entCenter/View/3888/2026-12-17_Conservation_Commission_Meeting\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

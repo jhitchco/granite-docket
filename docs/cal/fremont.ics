@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:67f886d20858bfdc4b57@granite-docket
-DTSTAMP:20261130T032544Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Fremont Planning board
-LOCATION:Fremont\, NH
-URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-279
-DESCRIPTION:Agenda: Planning Board Agenda Oct 21\, 2026 Planning Board Meet
- ing\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-279
- \n\nMinutes: Planning Board Minutes Oct 21\, 2026 Planning Board Meeting\n
- https://www.fremont.nh.gov/AgendaCenter/ViewFile/Minutes/_10212026-279\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:89017d24b76b75748875@granite-docket
 DTSTAMP:20261109T085436Z
 DTSTART;VALUE=DATE:20261022
@@ -210,6 +195,20 @@ DESCRIPTION:Warrant: The Plaistow Regional ALS Paramedic Intercept Program
  cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:085de23e2caf7bfcd21f@granite-docket
+DTSTAMP:20261221T070020Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Budget / CIP
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12022026-302
+DESCRIPTION:Minutes: Budget Committee Agenda Dec 2\, 2026 Budget Committee 
+ Minutes\nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12022026
+ -302\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7a95428270ff3fdb070e@granite-docket
 DTSTAMP:20261130T033744Z
 DTSTART;VALUE=DATE:20261202
@@ -281,6 +280,65 @@ DESCRIPTION:Notice: ​Application Package​ · Map 2\, Lot 106 Bean Road
  vil\nhttps://www.fremont.nh.gov/DocumentCenter/View/2431/002-147-and-002-1
  47-001-Legal-Notice\n\nFrom the town's posted records via Granite Docket. 
  Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5059b7955ba7a45f0106@granite-docket
+DTSTAMP:20261221T070131Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Select board / council
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12032026-301
+DESCRIPTION:Minutes: Select Board Agenda Dec 3\, 2026 Select Board Minutes\
+ nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12032026-301\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:49a3fec6f1ff6cd20f72@granite-docket
+DTSTAMP:20261221T070111Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Select board / council
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-304
+DESCRIPTION:Minutes: Select Board Agenda Dec 7\, 2026 Select Board Minutes\
+ nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12072026-304\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:02a2d69d558aba6a641c@granite-docket
+DTSTAMP:20261221T070051Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Fremont Select board / council
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12102026-305
+DESCRIPTION:Minutes: Select Board Agenda Dec 10\, 2026 Select Board Minutes
+ \nhttps://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12102026-305\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:10a5eb318931957e02c5@granite-docket
+DTSTAMP:20261221T070842Z
+DTSTART;TZID=America/New_York:20261230T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Fremont Zoning / ZBA
+LOCATION:Fremont\, NH
+URL:https://www.fremont.nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-303
+DESCRIPTION:Agenda: Planning Board Agenda Dec 30\, 2026 Planning Board Publ
+ ic Hearing for Amendment to Open Space Preserv\nhttps://www.fremont.nh.gov
+ /AgendaCenter/ViewFile/Agenda/_12302026-303\n\nNotice: Use the following l
+ ink below to view the full language of the proposed amendment: AMENDMENT t
+ o ARTIC\nhttps://www.fremont.nh.gov/DocumentCenter/View/4345\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

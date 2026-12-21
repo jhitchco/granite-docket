@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:91ad528eb81d4960190e@granite-docket
-DTSTAMP:20261123T083337Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Epping Select board / council
-LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-164
-DESCRIPTION:Agenda: Conservation Commission Agenda\nhttps://www.eppingnh.go
- v/AgendaCenter/ViewFile/Agenda/_10212026-164\n\nMinutes: Oct 21\, 2026 Con
- servation Commission Agenda\nhttps://www.eppingnh.gov/AgendaCenter/ViewFil
- e/Minutes/_10212026-164\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fa1fd351d8879dda8d6e@granite-docket
 DTSTAMP:20261116T083839Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -192,5 +178,17 @@ DESCRIPTION:Agenda: Select Board Public Hearing\nhttps://www.eppingnh.gov/A
  /Special-Assessment-District\n\nFrom the town's posted records via Granite
   Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b3cefb4402e7e1cf1851@granite-docket
+DTSTAMP:20261221T071747Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Epping Select board / council
+LOCATION:Epping\, NH
+URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_12212026-186
+DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.eppingnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_12212026-186\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

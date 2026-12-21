@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:074d903aace70e976a14@granite-docket
-DTSTAMP:20261103T102422Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Plaistow Zoning / ZBA
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/DocumentCenter/View/4661/Veterans-Day-Flyer
-DESCRIPTION:Other: Veterans Day Pancake Breakfast Town News & Announcements
-  Posted on October 21\, 2026\nhttps://www.plaistow.com/DocumentCenter/View
- /4661/Veterans-Day-Flyer\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6d01a0eee2cfeb1423f5@granite-docket
 DTSTAMP:20261103T104616Z
 DTSTART;TZID=America/New_York:20261027T183000

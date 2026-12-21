@@ -281,6 +281,54 @@ DESCRIPTION:Notice: 12/07/2026 City Council Meeting Notice and Public Heari
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:215b08f7c6d931394b54@granite-docket
+DTSTAMP:20261221T103628Z
+DTSTART;TZID=America/New_York:20261216T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Franklin Select board / council
+LOCATION:Franklin\, NH
+URL:https://www.franklinnh.gov/DocumentCenter/View/3884/Notice-12-16-26-Spe
+ cial-City-Council-Meeting
+DESCRIPTION:Notice: 12/16/2026 City Council Special City Council Meeting Cl
+ ick to Open\nhttps://www.franklinnh.gov/DocumentCenter/View/3884/Notice-12
+ -16-26-Special-City-Council-Meeting\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b1aa0f6722d280719a38@granite-docket
+DTSTAMP:20261221T110109Z
+DTSTART;TZID=America/New_York:20261217T191500
+DURATION:PT2H
+SUMMARY:Public hearing: Franklin Conservation commission
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=470,plainText=false)
+DESCRIPTION:Agenda: General Agenda 2026-12-17 2026-12-17_Conservation_Commi
+ ssion_Meeting\nhttps://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetin
+ gFileStream(fileId=470\,plainText=false)\n\nNotice: 12/17/2026 Conservatio
+ n Committee Meeting Notice Click to Open\nhttps://www.franklinnh.gov/Docum
+ entCenter/View/3888/2026-12-17_Conservation_Commission_Meeting\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:524a607fe16a337ba4a9@granite-docket
+DTSTAMP:20261221T110059Z
+DTSTART;TZID=America/New_York:20261221T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Franklin School
+LOCATION:Franklin\, NH
+URL:https://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(
+ fileId=473,plainText=false)
+DESCRIPTION:Agenda: General Agenda 2026-12-21 2026-12-21_School_Board_Meeti
+ ng\nhttps://franklinnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=473\,plainText=false)\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:2d2bbab6402e02433940@granite-docket
 DTSTAMP:20261214T082841Z
 DTSTART;TZID=America/New_York:20270104T180000

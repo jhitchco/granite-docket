@@ -99,6 +99,22 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  or changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:a02c00bd16a30d8c7815@granite-docket
+DTSTAMP:20261221T093918Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://towncloud-core-prod.s3.us-west-2.amazonaws.com/uploads/new-durh
+ am-nh/meetings/item_attachment/attachment/960/BC_Minutes_12022026.pdf
+DESCRIPTION:Minutes: Minutes 'BC' Agenda Show Home Agenda Read the full age
+ nda Agenda PDF Packet Town of New Durham\, NH B\nhttps://towncloud-core-pr
+ od.s3.us-west-2.amazonaws.com/uploads/new-durham-nh/meetings/item_attachme
+ nt/attachment/960/BC_Minutes_12022026.pdf\n\nFrom the town's posted record
+ s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7a161dcd2feab585eb8a@granite-docket
 DTSTAMP:20261213T115255Z
 DTSTART;TZID=America/New_York:20261208T183000
@@ -110,6 +126,36 @@ URL:https://towncloud.io/go/new-durham-nh/agendas/789/PDF/get_agenda_docume
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  as/789/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
  ud.io/go/new-durham-nh/agendas/789/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4d5d05673c57b11bb2c3@granite-docket
+DTSTAMP:20261221T093841Z
+DTSTART;TZID=America/New_York:20261215T183000
+DURATION:PT2H
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/833/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/833/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/833/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4b6c2576a98e62147789@granite-docket
+DTSTAMP:20261221T093840Z
+DTSTART;TZID=America/New_York:20261216T110000
+DURATION:PT2H
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/835/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/835/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/835/pdf_packet/get_agenda_document_link\n\n
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
 END:VEVENT

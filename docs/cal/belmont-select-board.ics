@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:11c50ebb70ddf38f909a@granite-docket
-DTSTAMP:20261109T083441Z
-DTSTART;TZID=America/New_York:20261021T180000
-DURATION:PT2H
-SUMMARY:Belmont Select board / council
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BOSAgenda2610
- 21.pdf
-DESCRIPTION:Agenda: Selectmen’s Agenda 10/21/2026 Download the Agenda\nht
- tps://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BOSAgenda261021.pd
- f\n\nMinutes: Selectmen’s Minutes 10/21/2026 Document posted: November 0
- 4\, 2026 Download the minutes\nhttps://belmontnh.gov/wp-content/uploads/si
- tes/38/2026/10/BOSMinutes-261021.pdf\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a380d83d5c97f6caca7d@granite-docket
 DTSTAMP:20261123T083233Z
 DTSTART;VALUE=DATE:20261027
@@ -118,5 +102,19 @@ DESCRIPTION:Agenda: Selectmen’s Agenda 12/16/2026 Document posted: Decemb
  /sites/38/2026/12/BOSAgenda261216.pdf\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea9c2d0cc4d3c837893@granite-docket
+DTSTAMP:20261221T070334Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Belmont Select board / council
+LOCATION:Belmont\, NH
+URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/12/BOSAgenda2612
+ 22.pdf
+DESCRIPTION:Agenda: Selectmen’s Agenda 12/22/2026 Document posted: Decemb
+ er 17\, 2026 Download the Agenda\nhttps://belmontnh.gov/wp-content/uploads
+ /sites/38/2026/12/BOSAgenda261222.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

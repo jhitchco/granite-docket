@@ -27,97 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1cc8d6d6de3140ad66d1@granite-docket
-DTSTAMP:20261103T110124Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Winchester Select board / council
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-36
- 7
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 21\, 2026 BOS 102126 AGEN
- DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-3
- 67\n\nAgenda: Packet\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/
- Agenda/_10212026-383?packet=true\n\nMinutes: Board of Selectmen Minutes Oc
- t 21\, 2026 BOS 102126 AGENDA\nhttps://www.winchester-nh.gov/AgendaCenter/
- ViewFile/Minutes/_10212026-367\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:22fb640843990061e637@granite-docket
-DTSTAMP:20261103T110531Z
-DTSTART;TZID=America/New_York:20261021T173000
-DURATION:PT2H
-SUMMARY:Winchester Supervisors of the Checklist - Public Session
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_102
- 12026-93
-DESCRIPTION:Agenda: Supervisors of the Checklist - Public Session\nhttps://
- www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-93\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8dd2f9d38e9f4e8e8e7f@granite-docket
-DTSTAMP:20261103T110034Z
-DTSTART;TZID=America/New_York:20261021T173000
-DURATION:PT2H
-SUMMARY:Winchester Voters Registrar and Keeper of the Checklist Agenda Oct 
- 21\, 2026 Super
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-37
- 6
-DESCRIPTION:Agenda: Voters Registrar and Keeper of the Checklist Agenda Oct
-  21\, 2026 Supervisors of the Checklist - Publ\nhttps://www.winchester-nh.
- gov/AgendaCenter/ViewFile/Agenda/_10212026-376\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a6b0a285394c19faa192@granite-docket
-DTSTAMP:20261103T110041Z
-DTSTART;VALUE=DATE:20261021
-DTEND;VALUE=DATE:20261022
-TRANSP:TRANSPARENT
-SUMMARY:Winchester Winchester National Bank Common Committee Agenda Oct 21\
- , 2026 BANK 102
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10212026-38
- 3
-DESCRIPTION:Agenda: Winchester National Bank Common Committee Agenda Oct 21
- \, 2026 BANK 102126 AGENDA\nhttps://www.winchester-nh.gov/AgendaCenter/Vie
- wFile/Agenda/_10212026-383\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b9eed3ba82622a4a4e60@granite-docket
-DTSTAMP:20261103T110532Z
-DTSTART;TZID=America/New_York:20261021T173000
-DURATION:PT2H
-SUMMARY:Winchester Supervisors of the Checklist Agenda
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_102
- 12026-91
-DESCRIPTION:Agenda: Supervisors of the Checklist Agenda\nhttps://www.winche
- ster-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10212026-91\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:e4f7d1be691bfb0ceb14@granite-docket
-DTSTAMP:20261103T110531Z
-DTSTART;TZID=America/New_York:20261021T173000
-DURATION:PT2H
-SUMMARY:Winchester Supervisors of the Checklist Agenda - Public Session
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_102
- 12026-92
-DESCRIPTION:Agenda: Supervisors of the Checklist Agenda - Public Session\nh
- ttps://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1021202
- 6-92\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a9c3dfa6e68b3de9f739@granite-docket
 DTSTAMP:20261103T105853Z
 DTSTART;TZID=America/New_York:20261022T170000
@@ -462,6 +371,20 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 16\, 2026 BOS 121626 AGEN
  DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12162026-3
  94\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:402f7921c4ebe7fda644@granite-docket
+DTSTAMP:20261221T072345Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Winchester Budget / CIP
+LOCATION:Winchester\, NH
+URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-40
+ 0
+DESCRIPTION:Agenda: Budget Committee Agenda Dec 17\, 2026 BUD 121726\nhttps
+ ://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-400\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f9d12d374b2f4aa325ce@granite-docket

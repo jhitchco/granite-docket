@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4301652e6bb13b3165fc@granite-docket
-DTSTAMP:20261103T094952Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_10212026-13
- 15?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/View
- File/Agenda/_10212026-1315?packet=true\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:47eec9c073b36d355799@granite-docket
 DTSTAMP:20261103T141042Z
 DTSTART;VALUE=DATE:20261028

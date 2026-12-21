@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2795bd6d96938da7d8d8@granite-docket
-DTSTAMP:20261214T100124Z
-DTSTART;TZID=America/New_York:20261021T171500
-DURATION:PT2H
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-382
-DESCRIPTION:Agenda: Sight Walk 13 Iris Path\nhttps://www.hudsonnh.gov/Agend
- aCenter/ViewFile/Agenda/_10212026-382\n\nAgenda: Library Agenda October 21
- \, 2026\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-3
- 78\n\nMinutes: Oct 21\, 2026 Sight Walk 13 Iris Path\nhttps://www.hudsonnh
- .gov/AgendaCenter/ViewFile/Minutes/_10212026-382\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fb7c1ac1531f34bf3c38@granite-docket
 DTSTAMP:20261103T093027Z
 DTSTART;VALUE=DATE:20261022
@@ -211,7 +196,7 @@ DESCRIPTION:Agenda: Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCenter/
 END:VEVENT
 BEGIN:VEVENT
 UID:db9989438af6aeb36f28@granite-docket
-DTSTAMP:20261116T073811Z
+DTSTAMP:20261221T103949Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 TRANSP:TRANSPARENT
@@ -222,8 +207,10 @@ DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
  nda/_11182026-391\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter
  /ViewFile/Agenda/_11182026-391?packet=true\n\nMinutes: Library Trustees Ag
  enda and Minutes\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_1
- 1182026-392\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+ 1182026-392\n\nMinutes: Nov 18\, 2026 Library Trustees Agenda and Minutes\
+ nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Minutes/_11182026-392\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0054e6b322059116918f@granite-docket

@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0f51a8bcdc69debe66d7@granite-docket
-DTSTAMP:20261103T093923Z
-DTSTART;TZID=America/New_York:20261021T073000
-DURATION:PT2H
-SUMMARY:Amherst Town meeting / warrant
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-473
-DESCRIPTION:Agenda: Cemetery Trustee Special Meeting Agenda\nhttps://www.am
- herstnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-473\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:17beb6fac1a627a2f9e0@granite-docket
-DTSTAMP:20261103T094449Z
-DTSTART;TZID=America/New_York:20261021T190000
-DURATION:PT2H
-SUMMARY:Amherst Planning board
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-460
-DESCRIPTION:Agenda: Planning Board meeting agenda October 21\, 2026\nhttps:
- //www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10212026-460\n\nAgenda: 
- Planning Board meeting agenda October 21\, 2026\nhttps://www.amherstnh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10212026-212\n\nMinutes: Oct 21\, 2
- 026 — Amended Oct 19\, 2026 1:24 PM Planning Board meeting agenda Octobe
- r 21\, 2026\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_1021
- 2026-460\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:44f80ff9ae157206933d@granite-docket
 DTSTAMP:20261103T094002Z
 DTSTART;TZID=America/New_York:20261022T183000
@@ -71,8 +42,22 @@ DESCRIPTION:Agenda: HDC Regular Meeting Agenda\nhttps://www.amherstnh.gov/A
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:4f9e5c85d986ce424c7b@granite-docket
+DTSTAMP:20261221T103540Z
+DTSTART;TZID=America/New_York:20261022T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Amherst Zoning / ZBA
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1022202
+ 6-264
+DESCRIPTION:Agenda: HDC Regular Meeting Agenda\nhttps://www.amherstnh.gov/A
+ gendaCenter/ViewFile/ArchivedAgenda/_10222026-264\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7cdc8a6412bb85dd16c5@granite-docket
-DTSTAMP:20261103T094431Z
+DTSTAMP:20261221T103550Z
 DTSTART;TZID=America/New_York:20261022T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Amherst Historic district
@@ -80,8 +65,11 @@ LOCATION:Amherst\, NH
 URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1022202
  6-206
 DESCRIPTION:Agenda: HDC Regular Meeting Agenda\nhttps://www.amherstnh.gov/A
- gendaCenter/ViewFile/ArchivedAgenda/_10222026-206\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
+ gendaCenter/ViewFile/ArchivedAgenda/_10222026-206\n\nMinutes: Oct 22\, 202
+ 6 — Amended Nov 2\, 2026 8:47 AM HDC Regular Meeting Agenda\nhttps://www
+ .amherstnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10222026-264\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -102,7 +90,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:5f288a1e583ef734b445@granite-docket
-DTSTAMP:20261109T070547Z
+DTSTAMP:20261221T102710Z
 DTSTART;TZID=America/New_York:20261026T180000
 DURATION:PT2H
 SUMMARY:Amherst Select board / council
@@ -114,9 +102,13 @@ DESCRIPTION:Agenda: BOS Meeting Agenda and Packet\nhttps://www.amherstnh.go
  6-472\n\nAgenda: BOS Meeting Agenda and Packet\nhttps://www.amherstnh.gov/
  AgendaCenter/ViewFile/ArchivedAgenda/_10262026-217\n\nMinutes: Oct 26\, 20
  26 — Amended Nov 3\, 2026 10:36 AM Ways & Means Meeting Agenda\nhttps://
- www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-472\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
+ www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-472\n\nMinutes: 
+ Oct 26\, 2026 — Amended Dec 16\, 2026 8:37 AM BOS Meeting Agenda and Pac
+ ket\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-474
+ \n\nMinutes: Oct 26\, 2026 — Amended Dec 14\, 2026 11:12 AM BOS Meeting 
+ Agenda and Packet\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Archive
+ dMinutes/_10262026-261\n\nFrom the town's posted records via Granite Docke
+ t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ef8ad69d445ccc8f6fb4@granite-docket
@@ -146,6 +138,22 @@ DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
  da\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/Minutes/_10282026-475\
  n\nFrom the town's posted records via Granite Docket. Check the town's sit
  e for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c640f4a8556c856c0087@granite-docket
+DTSTAMP:20261221T103220Z
+DTSTART;TZID=America/New_York:20261028T183000
+DURATION:PT2H
+SUMMARY:Amherst Conservation commission
+LOCATION:Amherst\, NH
+URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1028202
+ 6-266
+DESCRIPTION:Agenda: Amherst Conservation Commission Regular Meeting Agenda\
+ nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-
+ 266\n\nMinutes: Oct 28\, 2026 Amherst Conservation Commission Regular Meet
+ ing Agenda\nhttps://www.amherstnh.gov/AgendaCenter/ViewFile/ArchivedMinute
+ s/_10282026-266\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:357010a3cc91b482a0db@granite-docket

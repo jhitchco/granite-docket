@@ -1,6 +1,6 @@
 {
  "_comment": "Per-town read of the nuclear records (SMRs, microreactors). relevant=false means passing or boilerplate mentions only. 'thinking', 'good' and 'bad' are a read of the records, not the town's words. Re-review when new towns show up.",
- "reviewed": "2026-11-09",
+ "reviewed": "2026-12-21",
  "towns": [
   {
    "town": "Alexandria",
@@ -129,19 +129,23 @@
    "relevant": true,
    "stance": "leaning_for",
    "confidence": "low",
-   "headline": "Energy Commission member favors micro-nuclear; topic slated for future agenda",
-   "thinking": "An Energy Commission member argued micro-reactors are the better baseload option compared with batteries or hydrogen, and the commission discussed putting nuclear on a future agenda. This is early, commission-level interest with no zoning or board action. Likely next step is an information item.",
+   "headline": "Planning Board floats addressing small-scale nuclear alongside data centers; Energy Commission member favors micro-nuclear",
+   "thinking": "In December 2026, during a Planning Board talk about data center rules, a town councilor suggested the board also address small-scale nuclear, since large developments may bring their own reactor; members' reactions ranged from welcoming to unsure who would regulate it, and the vice chair noted state limits on selling power to the grid. Earlier, an Energy Commission member argued micro-reactors beat batteries or hydrogen for baseload. Interest is growing but there is no draft language or vote.",
    "good": [
-    "reliable baseload power"
+    "reliable baseload power",
+    "on-site power for large developments"
    ],
-   "bad": [],
+   "bad": [
+    "unclear who regulates design",
+    "state limit on selling power to the grid"
+   ],
    "key": {
-    "date": "2026-09-24",
-    "board": "Energy Commission",
-    "phrase": null,
-    "url": "https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_09242026-3009"
+    "date": "2026-12-07",
+    "board": "Planning Board",
+    "phrase": "what about small scale nuclear?",
+    "url": "https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12072026-3039"
    },
-   "last_date": "2026-09-24"
+   "last_date": "2026-12-07"
   },
   {
    "town": "Brentwood",
@@ -286,16 +290,16 @@
    "relevant": false,
    "stance": "unclear",
    "confidence": "high",
-   "headline": "2013 draft energy chapter cites Seabrook share only",
+   "headline": "Passing mentions only: 2013 energy chapter cites Seabrook; Oct 2026 data center hearing compares power use",
    "good": [],
    "bad": [],
    "key": {
-    "date": null,
-    "board": "planning",
+    "date": "2026-10-21",
+    "board": "Planning Board",
     "phrase": null,
-    "url": "https://www.concordnh.gov/DocumentCenter/View/1420"
+    "url": "https://www.concordnh.gov/Archive.aspx?ADID=9717"
    },
-   "last_date": ""
+   "last_date": "2026-10-21"
   },
   {
    "town": "Dalton",
@@ -395,25 +399,26 @@
   {
    "town": "Farmington",
    "relevant": true,
-   "stance": "unclear",
+   "stance": "regulating",
    "confidence": "medium",
-   "headline": "Planning Board hears SMRs raised during data center discussion",
-   "thinking": "During a data center discussion, a member noted proposals assume small modular reactors though no approved designs exist, and another relayed the governor's order for a state nuclear roadmap. Another member urged caution about advocacy-driven information. The board appears to be informing itself and wary of overregulating a possibly transient trend; no position yet.",
+   "headline": "Planning Board weighs how SMRs would be reviewed while drafting data center rules",
+   "thinking": "During data center discussions the board heard that several proposals assume small modular reactors though no approved designs exist, and about the governor's nuclear roadmap order. In December 2026 a member raised small modular nuclear again; members were unsure of state oversight, the vice chair expected a nuclear facility to need site plan review, and the planning director recommended a special exception if the use is allowed. The board is working out review steps, not taking a position for or against.",
    "good": [
-    "Possible future power for data centers",
-    "State nuclear roadmap underway"
+    "possible future power for data centers",
+    "state nuclear roadmap underway"
    ],
    "bad": [
-    "No approved SMR designs exist",
-    "Hard to separate fact from advocacy"
+    "no approved SMR designs exist",
+    "unclear state oversight",
+    "hard to separate fact from advocacy"
    ],
    "key": {
-    "date": "2026-06-17",
+    "date": "2026-12-02",
     "board": "Planning Board",
-    "phrase": null,
-    "url": "https://www.farmington.nh.us/AgendaCenter/ViewFile/Minutes/_06172026-211"
+    "phrase": "he would expect a nuclear facility to require site plan review",
+    "url": "https://www.farmington.nh.us/DocumentCenter/View/3152/PB-Packet-12-02-26"
    },
-   "last_date": "2026-07-15"
+   "last_date": "2026-12-02"
   },
   {
    "town": "Fremont",
@@ -771,6 +776,22 @@
    "last_date": null
   },
   {
+   "town": "Merrimack",
+   "relevant": false,
+   "stance": "unclear",
+   "confidence": "high",
+   "headline": "Solid waste ordinance lists nuclear waste as prohibited",
+   "good": [],
+   "bad": [],
+   "key": {
+    "date": "2026-08-04",
+    "board": "Select Board",
+    "phrase": null,
+    "url": "https://www.merrimacknh.gov/DocumentCenter/View/9084/261119---Chapter-163-Solid-Waste-Facility-PUBLIC-HEARING-PROPERLY-MARKED-UP"
+   },
+   "last_date": "2026-08-04"
+  },
+  {
    "town": "Nashua",
    "relevant": false,
    "stance": "unclear",
@@ -964,19 +985,22 @@
   },
   {
    "town": "Portsmouth",
-   "relevant": false,
+   "relevant": true,
    "stance": "unclear",
-   "confidence": "high",
-   "headline": "Only Navy-shipyard bios, a medical proclamation and a thesis citation",
-   "good": [],
+   "confidence": "low",
+   "headline": "Energy Advisory Committee asks about future supply from small nuclear reactors",
+   "good": [
+    "possible future supply"
+   ],
    "bad": [],
    "key": {
-    "date": "2026-08-17",
-    "board": "select_board",
-    "phrase": null,
-    "url": "https://files.portsmouthnh.gov/agendas/2026/City%20Council/CC%20Revised%20Packet%208.17.2026.pdf"
+    "date": "2026-11-04",
+    "board": "Energy Advisory Committee",
+    "phrase": "supply from small nuclear reactors",
+    "url": "https://files.portsmouthnh.gov/minutes/2026/PEAC/PEAC Meeting Draft Minutes November 4, 2026.pdf"
    },
-   "last_date": "2026-08-17"
+   "last_date": "2026-12-02",
+   "thinking": "At the Energy Advisory Committee, a member asked two energy presenters whether supply from small nuclear reactors could come; they answered yes, in the future. It was one question in a presentation on electricity costs, with no follow-up or action. Other Portsmouth mentions are Navy shipyard bios and emergency-plan boilerplate."
   },
   {
    "town": "Salem",
@@ -1070,19 +1094,20 @@
   },
   {
    "town": "Stratham",
-   "relevant": false,
+   "relevant": true,
    "stance": "unclear",
-   "confidence": "high",
-   "headline": "Engineer stamp wording and power-mix mailer",
+   "confidence": "low",
+   "headline": "Energy Commission told of a resident's concept to build micro reactors (2024)",
    "good": [],
    "bad": [],
    "key": {
-    "date": "2025-09-03",
-    "board": "planning",
-    "phrase": null,
-    "url": "https://www.strathamnh.gov/Documents/Boards and Committees/Planning Board/Agendas and Minutes/2025/Minutes/2025.09.03_approved_minutes.pdf?t=202512231129510"
+    "date": "2024-05-14",
+    "board": "Energy Commission",
+    "phrase": "a concept to build micro reactors",
+    "url": "https://www.strathamnh.gov/Documents/Boards and Committees/Energy Commission/Agendas and Minutes/2024/Minutes/accepted_sec_minutes_may_14_2024_0.pdf?t=202512231129520"
    },
-   "last_date": "2025-09-03"
+   "last_date": "2025-09-03",
+   "thinking": "In May 2024 an Energy Commission member reported being contacted by someone with a concept to build micro reactors. The minutes record only the report, with no discussion or follow-up since. Later mentions are engineering-stamp wording and a power-mix mailer."
   },
   {
    "town": "Sullivan",
@@ -1185,6 +1210,38 @@
     "url": "https://www.washington.nh.gov/1214/Town-of-Washington-Emergency-Operations-"
    },
    "last_date": null
+  },
+  {
+   "town": "Weare",
+   "relevant": false,
+   "stance": "unclear",
+   "confidence": "high",
+   "headline": "Zoning bars nuclear waste disposal and storage",
+   "good": [],
+   "bad": [],
+   "key": {
+    "date": "2026-03-10",
+    "board": "Zoning ordinance",
+    "phrase": null,
+    "url": "https://www.wearenh.gov/minutes-and-agendas"
+   },
+   "last_date": "2026-03-10"
+  },
+  {
+   "town": "Wolfeboro",
+   "relevant": false,
+   "stance": "unclear",
+   "confidence": "high",
+   "headline": "Passing remark in a power-cost discussion that small-scale nuclear hasn't arrived",
+   "good": [],
+   "bad": [],
+   "key": {
+    "date": "2026-11-04",
+    "board": "Select Board",
+    "phrase": null,
+    "url": "https://www.wolfeboronh.us/AgendaCenter/ViewFile/Minutes/_11042026-428"
+   },
+   "last_date": "2026-11-04"
   }
  ]
 }

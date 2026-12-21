@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Concord Energy committee
+X-WR-CALDESC:Energy committee meetings in Concord\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20032b730e1fb8360647@granite-docket
+DTSTAMP:20261221T195416Z
+DTSTART;TZID=America/New_York:20261110T110000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Energy committee
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9734
+DESCRIPTION:Agenda: Energy & Environment Committee Agendas November 10\, 20
+ 26 - CANCELLED\nhttps://www.concordnh.gov/Archive.aspx?ADID=9734\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2e04839a839e20ca9201@granite-docket
+DTSTAMP:20261221T195406Z
+DTSTART;TZID=America/New_York:20261216T110000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Energy committee
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9811
+DESCRIPTION:Agenda: Energy & Environment Committee Agendas December 16\, 20
+ 26\nhttps://www.concordnh.gov/Archive.aspx?ADID=9811\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+END:VCALENDAR

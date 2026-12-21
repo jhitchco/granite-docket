@@ -27,20 +27,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:94b5c7d56a34b17a0463@granite-docket
-DTSTAMP:20261103T094904Z
+DTSTAMP:20261221T200506Z
 DTSTART;TZID=America/New_York:20261022T180000
 DURATION:PT2H
 SUMMARY:Concord Select board / council
 LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=75&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=75&Type=Recent\n\nAgenda: Most Recent Agenda\nhttps://concordnh.gov/A
- rchive.aspx?AMID=189&Type=Recent\n\nMinutes: Most Recent Minutes\nhttps://
- concordnh.gov/Archive.aspx?AMID=98&Type=Recent\n\nMinutes: Most Recent Min
- utes\nhttps://concordnh.gov/Archive.aspx?AMID=76&Type=Recent\n\nMinutes: M
- ost Recent Minutes\nhttps://concordnh.gov/Archive.aspx?AMID=190&Type=Recen
- t\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9699
+DESCRIPTION:Agenda: Transportation Policy Advisory Committee Agendas Octobe
+ r 22\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9699\n\nAgenda: M
+ ost Recent Agenda\nhttps://concordnh.gov/Archive.aspx?AMID=189&Type=Recent
+ \n\nMinutes: Everett Arena Advisory Committee Minutes October 22\, 2026\nh
+ ttps://www.concordnh.gov/Archive.aspx?ADID=9720\n\nMinutes: Transportation
+  Policy Advisory Committee Minutes October 22\, 2026\nhttps://www.concordn
+ h.gov/Archive.aspx?ADID=9716\n\nMinutes: Most Recent Minutes\nhttps://conc
+ ordnh.gov/Archive.aspx?AMID=76&Type=Recent\n\nMinutes: Most Recent Minutes
+ \nhttps://concordnh.gov/Archive.aspx?AMID=190&Type=Recent\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5dc8c024581efcd99cd6@granite-docket
@@ -68,28 +70,135 @@ DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
  t. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:3067c5cb75b3425d079c@granite-docket
+DTSTAMP:20261221T194516Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9777
+DESCRIPTION:Minutes: Ad-Hoc Committee on Impact Fees Minutes October 28\, 2
+ 026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9777\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1d4d00c3d0a733cc7a7d@granite-docket
-DTSTAMP:20261109T084032Z
+DTSTAMP:20261221T194416Z
 DTSTART;TZID=America/New_York:20261029T180000
 DURATION:PT2H
 SUMMARY:Concord Select board / council
 LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=236&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=236&Type=Recent\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9708
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas October 29
+ \, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9708\n\nMinutes: Ad-H
+ oc City Manager Search Committee Minutes October 29\, 2026\nhttps://www.co
+ ncordnh.gov/Archive.aspx?ADID=9739\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
-UID:5038d10e9e98cfcd20fd@granite-docket
-DTSTAMP:20261103T094417Z
-DTSTART;TZID=America/New_York:20261112T093000
+UID:e66f9b0aee2171b87f0a@granite-docket
+DTSTAMP:20261221T194546Z
+DTSTART;TZID=America/New_York:20261103T083000
 DURATION:PT2H
 SUMMARY:Concord Select board / council
 LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=80&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
- AMID=80&Type=Recent\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9718
+DESCRIPTION:Agenda: Architectural Design Review Committee Agendas November 
+ 3\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9718\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a559cde866e0c84644c7@granite-docket
+DTSTAMP:20261221T194406Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9740
+DESCRIPTION:Minutes: Ad-Hoc City Manager Search Committee Minutes November 
+ 9\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9740\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5038d10e9e98cfcd20fd@granite-docket
+DTSTAMP:20261221T194716Z
+DTSTART;TZID=America/New_York:20261112T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9728
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas November 1
+ 2\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9728\n\nAgenda: Boar
+ d of Ethics Agendas November 12\, 2026\nhttps://www.concordnh.gov/Archive.
+ aspx?ADID=9694\n\nMinutes: Ad-Hoc City Manager Search Committee Minutes No
+ vember 12\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9753\n\nMinu
+ tes: Board of Ethics Minutes November 12\, 2026\nhttps://www.concordnh.gov
+ /Archive.aspx?ADID=9752\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a6f604e78276765da13d@granite-docket
+DTSTAMP:20261221T194346Z
+DTSTART;TZID=America/New_York:20261116T180000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9745
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas November 1
+ 6\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9745\n\nMinutes: Ad-
+ Hoc City Manager Search Committee Minutes November 16\, 2026\nhttps://www.
+ concordnh.gov/Archive.aspx?ADID=9758\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b662b7f37ca45c291296@granite-docket
+DTSTAMP:20261221T195136Z
+DTSTART;TZID=America/New_York:20261117T160000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9750
+DESCRIPTION:Agenda: Ad-Hoc Committee on Impact Fees Agendas November 17\, 2
+ 026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9750\n\nAgenda: Diversity
+  Equity Inclusion\, Justice & Belonging Committee Agendas November 17\, 20
+ 26\nhttps://www.concordnh.gov/Archive.aspx?ADID=9746\n\nMinutes: Ad-Hoc Co
+ mmittee on Impact Fees Minutes November 17\, 2026 - DRAFT\nhttps://www.con
+ cordnh.gov/Archive.aspx?ADID=9778\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f0c1625cfbf6d682d3a1@granite-docket
+DTSTAMP:20261221T200106Z
+DTSTART;TZID=America/New_York:20261119T150000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9744
+DESCRIPTION:Agenda: Public Safety Board Agendas November 19\, 2026\nhttps:/
+ /www.concordnh.gov/Archive.aspx?ADID=9744\n\nAgenda: Recreation & Parks Ad
+ visory Committee Agendas November 19\, 2026\nhttps://www.concordnh.gov/Arc
+ hive.aspx?ADID=9754\n\nMinutes: Public Safety Board Minutes November 19\, 
+ 2026 - DRAFT\nhttps://www.concordnh.gov/Archive.aspx?ADID=9765\n\nMinutes:
+  Recreation & Parks Advisory Committee Minutes November 19\, 2026-DRAFT\nh
+ ttps://www.concordnh.gov/Archive.aspx?ADID=9781\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2ae996bdb54e0f7f18fc@granite-docket
+DTSTAMP:20261221T194336Z
+DTSTART;TZID=America/New_York:20261123T180000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9760
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas November 2
+ 3\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9760\n\nMinutes: Ad-
+ Hoc City Manager Search Committee Minutes November 23\, 2026\nhttps://www.
+ concordnh.gov/Archive.aspx?ADID=9784\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6e94e406087d09b00e99@granite-docket
@@ -104,18 +213,125 @@ DESCRIPTION:Agenda: Most Recent Agenda\nhttps://concordnh.gov/Archive.aspx?
   Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4aba4dbebd16d5a45e92@granite-docket
+DTSTAMP:20261221T200206Z
+DTSTART;TZID=America/New_York:20261130T153000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9762
+DESCRIPTION:Agenda: Rules Committee Agendas November 30\, 2026\nhttps://www
+ .concordnh.gov/Archive.aspx?ADID=9762\n\nMinutes: Rules Committee Minutes 
+ November 30\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9794\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2fbef1c7e06ab6988561@granite-docket
+DTSTAMP:20261221T194536Z
+DTSTART;TZID=America/New_York:20261201T083000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9768
+DESCRIPTION:Agenda: Architectural Design Review Committee Agendas December 
+ 1\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9768\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c13612ad5d435847fe32@granite-docket
+DTSTAMP:20261221T200456Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9790
+DESCRIPTION:Minutes: Transportation Policy Advisory Committee Minutes Decem
+ ber 3\, 2026 - DRAFT\nhttps://www.concordnh.gov/Archive.aspx?ADID=9790\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d996a4758f4d51c50f69@granite-docket
+DTSTAMP:20261221T194326Z
+DTSTART;TZID=America/New_York:20261207T180000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9788
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas December 7
+ \, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9788\n\nMinutes: Ad-H
+ oc City Manager Search Committee Minutes December 7\, 2026\nhttps://www.co
+ ncordnh.gov/Archive.aspx?ADID=9809\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5c953d701f6324f56cdf@granite-docket
+DTSTAMP:20261221T194746Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9814
+DESCRIPTION:Minutes: Committee for Concord's Plan to End Homelessness Minut
+ es December 8\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9814\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:426da660c2232691b4de@granite-docket
+DTSTAMP:20261221T200306Z
+DTSTART;TZID=America/New_York:20261209T153000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9795
+DESCRIPTION:Agenda: TPAC - Public Transportation Subcommittee Agendas Decem
+ ber 9\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9795\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a1afbe1d6f4faa7c12@granite-docket
+DTSTAMP:20261221T195456Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9816
+DESCRIPTION:Minutes: Everett Arena Advisory Committee Minutes December 15\,
+  2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9816\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:87e8b9f7e1d1e24ba2f3@granite-docket
+DTSTAMP:20261221T194216Z
+DTSTART;TZID=America/New_York:20261217T180000
+DURATION:PT2H
+SUMMARY:Concord Select board / council
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9798
+DESCRIPTION:Agenda: Ad-Hoc City Manager Search Committee Agendas December 1
+ 7\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9798\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ef2cfef1bf6b046edd50@granite-docket
-DTSTAMP:20261216T112726Z
-DTSTART;TZID=America/New_York:20270105T083000
+DTSTAMP:20261221T195126Z
+DTSTART;TZID=America/New_York:20270105T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Concord Select board / council
 LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
- n-Review-2027
-DESCRIPTION:Notice: 2027 Architectural Design Review Committee Meeting Date
- s\nhttps://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Desig
- n-Review-2027\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9812
+DESCRIPTION:Agenda: Diversity Equity Inclusion\, Justice & Belonging Commit
+ tee Agendas January 5\, 2027\nhttps://www.concordnh.gov/Archive.aspx?ADID=
+ 9812\n\nNotice: 2027 Architectural Design Review Committee Meeting Dates\n
+ https://www.concordnh.gov/DocumentCenter/View/27069/Architectural-Design-R
+ eview-2027\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,65 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:666ac3b4faa608a64d91@granite-docket
+DTSTAMP:20261221T194956Z
+DTSTART;TZID=America/New_York:20261022T080000
+DURATION:PT2H
+SUMMARY:Concord Conservation commission
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9703
+DESCRIPTION:Agenda: Conservation Commission - Tree Subcommittee Agendas Oct
+ ober 22\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9703\n\nMinute
+ s: Conservation Commission - Tree Subcommittee Minutes October 22\, 2026\n
+ https://www.concordnh.gov/Archive.aspx?ADID=9713\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1937463651ea7ad96d08@granite-docket
+DTSTAMP:20261221T195106Z
+DTSTART;TZID=America/New_York:20261110T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Concord Conservation commission
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9724
+DESCRIPTION:Agenda: Conservation Commission Agendas November 10\, 2026\nhtt
+ ps://www.concordnh.gov/Archive.aspx?ADID=9724\n\nMinutes: Conservation Com
+ mission Minutes November 10\, 2026\nhttps://www.concordnh.gov/Archive.aspx
+ ?ADID=9756\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:0596302646cb1fb0e40d@granite-docket
+DTSTAMP:20261221T194946Z
+DTSTART;TZID=America/New_York:20261119T080000
+DURATION:PT2H
+SUMMARY:Concord Conservation commission
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9751
+DESCRIPTION:Agenda: Conservation Commission - Tree Subcommittee Agendas Nov
+ ember 19\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9751\n\nMinut
+ es: Conservation Commission - Tree Subcommittee Minutes November 19\, 2026
+ \nhttps://www.concordnh.gov/Archive.aspx?ADID=9770\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9367b7c1cbafc07b4504@granite-docket
+DTSTAMP:20261221T195056Z
+DTSTART;TZID=America/New_York:20261209T171500
+DURATION:PT2H
+SUMMARY:Concord Conservation commission
+LOCATION:Concord\, NH
+URL:https://www.concordnh.gov/Archive.aspx?ADID=9779
+DESCRIPTION:Agenda: Conservation Commission - Trails Subcommittee Agendas D
+ ecember 9\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9779\n\nAgen
+ da: Conservation Commission Agendas December 9\, 2026\nhttps://www.concord
+ nh.gov/Archive.aspx?ADID=9783\n\nMinutes: Conservation Commission Minutes 
+ December 9\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9813\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:242f4dfc2598a39e91e3@granite-docket
 DTSTAMP:20261130T083121Z
 DTSTART;TZID=America/New_York:20270113T190000

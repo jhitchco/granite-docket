@@ -1,0 +1,178 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weare Select board / council
+X-WR-CALDESC:Select board / council meetings in Weare\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:a580798fed0cdc6a7ee8@granite-docket
+DTSTAMP:20261221T194150Z
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-10-26__Board-of-Selectmen-D
+ raft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-10-26__Board-of-Selectme
+ n-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-10-26__Board-of-Selec
+ tmen-Draft.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a93e06f9c878bae2c3bb@granite-docket
+DTSTAMP:20261221T194150Z
+DTSTART;VALUE=DATE:20261102
+DTEND;VALUE=DATE:20261103
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-11-02__Board-of-Selectmen-D
+ raft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-11-02__Board-of-Selectme
+ n-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-11-02__Board-of-Selec
+ tmen-Draft.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2854cc030c886fbed9d9@granite-docket
+DTSTAMP:20261221T194149Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-11-09__Board-of-Selectmen-F
+ inal.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-11-09__Board-of-Selectme
+ n-Final\ninbox://Weare/2026-Board-of-Selectmen__2026-11-09__Board-of-Selec
+ tmen-Final.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:55e72f80a0a0e1ce668a@granite-docket
+DTSTAMP:20261221T194149Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-11-16__Board-of-Selectmen-F
+ inal.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-11-16__Board-of-Selectme
+ n-Final\ninbox://Weare/2026-Board-of-Selectmen__2026-11-16__Board-of-Selec
+ tmen-Final.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:14c1e24bb23793e4aed6@granite-docket
+DTSTAMP:20261221T194148Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-11-23__Board-of-Selectmen-D
+ raft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-11-23__Board-of-Selectme
+ n-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-11-23__Board-of-Selec
+ tmen-Draft.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3bf03ae458f35150f542@granite-docket
+DTSTAMP:20261221T194149Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-11-30__Board-of-Selectmen-F
+ inal.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-11-30__Board-of-Selectme
+ n-Final\ninbox://Weare/2026-Board-of-Selectmen__2026-11-30__Board-of-Selec
+ tmen-Final.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4aae1cde4f45fe7b0724@granite-docket
+DTSTAMP:20261221T194148Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-12-07__Board-of-Selectmen-D
+ raft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-12-07__Board-of-Selectme
+ n-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-12-07__Board-of-Selec
+ tmen-Draft.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2dd39b4d1aeda8125699@granite-docket
+DTSTAMP:20261221T194149Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-12-08__BOS-Attending-Financ
+ e-Committee-Meeting-Draft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-12-08__BOS-Attending-Fin
+ ance-Committee-Meeting-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-
+ 12-08__BOS-Attending-Finance-Committee-Meeting-Draft.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2cc32a91aa124e1b3e4d@granite-docket
+DTSTAMP:20261221T194150Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-12-14__Board-of-Selectmen-D
+ raft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-12-14__Board-of-Selectme
+ n-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-12-14__Board-of-Selec
+ tmen-Draft.pdf\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6acd4657cdb32d12589c@granite-docket
+DTSTAMP:20261221T194149Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Weare Select board / council
+LOCATION:Weare\, NH
+URL:inbox://Weare/2026-Board-of-Selectmen__2026-12-17__BOS-Attending-Public
+ -Works-Site-Visit-Draft.pdf
+DESCRIPTION:Minutes: 2026-Board-of-Selectmen__2026-12-17__BOS-Attending-Pub
+ lic-Works-Site-Visit-Draft\ninbox://Weare/2026-Board-of-Selectmen__2026-12
+ -17__BOS-Attending-Public-Works-Site-Visit-Draft.pdf\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+END:VCALENDAR

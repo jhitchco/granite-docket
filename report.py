@@ -11,6 +11,22 @@ DB = os.path.join(ROOT, "nh_meetings.db")
 CTX = 220  # chars of context each side of a match
 NEAR = 400  # how close land-use words must be to a match to count as context
 CSV_TOPICS = ("nuclear", "data_center")  # hits.csv and report.html carry only these: Mettison reads hits.csv (nuclear rows)
+MIN_SCORE = 8  # the site, maps and alerts show a hit at this score with land-use words nearby
+# A nuclear hit that names a small reactor outright is shown at any score, with or without land-use words nearby (GD-41):
+# energy committees and select boards mention micro-nuclear or SMRs once, without zoning language around it.
+REACTOR = re.compile(r"micro|mini|modular|\bsmrs?\b|small[- ]scale|pocket|small nuclear|advanced", re.I)
+
+
+def normalize(text):
+    """Collapse whitespace, and rejoin words a line break split after a hyphen ("mini-\nnuclear"), before matching:
+    PDF text breaks phrases across lines ("micro \n\n reactors"), which the space-separated patterns can't match."""
+    return re.sub(r"(?<=\w)-\s+(?=\w)", "-", re.sub(r"\s+", " ", text))
+
+
+def shown(topic, score, z, terms):
+    """Whether a hit is strong enough for the site's topic pages, maps and alerts."""
+    if topic == "nuclear" and REACTOR.search(terms or ""): return True  # one clear small-reactor mention is news on its own
+    return score >= MIN_SCORE and z > 0
 
 
 def compile_cfg(cfg, only):
@@ -47,6 +63,7 @@ def scan(conn, topics, zctx):
     n = 0
     for doc_id, text in rows:
         if not text: continue
+        text = normalize(text)
         for key, tp in topics.items():
             if key in allow and doc_id not in allow[key]: continue
             body = tp["exclude"].sub(" ", text) if tp["exclude"] else text

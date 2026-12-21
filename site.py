@@ -5,6 +5,7 @@ Pages: docs/index.html, docs/topics/<topic>/index.html, docs/towns/<town>/index.
 """
 import datetime as dt, html, json, os, re, shutil, sqlite3
 import dates, maps
+from report import shown
 from layout import page
 from collections import defaultdict
 from urllib.parse import quote
@@ -12,7 +13,7 @@ from urllib.parse import quote
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
 NAME = "Granite Docket"
-MIN_SCORE = 8          # weaker single passing mentions stay in hits.csv but off the site
+# which hits show on the site: report.shown (score 8+ with land-use words nearby, or a nuclear hit naming a small reactor)
 WINDOW = 90            # days for "recent movement"
 TOPIC_INFO = {  # order: nuclear, (energy, inserted below), data centers
     "nuclear": ("Nuclear & micro-nuclear", "nuclear",
@@ -75,9 +76,10 @@ def main():
     events = []
     seen_sha = set()  # towns often post one file at several URLs (www/non-www, archive copies)
     first = dates.first_crawl(conn)
-    for r in conn.execute("""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.terms,h.score,h.snippets,d.sha256,d.fetched_at
-                             FROM hits h JOIN documents d ON d.id=h.doc_id WHERE h.score>=? AND h.zoning_context>0
-                             AND h.topic IN ('nuclear','data_center') ORDER BY length(d.url)""", (MIN_SCORE,)):  # energy subtopics: energy.py
+    for r in conn.execute("""SELECT h.topic,d.town,d.board,d.doc_type,d.meeting_date,d.title,d.url,h.terms,h.score,h.snippets,d.sha256,d.fetched_at,h.zoning_context
+                             FROM hits h JOIN documents d ON d.id=h.doc_id
+                             WHERE h.topic IN ('nuclear','data_center') ORDER BY length(d.url)"""):  # energy subtopics: energy.py
+        if not shown(r[0], r[8], r[12], r[7]): continue
         if (r[0], r[10]) in seen_sha: continue
         seen_sha.add((r[0], r[10]))
         events.append(dict(topic=r[0], town=r[1], board=r[2], type=r[3], date=dates.meeting(r[4], r[3], today),

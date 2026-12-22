@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2511db2cdb00d8eb1544@granite-docket
-DTSTAMP:20261103T104729Z
-DTSTART;TZID=America/New_York:20261022T100000
-DURATION:PT2H
-SUMMARY:Deerfield Select board / council
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-411
-DESCRIPTION:Agenda: Supervisor of the Checklist Agenda\nhttps://deerfieldnh
- .gov/AgendaCenter/ViewFile/Agenda/_10222026-411\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6287b09f9a3ae505b454@granite-docket
 DTSTAMP:20261207T072108Z
 DTSTART;TZID=America/New_York:20261027T180000

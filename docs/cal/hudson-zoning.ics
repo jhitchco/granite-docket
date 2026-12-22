@@ -26,29 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1976a55da5d177fab833@granite-docket
-DTSTAMP:20261214T104130Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hudson Zoning / ZBA
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-376
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10222026-376\n\nAgenda: Zoning Agenda and Packet\nhttps://www.hudsonn
- h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-469\n\nAgenda: Zoning
-  Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Archive
- dAgenda/_10222026-459\n\nAgenda: Zoning Agenda and Packett\nhttps://www.hu
- dsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-452\n\nAgenda: Z
- oning Agenda and Packett\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10222026-451\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10222026-376?packet=true\n\nAgenda: Packet\nht
- tps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-469?
- packet=true\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewF
- ile/ArchivedAgenda/_10222026-459?packet=true\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:20894538b6d28c1dce66@granite-docket
 DTSTAMP:20261219T110320Z
 DTSTART;VALUE=DATE:20261210

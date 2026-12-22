@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:58c13df0955500b219a3@granite-docket
-DTSTAMP:20261116T070927Z
-DTSTART;TZID=America/New_York:20261022T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Budget / CIP
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_22_FOP_Agneda_op
- timized.pdf
-DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Agendas 
- for October 22\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026
- _10_22_FOP_Agneda_optimized.pdf\n\nMinutes: Finance\, Organization and Per
- sonnel Committee Minutes for October 22\, 2026\nhttps://keenenh.gov/wp-con
- tent/uploads/2026/11/2026_10_22_FOP_Minutes_Adopted.pdf\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7364db09d77eddb53292@granite-docket
 DTSTAMP:20261130T070005Z
 DTSTART;TZID=America/New_York:20261112T180000
@@ -110,5 +93,19 @@ DESCRIPTION:Minutes: 12-13-2026 KPL Trustees Finance Committee Minutes\nhtt
  ps://keenenh.gov/wp-content/uploads/2026/12/KPL-Finance-Meeting-Minutes-12
  132026.pdf\n\nFrom the town's posted records via Granite Docket. Check the
   town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:054a6c71eb60fa098bc3@granite-docket
+DTSTAMP:20261222T103011Z
+DTSTART;TZID=America/New_York:20261222T183000
+DURATION:PT2H
+SUMMARY:Keene Budget / CIP
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_22_FOP_Committee
+ _Canceled.pdf
+DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Canceled
+  Agendas for December 22\, 2026 - Canceled\nhttps://keenenh.gov/wp-content
+ /uploads/2026/12/2026_12_22_FOP_Committee_Canceled.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

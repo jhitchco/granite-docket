@@ -27,45 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:501b48451e735a05b89f@granite-docket
-DTSTAMP:20261103T140929Z
-DTSTART;TZID=America/New_York:20261022T170000
-DURATION:PT2H
-SUMMARY:Portsmouth Agenda
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Sister Cities Committee/Age
- nda 20261022.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sis
- ter Cities Committee/Agenda 20261022.pdf\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:51097b8bacb713599aed@granite-docket
-DTSTAMP:20261103T141040Z
-DTSTART;TZID=America/New_York:20261022T203000
-DURATION:PT2H
-SUMMARY:Portsmouth Energy committee
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Sustainability+Committee/Oc
- tober/October_22_2026_ag.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sus
- tainability+Committee/October/October_22_2026_ag.pdf\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7911244edd0e0e9e3c82@granite-docket
-DTSTAMP:20261103T141040Z
-DTSTART;TZID=America/New_York:20261022T173000
-DURATION:PT2H
-SUMMARY:Portsmouth Meeting Notice
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/City Clerk/Legal Notice las
- t day to register.pdf
-DESCRIPTION:Agenda: Meeting Notice\nhttps://files.portsmouthnh.gov/agendas/
- 2026/City Clerk/Legal Notice last day to register.pdf\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2d9cda598e239bbb27f1@granite-docket
 DTSTAMP:20261116T071014Z
 DTSTART;VALUE=DATE:20261026
@@ -1530,6 +1491,21 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Aud
  s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:496a0285cd9adf71df4a@granite-docket
+DTSTAMP:20261222T103031Z
+DTSTART;TZID=America/New_York:20261216T144600
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Zoning / ZBA
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/files/planning/apps/BlossomSt_28/28 Blos
+ som Street_Rehearing Request_Stamped_Scanned.pdf
+DESCRIPTION:Notice: 28 Blossom Street - Request for Rehearing\nhttps://file
+ s.portsmouthnh.gov/files/planning/apps/BlossomSt_28/28 Blossom Street_Rehe
+ aring Request_Stamped_Scanned.pdf\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:75c50d0e89945c2fc0b8@granite-docket
 DTSTAMP:20261215T103511Z
 DTSTART;TZID=America/New_York:20261216T180000
@@ -1584,25 +1560,26 @@ DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sus
 END:VEVENT
 BEGIN:VEVENT
 UID:2168e25a0ba3500b29da@granite-docket
-DTSTAMP:20261219T103029Z
+DTSTAMP:20261222T103216Z
 DTSTART;TZID=America/New_York:20261221T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Portsmouth Select board / council
 LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/City%20Council/City%20Counc
- il%20Regular%20Meeting%20-%20December%2021%2C%202026%20-%20Agenda.pdf
-DESCRIPTION:Agenda: 12-21-2026 - AGENDA - City Council\nhttps://files.ports
- mouthnh.gov/agendas/2026/City%20Council/City%20Council%20Regular%20Meeting
- %20-%20December%2021%2C%202026%20-%20Agenda.pdf\n\nAgenda: Agenda and Pack
- et\nhttps://files.portsmouthnh.gov/agendas/2026/City%20Council/City%20Coun
- cil%20Regular%20Meeting%20-%20December%2021%2C%202026%20-%20Agenda%20Packe
- t.pdf\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+URL:https://files.portsmouthnh.gov/agendas/2026/City%20Council/CIP%20Q%26A%
+ 20FY28%20-%20FY33.pdf
+DESCRIPTION:Agenda: CIP Q&A\nhttps://files.portsmouthnh.gov/agendas/2026/Ci
+ ty%20Council/CIP%20Q%26A%20FY28%20-%20FY33.pdf\n\nAgenda: 12-21-2026 - AGE
+ NDA - City Council\nhttps://files.portsmouthnh.gov/agendas/2026/City%20Cou
+ ncil/City%20Council%20Regular%20Meeting%20-%20December%2021%2C%202026%20-%
+ 20Agenda.pdf\n\nAgenda: Agenda and Packet\nhttps://files.portsmouthnh.gov/
+ agendas/2026/City%20Council/City%20Council%20Regular%20Meeting%20-%20Decem
+ ber%2021%2C%202026%20-%20Agenda%20Packet.pdf\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4996d65ba437c7b06e7f@granite-docket
-DTSTAMP:20261219T103033Z
+DTSTAMP:20261222T103059Z
 DTSTART;TZID=America/New_York:20261222T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
@@ -1613,8 +1590,19 @@ DESCRIPTION:Agenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/
  2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-22-2026_boa_public-c
  omment.pdf\n\nAgenda: Legal Notice - Updated\nhttps://files.portsmouthnh.g
  ov/agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-
- 2026 BOA LN_combined.pdf\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ 2026 BOA LN_combined.pdf\n\nAgenda: Public Comment - Revised\nhttps://file
+ s.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/12-22-2026 Meet
+ ing/12-22-2026_boa_public-comment_rev.pdf\n\nOther: 83 Mendum Avenue\nhttp
+ s://files.portsmouthnh.gov/files/planning/apps/MendumAve_83/MendumAve_83_B
+ OA_12222026.pdf\n\nOther: 161 Elwyn Avenue\nhttps://files.portsmouthnh.gov
+ /files/planning/apps/ElwynAve_161/ElwynAve_161_BOA_12222026.pdf\n\nOther: 
+ 0 Melbourne Street\nhttps://files.portsmouthnh.gov/files/planning/apps/Mel
+ bourneSt_0/MelbourneSt_0_BOA_12222026.pdf\n\nOther: 635 Lincoln Avenue\nht
+ tps://files.portsmouthnh.gov/files/planning/apps/LincolnAve_635/LincolnAve
+ _635_BOA_12222026.pdf\n\nOther: 0 Woodworth Avenue\nhttps://files.portsmou
+ thnh.gov/files/planning/apps/WoodworthAve_0/WoodworthAve_0_BOA_12222026.pd
+ f\n\nFrom the town's posted records via Granite Docket. Check the town's s
+ ite for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0e0f7b955693e197121f@granite-docket

@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:36c19f8effb016899a8e@granite-docket
-DTSTAMP:20261103T092635Z
-DTSTART;TZID=America/New_York:20261022T181500
-DURATION:PT2H
-SUMMARY:Public hearing: Claremont Historic district
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/10 22 26 HDC MEETING PACKET_1791905332.pdf
-DESCRIPTION:Agenda: October 22\, 2026 HDC Meeting Packet\nhttps://www.clare
- montnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/10 22 26 HDC 
- MEETING PACKET_1791905332.pdf\n\nNotice: October 22\, 2026 HDC Public Noti
- ce\nhttps://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/c
- orecode/10 22 26 HDC PN _1791807167.pdf\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:a34dfa4061eaa7bdae65@granite-docket
-DTSTAMP:20261103T092730Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Claremont Planning board
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/10 22 26 CDA MEETING_1793043509.pdf
-DESCRIPTION:Minutes: attachment1\nhttps://www.claremontnh.com/corecode/uplo
- ads/document6/uploaded_pdfs/corecode/10 22 26 CDA MEETING_1793043509.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:11fb348e73b074806fd2@granite-docket
 DTSTAMP:20261103T092937Z
 DTSTART;TZID=America/New_York:20261028T190000
@@ -1540,6 +1508,41 @@ DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:5d93601e26e1d6c18076@granite-docket
+DTSTAMP:20261222T103402Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVF7B5QLG4KLDMK
+ VN%2F20261222%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261222T10335
+ 8Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=290c25fdd6
+ 4f780e1479093e98f5330154680c13f4389189285ec7d850830311
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Crede
+ ntial=AKIAVF7B5QLG4KLDMKVN%2F20261222%2Feu-central-1%2Fs3%2Faws4_request&X
+ -Amz-Date=20261222T103358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-
+ Amz-Signature=290c25fdd64f780e1479093e98f5330154680c13f4389189285ec7d85083
+ 0311\n\nNotice: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1
+ .amazonaws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950a25.pdf?
+ X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-A
+ mz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261222%2Feu-central-1%2Fs3%2Faws4_r
+ equest&X-Amz-Date=20261222T103358Z&X-Amz-SignedHeaders=host&X-Amz-Expires=
+ 10800&X-Amz-Signature=23b0458519319e29dd105ef0094080e5afb930ea60d941d9c828
+ b151c495224c\n\nOther: Meeting Documents\nhttps://coing-user-docs.s3.eu-ce
+ ntral-1.amazonaws.com/user_documents/745542/b184af71a3b7fb3dc36464f9cc6cd1
+ 20.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA
+ 256&X-Amz-Credential=AKIAVF7B5QLG4KLDMKVN%2F20261222%2Feu-central-1%2Fs3%2
+ Faws4_request&X-Amz-Date=20261222T103358Z&X-Amz-SignedHeaders=host&X-Amz-E
+ xpires=10800&X-Amz-Signature=dd4b92e838cc154acedb7f8d8f10c77ce419cb78965ce
+ e771f7a5c9754be66de\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:d119d137bebc230f97d5@granite-docket
 DTSTAMP:20261109T070440Z
 DTSTART;TZID=America/New_York:20261222T170000
@@ -1623,19 +1626,36 @@ DESCRIPTION:Notice: Notice of Public Meeting and Public Comment Period\nhtt
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:8771d05a7317c7d652e3@granite-docket
+DTSTAMP:20261222T103028Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Zoning / ZBA
+LOCATION:Claremont\, NH
+URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
+ recode/01 04 27  ZB PN_REVISED_1797890274.pdf
+DESCRIPTION:Notice: January 4\, 2027 Zoning Board Public Notice\nhttps://ww
+ w.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/01 04 
+ 27  ZB PN_REVISED_1797890274.pdf\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:2c3328cfdf1949eab4bc@granite-docket
-DTSTAMP:20261208T103223Z
+DTSTAMP:20261222T103227Z
 DTSTART;TZID=America/New_York:20270106T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Claremont Planning board
 LOCATION:Claremont\, NH
 URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf
-DESCRIPTION:Notice: January 6\, 2027 Steering Committee For EPA Multipurpos
- e Grant Public Notice\nhttps://www.claremontnh.com/corecode/uploads/docume
- nt6/uploaded_pdfs/corecode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
+ recode/1 6 27  EPA MEETING PACKET_1797866078.pdf
+DESCRIPTION:Agenda: January 6\, 2027 Steering Committee For EPA Multipurpos
+ e Grant Meeting Packet\nhttps://www.claremontnh.com/corecode/uploads/docum
+ ent6/uploaded_pdfs/corecode/1 6 27  EPA MEETING PACKET_1797866078.pdf\n\nN
+ otice: January 6\, 2027 Steering Committee For EPA Multipurpose Grant Publ
+ ic Notice\nhttps://www.claremontnh.com/corecode/uploads/document6/uploaded
+ _pdfs/corecode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

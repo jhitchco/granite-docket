@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f00b94058a8c5480b7a4@granite-docket
-DTSTAMP:20261123T095851Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Monroe Zoning / ZBA
-LOCATION:Monroe\, NH
-URL:https://monroenh.org/wp-content/uploads/Zoning-Amendment-10222026.pdf
-DESCRIPTION:Notice: The Complete Zoning Regulations with amendments can be 
- viewed here .\nhttps://monroenh.org/wp-content/uploads/Zoning-Amendment-10
- 222026.pdf\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:2ff0d13812ca9f6fec9b@granite-docket
 DTSTAMP:20261205T115944Z
 DTSTART;TZID=America/New_York:20261208T190000

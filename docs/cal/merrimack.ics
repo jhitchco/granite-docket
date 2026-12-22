@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7e3a0374d800ea362d13@granite-docket
-DTSTAMP:20261103T092247Z
-DTSTART;TZID=America/New_York:20261022T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10222026-379
-DESCRIPTION:Agenda: Town Council Nonpublic Agenda\nhttps://www.merrimacknh.
- gov/AgendaCenter/ViewFile/Agenda/_10222026-379\n\nAgenda: PDF\nhttps://www
- .merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10222026-382\n\nAgenda: Pac
- ket\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10222026-38
- 2?packet=true\n\nMinutes: Oct 22\, 2026 Town Council Regular Meeting Agend
- a\nhttps://www.merrimacknh.gov/AgendaCenter/ViewFile/Minutes/_10222026-382
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:cdf22833e8008f4ba7fd@granite-docket
 DTSTAMP:20261123T070616Z
 DTSTART;TZID=America/New_York:20261023T120000
@@ -591,18 +573,18 @@ DESCRIPTION:Other: Seek professional engineering services at Pennichuck Squ
 END:VEVENT
 BEGIN:VEVENT
 UID:14489a40b310293c4df6@granite-docket
-DTSTAMP:20261210T111438Z
-DTSTART;VALUE=DATE:20270105
-DTEND;VALUE=DATE:20270106
-TRANSP:TRANSPARENT
-SUMMARY:Merrimack Planning board
+DTSTAMP:20261222T103102Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Merrimack Planning board
 LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/914/2027-Planning-Board-Meeting-ScheduleDea
- d
-DESCRIPTION:Other: 2027 Planning Board Meeting Schedule/Deadlines\nhttps://
- www.merrimacknh.gov/914/2027-Planning-Board-Meeting-ScheduleDead\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_01052027-416
+DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
+ imacknh.gov/AgendaCenter/ViewFile/Agenda/_01052027-416\n\nOther: 2027 Plan
+ ning Board Meeting Schedule/Deadlines\nhttps://www.merrimacknh.gov/914/202
+ 7-Planning-Board-Meeting-ScheduleDead\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a5841008984f21b3ab2c@granite-docket

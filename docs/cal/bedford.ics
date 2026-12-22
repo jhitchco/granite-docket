@@ -27,48 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:993fb095b199a56772f9@granite-docket
-DTSTAMP:20261103T092316Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Bedford Energy committee
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-3023
-DESCRIPTION:Agenda: Energy Commission Meeting\nhttps://bedfordnh.gov/Agenda
- Center/ViewFile/Agenda/_10222026-3023\n\nMinutes: Oct 22\, 2026 Energy Com
- mission Meeting\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_1022
- 2026-3023\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b5c91a00069dfa7e6d4c@granite-docket
-DTSTAMP:20261103T092332Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Select board / council
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10222026-3022
-DESCRIPTION:Minutes: Oct 22\, 2026 Facilities Committee Meeting\nhttps://be
- dfordnh.gov/AgendaCenter/ViewFile/Minutes/_10222026-3022\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e3345a5adecd77a65cb2@granite-docket
-DTSTAMP:20261214T103019Z
-DTSTART;TZID=America/New_York:20261022T173000
-DURATION:PT2H
-SUMMARY:Bedford Town meeting / warrant
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-3022
-DESCRIPTION:Agenda: Facilities Committee Meeting\nhttps://bedfordnh.gov/Age
- ndaCenter/ViewFile/Agenda/_10222026-3022\n\nWarrant: Oct 22\, 2026 ES AP C
- heck Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1502\n\nWarrant: Oct
-  22\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/Archive.aspx?ADID=1501\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:672d08bd8f25f3edfcd5@granite-docket
 DTSTAMP:20261103T092343Z
 DTSTART;VALUE=DATE:20261027

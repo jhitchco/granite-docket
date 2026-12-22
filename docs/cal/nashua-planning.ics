@@ -102,4 +102,19 @@ DESCRIPTION:Agenda: Planning Board Agenda 2026-12-03 20261203 NCPB Agenda\n
  site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:9ca46e033faa44a58029@granite-docket
+DTSTAMP:20261222T115626Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15349,plainText=false)
+DESCRIPTION:Minutes: Boards & Committees Minutes 2026-12-16 12.16.2026 CIC 
+ Meeting Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetin
+ gFileStream(fileId=15349\,plainText=false)\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

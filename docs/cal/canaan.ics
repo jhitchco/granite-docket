@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:bf9f4bda3ce570bb3c36@granite-docket
-DTSTAMP:20261103T111456Z
-DTSTART;TZID=America/New_York:20261022T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Canaan Planning board
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10222026-490
-DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.cana
- annh.gov/AgendaCenter/ViewFile/Agenda/_10222026-490\n\nMinutes: Oct 22\, 2
- 026 Planning Board Regular Meeting Agenda\nhttps://www.canaannh.gov/Agenda
- Center/ViewFile/Minutes/_10222026-490\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:47c427a2e8574c902209@granite-docket
 DTSTAMP:20261123T085529Z
 DTSTART;VALUE=DATE:20261026

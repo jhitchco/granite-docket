@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:cb6d3b53e9dba985a5fe@granite-docket
-DTSTAMP:20261103T104429Z
-DTSTART;TZID=America/New_York:20261022T170000
-DURATION:PT2H
-SUMMARY:New Ipswich Select board / council
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/423/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/423/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/423/pdf_packet/get_agenda_document_link\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e28d8c336f1b95bf25fa@granite-docket
 DTSTAMP:20261109T084742Z
 DTSTART;VALUE=DATE:20261028

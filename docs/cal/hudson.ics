@@ -27,44 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1976a55da5d177fab833@granite-docket
-DTSTAMP:20261214T104130Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hudson Zoning / ZBA
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-376
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10222026-376\n\nAgenda: Zoning Agenda and Packet\nhttps://www.hudsonn
- h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-469\n\nAgenda: Zoning
-  Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Archive
- dAgenda/_10222026-459\n\nAgenda: Zoning Agenda and Packett\nhttps://www.hu
- dsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-452\n\nAgenda: Z
- oning Agenda and Packett\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10222026-451\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10222026-376?packet=true\n\nAgenda: Packet\nht
- tps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10222026-469?
- packet=true\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewF
- ile/ArchivedAgenda/_10222026-459?packet=true\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:fb7c1ac1531f34bf3c38@granite-docket
-DTSTAMP:20261103T093027Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://nh-hudson.civicplus.com/AgendaCenter/ViewFile/Agenda/_10222026-
- 376
-DESCRIPTION:Agenda: PDF\nhttps://nh-hudson.civicplus.com/AgendaCenter/ViewF
- ile/Agenda/_10222026-376\n\nAgenda: Packet\nhttps://nh-hudson.civicplus.co
- m/AgendaCenter/ViewFile/Agenda/_10222026-376?packet=true\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:27e272d22751a77d5b3a@granite-docket
 DTSTAMP:20261103T094535Z
 DTSTART;VALUE=DATE:20261026

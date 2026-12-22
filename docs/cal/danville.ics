@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:99904fe72bd9e0674ec0@granite-docket
-DTSTAMP:20261103T105109Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_10222026-2
- 11
-DESCRIPTION:Agenda: PDF\nhttps://www.townofdanville.org/AgendaCenter/ViewFi
- le/Agenda/_10222026-211\n\nAgenda: Packet\nhttps://www.townofdanville.org/
- AgendaCenter/ViewFile/Agenda/_10222026-211?packet=true\n\nMinutes: Oct 22\
- , 2026 Supervisors of the Checklist meeting\nhttps://www.townofdanville.or
- g/AgendaCenter/ViewFile/Minutes/_10222026-211\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8f1b08358db1fa20ddeb@granite-docket
 DTSTAMP:20261116T092314Z
 DTSTART;TZID=America/New_York:20261026T183000

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c9955ac7c0536b8762c6@granite-docket
-DTSTAMP:20261123T075838Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Windham Conservation commission
-LOCATION:Windham\, NH
-URL:https://windhamnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-3066
-DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://windhamnh.gov/
- AgendaCenter/ViewFile/Agenda/_10222026-3066\n\nMinutes: Oct 22\, 2026 Cons
- ervation Commission Meeting\nhttps://windhamnh.gov/AgendaCenter/ViewFile/M
- inutes/_10222026-3066\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9ec272640453c4cb91a2@granite-docket
 DTSTAMP:20261212T113931Z
 DTSTART;TZID=America/New_York:20261112T190000

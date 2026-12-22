@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b2bf37a9988473f1a65@granite-docket
-DTSTAMP:20261103T094100Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20683/Residence-Multi-Unit
- ---Town-Planner-Review
-DESCRIPTION:Agenda: Residence Multi Unit - Town Planner Review\nhttps://www
- .durhamnh.gov/DocumentCenter/View/20683/Residence-Multi-Unit---Town-Planne
- r-Review\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:14227ba99999f9c7b114@granite-docket
 DTSTAMP:20261123T070519Z
 DTSTART;VALUE=DATE:20261026
@@ -757,7 +742,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8ffd41790d8431198987@granite-docket
-DTSTAMP:20261218T111519Z
+DTSTAMP:20261222T103137Z
 DTSTART;TZID=America/New_York:20261208T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Zoning / ZBA
@@ -773,8 +758,10 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
  _12082026-241?packet=true\n\nAgenda: Packet\nhttps://www.durhamnh.gov/Agen
  daCenter/ViewFile/ArchivedAgenda/_12082026-267?packet=true\n\nNotice: 361 
  Durham Point Road Notice of Decision\nhttps://www.durhamnh.gov/DocumentCen
- ter/View/21181/361-Durham-Point-Road-Notice-of-Decision\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
+ ter/View/21181/361-Durham-Point-Road-Notice-of-Decision\n\nMinutes: Dec 8\
+ , 2026 Zoning Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFil
+ e/Minutes/_12082026-447\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

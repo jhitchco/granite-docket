@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a34dfa4061eaa7bdae65@granite-docket
-DTSTAMP:20261103T092730Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Claremont Planning board
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/10 22 26 CDA MEETING_1793043509.pdf
-DESCRIPTION:Minutes: attachment1\nhttps://www.claremontnh.com/corecode/uplo
- ads/document6/uploaded_pdfs/corecode/10 22 26 CDA MEETING_1793043509.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4c583a190d21b66e3703@granite-docket
 DTSTAMP:20261103T092700Z
 DTSTART;TZID=America/New_York:20261104T173000
@@ -208,18 +193,20 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:2c3328cfdf1949eab4bc@granite-docket
-DTSTAMP:20261208T103223Z
+DTSTAMP:20261222T103227Z
 DTSTART;TZID=America/New_York:20270106T173000
 DURATION:PT2H
 SUMMARY:Public hearing: Claremont Planning board
 LOCATION:Claremont\, NH
 URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf
-DESCRIPTION:Notice: January 6\, 2027 Steering Committee For EPA Multipurpos
- e Grant Public Notice\nhttps://www.claremontnh.com/corecode/uploads/docume
- nt6/uploaded_pdfs/corecode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
+ recode/1 6 27  EPA MEETING PACKET_1797866078.pdf
+DESCRIPTION:Agenda: January 6\, 2027 Steering Committee For EPA Multipurpos
+ e Grant Meeting Packet\nhttps://www.claremontnh.com/corecode/uploads/docum
+ ent6/uploaded_pdfs/corecode/1 6 27  EPA MEETING PACKET_1797866078.pdf\n\nN
+ otice: January 6\, 2027 Steering Committee For EPA Multipurpose Grant Publ
+ ic Notice\nhttps://www.claremontnh.com/corecode/uploads/document6/uploaded
+ _pdfs/corecode/01 06 27 EPA PUBLIC NOTICE_1796668748.pdf\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -27,42 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:266281f44025a2c7582f@granite-docket
-DTSTAMP:20261103T102452Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Stratham Planning board
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
- rd/Public Hearing Notices/2026_10.22 DRAFT NOTICE OF LAND USE BOARD FEES U
- NDER RSA 673.pdf?t=202610221054560
-DESCRIPTION:Notice: PROPOSED AMENDMENTS TO THE LAND USE BOARD FEE SCHEDULE 
- · Pursuant to RSA 673:16\, III and RSA 41:9-a\,\nhttps://www.strathamnh.g
- ov/Documents/Boards and Committees/Planning Board/Public Hearing Notices/2
- 026_10.22 DRAFT NOTICE OF LAND USE BOARD FEES UNDER RSA 673.pdf?t=20261022
- 1054560\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:b2f6b6e4aa614988d17b@granite-docket
-DTSTAMP:20261103T100951Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Stratham 10/22/2026 Agenda
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Trail Manage
- ment Advisory Committee/Agendas and Minutes/2026/Agendas/Agenda 10-22-26 T
- MAC.pdf?t=202610190828320
-DESCRIPTION:Minutes: 10/22/2026 Agenda\nhttps://www.strathamnh.gov/Document
- s/Boards and Committees/Trail Management Advisory Committee/Agendas and Mi
- nutes/2026/Agendas/Agenda 10-22-26 TMAC.pdf?t=202610190828320\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
 UID:b543c6fa2379d3860d43@granite-docket
 DTSTAMP:20261103T100453Z
 DTSTART;VALUE=DATE:20261028
@@ -920,5 +884,23 @@ DESCRIPTION:Minutes: 12/21/2026 Agenda\nhttps://www.strathamnh.gov/Document
  s/Boards and Committees/Library Board of Trustees/Agendas Minutes/2026/age
  ndas 2026/WML BoT Agenda 12_21_26.pdf?t=202612180812420\n\nFrom the town's
   posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:be5a05d39f697dcb5cc4@granite-docket
+DTSTAMP:20261222T112127Z
+DTSTART;TZID=America/New_York:20270106T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Stratham Zoning / ZBA
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Planning Boa
+ rd/Public Hearing Notices/2027.01.06  Planning Board Zoning Amendments_PH_
+ Packet.pdf?t=202612211219430
+DESCRIPTION:Agenda: 2027 Proposed Zoning Amendments REV · The purpose of t
+ he hearings is to review and solicit public co\nhttps://www.strathamnh.gov
+ /Documents/Boards and Committees/Planning Board/Public Hearing Notices/202
+ 7.01.06  Planning Board Zoning Amendments_PH_Packet.pdf?t=202612211219430\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

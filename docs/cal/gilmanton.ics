@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:43bac51927b099afb5a4@granite-docket
-DTSTAMP:20261103T111608Z
-DTSTART;TZID=America/New_York:20261022T180000
-DURATION:PT2H
-SUMMARY:Gilmanton Historic district
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-420
-DESCRIPTION:Agenda: Historic District Commission Agenda Oct 22\, 2026 HDC M
- eeting\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10222026
- -420\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:91fd8d05a632d4dd1943@granite-docket
 DTSTAMP:20261103T113028Z
 DTSTART;VALUE=DATE:20261026

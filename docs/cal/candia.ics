@@ -27,61 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:081148ba8434cfedc5de@granite-docket
-DTSTAMP:20261116T095201Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Candia PDF
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10222026-630
-DESCRIPTION:Agenda: PDF\nhttps://www.candianh.org/AgendaCenter/ViewFile/Age
- nda/_10222026-630\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:1a1cb498dbf96ec68a96@granite-docket
-DTSTAMP:20261116T095151Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Candia Town meeting / warrant
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Minutes/_10222026-630
-DESCRIPTION:Minutes: Oct 22\, 2026 Trustees of Trust Funds - No Agenda\nhtt
- ps://www.candianh.org/AgendaCenter/ViewFile/Minutes/_10222026-630\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:3fbdecbeb0b70c9de75e@granite-docket
-DTSTAMP:20261103T110910Z
-DTSTART;TZID=America/New_York:20261022T183000
-DURATION:PT2H
-SUMMARY:Candia Energy committee
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10222026-621
-DESCRIPTION:Agenda: Meeting Notice\nhttps://www.candianh.org/AgendaCenter/V
- iewFile/Agenda/_10222026-621\n\nMinutes: Oct 22\, 2026 Meeting Notice\nhtt
- ps://www.candianh.org/AgendaCenter/ViewFile/Minutes/_10222026-621\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:ed2e93a3f88fe13e5adf@granite-docket
-DTSTAMP:20261116T095211Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Candia Packet
-LOCATION:Candia\, NH
-URL:https://www.candianh.org/AgendaCenter/ViewFile/Agenda/_10222026-630?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.candianh.org/AgendaCenter/ViewFile/
- Agenda/_10222026-630?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ccd322622c9dc503d6f4@granite-docket
 DTSTAMP:20261103T110136Z
 DTSTART;TZID=America/New_York:20261026T183000

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b62bf33e30b2f10fce2@granite-docket
-DTSTAMP:20261103T103051Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Littleton Budget / CIP
-LOCATION:Littleton\, NH
-URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_10222026-
- 212
-DESCRIPTION:Agenda: Budget Committee Agenda Oct 22\, 2026 Budget Committee 
- Joint Quarterly Meeting\nhttps://www.townoflittleton.org/AgendaCenter/View
- File/Agenda/_10222026-212\n\nMinutes: Budget Committee Minutes Oct 22\, 20
- 26 Budget Committee Joint Quarterly Meeting\nhttps://www.townoflittleton.o
- rg/AgendaCenter/ViewFile/Minutes/_10222026-212\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:20ea71fa76fa06d26a5d@granite-docket
 DTSTAMP:20261130T024242Z
 DTSTART;TZID=America/New_York:20261105T190000
@@ -142,7 +126,7 @@ DESCRIPTION:Agenda: Budget Committee Agenda Nov 30\, 2026 Budget Committee
 END:VEVENT
 BEGIN:VEVENT
 UID:42b385590d1abbe8f1ae@granite-docket
-DTSTAMP:20261209T103018Z
+DTSTAMP:20261222T103132Z
 DTSTART;TZID=America/New_York:20261210T190000
 DURATION:PT2H
 SUMMARY:Littleton Budget / CIP
@@ -151,7 +135,11 @@ URL:https://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_12102026-
  234
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 10\, 2026 Budget Committee 
  Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Agenda/_121
- 02026-234\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ 02026-234\n\nMinutes: Budget Committee Minutes Dec 10\, 2026 Budget Commit
+ tee Meeting\nhttps://www.townoflittleton.org/AgendaCenter/ViewFile/Minutes
+ /_12102026-234\n\nMinutes: Dec 10\, 2026 Budget Committee Meeting\nhttps:/
+ /www.townoflittleton.org/AgendaCenter/ViewFile/ArchivedMinutes/_12102026-1
+ 07\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:58c13df0955500b219a3@granite-docket
-DTSTAMP:20261116T070927Z
-DTSTART;TZID=America/New_York:20261022T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Budget / CIP
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/2026_10_22_FOP_Agneda_op
- timized.pdf
-DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Agendas 
- for October 22\, 2026\nhttps://keenenh.gov/wp-content/uploads/2026/10/2026
- _10_22_FOP_Agneda_optimized.pdf\n\nMinutes: Finance\, Organization and Per
- sonnel Committee Minutes for October 22\, 2026\nhttps://keenenh.gov/wp-con
- tent/uploads/2026/11/2026_10_22_FOP_Minutes_Adopted.pdf\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:75df849692ba6d5c82d4@granite-docket
 DTSTAMP:20261103T093040Z
 DTSTART;TZID=America/New_York:20261026T183000
@@ -908,6 +891,50 @@ DESCRIPTION:Agenda: Energy and Climate Committee Agendas for December 21\,
   21\, 2026 - Revised\nhttps://keenenh.gov/wp-content/uploads/2026/12/Agend
  a-Packet_12-21-26_AMENDED.pdf\n\nFrom the town's posted records via Granit
  e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:054a6c71eb60fa098bc3@granite-docket
+DTSTAMP:20261222T103011Z
+DTSTART;TZID=America/New_York:20261222T183000
+DURATION:PT2H
+SUMMARY:Keene Budget / CIP
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_22_FOP_Committee
+ _Canceled.pdf
+DESCRIPTION:Agenda: Finance\, Organization and Personnel Committee Canceled
+  Agendas for December 22\, 2026 - Canceled\nhttps://keenenh.gov/wp-content
+ /uploads/2026/12/2026_12_22_FOP_Committee_Canceled.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1ea114b5845f92fc7dd1@granite-docket
+DTSTAMP:20261222T103011Z
+DTSTART;TZID=America/New_York:20261222T173000
+DURATION:PT2H
+SUMMARY:Keene Select board / council
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_22_MSFI-Agenda-P
+ acket_optimized.pdf
+DESCRIPTION:Agenda: Municipal Services\, Facilities and Infrastructure Comm
+ ittee Agendas for December 22\, 2026\nhttps://keenenh.gov/wp-content/uploa
+ ds/2026/12/2026_12_22_MSFI-Agenda-Packet_optimized.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:4f02cef5e30c3674a94b@granite-docket
+DTSTAMP:20261222T103012Z
+DTSTART;TZID=America/New_York:20261222T090000
+DURATION:PT2H
+SUMMARY:Keene Airport Development and Marketing Committee Not Scheduled Age
+ ndas for 
+LOCATION:Keene\, NH
+URL:https://keenenh.gov/wp-content/uploads/2026/12/2026_12_22_ADMC_Meeting_
+ Not_Scheduled.pdf
+DESCRIPTION:Agenda: Airport Development and Marketing Committee Not Schedul
+ ed Agendas for December 22\, 2026 - Not Schedu\nhttps://keenenh.gov/wp-con
+ tent/uploads/2026/12/2026_12_22_ADMC_Meeting_Not_Scheduled.pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:211cc33287c7303e383f@granite-docket

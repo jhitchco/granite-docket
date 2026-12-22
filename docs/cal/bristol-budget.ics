@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5aa87242921e586c604c@granite-docket
-DTSTAMP:20261130T035754Z
-DTSTART;TZID=America/New_York:20261022T170000
-DURATION:PT2H
-SUMMARY:Bristol Budget / CIP
-LOCATION:Bristol\, NH
-URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-251
-DESCRIPTION:Agenda: Library Trustees Agenda\nhttps://bristolnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10222026-251\n\nMinutes: Oct 22\, 2026 Library Trust
- ees Agenda\nhttps://bristolnh.gov/AgendaCenter/ViewFile/Minutes/_10222026-
- 251\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:17ad2853c963a4b57e0a@granite-docket
 DTSTAMP:20261130T035654Z
 DTSTART;TZID=America/New_York:20261027T173000
@@ -147,5 +133,17 @@ URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-284
 DESCRIPTION:Agenda: Library Trustees Agenda\nhttps://bristolnh.gov/AgendaCe
  nter/ViewFile/Agenda/_12172026-284\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:adf4b3d78c670a6feb3b@granite-docket
+DTSTAMP:20261222T114225Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Bristol Budget / CIP
+LOCATION:Bristol\, NH
+URL:https://www.bristolnh.gov/AgendaCenter/ViewFile/Agenda/_12222026-285
+DESCRIPTION:Agenda: Budget Committee Agenda\nhttps://www.bristolnh.gov/Agen
+ daCenter/ViewFile/Agenda/_12222026-285\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

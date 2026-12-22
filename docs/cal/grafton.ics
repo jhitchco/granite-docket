@@ -27,54 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:41fd9f6368baadc0983d@granite-docket
-DTSTAMP:20261207T103635Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Grafton PDF
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10222026-
- 228
-DESCRIPTION:Agenda: PDF\nhttps://www.townofgraftonnh.com/AgendaCenter/ViewF
- ile/Agenda/_10222026-228\n\nAgenda: PDF\nhttps://www.townofgraftonnh.com/A
- gendaCenter/ViewFile/Agenda/_10222026-229\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:4c8b7903ab85ebaa04f3@granite-docket
-DTSTAMP:20261207T103645Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Packet
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10222026-
- 228?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.townofgraftonnh.com/AgendaCenter/Vi
- ewFile/Agenda/_10222026-228?packet=true\n\nAgenda: Packet\nhttps://www.tow
- nofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_10222026-229?packet=true\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d926855651337f7366b0@granite-docket
-DTSTAMP:20261207T103625Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Grafton Planning board
-LOCATION:Grafton\, NH
-URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Minutes/_10222026
- -228
-DESCRIPTION:Minutes: Oct 22\, 2026 Capital Improvement Planning Committee M
- eeting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCenter/
- ViewFile/Minutes/_10222026-228\n\nMinutes: Oct 22\, 2026 Planning Board Me
- eting Material (No Agenda)\nhttps://www.townofgraftonnh.com/AgendaCenter/V
- iewFile/Minutes/_10222026-229\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d3d9f74802307435d77f@granite-docket
 DTSTAMP:20261103T121940Z
 DTSTART;VALUE=DATE:20261024

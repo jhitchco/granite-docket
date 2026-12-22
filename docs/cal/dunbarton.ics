@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ed12314ed2def139855@granite-docket
-DTSTAMP:20261109T100252Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Dunbarton Select board / council
-LOCATION:Dunbarton\, NH
-URL:https://www.dunbartonnh.org/AgendaCenter/ViewFile/Agenda/_10222026-217
-DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://www.dunbartonnh.org/
- AgendaCenter/ViewFile/Agenda/_10222026-217\n\nMinutes: Oct 22\, 2026 Board
-  of Selectmen Agenda\nhttps://www.dunbartonnh.org/AgendaCenter/ViewFile/Mi
- nutes/_10222026-217\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2855f4924c9d6882bfe1@granite-docket
 DTSTAMP:20261214T072454Z
 DTSTART;VALUE=DATE:20261103

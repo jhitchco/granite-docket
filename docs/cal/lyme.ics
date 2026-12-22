@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6ab2a1a60935bf4a2edd@granite-docket
-DTSTAMP:20261221T070035Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Lyme Planning board
-LOCATION:Lyme\, NH
-URL:https://www.lymenh.gov/uploads/planning-board-agenda-2026-10-22.pdf
-DESCRIPTION:Agenda: 10 /22/2026 Planning Board Agenda\nhttps://www.lymenh.g
- ov/uploads/planning-board-agenda-2026-10-22.pdf\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a7c88c499e4e617ab0db@granite-docket
 DTSTAMP:20261221T070031Z
 DTSTART;TZID=America/New_York:20261027T100000
@@ -259,6 +247,30 @@ LOCATION:Lyme\, NH
 URL:https://www.lymenh.gov/uploads/planning-board-agenda-2026-12-15.pdf
 DESCRIPTION:Agenda: 12/15/2026 Planning Board Agenda\nhttps://www.lymenh.go
  v/uploads/planning-board-agenda-2026-12-15.pdf\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:609fa604b0f7a02640b7@granite-docket
+DTSTAMP:20261222T115225Z
+DTSTART;TZID=America/New_York:20261222T100000
+DURATION:PT2H
+SUMMARY:Lyme Select board / council
+LOCATION:Lyme\, NH
+URL:https://www.lymenh.gov/uploads/2026-12-22-agenda.pdf
+DESCRIPTION:Agenda: âThe agenda can be found here .\nhttps://www.lymen
+ h.gov/uploads/2026-12-22-agenda.pdf\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:17afb487c7bf136bddaa@granite-docket
+DTSTAMP:20261222T115227Z
+DTSTART;TZID=America/New_York:20261223T140000
+DURATION:PT2H
+SUMMARY:Lyme Planning board
+LOCATION:Lyme\, NH
+URL:https://www.lymenh.gov/uploads/planning-board-agenda-2026-12-23.pdf
+DESCRIPTION:Agenda: 12/23/2026 Planning Board Agenda\nhttps://www.lymenh.go
+ v/uploads/planning-board-agenda-2026-12-23.pdf\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

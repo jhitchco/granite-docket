@@ -227,4 +227,18 @@ DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-22 NAC QR subcom mtg
  ges.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:ae55b8c9751910158afd@granite-docket
+DTSTAMP:20261222T115526Z
+DTSTART;TZID=America/New_York:20270108T130000
+DURATION:PT2H
+SUMMARY:Nashua Budget / CIP
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15342,plainText=false)
+DESCRIPTION:Agenda: Arts Commission Agenda 2027-01-08 NAC Music Series Subc
+ ommittee 010827 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
+ tMeetingFileStream(fileId=15342\,plainText=false)\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

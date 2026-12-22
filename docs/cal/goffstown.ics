@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:64f21632f346a1def757@granite-docket
-DTSTAMP:20261103T092916Z
-DTSTART;TZID=America/New_York:20261022T190000
-DURATION:PT2H
-SUMMARY:Goffstown Planning board
-LOCATION:Goffstown\, NH
-URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_10222026-1591
-DESCRIPTION:Agenda: Planning Board Agenda Oct 22\, 2026 Planning Board Meet
- ing Agenda - October 22\, 2026 (pdf)\nhttps://goffstownnh.gov/AgendaCenter
- /ViewFile/Agenda/_10222026-1591\n\nMinutes: Planning Board Minutes Oct 22\
- , 2026 Planning Board Meeting Agenda - October 22\, 2026 (pdf)\nhttps://go
- ffstownnh.gov/AgendaCenter/ViewFile/Minutes/_10222026-1591\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:106e4c8aeda251f1667c@granite-docket
 DTSTAMP:20261109T070415Z
 DTSTART;VALUE=DATE:20261026

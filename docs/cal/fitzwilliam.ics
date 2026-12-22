@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b6f718abd5eb4e2c5a5@granite-docket
-DTSTAMP:20261214T074859Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Fitzwilliam Budget / CIP
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/10-22-26_budget_minutes.pdf
-DESCRIPTION:Minutes: 10-22-26 budget minutes\nhttps://fitzwilliam-nh.gov/ve
- rtical/sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/10-22-26_b
- udget_minutes.pdf\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f28b456aef7c58be7950@granite-docket
-DTSTAMP:20261103T120005Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Fitzwilliam Select board / council
-LOCATION:Fitzwilliam\, NH
-URL:https://fitzwilliam-nh.gov/vertical/sites/%7B5152AF08-0D8E-4832-8682-9F
- 3DC8413E4B%7D/uploads/20261022_004516.pdf
-DESCRIPTION:Minutes: Meeting 10/22/26\nhttps://fitzwilliam-nh.gov/vertical/
- sites/%7B5152AF08-0D8E-4832-8682-9F3DC8413E4B%7D/uploads/20261022_004516.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a089d36ce4739b8235f5@granite-docket
 DTSTAMP:20261109T101731Z
 DTSTART;TZID=America/New_York:20261028T180000

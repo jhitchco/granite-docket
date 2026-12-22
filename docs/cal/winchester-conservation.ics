@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a9c3dfa6e68b3de9f739@granite-docket
-DTSTAMP:20261103T105853Z
-DTSTART;TZID=America/New_York:20261022T170000
-DURATION:PT2H
-SUMMARY:Winchester Conservation commission
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10222026-38
- 1
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 22\, 2026 WCC 102226
-  AGENDA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10222
- 026-381\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d3d7bc3e922ba15c14a1@granite-docket
 DTSTAMP:20261208T115540Z
 DTSTART;TZID=America/New_York:20261210T170000

@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b259917692ae6ee9c8f@granite-docket
-DTSTAMP:20261103T094942Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett 10/22/2026 document date 10-23-2026 Meeting Minutes
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/102226m.pdf?t=202610231026580
-DESCRIPTION:Minutes: 10/22/2026 document date 10-23-2026 Meeting Minutes\nh
- ttps://www.hooksett.gov/102226m.pdf?t=202610231026580\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8699b59a6153fd805fa4@granite-docket
-DTSTAMP:20261103T094944Z
-DTSTART;TZID=America/New_York:20261022T090000
-DURATION:PT2H
-SUMMARY:Hooksett Select board / council
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/102226a.pdf?t=202610211527480
-DESCRIPTION:Agenda: 10/22/2026 document date 10-20-2026 Meeting Agenda\nhtt
- ps://www.hooksett.gov/102226a.pdf?t=202610211527480\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:88c081c97ef56c8bca5b@granite-docket
-DTSTAMP:20261103T093442Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Budget / CIP
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Documents/Government/Board & Committees/Budget
-  Committee/Agendas & Minutes/2026/10.22.2026bcm Minutes.pdf?t=202610281211
- 400
-DESCRIPTION:Minutes: October 22\, 2026 document seq 10.29\nhttps://www.hook
- sett.gov/Documents/Government/Board & Committees/Budget Committee/Agendas 
- & Minutes/2026/10.22.2026bcm Minutes.pdf?t=202610281211400\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:84064f2af427f55bdfb4@granite-docket
 DTSTAMP:20261109T070401Z
 DTSTART;VALUE=DATE:20261024
@@ -1056,6 +1015,18 @@ DESCRIPTION:Agenda: Planning Board Agenda 12/21/2026 document date 12-21-20
  9210\n\nFrom the town's posted records via Granite Docket. Check the town'
  s site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1005363ef1eca129d67d@granite-docket
+DTSTAMP:20261222T103215Z
+DTSTART;TZID=America/New_York:20261222T160000
+DURATION:PT2H
+SUMMARY:Hooksett 12/22/2026 document date 12-21-2026 Meeting Agenda
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/122226cca.pdf?t=202612211314270
+DESCRIPTION:Agenda: 12/22/2026 document date 12-21-2026 Meeting Agenda\nhtt
+ ps://www.hooksett.gov/122226cca.pdf?t=202612211314270\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9135fd9a88901f2ded0a@granite-docket

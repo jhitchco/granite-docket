@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1838021f2ca5e5ae4128@granite-docket
-DTSTAMP:20261221T073335Z
-DTSTART;TZID=America/New_York:20261022T103000
-DURATION:PT2H
-SUMMARY:Laconia Select board / council
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10222026-3222?p
- acket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/ViewFile
- /Agenda/_10222026-3222?packet=true\n\nAgenda: Packet\nhttps://www.laconian
- h.gov/AgendaCenter/ViewFile/Agenda/_10222026-3254?packet=true\n\nMinutes: 
- Board of Library Trustees Minutes Oct 22\, 2026 Library Board of Trustees 
- Regular Meeting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_
- 10222026-3255\n\nMinutes: Oct 22\, 2026 Library Board of Trustees Regular 
- Meeting\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_
- 10222026-8547\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:221d9c156c5dc32e81e9@granite-docket
 DTSTAMP:20261109T071813Z
 DTSTART;TZID=America/New_York:20261026T190000
@@ -420,5 +401,21 @@ DESCRIPTION:Agenda: Police Commission Agenda Dec 16\, 2026 LACONIA POLICE C
  _12162026-3300\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCenter/V
  iewFile/Agenda/_12162026-3294?packet=true\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f1ffde4fee57345bb5f4@granite-docket
+DTSTAMP:20261222T103236Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12282026-3303
+DESCRIPTION:Agenda: City Council Agenda Dec 28\, 2026 Cancelled - There wil
+ l be no 12/28/2026 City Council meeting.\nhttps://www.laconianh.gov/Agenda
+ Center/ViewFile/Agenda/_12282026-3303\n\nAgenda: Packet\nhttps://www.lacon
+ ianh.gov/AgendaCenter/ViewFile/Agenda/_12282026-3303?packet=true\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 END:VCALENDAR

@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0888dff9d17f88ab2bcb@granite-docket
-DTSTAMP:20261207T090233Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Select board / council
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/FD 2027 Budget.pdf?t=202610221629310
-DESCRIPTION:Agenda: Fire Department & Ambulance 2027 Proposed Budget\nhttps
- ://sandwichnh.org/FD 2027 Budget.pdf?t=202610221629310\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6312c5dbcd17e569a3de@granite-docket
 DTSTAMP:20261207T090233Z
 DTSTART;VALUE=DATE:20261026
@@ -636,6 +623,20 @@ URL:https://sandwichnh.org/12.15.26 BOS Update.docx?t=202612171717300
 DESCRIPTION:Other: December 15\, 2026 document _recordid 1480\nhttps://sand
  wichnh.org/12.15.26 BOS Update.docx?t=202612171717300\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9cc96e07fac4fbc5b4bd@granite-docket
+DTSTAMP:20261222T105225Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Agenda 12.21.26.doc?t=202612211651340
+DESCRIPTION:Agenda: 12/21/26 Budget Advisory Committee Meeting & Selectmen'
+ s Business Agenda\nhttps://sandwichnh.org/Agenda 12.21.26.doc?t=2026122116
+ 51340\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7543ee1c486a4d9b9891@granite-docket

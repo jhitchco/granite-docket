@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b12463df752476f62ed@granite-docket
-DTSTAMP:20261123T095726Z
-DTSTART;VALUE=DATE:20261022
-DTEND;VALUE=DATE:20261023
-TRANSP:TRANSPARENT
-SUMMARY:Hill Select board / council
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2026/11/selectmen-mtg-min-2
- 0261022.pdf
-DESCRIPTION:Minutes: October 22\, 2026 October 6\, 2026 September 15\, 2026
-  August 18\, 2026 August 4\, 2026 July 23\, 2026 Jul\nhttps://townofhillnh
- .org/wp-content/uploads/2026/11/selectmen-mtg-min-20261022.pdf\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
 UID:294f831b7e6afd8efddf@granite-docket
 DTSTAMP:20261103T124022Z
 DTSTART;VALUE=DATE:20261102
@@ -247,7 +231,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:71fd9305c98cece977fb@granite-docket
-DTSTAMP:20261201T115113Z
+DTSTAMP:20261222T115410Z
 DTSTART;TZID=America/New_York:20261201T183000
 DURATION:PT2H
 SUMMARY:Hill Select board / council
@@ -256,8 +240,11 @@ URL:https://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectme
  ns-mtg-agenda.pdf
 DESCRIPTION:Agenda: Selectmen’s meeting agenda – December 1 2026\nhttps
  ://townofhillnh.org/wp-content/uploads/2026/11/Dec-1-2026-Selectmens-mtg-a
- genda.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
+ genda.pdf\n\nMinutes: 2026 Meeting Minutes December 1\, 2026 November 17\,
+  2026 November 4\, 2026 October 22\, 2026 October 20\nhttps://townofhillnh
+ .org/wp-content/uploads/2026/12/selectmen-mtg-min-20261201.pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 BEGIN:VEVENT
 UID:1d1cc904cb430d168054@granite-docket
@@ -407,6 +394,21 @@ DESCRIPTION:Notice: The Hill Planning Board would like YOUR input regarding
  -content/uploads/2026/12/2027-Town-of-Hill-Master-Plan-Survey-12-16-2026.p
  df\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1bef0eec860fd0ecfb99@granite-docket
+DTSTAMP:20261222T115426Z
+DTSTART;TZID=America/New_York:20261222T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Hill Planning board
+LOCATION:Hill\, NH
+URL:https://townofhillnh.org/wp-content/uploads/2026/12/PlanningBoardSpecia
+ lMeetingPosting12-22-26.pdf
+DESCRIPTION:Notice: Planning Board Special Meeting Notice\nhttps://townofhi
+ llnh.org/wp-content/uploads/2026/12/PlanningBoardSpecialMeetingPosting12-2
+ 2-26.pdf\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -117,4 +117,21 @@ DESCRIPTION:Minutes: Boards & Committees Minutes 2026-12-16 12.16.2026 CIC
  gFileStream(fileId=15349\,plainText=false)\n\nFrom the town's posted recor
  ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:0815d7f50191d509ff96@granite-docket
+DTSTAMP:20261223T115422Z
+DTSTART;TZID=America/New_York:20270107T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15357,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2027-01-07 20270107 NCPB Agenda\n
+ https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
+ d=15357\,plainText=false)\n\nNotice: Planning Board Notice 2027-01-07 Affi
+ davit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=15356\,plainText=false)\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

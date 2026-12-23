@@ -867,15 +867,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4bf4d094b99f87f65e74@granite-docket
-DTSTAMP:20261210T103100Z
+DTSTAMP:20261223T103054Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Durham Conservation commission
 LOCATION:Durham\, NH
 URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-454
 DESCRIPTION:Agenda: Conservation Commission Meeting\nhttps://www.durhamnh.g
- ov/AgendaCenter/ViewFile/Agenda/_12152026-454\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/Agenda/_12152026-454\n\nMinutes: Dec 15\, 2026 Co
+ nservation Commission Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewF
+ ile/Minutes/_12152026-454\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ae89439d9a2532fe52ea@granite-docket
@@ -971,18 +973,52 @@ DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting\nhttps://www.durhamn
  eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5adfc505edb881ec323e@granite-docket
+DTSTAMP:20261223T103124Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Durham PDF
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_01112027-459
+DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
+ nda/_01112027-459\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:722760f0ac8bcae9eb0a@granite-docket
+DTSTAMP:20261223T103134Z
+DTSTART;TZID=America/New_York:20270111T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Packet
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_01112027-459?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/
+ Agenda/_01112027-459?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:a6872ad1f79503559eaf@granite-docket
-DTSTAMP:20261215T105159Z
+DTSTAMP:20261223T104906Z
 DTSTART;TZID=America/New_York:20270111T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Select board / council
 LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/21170/Town-Council-Public-
- Hearing-on-PUD-Ordinance---January-11-2027
-DESCRIPTION:Notice: Town Council Public Hearing on PUD Ordinance - January 
- 11\, 2027\nhttps://www.durhamnh.gov/DocumentCenter/View/21170/Town-Council
- -Public-Hearing-on-PUD-Ordinance---January-11-2027\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_01112027
+ -278
+DESCRIPTION:Agenda: Town Council Meeting\nhttps://www.durhamnh.gov/AgendaCe
+ nter/ViewFile/ArchivedAgenda/_01112027-278\n\nAgenda: Packet\nhttps://www.
+ durhamnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_01112027-278?packet=tru
+ e\n\nNotice: Town Council Public Hearing on PUD Ordinance - January 11\, 2
+ 027\nhttps://www.durhamnh.gov/DocumentCenter/View/21170/Town-Council-Publi
+ c-Hearing-on-PUD-Ordinance---January-11-2027\n\nNotice: Town Council Publi
+ c Hearing on Office of Highway Safety Grant - January 11\, 2027\nhttps://w
+ ww.durhamnh.gov/DocumentCenter/View/21186/Town-Council-Public-Hearing-on-O
+ ffice-of-Highway-Safety-Grant---January-11-2027\n\nFrom the town's posted 
+ records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

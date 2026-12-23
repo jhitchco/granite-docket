@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2cb24ebceb48303c403c@granite-docket
-DTSTAMP:20261103T105621Z
-DTSTART;TZID=America/New_York:20261023T090000
-DURATION:PT2H
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BOS_Agenda_10-23-2026_-_Budget_Review.pdf
-DESCRIPTION:Agenda: BOS Agenda - Budget Review - 10.23.26\nhttps://newlondo
- n.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads
- /BOS_Agenda_10-23-2026_-_Budget_Review.pdf\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9b041cc486f91c535a61@granite-docket
 DTSTAMP:20261103T105626Z
 DTSTART;VALUE=DATE:20261025

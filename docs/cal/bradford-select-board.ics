@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:12b0ac003cc1b8785cae@granite-docket
-DTSTAMP:20261103T120654Z
-DTSTART;TZID=America/New_York:20261023T180000
-DURATION:PT2H
-SUMMARY:Bradford Select board / council
-LOCATION:Bradford\, NH
-URL:https://towncloud.io/go/bradford-nh/agendas/421/PDF/get_agenda_document
- _link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
- /421/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/bradford-nh/agendas/421/pdf_packet/get_agenda_document_link\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:7b9193e4d3014cf6a228@granite-docket
 DTSTAMP:20261109T104738Z
 DTSTART;TZID=America/New_York:20261026T180000
@@ -140,6 +125,21 @@ URL:https://towncloud.io/go/bradford-nh/agendas/508/PDF/get_agenda_document
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  /508/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
  .io/go/bradford-nh/agendas/508/pdf_packet/get_agenda_document_link\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:1a076458dd939d70b5b9@granite-docket
+DTSTAMP:20261223T103019Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Bradford Select board / council
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/509/PDF/get_agenda_document
+ _link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
+ /509/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/bradford-nh/agendas/509/pdf_packet/get_agenda_document_link\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT

@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3f812ae24727d79ed791@granite-docket
-DTSTAMP:20261103T131456Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-TRANSP:TRANSPARENT
-SUMMARY:Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10232026-354
-DESCRIPTION:Agenda: PDF\nhttps://stoddardnh.org/AgendaCenter/ViewFile/Agend
- a/_10232026-354\n\nAgenda: Packet\nhttps://stoddardnh.org/AgendaCenter/Vie
- wFile/Agenda/_10232026-354?packet=true\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7a99cb48f504df5ad0b0@granite-docket
-DTSTAMP:20261103T121958Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-TRANSP:TRANSPARENT
-SUMMARY:Stoddard Supervisors of the Voter Checklist Agenda Oct 23\, 2026 Su
- pervisors of 
-LOCATION:Stoddard\, NH
-URL:https://www.stoddardnh.org/AgendaCenter/ViewFile/Agenda/_10232026-354
-DESCRIPTION:Agenda: Supervisors of the Voter Checklist Agenda Oct 23\, 2026
-  Supervisors of the Checklist Public Session f\nhttps://www.stoddardnh.org
- /AgendaCenter/ViewFile/Agenda/_10232026-354\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8d08b84b1e3a991e7fc4@granite-docket
 DTSTAMP:20261103T131417Z
 DTSTART;TZID=America/New_York:20261026T180000

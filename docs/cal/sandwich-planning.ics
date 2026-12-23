@@ -60,7 +60,7 @@ DESCRIPTION:Minutes: 11/19/26 Work session Agenda Minutes\nhttps://sandwich
 END:VEVENT
 BEGIN:VEVENT
 UID:735f9b7eef7194fdeaf1@granite-docket
-DTSTAMP:20261207T090250Z
+DTSTAMP:20261223T105230Z
 DTSTART;TZID=America/New_York:20261203T180000
 DURATION:PT2H
 SUMMARY:Sandwich Planning board
@@ -69,8 +69,10 @@ URL:https://sandwichnh.org/2026-12-03 PB Agenda.docx?t=202611301308090
 DESCRIPTION:Agenda: 12/03/26 Regular Meeting Agenda\nhttps://sandwichnh.org
  /2026-12-03 PB Agenda.docx?t=202611301308090\n\nMinutes: 12/03/26 Regular 
  Meeting Agenda Minutes\nhttps://sandwichnh.org/2026-12-03 PB Minutes Draft
- .docx?t=202612051105040\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
+ .docx?t=202612051105040\n\nMinutes: 12/03/26 Regular Meeting Agenda Minute
+ s\nhttps://sandwichnh.org/2026-12-03 PB Minutes Approved.pdf?t=20261222102
+ 7270\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c8fb03177c65e427b75e@granite-docket
@@ -88,16 +90,33 @@ DESCRIPTION:Agenda: 12/09/26 Site Walk Agenda\nhttps://sandwichnh.org/2026-
  n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:54deb0d00c91432d5cbc@granite-docket
+DTSTAMP:20261223T105229Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sandwich Planning board
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2026-12-17 PB Minutes Draft.docx?t=2026122210253
+ 20
+DESCRIPTION:Minutes: 12/17/26 Work session Agenda Minutes\nhttps://sandwich
+ nh.org/2026-12-17 PB Minutes Draft.docx?t=202612221025320\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:7543ee1c486a4d9b9891@granite-docket
-DTSTAMP:20261215T105005Z
+DTSTAMP:20261223T105229Z
 DTSTART;TZID=America/New_York:20270107T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Sandwich Planning board
 LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/2027-01-07 PB Agenda .docx?t=202612141401460
 DESCRIPTION:Agenda: 12/17/26 Work session Agenda\nhttps://sandwichnh.org/20
- 27-01-07 PB Agenda .docx?t=202612141401460\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ 27-01-07 PB Agenda .docx?t=202612141401460\n\nAgenda: 01/07/27 Regular Mee
+ ting and Public Hearing Packet\nhttps://sandwichnh.org/Sandwich PB Public 
+ Hearings Notice.docx?t=202612221522400\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

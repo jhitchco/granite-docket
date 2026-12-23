@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:09a3299696c581bf0d79@granite-docket
-DTSTAMP:20261103T094934Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/DocumentCenter/View/5674/Board-of-Selectmen-I
- ntent-to-Cut-Public-Noticepdf
-DESCRIPTION:Notice: Board of Selectmen Intent to Cut Public Notice.pdf\nhtt
- ps://www.amherstnh.gov/DocumentCenter/View/5674/Board-of-Selectmen-Intent-
- to-Cut-Public-Noticepdf\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5f288a1e583ef734b445@granite-docket
 DTSTAMP:20261221T102710Z
 DTSTART;TZID=America/New_York:20261026T180000

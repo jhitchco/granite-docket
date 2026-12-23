@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:29f50fc71ea32f252e4a@granite-docket
-DTSTAMP:20261103T112231Z
-DTSTART;VALUE=DATE:20261023
-DTEND;VALUE=DATE:20261024
-TRANSP:TRANSPARENT
-SUMMARY:Campton 10/23/26 Agenda
-LOCATION:Campton\, NH
-URL:https://www.camptonnh.gov/Documents/Government/Agendas And Minutes/2026
- /Trustees/AGENDA 10-23-2026.pdf?t=202610050942250
-DESCRIPTION:Minutes: 10/23/26 Agenda\nhttps://www.camptonnh.gov/Documents/G
- overnment/Agendas And Minutes/2026/Trustees/AGENDA 10-23-2026.pdf?t=202610
- 050942250\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8900a0a024d1de707c0e@granite-docket
 DTSTAMP:20261103T112615Z
 DTSTART;TZID=America/New_York:20261029T163000

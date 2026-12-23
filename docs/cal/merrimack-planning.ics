@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:fd767f41349ba61dc606@granite-docket
-DTSTAMP:20261123T072327Z
-DTSTART;TZID=America/New_York:20261023T120000
-DURATION:PT2H
-SUMMARY:Merrimack Planning board
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10232
- 026-278
-DESCRIPTION:Agenda: Town Center Committee Regular Meeting Agenda\nhttps://w
- ww.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10232026-278\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:dec8a0af1520708ffb7e@granite-docket
 DTSTAMP:20261103T092244Z
 DTSTART;TZID=America/New_York:20261027T180000

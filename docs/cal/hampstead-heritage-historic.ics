@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Granite Docket//NH meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hampstead Historic district
+X-WR-CALDESC:Historic district meetings in Hampstead\, NH.
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/New_York
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:4ecc84a630af3f7d3800@granite-docket
+DTSTAMP:20261223T110602Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead Historic district
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_120220
+ 26-252
+DESCRIPTION:Agenda: Historic/Heritage Commission Meeting (No Agenda)\nhttps
+ ://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_12022026-252\n
+ \nMinutes: Dec 2\, 2026 Historic/Heritage Commission Meeting (No Agenda)\n
+ https://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_12022026-542\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+END:VCALENDAR

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b13e54ed7f2512fc6941@granite-docket
-DTSTAMP:20261103T102905Z
-DTSTART;TZID=America/New_York:20261023T090000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10232026-423
-DESCRIPTION:Agenda: Capital Improvements Program Committee Agenda\nhttps://
- www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_10232026-423\n\nMinutes: 
- Oct 23\, 2026 Capital Improvements Program Committee Agenda\nhttps://www.w
- olfeboronh.us/AgendaCenter/ViewFile/Minutes/_10232026-423\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f6a2d40e2e80255ba501@granite-docket
 DTSTAMP:20261103T103059Z
 DTSTART;TZID=America/New_York:20261026T180000
@@ -250,7 +236,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:966d29b88714cd5a3084@granite-docket
-DTSTAMP:20261217T105133Z
+DTSTAMP:20261223T111932Z
 DTSTART;TZID=America/New_York:20261202T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Wolfeboro Select board / council
@@ -259,8 +245,10 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12022026-458
 DESCRIPTION:Agenda: Select Board Meeting\nhttps://www.wolfeboronh.us/Agenda
  Center/ViewFile/Agenda/_12022026-458\n\nMinutes: Dec 2\, 2026 — Amended 
  Dec 1\, 2026 4:45 PM Select Board Meeting\nhttps://www.wolfeboronh.us/Agen
- daCenter/ViewFile/Minutes/_12022026-458\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+ daCenter/ViewFile/Minutes/_12022026-458\n\nOther: CTUletterdecember2026\nh
+ ttps://www.wolfeboronh.us/DocumentCenter/View/1839/CTUletterdecember2026\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

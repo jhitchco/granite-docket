@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b7f2dff0e8cc7a6d16a@granite-docket
-DTSTAMP:20261214T091051Z
-DTSTART;TZID=America/New_York:20261023T090000
-DURATION:PT2H
-SUMMARY:Public hearing: Swanzey Select board / council
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Non Public Notice BOS 10-23-26.pdf?t=20261019
- 1558110
-DESCRIPTION:Notice: Public Notice - Board of Selectmen - Non Public Session
-  - 10-23-26 document _recordid 1180\nhttps://www.swanzeynh.gov/Non Public 
- Notice BOS 10-23-26.pdf?t=202610191558110\n\nMinutes: BOS Minutes Approved
-  Copy document link\nhttps://www.swanzeynh.gov/Documents/Government/Public
-  & Non Public Hearing Notices/Minutes/2026-10-23 BOS Minutes Approved.pdf?
- t=202612081244010\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:6010ea608be036bda230@granite-docket
 DTSTAMP:20261103T102823Z
 DTSTART;TZID=America/New_York:20261026T100000
@@ -894,6 +876,40 @@ DESCRIPTION:Notice: Public Notice AD Hoc 1 07 27\nhttps://www.swanzeynh.gov
  /Documents/Government/Public & Non Public Hearing Notices/Public Notice AD
   Hoc 1-07-27.pdf?t=202612071553140\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:79df8a7762f491c0c070@granite-docket
+DTSTAMP:20261223T103252Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Swanzey Planning board
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Boards and Committees/Pl
+ anning Board/2027 Planning Board Meeting Schedule - Draft.pdf?t=2026122208
+ 55500
+DESCRIPTION:Other: 2027 meeting schedule\nhttps://www.swanzeynh.gov/Documen
+ ts/Government/Boards and Committees/Planning Board/2027 Planning Board Mee
+ ting Schedule - Draft.pdf?t=202612220855500\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:293e681f3a4db12a4fae@granite-docket
+DTSTAMP:20261223T103254Z
+DTSTART;VALUE=DATE:20270125
+DTEND;VALUE=DATE:20270126
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Swanzey Zoning / ZBA
+LOCATION:Swanzey\, NH
+URL:https://www.swanzeynh.gov/Documents/Government/Boards and Committees/ Z
+ oning Board of Adjustment/2027 Zoning Board Meeting Schedule - Draft.pdf?t
+ =202612220856490
+DESCRIPTION:Other: 2027 MEETING SCHEDULE\nhttps://www.swanzeynh.gov/Documen
+ ts/Government/Boards and Committees/ Zoning Board of Adjustment/2027 Zonin
+ g Board Meeting Schedule - Draft.pdf?t=202612220856490\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

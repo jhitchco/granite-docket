@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b2cb3d62141a51ab46ce@granite-docket
-DTSTAMP:20261130T085436Z
-DTSTART;TZID=America/New_York:20261023T080000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Boards & Committees Notice 2026-10-23 Pennic
- huck Corporation Board of 
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14803,plainText=false)
-DESCRIPTION:Notice: Boards & Committees Notice 2026-10-23 Pennichuck Corpor
- ation Board of Director Meeting - 10/23/26 - \nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14803\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:87c11794ffa9fa555d5b@granite-docket
 DTSTAMP:20261207T110932Z
 DTSTART;TZID=America/New_York:20261026T180000
@@ -2778,6 +2761,22 @@ DESCRIPTION:Notice: Downtown Improvement Committee Notice 2026-12-11 DIC mt
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:545f65452d993902e389@granite-docket
+DTSTAMP:20261223T115542Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Downtown Improvement Committee Minutes 2026-12-11 DIC mtg 12
+ 1126 Minut
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15364,plainText=false)
+DESCRIPTION:Minutes: Downtown Improvement Committee Minutes 2026-12-11 DIC 
+ mtg 121126 Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMee
+ tingFileStream(fileId=15364\,plainText=false)\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a70ec3734cde144ff484@granite-docket
 DTSTAMP:20261205T115140Z
 DTSTART;TZID=America/New_York:20261211T083000
@@ -2812,7 +2811,7 @@ DESCRIPTION:Agenda: Cable Television Advisory Board Agenda 2026-12-11 Cable
 END:VEVENT
 BEGIN:VEVENT
 UID:383a218443119ba3b7f9@granite-docket
-DTSTAMP:20261211T115524Z
+DTSTAMP:20261223T115532Z
 DTSTART;TZID=America/New_York:20261215T093000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -2821,8 +2820,11 @@ URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15263,plainText=false)
 DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-12-15 Mayor's Opio
  id Task Force-December 2026\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
- gs/GetMeetingFileStream(fileId=15263\,plainText=false)\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ gs/GetMeetingFileStream(fileId=15263\,plainText=false)\n\nMinutes: Mayor's
+  Opioid Taskforce Minutes 2026-12-15 Mayor's Opioid Task Force\nhttps://na
+ shuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15355\,p
+ lainText=false)\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -2960,6 +2962,37 @@ DESCRIPTION:Minutes: Board of Public Works Minutes 2026-12-17 20261217 BPW
  DRAFT MINUTES\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingF
  ileStream(fileId=15350\,plainText=false)\n\nFrom the town's posted records
   via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b594f5e79c918c3cbae5@granite-docket
+DTSTAMP:20261223T115522Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Ambulance Advisory Committee Minutes 2026-12-17 AAC 12172026
+  Meeting M
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15361,plainText=false)
+DESCRIPTION:Minutes: Ambulance Advisory Committee Minutes 2026-12-17 AAC 12
+ 172026 Meeting Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/Ge
+ tMeetingFileStream(fileId=15361\,plainText=false)\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f8796365b535373554be@granite-docket
+DTSTAMP:20261223T115512Z
+DTSTART;TZID=America/New_York:20261217T150000
+DURATION:PT2H
+SUMMARY:Nashua Ambulance Advisory Committee Agenda 2026-12-17 AAC 12172026 
+ Agenda
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=14495,plainText=false)
+DESCRIPTION:Agenda: Ambulance Advisory Committee Agenda 2026-12-17 AAC 1217
+ 2026 Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=14495\,plainText=false)\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2a882e19fc808a89bf27@granite-docket
@@ -3154,6 +3187,24 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:6743f6c1727785f1b541@granite-docket
+DTSTAMP:20261223T115452Z
+DTSTART;TZID=America/New_York:20261228T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15353,plainText=false)
+DESCRIPTION:Agenda: Board of Public Works Agenda 2026-12-28 BPW SPECIAL MEE
+ TING AGENDA\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=15353\,plainText=false)\n\nNotice: Board of Public Works No
+ tice 2026-12-28 BPW SPECIAL MEETING NOTICE\nhttps://nashuanh.api.civiccler
+ k.com/v1/Meetings/GetMeetingFileStream(fileId=15359\,plainText=false)\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:5d16e8cf0f9284527531@granite-docket
 DTSTAMP:20261219T115554Z
 DTSTART;TZID=America/New_York:20261229T130000
@@ -3220,6 +3271,23 @@ DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-06 BoFC 0106202
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:0815d7f50191d509ff96@granite-docket
+DTSTAMP:20261223T115422Z
+DTSTART;TZID=America/New_York:20270107T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Planning board
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15357,plainText=false)
+DESCRIPTION:Agenda: Planning Board Agenda 2027-01-07 20270107 NCPB Agenda\n
+ https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
+ d=15357\,plainText=false)\n\nNotice: Planning Board Notice 2027-01-07 Affi
+ davit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=15356\,plainText=false)\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:388a667f8d84619b8185@granite-docket
 DTSTAMP:20261222T115536Z
 DTSTART;TZID=America/New_York:20270108T130000
@@ -3262,6 +3330,21 @@ DESCRIPTION:Notice: Zoning Board of Adjustment Notice 2027-01-12 Affidavit\
  nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(file
  Id=15315\,plainText=false)\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9ddb5b2d8348464b5e7d@granite-docket
+DTSTAMP:20261223T115352Z
+DTSTART;TZID=America/New_York:20270119T173000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15360,plainText=false)
+DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-19 BoFC 0119202
+ 7 Notice of Special Meeting\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
+ gs/GetMeetingFileStream(fileId=15360\,plainText=false)\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

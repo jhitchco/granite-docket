@@ -473,7 +473,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:13c871ef6f9dc7620594@granite-docket
-DTSTAMP:20261210T103414Z
+DTSTAMP:20261223T103040Z
 DTSTART;TZID=America/New_York:20261208T190000
 DURATION:PT2H
 SUMMARY:Bedford Conservation commission
@@ -482,8 +482,11 @@ URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-3041
 DESCRIPTION:Agenda: December 8\, 2026 Conservation Commission Agenda\nhttps
  ://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-3041\n\nAgenda: De
  cember 8\, 2026 Conservation Commission Agenda\nhttps://bedfordnh.gov/Agen
- daCenter/ViewFile/ArchivedAgenda/_12082026-3256\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
+ daCenter/ViewFile/ArchivedAgenda/_12082026-3256\n\nMinutes: Dec 8\, 2026 
+ — Amended Dec 4\, 2026 12:32 PM December 8\, 2026 Conservation Commissio
+ n Agenda\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12082026-30
+ 41\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:82f5ce8406cb0f12da15@granite-docket
@@ -499,6 +502,19 @@ DESCRIPTION:Agenda: Town Council Meeting\nhttps://bedfordnh.gov/AgendaCente
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2eca742a20fec720cd33@granite-docket
+DTSTAMP:20261223T103111Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Bedford Select board / council
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12102026-3045
+DESCRIPTION:Minutes: Dec 10\, 2026 Facilities Committee Meeting\nhttps://be
+ dfordnh.gov/AgendaCenter/ViewFile/Minutes/_12102026-3045\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a94995c8c09e591acd82@granite-docket
@@ -605,6 +621,33 @@ DESCRIPTION:Other: 2026 HDC Meeting Dates and Deadlines\nhttps://bedfordnh.
  gov/DocumentCenter/View/9135/2026-HDC-Meeting-Dates-and-Deadlines\n\nFrom 
  the town's posted records via Granite Docket. Check the town's site for ch
  anges.
+END:VEVENT
+BEGIN:VEVENT
+UID:8d1e2a10e75063e9327b@granite-docket
+DTSTAMP:20261223T103131Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Bedford PDF
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-3049
+DESCRIPTION:Agenda: PDF\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Agenda
+ /_01052027-3049\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ba8f328878b8cd458efd@granite-docket
+DTSTAMP:20261223T103141Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Bedford Packet
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-3049?packe
+ t=true
+DESCRIPTION:Agenda: Packet\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Age
+ nda/_01052027-3049?packet=true\n\nFrom the town's posted records via Grani
+ te Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6564a91017de9be39405@granite-docket

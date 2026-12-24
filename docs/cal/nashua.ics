@@ -3110,8 +3110,24 @@ DESCRIPTION:Notice: Public Health Advisory Council Notice 2026-12-21 Public
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:38c037fdd8998299eac6@granite-docket
+DTSTAMP:20261224T120001Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Boards & Committees Minutes 2026-12-22 NAC QR subcom mtg 122
+ 226 Minute
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15368,plainText=false)
+DESCRIPTION:Minutes: Boards & Committees Minutes 2026-12-22 NAC QR subcom m
+ tg 122226 Minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeet
+ ingFileStream(fileId=15368\,plainText=false)\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:46fb4183604db91adc03@granite-docket
-DTSTAMP:20261219T115634Z
+DTSTAMP:20261224T115941Z
 DTSTART;TZID=America/New_York:20261222T110000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Budget / CIP
@@ -3125,9 +3141,11 @@ DESCRIPTION:Agenda: Boards & Committees Agenda 2026-12-22 NAC QR subcom mtg
  shuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15311\,p
  lainText=false)\n\nNotice: Budget Review Committee Notice 2026-12-22 Budge
  t Review Committee - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=15323\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
+ v1/Meetings/GetMeetingFileStream(fileId=15323\,plainText=false)\n\nMinutes
+ : Budget Review Committee Minutes 2026-12-22 Budget Review Committee - 12/
+ 22/26 brief minutes\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=15366\,plainText=false)\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3165,7 +3183,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b730e9b969a91f26e2f7@granite-docket
-DTSTAMP:20261219T115644Z
+DTSTAMP:20261224T115951Z
 DTSTART;TZID=America/New_York:20261222T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -3182,8 +3200,14 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
  s://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15
  271\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12-22 Board
   of Aldermen - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Mee
- tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nMinutes: Boar
+ d of Aldermen Minutes 2026-12-22 Board of Aldermen - 12/22/26 brief minute
+ s\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15367\,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-12
+ -22 Special Board of Aldermen - Public Hearing R-26-082 - 12/22/25 \nhttps
+ ://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=153
+ 65\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

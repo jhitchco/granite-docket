@@ -301,7 +301,7 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda - Town Deliberations 12
 END:VEVENT
 BEGIN:VEVENT
 UID:a668ce9821f5b4f5c166@granite-docket
-DTSTAMP:20261116T075541Z
+DTSTAMP:20261224T115009Z
 DTSTART;TZID=America/New_York:20261208T190000
 DURATION:PT2H
 SUMMARY:Goffstown Select board / council
@@ -309,8 +309,10 @@ LOCATION:Goffstown\, NH
 URL:https://www.goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-1620
 DESCRIPTION:Agenda: Budget Committee Meeting Agenda - Town Deliberations 12
  /08/26 (PDF)\nhttps://www.goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12
- 082026-1620\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+ 082026-1620\n\nMinutes: Sewer Commission Minutes Dec 8\, 2026 Sewer Commis
+ sion Regular Monthly Meeting\nhttps://goffstownnh.gov/AgendaCenter/ViewFil
+ e/Minutes/_12082026-1636\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:405fe80b857fe5590169@granite-docket
@@ -368,5 +370,20 @@ DESCRIPTION:Agenda: Budget Committee Meeting Agenda - Town Deliberations 12
  /17/26 (PDF)\nhttps://www.goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12
  172026-1623\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aea137f732f33f6a2719@granite-docket
+DTSTAMP:20261224T115129Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Goffstown Select board / council
+LOCATION:Goffstown\, NH
+URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12282026-1645
+DESCRIPTION:Agenda: Select Board Agenda Dec 28\, 2026 Select Board Regular 
+ Meeting 12/28/26\nhttps://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_12
+ 282026-1645\n\nAgenda: Packet\nhttps://goffstownnh.gov/AgendaCenter/ViewFi
+ le/Agenda/_12282026-1645?packet=true\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

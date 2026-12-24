@@ -306,7 +306,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:b730e9b969a91f26e2f7@granite-docket
-DTSTAMP:20261219T115644Z
+DTSTAMP:20261224T115951Z
 DTSTART;TZID=America/New_York:20261222T193000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Select board / council
@@ -323,8 +323,14 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
  s://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15
  271\,plainText=false)\n\nNotice: Board of Aldermen Notice 2026-12-22 Board
   of Aldermen - 12/22/26 Notice\nhttps://nashuanh.api.civicclerk.com/v1/Mee
- tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
+ tings/GetMeetingFileStream(fileId=15325\,plainText=false)\n\nMinutes: Boar
+ d of Aldermen Minutes 2026-12-22 Board of Aldermen - 12/22/26 brief minute
+ s\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15367\,plainText=false)\n\nMinutes: Board of Aldermen Minutes 2026-12
+ -22 Special Board of Aldermen - Public Hearing R-26-082 - 12/22/25 \nhttps
+ ://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=153
+ 65\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

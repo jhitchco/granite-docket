@@ -1189,6 +1189,19 @@ DESCRIPTION:Agenda: City Council Agenda Dec 28\, 2026 Cancelled - There wil
  nges.
 END:VEVENT
 BEGIN:VEVENT
+UID:7f8e4093197fd4a523d1@granite-docket
+DTSTAMP:20261224T103231Z
+DTSTART;TZID=America/New_York:20270105T150000
+DURATION:PT2H
+SUMMARY:Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_01052027-3307
+DESCRIPTION:Agenda: PDF\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ag
+ enda/_01052027-3307\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCen
+ ter/ViewFile/Agenda/_01052027-3307?packet=true\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:3c27b48f39cb5e53d369@granite-docket
 DTSTAMP:20261222T103447Z
 DTSTART;TZID=America/New_York:20270113T160000

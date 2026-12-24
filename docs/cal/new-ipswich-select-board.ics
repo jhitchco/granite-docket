@@ -127,4 +127,19 @@ DESCRIPTION:Agenda: 'BOS' Agenda Show Home Agenda Read the full agenda Agen
  w-ipswich-nh/agendas/482/PDF/get_agenda_document_link\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:cf2c78f8df84e761401d@granite-docket
+DTSTAMP:20261224T120007Z
+DTSTART;TZID=America/New_York:20261222T170000
+DURATION:PT2H
+SUMMARY:New Ipswich Select board / council
+LOCATION:New Ipswich\, NH
+URL:https://towncloud.io/go/new-ipswich-nh/agendas/523/PDF/get_agenda_docum
+ ent_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
+ das/523/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
+ oud.io/go/new-ipswich-nh/agendas/523/pdf_packet/get_agenda_document_link\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
 END:VCALENDAR

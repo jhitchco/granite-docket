@@ -147,4 +147,32 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 17\, 2026 December 17\, 2026
  le/ArchivedAgenda/_12172026-2719?packet=true\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:aa6aebc07786595d5a3a@granite-docket
+DTSTAMP:20261224T105008Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Bow Planning board
+LOCATION:Bow\, NH
+URL:https://www.bownh.gov/DocumentCenter/View/8788
+DESCRIPTION:Notice: Full Text of Ordinance\nhttps://www.bownh.gov/DocumentC
+ enter/View/8788\n\nFrom the town's posted records via Granite Docket. Chec
+ k the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1cb24e707ab36ad8b428@granite-docket
+DTSTAMP:20261224T104958Z
+DTSTART;TZID=America/New_York:20270107T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Bow Planning board
+LOCATION:Bow\, NH
+URL:https://www.bownh.gov/DocumentCenter/View/8792
+DESCRIPTION:Notice: Public Hearing Notice\nhttps://www.bownh.gov/DocumentCe
+ nter/View/8792\n\nNotice: Public Hearing Notice\nhttps://www.bownh.gov/Doc
+ umentCenter/View/8789\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

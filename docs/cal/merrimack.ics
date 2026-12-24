@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:02671a1efbd2a21e2c2b@granite-docket
-DTSTAMP:20261103T092355Z
-DTSTART;TZID=America/New_York:20261024T100000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10242026-366
-DESCRIPTION:Agenda: Conservation Commission Annual LCIP Site Walk\nhttps://
- www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10242026-366\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:1d4191afb640ad6bda29@granite-docket
-DTSTAMP:20261103T092838Z
-DTSTART;TZID=America/New_York:20261024T100000
-DURATION:PT2H
-SUMMARY:Merrimack Conservation commission
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10242
- 026-237
-DESCRIPTION:Agenda: Conservation Commission Annual LCIP Site Walk\nhttps://
- www.merrimacknh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10242026-237\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1075f73cb0af675b5abc@granite-docket
 DTSTAMP:20261103T092355Z
 DTSTART;TZID=America/New_York:20261026T183000
@@ -516,6 +489,18 @@ DESCRIPTION:Agenda: Conservation Commission Meeting Cancelled\nhttps://www.
  n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:695c68fb956ab2c77257@granite-docket
+DTSTAMP:20261224T103113Z
+DTSTART;TZID=America/New_York:20261230T190000
+DURATION:PT2H
+SUMMARY:Merrimack Town meeting / warrant
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12302026-418
+DESCRIPTION:Agenda: Town Council Special Meeting Agenda\nhttps://www.merrim
+ acknh.gov/AgendaCenter/ViewFile/Agenda/_12302026-418\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:73de997e6afec8d72091@granite-docket
 DTSTAMP:20261211T103106Z
 DTSTART;TZID=America/New_York:20261230T183000
@@ -527,6 +512,18 @@ DESCRIPTION:Agenda: Zoning Board Regular Meeting Agenda\nhttps://www.merrim
  acknh.gov/AgendaCenter/ViewFile/Agenda/_12302026-412\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d92872b221162e5bd0aa@granite-docket
+DTSTAMP:20261224T103104Z
+DTSTART;TZID=America/New_York:20261230T180000
+DURATION:PT2H
+SUMMARY:Merrimack Select board / council
+LOCATION:Merrimack\, NH
+URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_12302026-417
+DESCRIPTION:Agenda: Town Council Nonpublic Agenda\nhttps://www.merrimacknh.
+ gov/AgendaCenter/ViewFile/Agenda/_12302026-417\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:03d6bc828f80b8183101@granite-docket

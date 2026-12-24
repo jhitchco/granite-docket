@@ -27,27 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:84064f2af427f55bdfb4@granite-docket
-DTSTAMP:20261109T070401Z
-DTSTART;VALUE=DATE:20261024
-DTEND;VALUE=DATE:20261025
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Zoning / ZBA
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/10.24.2026 Site Walk 0 Casey Drive.pdf?t=20260
- 9091429480
-DESCRIPTION:Minutes: Site Walk 0 Casey Dr document date 09-02-2026 10/24/20
- 26\nhttps://www.hooksett.gov/10.24.2026 Site Walk 0 Casey Drive.pdf?t=2026
- 09091429480\n\nMinutes: Site Walk-Labbe document date 11-05-2026 10/24/202
- 6\nhttps://www.hooksett.gov/10.24.26 Minutes Site Walk Doris B Labbe.pdf?t
- =202611061122480\n\nMinutes: Site Walk - APMCM Pittore document date 11-05
- -2026 10/24/26\nhttps://www.hooksett.gov/10.24.26 Minutes Site Walk APMCM 
- Pittore.pdf?t=202611061123280\n\nMinutes: Site Walk 192 Londonderry docume
- nt date 10-19-2026 10/24/2026\nhttps://www.hooksett.gov/10.24.2026 Site Wa
- lk 192 Londonderry Tpk.docx?t=202610191600120\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9e1149c450f369e2835c@granite-docket
 DTSTAMP:20261103T140826Z
 DTSTART;TZID=America/New_York:20261026T080000
@@ -1059,5 +1038,36 @@ DESCRIPTION:Notice: Public Notice for 1/4/2027 document _recordid 5785 1/4/
   PDF.pdf?t=202612041036270\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:13e13783e5aaac0158ab@granite-docket
+DTSTAMP:20261224T103452Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett Zoning / ZBA
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/Amendment 5 1-4-27 FINAL.pdf?t=202612231515360
+DESCRIPTION:Other: Zoning Amendment 5 (Data Center Moratorium) document seq
+  0.00\nhttps://www.hooksett.gov/Amendment 5 1-4-27 FINAL.pdf?t=20261223151
+ 5360\n\nOther: Zoning Amendment 6 (Special Exceptions) document seq 0.00\n
+ https://www.hooksett.gov/Amendment 6 1-4-27 FINAL.pdf?t=202612231516360\n\
+ nOther: Zoning Amendment 7 (Special exceptions related to wetlands) docume
+ nt seq 0.00\nhttps://www.hooksett.gov/Amendment 7 1-4-27 FINAL.pdf?t=20261
+ 2231519470\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:f19224fc1e39bcf60fbb@granite-docket
+DTSTAMP:20261224T103300Z
+DTSTART;TZID=America/New_York:20270106T163000
+DURATION:PT2H
+SUMMARY:Hooksett Economic development
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/EDAC January 06 2027.pdf?t=202612231212540
+DESCRIPTION:Agenda: EDAC Agenda document _recordid 5792 01/06/2027\nhttps:/
+ /www.hooksett.gov/EDAC January 06 2027.pdf?t=202612231212540\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 END:VCALENDAR

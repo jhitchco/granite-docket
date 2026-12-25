@@ -205,6 +205,19 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:b299978ae29303bb0545@granite-docket
+DTSTAMP:20261225T115735Z
+DTSTART;TZID=America/New_York:20261228T190000
+DURATION:PT2H
+SUMMARY:Danville Select board / council
+LOCATION:Danville\, NH
+URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_12282026-2
+ 29
+DESCRIPTION:Agenda: Board of Selectmen Meeting\nhttps://www.townofdanville.
+ org/AgendaCenter/ViewFile/Agenda/_12282026-229\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:ad2134c70e69ff744ca5@granite-docket
 DTSTAMP:20261123T084706Z
 DTSTART;TZID=America/New_York:20270105T193000
@@ -247,6 +260,21 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Public Hearing\nhttps://www.
  townofdanville.org/AgendaCenter/ViewFile/Agenda/_01132027-225\n\nFrom the 
  town's posted records via Granite Docket. Check the town's site for change
  s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:af1a86c2f764eb9ee2a8@granite-docket
+DTSTAMP:20261225T115745Z
+DTSTART;TZID=America/New_York:20270114T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Danville Planning board
+LOCATION:Danville\, NH
+URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_01142027-2
+ 28
+DESCRIPTION:Agenda: Planning Board Public Hearing For Warrant Article XIII\
+ nhttps://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_01142027-228
+ \n\nFrom the town's posted records via Granite Docket. Check the town's si
+ te for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

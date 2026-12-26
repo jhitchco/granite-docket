@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5c2971290d2e92f3d7da@granite-docket
-DTSTAMP:20261103T100810Z
-DTSTART;TZID=America/New_York:20261026T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Meredith Select board / council
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-1431
-DESCRIPTION:Agenda: Select Board Agenda Oct 26\, 2026 Selectboard Agenda & 
- Packet\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-
- 1431\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:95575d9fde4c8b09a8c4@granite-docket
 DTSTAMP:20261103T103703Z
 DTSTART;TZID=America/New_York:20261027T173000
@@ -509,7 +495,7 @@ DESCRIPTION:Agenda: Packet\nhttps://www.meredithnh.gov/AgendaCenter/ViewFil
 END:VEVENT
 BEGIN:VEVENT
 UID:c083d509f46e45c3d4a1@granite-docket
-DTSTAMP:20261221T083933Z
+DTSTAMP:20261226T115604Z
 DTSTART;TZID=America/New_York:20261228T163000
 DURATION:PT2H
 SUMMARY:Meredith Select board / council
@@ -519,8 +505,24 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 28\, 2026 Dec 28\, 2026 Select
  Board Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12
  282026-1453\n\nAgenda: Select Board Agenda Dec 28\, 2026 Select Board Budg
  et Presentations\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/
- _12282026-1473\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ _12282026-1473\n\nAgenda: Select Board Agenda Dec 28\, 2026 Select Board A
+ genda - Dec 28\, 2026\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Ag
+ enda/_12282026-1476\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4299945ba980bf9be2@granite-docket
+DTSTAMP:20261226T115633Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Meredith Zoning / ZBA
+LOCATION:Meredith\, NH
+URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12292026-1475
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 29\, 2026 Zoning 
+ Board of Adjustment - Test\nhttps://www.meredithnh.gov/AgendaCenter/ViewFi
+ le/Agenda/_12292026-1475\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2c7947387584335710a6@granite-docket

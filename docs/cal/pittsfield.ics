@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a9eeec56df2bd68b3813@granite-docket
-DTSTAMP:20261207T101832Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Pittsfield Select board / council
-LOCATION:Pittsfield\, NH
-URL:https://www.pittsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-243
-DESCRIPTION:Agenda: Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pi
- ttsfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-243\n\nMinutes: Oct 
- 26\, 2026 Board of Selectmen Meeting Agenda (PDF)\nhttps://www.pittsfieldn
- h.gov/AgendaCenter/ViewFile/Minutes/_10262026-243\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d9c7eb993f248bbee041@granite-docket
 DTSTAMP:20261103T110004Z
 DTSTART;VALUE=DATE:20261027

@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:308008724ed58a5bd6a7@granite-docket
-DTSTAMP:20261103T125030Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Brookfield Planning board
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/1388/Rules-of-Procedure
-DESCRIPTION:Other: Rules of Procedure\nhttps://www.brookfieldnh.gov/1388/Ru
- les-of-Procedure\n\nOther: Application for Subdivision of Land/Lots\nhttps
- ://www.brookfieldnh.gov/DocumentCenter/View/1799/Application-for-Subdivisi
- on-of-Land-Lots\n\nOther: Application for Site Plan Review: Major/Minor\nh
- ttps://www.brookfieldnh.gov/DocumentCenter/View/1797/Application-for-Site-
- Plan-Review-MajorMinor\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:60544ddfacba46a2c10b@granite-docket
-DTSTAMP:20261103T124721Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Brookfield Zoning / ZBA
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/DocumentCenter/View/1800/2026-10-26_-Notic
- e-of-ZBA-Public-Hearingpdf-
-DESCRIPTION:Notice: ZBA Public Meeting Notice Details\nhttps://www.brookfie
- ldnh.gov/DocumentCenter/View/1800/2026-10-26_-Notice-of-ZBA-Public-Hearing
- pdf-\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:96501762664ff3bd5ed5@granite-docket
 DTSTAMP:20261103T124415Z
 DTSTART;TZID=America/New_York:20261027T170000

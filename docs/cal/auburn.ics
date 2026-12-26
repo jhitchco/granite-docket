@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d9e1358de3c5825dc49e@granite-docket
-DTSTAMP:20261130T024252Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Auburn Select board / council
-LOCATION:Auburn\, NH
-URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-193
-DESCRIPTION:Agenda: Board of Selectmen Meeting 10-26-26\nhttps://auburnnh.g
- ov/AgendaCenter/ViewFile/Agenda/_10262026-193\n\nMinutes: Oct 26\, 2026 Bo
- ard of Selectmen Meeting 10-26-26\nhttps://auburnnh.gov/AgendaCenter/ViewF
- ile/Minutes/_10262026-193\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:dd51f93e52822ed5254c@granite-docket
 DTSTAMP:20261130T024422Z
 DTSTART;TZID=America/New_York:20261028T180000

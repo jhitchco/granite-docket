@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8525d38dc047070bc17d@granite-docket
-DTSTAMP:20261207T100824Z
-DTSTART;TZID=America/New_York:20261026T170000
-DURATION:PT2H
-SUMMARY:Moultonborough Historic district
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-111
- 1
-DESCRIPTION:Agenda: Heritage Commission Meeting Notice 10-28-2026 (PDF)\nht
- tps://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-1111\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ccbc8bfe57a85fa90f0c@granite-docket
-DTSTAMP:20261130T193134Z
-DTSTART;TZID=America/New_York:20261026T170000
-DURATION:PT2H
-SUMMARY:Moultonborough Select board / council
-LOCATION:Moultonborough\, NH
-URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10262026
- -1111
-DESCRIPTION:Agenda: Heritage Commission Meeting Notice 10-28-2026 (PDF)\nht
- tps://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-1111
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bd9161b12db141fa78b1@granite-docket
 DTSTAMP:20261207T102034Z
 DTSTART;TZID=America/New_York:20261027T080000

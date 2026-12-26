@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:503d0d4070360ec97a86@granite-docket
-DTSTAMP:20261207T074103Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827
-DESCRIPTION:Minutes: Oct 26\, 2026 Transfer Station Study Committee Agenda\
- nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10262026-1827\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
 UID:6d47ddd9c8e4b1898839@granite-docket
 DTSTAMP:20261116T075251Z
 DTSTART;TZID=America/New_York:20261102T181500

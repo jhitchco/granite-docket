@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:308008724ed58a5bd6a7@granite-docket
-DTSTAMP:20261103T125030Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Brookfield Planning board
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/1388/Rules-of-Procedure
-DESCRIPTION:Other: Rules of Procedure\nhttps://www.brookfieldnh.gov/1388/Ru
- les-of-Procedure\n\nOther: Application for Subdivision of Land/Lots\nhttps
- ://www.brookfieldnh.gov/DocumentCenter/View/1799/Application-for-Subdivisi
- on-of-Land-Lots\n\nOther: Application for Site Plan Review: Major/Minor\nh
- ttps://www.brookfieldnh.gov/DocumentCenter/View/1797/Application-for-Site-
- Plan-Review-MajorMinor\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:21325326a3c2e7e8768d@granite-docket
 DTSTAMP:20261103T124205Z
 DTSTART;TZID=America/New_York:20261109T180000

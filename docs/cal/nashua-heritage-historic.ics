@@ -26,28 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:87c11794ffa9fa555d5b@granite-docket
-DTSTAMP:20261207T110932Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Historic district
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14794,plainText=false)
-DESCRIPTION:Agenda: Historic District Commission Agenda 2026-10-26 agenda\n
- https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
- d=14794\,plainText=false)\n\nNotice: Historic District Commission Notice 2
- 026-10-26 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
- etingFileStream(fileId=14722\,plainText=false)\n\nMinutes: Historic Distri
- ct Commission Minutes 2026-10-26 DRAFT MINUTES\nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14948\,plainText=false)\
- n\nMinutes: Historic District Commission Minutes 2026-10-26 minutes\nhttps
- ://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=151
- 91\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:99188b505a94c738ae21@granite-docket
 DTSTAMP:20261215T115549Z
 DTSTART;TZID=America/New_York:20261123T180000

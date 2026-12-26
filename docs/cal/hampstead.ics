@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:38cd5fab544e0f2cafde@granite-docket
-DTSTAMP:20261221T110211Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_10262026-512
-DESCRIPTION:Agenda: Selectboard Meeting 10/26/2026 (PDF)\nhttps://www.hamps
- teadnh.us/AgendaCenter/ViewFile/Agenda/_10262026-512\n\nMinutes: Oct 26\, 
- 2026 — Amended Nov 15\, 2026 8:48 PM Selectboard Meeting 10/26/2026 (PDF
- )\nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_10262026-512\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:75fd61c5e9525e545f8f@granite-docket
 DTSTAMP:20261103T102718Z
 DTSTART;VALUE=DATE:20261101
@@ -537,6 +521,20 @@ URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_01052027-555
 DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://www.hampsteadnh
  .us/AgendaCenter/ViewFile/Agenda/_01052027-555\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9d9e6b32b1f0a6319d42@granite-docket
+DTSTAMP:20261226T113648Z
+DTSTART;TZID=America/New_York:20270309T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Hampstead Budget / CIP
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/DocumentCenter/View/871/2027-Public-Hearing-
+ Notice
+DESCRIPTION:Notice: 2027 Public Hearing Notice\nhttps://www.hampsteadnh.us/
+ DocumentCenter/View/871/2027-Public-Hearing-Notice\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

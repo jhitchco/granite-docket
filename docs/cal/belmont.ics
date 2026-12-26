@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2fb037d95147df3ea9a1@granite-docket
-DTSTAMP:20261116T083625Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Belmont Zoning / ZBA
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/11/2027-proposed
- -Full-Text-.pdf
-DESCRIPTION:Other: 2027 proposed Full Text Zoning Amendments Download Docum
- ent\nhttps://belmontnh.gov/wp-content/uploads/sites/38/2026/11/2027-propos
- ed-Full-Text-.pdf\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5926a903416b791aad3e@granite-docket
-DTSTAMP:20261103T102124Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Belmont Planning board
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/05/261026-PBAgen
- da.pdf
-DESCRIPTION:Agenda: 261026 PBAgenda Download the Agenda\nhttps://belmontnh.
- gov/wp-content/uploads/sites/38/2026/05/261026-PBAgenda.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:a380d83d5c97f6caca7d@granite-docket
 DTSTAMP:20261123T083233Z
 DTSTART;VALUE=DATE:20261027

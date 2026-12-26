@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e5dd14c42acf48fcd551@granite-docket
-DTSTAMP:20261103T111356Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Budget / CIP
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10262026-477
-DESCRIPTION:Agenda: PDF\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Age
- nda/_10262026-477\n\nAgenda: Packet\nhttps://www.canaannh.gov/AgendaCenter
- /ViewFile/Agenda/_10262026-477?packet=true\n\nMinutes: Oct 26\, 2026 Cemet
- ery Trustees Committee Meeting (No Agenda)\nhttps://www.canaannh.gov/Agend
- aCenter/ViewFile/Minutes/_10262026-477\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e93e97fe10fca4ab6da7@granite-docket
 DTSTAMP:20261103T111333Z
 DTSTART;TZID=America/New_York:20261028T180000

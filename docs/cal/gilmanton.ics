@@ -27,62 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:91fd8d05a632d4dd1943@granite-docket
-DTSTAMP:20261103T113028Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton Joint Loss Management Committee Meeting (No Agenda)
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262
- 026-292
-DESCRIPTION:Agenda: Joint Loss Management Committee Meeting (No Agenda)\nht
- tps://www.gilmantonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-2
- 92\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a189cbc83b2374b6615f@granite-docket
-DTSTAMP:20261103T113028Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton Packet
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262
- 026-292?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFi
- le/ArchivedAgenda/_10262026-292?packet=true\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d09dc03ab3c4dacfd5ce@granite-docket
-DTSTAMP:20261103T111628Z
-DTSTART;TZID=America/New_York:20261026T100000
-DURATION:PT2H
-SUMMARY:Gilmanton Joint Loss Management Committee Agenda Oct 26\, 2026 Join
- t Loss Managem
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-380
-DESCRIPTION:Agenda: Joint Loss Management Committee Agenda Oct 26\, 2026 Jo
- int Loss Management Committee Meeting\nhttps://www.gilmantonnh.gov/AgendaC
- enter/ViewFile/Agenda/_10262026-380\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ee8a1a157782396e00c0@granite-docket
-DTSTAMP:20261103T111929Z
-DTSTART;TZID=America/New_York:20261026T100000
-DURATION:PT2H
-SUMMARY:Gilmanton Select board / council
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-380?
- packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10262026-380?packet=true\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e08118b8d19cbca374d6@granite-docket
 DTSTAMP:20261103T111730Z
 DTSTART;TZID=America/New_York:20261027T110000

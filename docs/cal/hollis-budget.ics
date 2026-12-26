@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:042348d7b0fcbd32ca61@granite-docket
-DTSTAMP:20261103T101150Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/DocumentCenter/View/6030/20261026-Public-Hearing-D
- onation-Unanticipated-Funds-PDF
-DESCRIPTION:Notice: Public Hearing - 6pm\, October 26\, 2026\nhttps://holli
- snh.gov/DocumentCenter/View/6030/20261026-Public-Hearing-Donation-Unantici
- pated-Funds-PDF\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3b0e7c5a0c95ba5613b7@granite-docket
 DTSTAMP:20261103T101150Z
 DTSTART;TZID=America/New_York:20261027T150000

@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:973414468ba8f60bdbcd@granite-docket
-DTSTAMP:20261103T092255Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-427
-DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10262026-427\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/Agenda/_10262026-427?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c0c899a964d46d6739ec@granite-docket
 DTSTAMP:20261130T070425Z
 DTSTART;TZID=America/New_York:20261027T083000

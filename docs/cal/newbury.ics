@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1174cc576326189e9ca7@granite-docket
-DTSTAMP:20261221T082803Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Newbury Select board / council
-LOCATION:Newbury\, NH
-URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
- ileId=2245,plainText=false)
-DESCRIPTION:Agenda: Selectboard Agenda 2026-10-26 October 26\, 2026\nhttps:
- //newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=224
- 5\,plainText=false)\n\nMinutes: Selectboard Minutes 2026-10-26 October 26\
- , 2026\nhttps://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
- eam(fileId=2252\,plainText=false)\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b687be0c77e5a18711da@granite-docket
 DTSTAMP:20261214T070023Z
 DTSTART;VALUE=DATE:20261027

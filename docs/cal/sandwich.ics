@@ -27,50 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6312c5dbcd17e569a3de@granite-docket
-DTSTAMP:20261207T090233Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Department Reports 10.26.26
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/10.26.26 Department Activity Reports.pdf?t=20261
- 0291656330
-DESCRIPTION:Agenda: Department Reports 10.26.26\nhttps://sandwichnh.org/10.
- 26.26 Department Activity Reports.pdf?t=202610291656330\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:6a485522c69c5925caab@granite-docket
-DTSTAMP:20261207T090232Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Draft Police Detail Policy
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/Updated PD Detail Policy Draft 10.26.26.docx?t=2
- 02610291654170
-DESCRIPTION:Agenda: Draft Police Detail Policy\nhttps://sandwichnh.org/Upda
- ted PD Detail Policy Draft 10.26.26.docx?t=202610291654170\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f85e7b93371a5eabacda@granite-docket
-DTSTAMP:20261207T090226Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Select board / council
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/10.26.26 mins.docx?t=202611191658330
-DESCRIPTION:Minutes: 10/26/26 Budget Committee & Selectmen's Meeting Agenda
-  Minutes More...\nhttps://sandwichnh.org/10.26.26 mins.docx?t=202611191658
- 330\n\nMinutes: 10/26/26 Budget Committee & Selectmen's Meeting Agenda Min
- utes More...\nhttps://sandwichnh.org/Agenda 10.26.26.doc?t=202610221627540
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7a5836a95cf7294d9f24@granite-docket
 DTSTAMP:20261207T090538Z
 DTSTART;VALUE=DATE:20261028
@@ -644,6 +600,19 @@ DESCRIPTION:Minutes: 12/17/26 Work session Agenda Minutes\nhttps://sandwich
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:1b92d00047a6fe3f98f0@granite-docket
+DTSTAMP:20261226T110233Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Administrator's Police Building Update - 12.19.26
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/PD Update 12.19.pdf?t=202612251338000
+DESCRIPTION:Agenda: Administrator's Police Building Update - 12.19.26\nhttp
+ s://sandwichnh.org/PD Update 12.19.pdf?t=202612251338000\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:039a9dd2c3ea01e65c8a@granite-docket
 DTSTAMP:20261223T105414Z
 DTSTART;VALUE=DATE:20261221
@@ -658,7 +627,7 @@ DESCRIPTION:Agenda: 12/21/26 Operating Budget & Capital Review Agenda\nhttp
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc96e07fac4fbc5b4bd@granite-docket
-DTSTAMP:20261222T105225Z
+DTSTAMP:20261226T110232Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -667,8 +636,24 @@ LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/Agenda 12.21.26.doc?t=202612211651340
 DESCRIPTION:Agenda: 12/21/26 Budget Advisory Committee Meeting & Selectmen'
  s Business Agenda\nhttps://sandwichnh.org/Agenda 12.21.26.doc?t=2026122116
- 51340\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 51340\n\nMinutes: 12/21/26 Budget Advisory Committee Meeting & Selectmen's
+  Business Agenda Minutes\nhttps://sandwichnh.org/12.21.26 mins.docx?t=2026
+ 12251324130\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0d965345e53edb3ac971@granite-docket
+DTSTAMP:20261226T110232Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Agenda 12.28.26.doc?t=202612251336170
+DESCRIPTION:Agenda: 12/28/26 Work Session & Regular Meeting Agenda More...\
+ nhttps://sandwichnh.org/Agenda 12.28.26.doc?t=202612251336170\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:7543ee1c486a4d9b9891@granite-docket

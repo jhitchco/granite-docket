@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:75df849692ba6d5c82d4@granite-docket
-DTSTAMP:20261103T093040Z
-DTSTART;TZID=America/New_York:20261026T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Keene Planning board
-LOCATION:Keene\, NH
-URL:https://keenenh.gov/wp-content/uploads/2026/10/10262026-Planning-Board-
- Agenda-Packet.pdf
-DESCRIPTION:Agenda: Planning Board Agendas for October 26\, 2026\nhttps://k
- eenenh.gov/wp-content/uploads/2026/10/10262026-Planning-Board-Agenda-Packe
- t.pdf\n\nMinutes: Planning Board Actions for October 26\, 2026\nhttps://ke
- enenh.gov/wp-content/uploads/2026/10/Board-Actions_2026_10-26.pdf\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:069bc88c7f375188f1d8@granite-docket
 DTSTAMP:20261214T090608Z
 DTSTART;TZID=America/New_York:20261027T090000

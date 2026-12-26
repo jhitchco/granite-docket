@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f85e7b93371a5eabacda@granite-docket
-DTSTAMP:20261207T090226Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Select board / council
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/10.26.26 mins.docx?t=202611191658330
-DESCRIPTION:Minutes: 10/26/26 Budget Committee & Selectmen's Meeting Agenda
-  Minutes More...\nhttps://sandwichnh.org/10.26.26 mins.docx?t=202611191658
- 330\n\nMinutes: 10/26/26 Budget Committee & Selectmen's Meeting Agenda Min
- utes More...\nhttps://sandwichnh.org/Agenda 10.26.26.doc?t=202610221627540
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2130e6186bfeabdc34a6@granite-docket
 DTSTAMP:20261201T114757Z
 DTSTART;VALUE=DATE:20261102
@@ -246,7 +230,7 @@ DESCRIPTION:Other: December 15\, 2026 document _recordid 1480\nhttps://sand
 END:VEVENT
 BEGIN:VEVENT
 UID:9cc96e07fac4fbc5b4bd@granite-docket
-DTSTAMP:20261222T105225Z
+DTSTAMP:20261226T110232Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 TRANSP:TRANSPARENT
@@ -255,7 +239,23 @@ LOCATION:Sandwich\, NH
 URL:https://sandwichnh.org/Agenda 12.21.26.doc?t=202612211651340
 DESCRIPTION:Agenda: 12/21/26 Budget Advisory Committee Meeting & Selectmen'
  s Business Agenda\nhttps://sandwichnh.org/Agenda 12.21.26.doc?t=2026122116
- 51340\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 51340\n\nMinutes: 12/21/26 Budget Advisory Committee Meeting & Selectmen's
+  Business Agenda Minutes\nhttps://sandwichnh.org/12.21.26 mins.docx?t=2026
+ 12251324130\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0d965345e53edb3ac971@granite-docket
+DTSTAMP:20261226T110232Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
+TRANSP:TRANSPARENT
+SUMMARY:Sandwich Select board / council
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/Agenda 12.28.26.doc?t=202612251336170
+DESCRIPTION:Agenda: 12/28/26 Work Session & Regular Meeting Agenda More...\
+ nhttps://sandwichnh.org/Agenda 12.28.26.doc?t=202612251336170\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 END:VCALENDAR

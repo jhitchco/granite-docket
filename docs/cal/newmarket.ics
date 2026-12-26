@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f23255e2f228ed3b50e3@granite-docket
-DTSTAMP:20261207T081905Z
-DTSTART;TZID=America/New_York:20261026T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Newmarket Budget / CIP
-LOCATION:Newmarket\, NH
-URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
- (fileId=7892,plainText=false)
-DESCRIPTION:Agenda: Budget Committee Agenda 2026-10-26 Budget Committee 10/
- 26/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFile
- Stream(fileId=7892\,plainText=false)\n\nMinutes: Budget Committee Minutes 
- 2026-10-26 Budget Committee 10/26/2026\nhttps://newmarketnh.api.civicclerk
- .com/v1/Meetings/GetMeetingFileStream(fileId=7894\,plainText=false)\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e78ff0731032a41638b1@granite-docket
 DTSTAMP:20261130T082725Z
 DTSTART;TZID=America/New_York:20261031T090000
@@ -256,6 +238,21 @@ DESCRIPTION:Agenda: Town Council Agenda 2026-12-16 December 16\, 2026\nhttp
  =7914\,plainText=false)\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:7e57d2420b9b9a944094@granite-docket
+DTSTAMP:20261226T115811Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+TRANSP:TRANSPARENT
+SUMMARY:Newmarket Zoning / ZBA
+LOCATION:Newmarket\, NH
+URL:https://www.newmarketnh.gov/DocumentCenter/View/2033/2027 ZBA Meeting S
+ chedule and Application Submission Deadline
+DESCRIPTION:Other: 2027 Meeting Dates & Application Submission Deadlines\nh
+ ttps://www.newmarketnh.gov/DocumentCenter/View/2033/2027 ZBA Meeting Sched
+ ule and Application Submission Deadline\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:0e00ce10cab307ef5db3@granite-docket

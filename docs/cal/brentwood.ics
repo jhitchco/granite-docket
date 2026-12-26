@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8b71c90ee95337ac6398@granite-docket
-DTSTAMP:20261103T105344Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Brentwood Select board / council
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14879
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14879\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
- ocview.aspx?doctype=minuteDoc&docid=14879\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:99779fe0287039529ec7@granite-docket
-DTSTAMP:20261130T091442Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Brentwood Zoning / ZBA
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14893
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14893\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
- ocview.aspx?doctype=minuteDoc&docid=14893\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:12fce3be8c87ed399dc0@granite-docket
 DTSTAMP:20261207T070148Z
 DTSTART;VALUE=DATE:20261027

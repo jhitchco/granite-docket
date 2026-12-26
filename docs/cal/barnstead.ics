@@ -27,73 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3f3202d4328508f881c9@granite-docket
-DTSTAMP:20261207T072159Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Barnstead Oct 26\, 2026 Tricentennial Committee Meeting
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Minutes/_10262026-244
-DESCRIPTION:Minutes: Oct 26\, 2026 Tricentennial Committee Meeting\nhttps:/
- /www.barnstead.org/AgendaCenter/ViewFile/Minutes/_10262026-244\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:5c8dff238ac5aa671515@granite-docket
-DTSTAMP:20261103T104940Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Barnstead October 26\, 2026 Tricentennial Committee Meeting
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_1026202
- 6-117
-DESCRIPTION:Agenda: October 26\, 2026 Tricentennial Committee Meeting\nhttp
- s://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-117\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5f67a5218f231d93d07a@granite-docket
-DTSTAMP:20261103T104550Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Barnstead Select board / council
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10262026-244
-DESCRIPTION:Agenda: Tricentennial Committee Meeting\nhttps://www.barnstead.
- org/AgendaCenter/ViewFile/Agenda/_10262026-244\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c911b2676561c2c22dd9@granite-docket
-DTSTAMP:20261103T104941Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Barnstead October 26\, 2026 Tricentennial Committee Meeting Agenda
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_1026202
- 6-116
-DESCRIPTION:Agenda: October 26\, 2026 Tricentennial Committee Meeting Agend
- a\nhttps://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_1026202
- 6-116\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e231c481c757abe78bdd@granite-docket
-DTSTAMP:20261214T072558Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Barnstead Tricentennial Committee Meeting
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/ArchivedAgenda/_1026202
- 6-137
-DESCRIPTION:Agenda: Tricentennial Committee Meeting\nhttps://www.barnstead.
- org/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-137\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:592b6d32c6a2470040c7@granite-docket
 DTSTAMP:20261123T084340Z
 DTSTART;TZID=America/New_York:20261027T180000
@@ -404,7 +337,7 @@ DESCRIPTION:Agenda: Tricentennial Committee Meeting\nhttps://www.barnstead.
 END:VEVENT
 BEGIN:VEVENT
 UID:60659cbc86e632aa09ec@granite-docket
-DTSTAMP:20261207T072017Z
+DTSTAMP:20261226T115705Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Barnstead Select board / council
@@ -412,8 +345,19 @@ LOCATION:Barnstead\, NH
 URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-288
 DESCRIPTION:Agenda: SELECTBOARD’S MEETING AGENDA-December 8th\, 2026 – 
  6:00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-
- 288\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ 288\n\nMinutes: BOARD OF SELECTMEN Tuesday December 8\, 2026 Non-Public Mi
+ nutes – Not Sealed (1)\nhttps://www.barnstead.org/AgendaCenter/ViewFile/
+ Agenda/_12082026-302\n\nMinutes: BOARD OF SELECTMEN Tuesday December 8\, 2
+ 026 Non-Public Minutes – Not Sealed (2)\nhttps://www.barnstead.org/Agend
+ aCenter/ViewFile/Agenda/_12082026-303\n\nMinutes: BOARD OF SELECTMEN Tuesd
+ ay December 8\, 2026 Non-Public Minutes – Not Sealed (3)\nhttps://www.ba
+ rnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-304\n\nMinutes: BOARD O
+ F SELECTMEN Tuesday December 8\, 2026 Non-Public Minutes – Not Sealed (4
+ )\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-305\n\
+ nMinutes: Dec 8\, 2026 SELECTBOARD’S MEETING AGENDA-December 8th\, 2026 
+ – 6:00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Minutes/_1208
+ 2026-288\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:5603c96e2bdbc5d3c8ed@granite-docket
@@ -467,6 +411,19 @@ DESCRIPTION:Notice: Budget Committee Public Notice 2027-2028 Budget Schedul
  lic-Notice-2027-2028-Budget-Schedule\n\nFrom the town's posted records via
   Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:aaf2910a960eb233edae@granite-docket
+DTSTAMP:20261226T115615Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Barnstead Select board / council
+LOCATION:Barnstead\, NH
+URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12222026-301
+DESCRIPTION:Agenda: SELECTMEN’S MEETING AGENDA December 22nd\, 2026 – 6
+ :00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12222026-3
+ 01\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b13837588ee28ed73ad1@granite-docket

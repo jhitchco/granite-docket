@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c7246a787a122c622b12@granite-docket
-DTSTAMP:20261103T113523Z
-DTSTART;TZID=America/New_York:20261026T183000
-DURATION:PT2H
-SUMMARY:Public hearing: East Kingston Select board / council
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/Agenda/_10262026-139
-DESCRIPTION:Agenda: BOS Meeting Agenda\nhttps://www.eknh.org/AgendaCenter/V
- iewFile/Agenda/_10262026-139\n\nMinutes: Oct 26\, 2026 BOS Meeting Agenda\
- nhttps://www.eknh.org/AgendaCenter/ViewFile/Minutes/_10262026-139\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:0b6a012ec8ef66b442b9@granite-docket
 DTSTAMP:20261103T113833Z
 DTSTART;VALUE=DATE:20261028

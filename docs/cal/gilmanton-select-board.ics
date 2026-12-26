@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ee8a1a157782396e00c0@granite-docket
-DTSTAMP:20261103T111929Z
-DTSTART;TZID=America/New_York:20261026T100000
-DURATION:PT2H
-SUMMARY:Gilmanton Select board / council
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-380?
- packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewFi
- le/Agenda/_10262026-380?packet=true\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:46ba0a8d3e42aa8f926a@granite-docket
 DTSTAMP:20261130T035614Z
 DTSTART;TZID=America/New_York:20261102T180000

@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:31a32bd1d016036d389f@granite-docket
-DTSTAMP:20261103T152112Z
-DTSTART;TZID=America/New_York:20261026T141700
-DURATION:PT2H
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1182?fileID=5178
-DESCRIPTION:Agenda: Norwood Email DPW.pdf\nhttps://www.salemnh.gov/AgendaCe
- nter/ViewFile/Item/1182?fileID=5178\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:94f8e9f90fc0effa7fce@granite-docket
 DTSTAMP:20261109T083433Z
 DTSTART;VALUE=DATE:20261029

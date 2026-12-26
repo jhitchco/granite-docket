@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b00f54c8fb532d823f9@granite-docket
-DTSTAMP:20261123T083732Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Hollis Select board / council
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-370
-DESCRIPTION:Agenda: Select Board Meeting (PDF)\nhttps://hollisnh.gov/Agenda
- Center/ViewFile/Agenda/_10262026-370\n\nMinutes: Oct 26\, 2026 Select Boar
- d Meeting (PDF)\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Minutes/_10262
- 026-370\n\nMinutes: Oct 26\, 2026 Select Board Meeting (PDF)\nhttps://holl
- isnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10262026-196\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:fdcb3552bcad54a481f7@granite-docket
 DTSTAMP:20261207T071821Z
 DTSTART;TZID=America/New_York:20261109T180000

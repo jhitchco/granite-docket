@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:f0c3d3345cbae860e369@granite-docket
-DTSTAMP:20261103T102945Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Peterborough Planning board
-LOCATION:Peterborough\, NH
-URL:https://www.peterboroughnh.gov/PB Packet 10-26-26.pdf?t=202610191111280
-DESCRIPTION:Agenda: 10/26/26 Meeting Packet Packet\nhttps://www.peterboroug
- hnh.gov/PB Packet 10-26-26.pdf?t=202610191111280\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:ba97ed8f6c3ca56f694b@granite-docket
 DTSTAMP:20261103T125744Z
 DTSTART;TZID=America/New_York:20261102T180000

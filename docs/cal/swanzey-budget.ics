@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6010ea608be036bda230@granite-docket
-DTSTAMP:20261103T102823Z
-DTSTART;TZID=America/New_York:20261026T100000
-DURATION:PT2H
-SUMMARY:Public hearing: Swanzey Budget / CIP
-LOCATION:Swanzey\, NH
-URL:https://www.swanzeynh.gov/Public Notice CIPC 10-26-26.pdf?t=20261001162
- 6110
-DESCRIPTION:Notice: Public Notice - Capital Improvement Program Committee -
-  10-26-26 document _recordid 1173\nhttps://www.swanzeynh.gov/Public Notice
-  CIPC 10-26-26.pdf?t=202610011626110\n\nMinutes: 10/26/26 Capital Improvem
- ent Plan Committee Minutes\nhttps://www.swanzeynh.gov/2026-10-26 CIPC Draf
- t Minutes v2.pdf?t=202610280734070\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3a701ceb2682eca1e440@granite-docket
 DTSTAMP:20261201T103420Z
 DTSTART;VALUE=DATE:20261103

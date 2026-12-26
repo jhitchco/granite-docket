@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5f67a5218f231d93d07a@granite-docket
-DTSTAMP:20261103T104550Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Barnstead Select board / council
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10262026-244
-DESCRIPTION:Agenda: Tricentennial Committee Meeting\nhttps://www.barnstead.
- org/AgendaCenter/ViewFile/Agenda/_10262026-244\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:592b6d32c6a2470040c7@granite-docket
 DTSTAMP:20261123T084340Z
 DTSTART;TZID=America/New_York:20261027T180000
@@ -211,7 +199,7 @@ DESCRIPTION:Agenda: SELECTBOARD’S MEETING AGENDA December 1st\, 2026 –
 END:VEVENT
 BEGIN:VEVENT
 UID:60659cbc86e632aa09ec@granite-docket
-DTSTAMP:20261207T072017Z
+DTSTAMP:20261226T115705Z
 DTSTART;TZID=America/New_York:20261208T180000
 DURATION:PT2H
 SUMMARY:Barnstead Select board / council
@@ -219,8 +207,19 @@ LOCATION:Barnstead\, NH
 URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-288
 DESCRIPTION:Agenda: SELECTBOARD’S MEETING AGENDA-December 8th\, 2026 – 
  6:00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-
- 288\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ 288\n\nMinutes: BOARD OF SELECTMEN Tuesday December 8\, 2026 Non-Public Mi
+ nutes – Not Sealed (1)\nhttps://www.barnstead.org/AgendaCenter/ViewFile/
+ Agenda/_12082026-302\n\nMinutes: BOARD OF SELECTMEN Tuesday December 8\, 2
+ 026 Non-Public Minutes – Not Sealed (2)\nhttps://www.barnstead.org/Agend
+ aCenter/ViewFile/Agenda/_12082026-303\n\nMinutes: BOARD OF SELECTMEN Tuesd
+ ay December 8\, 2026 Non-Public Minutes – Not Sealed (3)\nhttps://www.ba
+ rnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-304\n\nMinutes: BOARD O
+ F SELECTMEN Tuesday December 8\, 2026 Non-Public Minutes – Not Sealed (4
+ )\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12082026-305\n\
+ nMinutes: Dec 8\, 2026 SELECTBOARD’S MEETING AGENDA-December 8th\, 2026 
+ – 6:00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Minutes/_1208
+ 2026-288\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:03be89c098ae2a918acb@granite-docket
@@ -233,6 +232,19 @@ URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12152026-295
 DESCRIPTION:Agenda: SELECTMEN’S MEETING AGENDA December 15th\, 2026 – 6
  :00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12152026-2
  95\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:aaf2910a960eb233edae@granite-docket
+DTSTAMP:20261226T115615Z
+DTSTART;TZID=America/New_York:20261222T180000
+DURATION:PT2H
+SUMMARY:Barnstead Select board / council
+LOCATION:Barnstead\, NH
+URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12222026-301
+DESCRIPTION:Agenda: SELECTMEN’S MEETING AGENDA December 22nd\, 2026 – 6
+ :00 pm\nhttps://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_12222026-3
+ 01\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a9763a50f1640f599cc1@granite-docket
-DTSTAMP:20261214T105441Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Pembroke Zoning / ZBA
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-422
-DESCRIPTION:Agenda: Zoning Board of Adjustment Meeting Agenda\nhttps://www.
- pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-422\n\nMinutes: Oct
-  26\, 2026 Zoning Board of Adjustment Meeting Agenda\nhttps://www.pembroke
- -nh.com/AgendaCenter/ViewFile/Minutes/_10262026-422\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:b5c94358f94f7706f3c6@granite-docket
-DTSTAMP:20261103T100447Z
-DTSTART;TZID=America/New_York:20261026T170000
-DURATION:PT2H
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-423
-DESCRIPTION:Agenda: Recreation Commission Meeting Agenda\nhttps://www.pembr
- oke-nh.com/AgendaCenter/ViewFile/Agenda/_10262026-423\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f5c31285c2dd17502332@granite-docket
 DTSTAMP:20261103T100432Z
 DTSTART;TZID=America/New_York:20261027T163000

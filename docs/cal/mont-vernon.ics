@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4133eee9da1a031b0679@granite-docket
-DTSTAMP:20261109T101348Z
-DTSTART;TZID=America/New_York:20261026T190000
-DURATION:PT2H
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10262026-424
-DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_10262026-424\n\nMinutes: Oct 26\, 2026 Selectmen's
-  Meeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_10262
- 026-424\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b399394ed840bed853b5@granite-docket
 DTSTAMP:20261116T101913Z
 DTSTART;TZID=America/New_York:20261027T170000
@@ -415,15 +401,17 @@ DESCRIPTION:Other: SRLD 2027 Approved Budget\nhttps://www.montvernonnh.us/1
 END:VEVENT
 BEGIN:VEVENT
 UID:f4e5a9cb28b642194709@granite-docket
-DTSTAMP:20261218T115252Z
+DTSTAMP:20261226T115648Z
 DTSTART;TZID=America/New_York:20261214T190000
 DURATION:PT2H
 SUMMARY:Mont Vernon Select board / council
 LOCATION:Mont Vernon\, NH
 URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12142026-445
 DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_12142026-445\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ Center/ViewFile/Agenda/_12142026-445\n\nMinutes: Dec 14\, 2026 Selectmen's
+  Meeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_12142
+ 026-445\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9bd6bbf764a540415204@granite-docket
@@ -437,5 +425,30 @@ DESCRIPTION:Agenda: Library Trustees Monthly Meeting\nhttps://www.montverno
  nnh.us/AgendaCenter/ViewFile/Agenda/_12152026-446\n\nFrom the town's poste
  d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8986930a0f605b07a9aa@granite-docket
+DTSTAMP:20261226T115638Z
+DTSTART;TZID=America/New_York:20261221T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Mont Vernon Select board / council
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_12212026-448
+DESCRIPTION:Agenda: Selectmen's Meeting - Public Hearing\nhttps://www.montv
+ ernonnh.us/AgendaCenter/ViewFile/Agenda/_12212026-448\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c604d6d587d8c2298842@granite-docket
+DTSTAMP:20261226T115701Z
+DTSTART;TZID=America/New_York:20270114T170000
+DURATION:PT2H
+SUMMARY:Mont Vernon SRLD Meeting Agenda
+LOCATION:Mont Vernon\, NH
+URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_01142027-449
+DESCRIPTION:Agenda: SRLD Meeting Agenda\nhttps://www.montvernonnh.us/Agenda
+ Center/ViewFile/Agenda/_01142027-449\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

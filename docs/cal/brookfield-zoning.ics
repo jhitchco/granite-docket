@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:60544ddfacba46a2c10b@granite-docket
-DTSTAMP:20261103T124721Z
-DTSTART;TZID=America/New_York:20261026T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Brookfield Zoning / ZBA
-LOCATION:Brookfield\, NH
-URL:https://www.brookfieldnh.gov/DocumentCenter/View/1800/2026-10-26_-Notic
- e-of-ZBA-Public-Hearingpdf-
-DESCRIPTION:Notice: ZBA Public Meeting Notice Details\nhttps://www.brookfie
- ldnh.gov/DocumentCenter/View/1800/2026-10-26_-Notice-of-ZBA-Public-Hearing
- pdf-\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c4db23033e8bb41617da@granite-docket
 DTSTAMP:20261123T102054Z
 DTSTART;VALUE=DATE:20261105

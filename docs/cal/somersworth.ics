@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:33c923103622893b33fd@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Somersworth Planning board
-LOCATION:Somersworth\, NH
-URL:https://www.somersworth.com/
-DESCRIPTION:Minutes: Planning-Board__2026-10-26__Minutes\nhttps://www.somer
- sworth.com/\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8f53ce55ae5ddaba139a@granite-docket
-DTSTAMP:20261130T214322Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Somersworth Select board / council
-LOCATION:Somersworth\, NH
-URL:https://www.somersworth.com/
-DESCRIPTION:Minutes: City-Council__2026-10-26__Minutes\nhttps://www.somersw
- orth.com/\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5089bc36621e0f8461b7@granite-docket
 DTSTAMP:20261130T214322Z
 DTSTART;VALUE=DATE:20261109

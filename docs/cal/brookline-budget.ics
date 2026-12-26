@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d35e273fd540a1148b19@granite-docket
-DTSTAMP:20261103T135839Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Brookline Budget / CIP
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
- Capital Improvement Committee/Capital Improvment Plans/CIP_2027_2032_draft
- _20261026.pdf?t=202610261641570
-DESCRIPTION:Other: 2027-2032 Capital Improvements Plan Draft\nhttps://www.b
- rooklinenh.gov/Documents/Government/Boards and Committees/Capital Improvem
- ent Committee/Capital Improvment Plans/CIP_2027_2032_draft_20261026.pdf?t=
- 202610261641570\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f1556615123daf3ff741@granite-docket
 DTSTAMP:20261109T084355Z
 DTSTART;TZID=America/New_York:20261202T180000

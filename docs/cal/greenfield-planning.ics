@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:58e05a7b252d5f4982c7@granite-docket
-DTSTAMP:20261116T105728Z
-DTSTART;TZID=America/New_York:20261026T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Greenfield Planning board
-LOCATION:Greenfield\, NH
-URL:https://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10262026-18
- 2
-DESCRIPTION:Agenda: Planning Board Agenda Oct 26\, 2026 Planning Board Meet
- ing Agenda\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Agenda/_10
- 262026-182\n\nMinutes: Planning Board Minutes Oct 26\, 2026 Planning Board
-  Meeting Agenda\nhttps://www.greenfield-nh.gov/AgendaCenter/ViewFile/Minut
- es/_10262026-182\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3eeaa77a4345a42e895b@granite-docket
 DTSTAMP:20261130T105607Z
 DTSTART;TZID=America/New_York:20261109T190000

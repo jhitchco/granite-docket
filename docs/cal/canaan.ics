@@ -27,51 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:47c427a2e8574c902209@granite-docket
-DTSTAMP:20261123T085529Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Cemetery Trustees Committee Meeting (No Agenda)
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026
- -516
-DESCRIPTION:Agenda: Cemetery Trustees Committee Meeting (No Agenda)\nhttps:
- //www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026-516\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e5dd14c42acf48fcd551@granite-docket
-DTSTAMP:20261103T111356Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Budget / CIP
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/Agenda/_10262026-477
-DESCRIPTION:Agenda: PDF\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/Age
- nda/_10262026-477\n\nAgenda: Packet\nhttps://www.canaannh.gov/AgendaCenter
- /ViewFile/Agenda/_10262026-477?packet=true\n\nMinutes: Oct 26\, 2026 Cemet
- ery Trustees Committee Meeting (No Agenda)\nhttps://www.canaannh.gov/Agend
- aCenter/ViewFile/Minutes/_10262026-477\n\nFrom the town's posted records v
- ia Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f4accb524f1b380f74c5@granite-docket
-DTSTAMP:20261123T085549Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Canaan Packet
-LOCATION:Canaan\, NH
-URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10262026
- -516?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/
- ArchivedAgenda/_10262026-516?packet=true\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e93e97fe10fca4ab6da7@granite-docket
 DTSTAMP:20261103T111333Z
 DTSTART;TZID=America/New_York:20261028T180000

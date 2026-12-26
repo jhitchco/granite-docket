@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5c2971290d2e92f3d7da@granite-docket
-DTSTAMP:20261103T100810Z
-DTSTART;TZID=America/New_York:20261026T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Meredith Select board / council
-LOCATION:Meredith\, NH
-URL:https://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-1431
-DESCRIPTION:Agenda: Select Board Agenda Oct 26\, 2026 Selectboard Agenda & 
- Packet\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-
- 1431\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e3ce5d883ef72ff50f74@granite-docket
 DTSTAMP:20261109T083856Z
 DTSTART;TZID=America/New_York:20261109T163000
@@ -160,7 +146,7 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 21\, 2026 Dec 21\, 2026 Select
 END:VEVENT
 BEGIN:VEVENT
 UID:c083d509f46e45c3d4a1@granite-docket
-DTSTAMP:20261221T083933Z
+DTSTAMP:20261226T115604Z
 DTSTART;TZID=America/New_York:20261228T163000
 DURATION:PT2H
 SUMMARY:Meredith Select board / council
@@ -170,7 +156,9 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 28\, 2026 Dec 28\, 2026 Select
  Board Meeting\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/_12
  282026-1453\n\nAgenda: Select Board Agenda Dec 28\, 2026 Select Board Budg
  et Presentations\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Agenda/
- _12282026-1473\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ _12282026-1473\n\nAgenda: Select Board Agenda Dec 28\, 2026 Select Board A
+ genda - Dec 28\, 2026\nhttps://www.meredithnh.gov/AgendaCenter/ViewFile/Ag
+ enda/_12282026-1476\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

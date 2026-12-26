@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d9cda598e239bbb27f1@granite-docket
-DTSTAMP:20261116T071014Z
-DTSTART;VALUE=DATE:20261026
-DTEND;VALUE=DATE:20261027
-TRANSP:TRANSPARENT
-SUMMARY:Portsmouth Conservation commission
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Conservation Commission/Nov
- ember/182+Birch+Street+WS.pdf
-DESCRIPTION:Agenda: 182 Birch Street - Work Session\nhttps://files.portsmou
- thnh.gov/agendas/2026/Conservation Commission/November/182+Birch+Street+WS
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a0d86c9e89758e0bd12d@granite-docket
 DTSTAMP:20261103T092655Z
 DTSTART;TZID=America/New_York:20261103T093800

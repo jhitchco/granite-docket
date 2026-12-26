@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9d9b116bdabf7505daa3@granite-docket
-DTSTAMP:20261103T143911Z
-DTSTART;TZID=America/New_York:20261026T160000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10262026-1827
-DESCRIPTION:Agenda: Transfer Station Study Committee Agenda\nhttps://salemn
- h.gov/AgendaCenter/ViewFile/Agenda/_10262026-1827\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:02d7f15d817fba6173ec@granite-docket
 DTSTAMP:20261103T094348Z
 DTSTART;VALUE=DATE:20261027

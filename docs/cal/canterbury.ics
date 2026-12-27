@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:94071f79aa63ff0acc88@granite-docket
-DTSTAMP:20261103T114700Z
-DTSTART;TZID=America/New_York:20261027T190000
-DURATION:PT2H
-SUMMARY:Canterbury Planning board
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/10/2026-10-27-Plan
- ning-Board-Agenda.pdf
-DESCRIPTION:Agenda: 2026-10-27-Planning-Board-Agenda.pdf\nhttps://www.cante
- rburynh.gov/wp-content/uploads/2026/10/2026-10-27-Planning-Board-Agenda.pd
- f\n\nMinutes: 2026-11-PB-M258-L31-32-Egan-Sullivan-Waiver-Request.pdf\nhtt
- ps://www.canterburynh.gov/wp-content/uploads/2026/10/2026-11-PB-M258-L31-3
- 2-Egan-Sullivan-Waiver-Request.pdf\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e509ef031728c53a852e@granite-docket
-DTSTAMP:20261109T101754Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Canterbury Select board / council
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/11/Canterbury-Mobi
- le-Infrastructure-RFI-DRAFT-v1.0.pdf
-DESCRIPTION:Minutes: Canterbury-Mobile-Infrastructure-RFI-DRAFT-v1.0.pdf\nh
- ttps://www.canterburynh.gov/wp-content/uploads/2026/11/Canterbury-Mobile-I
- nfrastructure-RFI-DRAFT-v1.0.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0727c8175e7e5a556c4d@granite-docket
 DTSTAMP:20261221T103406Z
 DTSTART;TZID=America/New_York:20261028T190000

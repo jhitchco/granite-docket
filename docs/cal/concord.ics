@@ -27,45 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:84f7d38b821974a546ce@granite-docket
-DTSTAMP:20261221T195316Z
-DTSTART;TZID=America/New_York:20261027T170000
-DURATION:PT2H
-SUMMARY:Concord Economic development
-LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/Archive.aspx?ADID=9706
-DESCRIPTION:Agenda: Economic Development Advisory Committee Agendas October
-  27\, 2026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9706\n\nMinutes: E
- conomic Development Advisory Committee Minutes October 27\, 2026\nhttps://
- www.concordnh.gov/Archive.aspx?ADID=9736\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9d0151ddd8cd0a644889@granite-docket
-DTSTAMP:20261103T092938Z
-DTSTART;TZID=America/New_York:20261027T170000
-DURATION:PT2H
-SUMMARY:Concord Zoning / ZBA
-LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/Archive.aspx?AMID=216&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://www.concordnh.gov/Archive.a
- spx?AMID=216&Type=Recent\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f1d885204a5741689735@granite-docket
-DTSTAMP:20261130T080726Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://concordnh.gov/Archive.aspx?AMID=217&Type=Recent
-DESCRIPTION:Minutes: Most Recent Minutes\nhttps://concordnh.gov/Archive.asp
- x?AMID=217&Type=Recent\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3067c5cb75b3425d079c@granite-docket
 DTSTAMP:20261221T194516Z
 DTSTART;VALUE=DATE:20261028

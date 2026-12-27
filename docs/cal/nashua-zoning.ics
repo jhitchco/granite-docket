@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8ebaa746502d30144a33@granite-docket
-DTSTAMP:20261130T085236Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Zoning / ZBA
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14893,plainText=false)
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 2026-10-27 20261027 Z
- BA Agenda - AMENDED2\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetM
- eetingFileStream(fileId=14893\,plainText=false)\n\nNotice: Zoning Board of
-  Adjustment Notice 2026-10-27 Affidavit\nhttps://nashuanh.api.civicclerk.c
- om/v1/Meetings/GetMeetingFileStream(fileId=14777\,plainText=false)\n\nMinu
- tes: Zoning Board of Adjustment Minutes 2026-10-27 minutes\nhttps://nashua
- nh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15022\,plain
- Text=false)\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:1d75a71a04e804c17617@granite-docket
 DTSTAMP:20261130T084226Z
 DTSTART;TZID=America/New_York:20261110T183000

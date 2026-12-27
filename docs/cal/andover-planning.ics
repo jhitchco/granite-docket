@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2234b5cf5d1e04a77891@granite-docket
-DTSTAMP:20261103T113858Z
-DTSTART;TZID=America/New_York:20261027T180000
-DURATION:PT2H
-SUMMARY:Andover Planning board
-LOCATION:Andover\, NH
-URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-427
-DESCRIPTION:Agenda: Planning Board Agenda Oct 27\, 2026 Planning Board Meet
- ing Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_10272
- 026-427\n\nMinutes: Planning Board Minutes Oct 27\, 2026 Planning Board Me
- eting Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Minutes/_10
- 272026-427\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6c5d7971bd4bff63e5ef@granite-docket
 DTSTAMP:20261130T043915Z
 DTSTART;TZID=America/New_York:20261110T180000

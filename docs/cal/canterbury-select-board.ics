@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e509ef031728c53a852e@granite-docket
-DTSTAMP:20261109T101754Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Canterbury Select board / council
-LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/11/Canterbury-Mobi
- le-Infrastructure-RFI-DRAFT-v1.0.pdf
-DESCRIPTION:Minutes: Canterbury-Mobile-Infrastructure-RFI-DRAFT-v1.0.pdf\nh
- ttps://www.canterburynh.gov/wp-content/uploads/2026/11/Canterbury-Mobile-I
- nfrastructure-RFI-DRAFT-v1.0.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:589a73fbff08424c1966@granite-docket
 DTSTAMP:20261123T091419Z
 DTSTART;TZID=America/New_York:20261102T170000

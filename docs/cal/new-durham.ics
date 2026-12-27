@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:12294f10475cf1dca5d0@granite-docket
-DTSTAMP:20261103T112750Z
-DTSTART;TZID=America/New_York:20261027T190000
-DURATION:PT2H
-SUMMARY:New Durham Conservation commission
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/727/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/727/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/727/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:5ab41a9738747e9b669c@granite-docket
-DTSTAMP:20261103T112752Z
-DTSTART;TZID=America/New_York:20261027T170000
-DURATION:PT2H
-SUMMARY:New Durham Select board / council
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/726/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/726/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/726/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7ca92587a8a504ae233b@granite-docket
 DTSTAMP:20261103T112752Z
 DTSTART;TZID=America/New_York:20261028T183000

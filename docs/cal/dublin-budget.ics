@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:eced12c2c7dfd223c97e@granite-docket
-DTSTAMP:20261103T121713Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Dublin Budget / CIP
-LOCATION:Dublin\, NH
-URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_10272026-245
-DESCRIPTION:Agenda: Budget Committee Agenda Oct 27\, 2026 Budget Committee 
- Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_1027202
- 6-245\n\nMinutes: Budget Committee Minutes Oct 27\, 2026 Budget Committee 
- Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_102720
- 26-245\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a08890d5ae0361b09f9d@granite-docket
 DTSTAMP:20261116T110838Z
 DTSTART;TZID=America/New_York:20261110T183000

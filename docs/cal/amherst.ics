@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ef8ad69d445ccc8f6fb4@granite-docket
-DTSTAMP:20261103T094052Z
-DTSTART;TZID=America/New_York:20261027T180000
-DURATION:PT2H
-SUMMARY:Amherst Select board / council
-LOCATION:Amherst\, NH
-URL:https://www.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-477
-DESCRIPTION:Agenda: Recreation Commission Regular Meeting Agenda\nhttps://w
- ww.amherstnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-477\n\nAgenda: Tru
- stees of the Trust Fund Meeting\nhttps://www.amherstnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10272026-463\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:385daddcf623cc154f01@granite-docket
 DTSTAMP:20261116T071105Z
 DTSTART;TZID=America/New_York:20261028T183000

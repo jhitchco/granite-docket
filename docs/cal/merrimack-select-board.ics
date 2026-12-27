@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:88562fcbf2d6686260a4@granite-docket
-DTSTAMP:20261103T092354Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10272026-386
-DESCRIPTION:Agenda: Fields Farm Subcommittee Regular Meeting Agenda\nhttps:
- //www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10272026-386\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:60136d2640a0bedc643e@granite-docket
 DTSTAMP:20261103T092244Z
 DTSTART;TZID=America/New_York:20261029T183000

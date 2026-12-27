@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d7394aba8275254a6e44@granite-docket
-DTSTAMP:20261109T094857Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Boscawen Zoning / ZBA
-LOCATION:Boscawen\, NH
-URL:https://boscawennh.gov/AgendaCenter/ViewFile/Agenda/_10272026-350
-DESCRIPTION:Agenda: Zoning Board of Adjustment (PDF)\nhttps://boscawennh.go
- v/AgendaCenter/ViewFile/Agenda/_10272026-350\n\nMinutes: Oct 27\, 2026 Zon
- ing Board of Adjustment (PDF)\nhttps://boscawennh.gov/AgendaCenter/ViewFil
- e/Minutes/_10272026-350\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9bfddad223451a65352e@granite-docket
 DTSTAMP:20261103T114451Z
 DTSTART;VALUE=DATE:20261103

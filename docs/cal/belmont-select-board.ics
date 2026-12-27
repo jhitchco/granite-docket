@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a380d83d5c97f6caca7d@granite-docket
-DTSTAMP:20261123T083233Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Belmont Select board / council
-LOCATION:Belmont\, NH
-URL:https://belmontnh.gov/wp-content/uploads/sites/38/2026/10/BOSMinutes-26
- 1027-BudgetWorkshop.pdf
-DESCRIPTION:Minutes: Selectmen’s Minutes 10/27/2026 Budget Workshop Docum
- ent posted: November 19\, 2026 Download the minut\nhttps://belmontnh.gov/w
- p-content/uploads/sites/38/2026/10/BOSMinutes-261027-BudgetWorkshop.pdf\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c928ff1f336b9eee44a3@granite-docket
 DTSTAMP:20261123T083232Z
 DTSTART;TZID=America/New_York:20261104T100000

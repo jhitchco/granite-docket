@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:02d7f15d817fba6173ec@granite-docket
-DTSTAMP:20261103T094348Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-1819?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/A
- genda/_10272026-1819?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3c8fc34a749a1e3b6e25@granite-docket
 DTSTAMP:20261123T075358Z
 DTSTART;TZID=America/New_York:20261029T180000

@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:12fce3be8c87ed399dc0@granite-docket
-DTSTAMP:20261207T070148Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Brentwood Select board / council
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14894
-DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
- ype=minuteDoc&docid=14894\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:23d7082cf2ed2d1ee27b@granite-docket
 DTSTAMP:20261103T105342Z
 DTSTART;TZID=America/New_York:20261028T173000
@@ -442,6 +429,19 @@ DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
  e=agendaDoc&docid=14939\n\nMinutes: Minutes\nhttps://www.brentwoodnh.gov/d
  ocview.aspx?doctype=minuteDoc&docid=14939\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:42776f733b22e95c47ef@granite-docket
+DTSTAMP:20261227T115334Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:Brentwood Zoning / ZBA
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14918
+DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
+ ype=minuteDoc&docid=14918\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:6bc9be2a6d86db845398@granite-docket

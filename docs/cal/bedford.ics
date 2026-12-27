@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:672d08bd8f25f3edfcd5@granite-docket
-DTSTAMP:20261103T092343Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Select board / council
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10272026-3024
-DESCRIPTION:Minutes: Oct 27\, 2026 Highway Safety Committee Meeting\nhttps:
- //bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10272026-3024\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
-UID:7f41de452b1b251d67ce@granite-docket
-DTSTAMP:20261103T092343Z
-DTSTART;TZID=America/New_York:20261027T081500
-DURATION:PT2H
-SUMMARY:Bedford Highway Safety Committee Meeting
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-3024
-DESCRIPTION:Agenda: Highway Safety Committee Meeting\nhttps://bedfordnh.gov
- /AgendaCenter/ViewFile/Agenda/_10272026-3024\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8ee035a6c462f671e135@granite-docket
-DTSTAMP:20261123T070432Z
-DTSTART;TZID=America/New_York:20261027T190000
-DURATION:PT2H
-SUMMARY:Bedford Conservation commission
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-3019
-DESCRIPTION:Agenda: October 27\, 2026 Conservation Commission - WORKSHOP\nh
- ttps://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-3019\n\nMinute
- s: Oct 27\, 2026 October 27\, 2026 Conservation Commission - WORKSHOP\nhtt
- ps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_10272026-3019\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
 UID:1c511861b547de01c69b@granite-docket
 DTSTAMP:20261109T070617Z
 DTSTART;TZID=America/New_York:20261028T163000

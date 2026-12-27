@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:155147673bd55d9e0eae@granite-docket
-DTSTAMP:20261103T124346Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Eaton The Eaton Property Revaluation is now complet
- e. A listing of new prope
-LOCATION:Eaton\, NH
-URL:https://www.eatonnh.gov/wp-content/uploads/2026/10/Value-List-102726.pd
- f
-DESCRIPTION:Notice: The Eaton Property Revaluation is now complete. A listi
- ng of new property values is available for vi\nhttps://www.eatonnh.gov/wp-
- content/uploads/2026/10/Value-List-102726.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:88095928e7a7df6853db@granite-docket
 DTSTAMP:20261207T093753Z
 DTSTART;TZID=America/New_York:20261028T160000

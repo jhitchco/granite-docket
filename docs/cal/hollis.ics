@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b0e7c5a0c95ba5613b7@granite-docket
-DTSTAMP:20261103T101150Z
-DTSTART;TZID=America/New_York:20261027T150000
-DURATION:PT2H
-SUMMARY:Public hearing: Hollis Budget / CIP
-LOCATION:Hollis\, NH
-URL:https://hollisnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-375
-DESCRIPTION:Agenda: PDF\nhttps://hollisnh.gov/AgendaCenter/ViewFile/Agenda/
- _10272026-375\n\nAgenda: Packet\nhttps://hollisnh.gov/AgendaCenter/ViewFil
- e/Agenda/_10272026-375?packet=true\n\nNotice: Supervisors of the Checklist
-  Session - 2:00pm-3:00pm Tuesday October 27\, 2026\nhttps://hollisnh.gov/D
- ocumentCenter/View/6032/Public-Notice-10-27-2026-PDF\n\nMinutes: Oct 27\, 
- 2026 Supervisors of the Checklist Meeting Minutes (PDF)\nhttps://hollisnh.
- gov/AgendaCenter/ViewFile/Minutes/_10272026-375\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4b9aa707d0ca2d831965@granite-docket
 DTSTAMP:20261123T082616Z
 DTSTART;VALUE=DATE:20261103

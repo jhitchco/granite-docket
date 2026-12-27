@@ -26,26 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:da4f244437c284f6a3f9@granite-docket
-DTSTAMP:20261109T103543Z
-DTSTART;TZID=America/New_York:20261027T190000
-DURATION:PT2H
-SUMMARY:Newfields Select board / council
-LOCATION:Newfields\, NH
-URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-210
-DESCRIPTION:Agenda: Select Board Agenda Oct 27\, 2026 Select Board Meeting 
- Agenda 10-27-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/
- _10272026-210\n\nAgenda: Select Board Meeting Agenda 10-27-26\nhttps://www
- .newfieldsnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026-255\n\nAge
- nda: Select Board Meeting Agenda 10-27-26\nhttps://www.newfieldsnh.gov/Age
- ndaCenter/ViewFile/ArchivedAgenda/_10272026-252\n\nAgenda: Select Board Me
- eting Agenda 10-27-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10272026-250\n\nMinutes: Select Board Minutes Oct 27\, 2026
-  Select Board Meeting Agenda 10-27-26\nhttps://www.newfieldsnh.gov/AgendaC
- enter/ViewFile/Minutes/_10272026-210\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:32eac766a8c256baa6f1@granite-docket
 DTSTAMP:20261221T093425Z
 DTSTART;VALUE=DATE:20261109
@@ -157,7 +137,7 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 8\, 2026 Select Board Meeting A
 END:VEVENT
 BEGIN:VEVENT
 UID:bdda5dbd1cd60898253a@granite-docket
-DTSTAMP:20261221T095357Z
+DTSTAMP:20261227T115747Z
 DTSTART;TZID=America/New_York:20261215T190000
 DURATION:PT2H
 SUMMARY:Newfields Select board / council
@@ -165,9 +145,12 @@ LOCATION:Newfields\, NH
 URL:https://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-234
 DESCRIPTION:Agenda: Select Board Agenda Dec 15\, 2026 Select Board Meeting 
  Agenda 12-15-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile/Agenda/
- _12152026-234\n\nOther: Public Safety Building - Select Board Presentation
-  12-15-2026\nhttps://www.newfieldsnh.gov/DocumentCenter/View/2991/Public-S
- afety-Building---Select-Board-Presentation-12-15-2026\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
+ _12152026-234\n\nMinutes: Select Board Minutes Dec 15\, 2026 Select Board 
+ Meeting Agenda 12-15-26\nhttps://www.newfieldsnh.gov/AgendaCenter/ViewFile
+ /Minutes/_12152026-234\n\nOther: Public Safety Building - Select Board Pre
+ sentation 12-15-2026\nhttps://www.newfieldsnh.gov/DocumentCenter/View/2991
+ /Public-Safety-Building---Select-Board-Presentation-12-15-2026\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
 END:VEVENT
 END:VCALENDAR

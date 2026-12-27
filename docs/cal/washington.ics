@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4ab5360bdb4a81ccf496@granite-docket
-DTSTAMP:20261103T122223Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Washington Planning board
-LOCATION:Washington\, NH
-URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-24
- 1
-DESCRIPTION:Agenda: Planning Board Agenda Oct 27\, 2026 Planning Board Work
- ing Meeting\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Agenda/_1
- 0272026-241\n\nAgenda: Packet\nhttps://www.washington.nh.gov/AgendaCenter/
- ViewFile/Agenda/_10272026-241?packet=true\n\nMinutes: Planning Board Minut
- es Oct 27\, 2026 Planning Board Working Meeting\nhttps://www.washington.nh
- .gov/AgendaCenter/ViewFile/Minutes/_10272026-241\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e6562b75cba555310e01@granite-docket
 DTSTAMP:20261207T092930Z
 DTSTART;VALUE=DATE:20261029

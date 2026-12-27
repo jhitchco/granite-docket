@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ec9e1c156e2c2da70a99@granite-docket
-DTSTAMP:20261109T073543Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Hampton Budget / CIP
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-2093
-DESCRIPTION:Agenda: HCC October 27\, 2026 Meeting Agenda\nhttps://hamptonnh
- .gov/AgendaCenter/ViewFile/Agenda/_10272026-2093\n\nMinutes: Oct 27\, 2026
-  HCC October 27\, 2026 Meeting Agenda\nhttps://hamptonnh.gov/AgendaCenter/
- ViewFile/Minutes/_10272026-2093\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b493c236fa6745216120@granite-docket
 DTSTAMP:20261123T074118Z
 DTSTART;VALUE=DATE:20261111

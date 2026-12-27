@@ -27,64 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d9b01f1766653608713@granite-docket
-DTSTAMP:20261207T073714Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Minutes/_10272026-665
-DESCRIPTION:Minutes: Oct 27\, 2026 Trustees of the Trust Funds\nhttps://www
- .exeternh.gov/AgendaCenter/ViewFile/Minutes/_10272026-665\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:7b1b63d78d94f4c4040d@granite-docket
-DTSTAMP:20261103T092231Z
-DTSTART;TZID=America/New_York:20261027T090000
-DURATION:PT2H
-SUMMARY:Exeter Agenda
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/trustees_o
- f_trust_funds/meeting/64431/trustees_of_the_trust_funds_agenda_10-27-26.pd
- f
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/trustees_of_trust_funds/meeting/64431/trustees_of_the_trust_
- funds_agenda_10-27-26.pdf\n\nAgenda: Agenda\nhttps://www.exeternh.gov/site
- s/default/files/fileattachments/supervisors_of_the_checklist/meeting/64439
- /supervisors_of_the_checklist_notice_of_session_10.27.2026.pdf\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
-END:VEVENT
-BEGIN:VEVENT
-UID:7ec038c9d4a8554f4144@granite-docket
-DTSTAMP:20261207T073734Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Exeter Packet
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10272026-590?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
- Agenda/_10272026-590?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.g
- ov/AgendaCenter/ViewFile/Agenda/_10272026-665?packet=true\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9f59329ff41198e472ba@granite-docket
-DTSTAMP:20261207T073724Z
-DTSTART;TZID=America/New_York:20261027T183000
-DURATION:PT2H
-SUMMARY:Exeter PDF
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10272026-590
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10272026-590\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10272026-665\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2a49c025b145b5ec6fb6@granite-docket
 DTSTAMP:20261207T071253Z
 DTSTART;TZID=America/New_York:20261028T083000
@@ -1830,29 +1772,33 @@ DESCRIPTION:Other: Winter Session 1 January 6\, 2027 - February 10\, 2027 2
 END:VEVENT
 BEGIN:VEVENT
 UID:a14341382f7e91222b86@granite-docket
-DTSTAMP:20261214T071857Z
+DTSTAMP:20261227T115808Z
 DTSTART;TZID=America/New_York:20270107T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Exeter Planning board
 LOCATION:Exeter\, NH
 URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_01072027-701
 DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_01072027-701\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
+ nda/_01072027-701\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
+ ewFile/Agenda/_01072027-714\n\nAgenda: Packet\nhttps://www.exeternh.gov/Ag
+ endaCenter/ViewFile/Agenda/_01072027-714?packet=true\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:f3e456aec1890a21d417@granite-docket
-DTSTAMP:20261214T071907Z
+DTSTAMP:20261227T115838Z
 DTSTART;TZID=America/New_York:20270107T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Exeter Zoning / ZBA
 LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_01072027-701?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
- Agenda/_01072027-701?packet=true\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_01072027-715
+DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
+ nda/_01072027-715\n\nAgenda: Packet\nhttps://www.exeternh.gov/AgendaCenter
+ /ViewFile/Agenda/_01072027-701?packet=true\n\nAgenda: Packet\nhttps://www.
+ exeternh.gov/AgendaCenter/ViewFile/Agenda/_01072027-715?packet=true\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

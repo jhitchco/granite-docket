@@ -27,48 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:336c239f2b008b3b2f1e@granite-docket
-DTSTAMP:20261116T072434Z
-DTSTART;TZID=America/New_York:20261027T193000
-DURATION:PT2H
-SUMMARY:Litchfield Select board / council
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-975
-DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
- /AgendaCenter/ViewFile/Agenda/_10272026-975\n\nMinutes: Oct 27\, 2026 Recr
- eation Commission Meeting\nhttps://litchfieldnh.gov/AgendaCenter/ViewFile/
- Minutes/_10272026-975\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3af9ee15e36b96ba053f@granite-docket
-DTSTAMP:20261123T073748Z
-DTSTART;TZID=America/New_York:20261027T193000
-DURATION:PT2H
-SUMMARY:Litchfield Recreation Commission Meeting
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10272026
- -743
-DESCRIPTION:Agenda: Recreation Commission Meeting\nhttps://litchfieldnh.gov
- /AgendaCenter/ViewFile/ArchivedAgenda/_10272026-743\n\nFrom the town's pos
- ted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ebb05e9a9b74994352a6@granite-docket
-DTSTAMP:20261123T073758Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Litchfield Oct 27\, 2026 Recreation Commission Meeting
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1027202
- 6-743
-DESCRIPTION:Minutes: Oct 27\, 2026 Recreation Commission Meeting\nhttps://l
- itchfieldnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10272026-743\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e2185181a1982d63df41@granite-docket
 DTSTAMP:20261103T095534Z
 DTSTART;TZID=America/New_York:20261028T183000

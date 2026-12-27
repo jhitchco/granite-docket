@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:c0c899a964d46d6739ec@granite-docket
-DTSTAMP:20261130T070425Z
-DTSTART;TZID=America/New_York:20261027T083000
-DURATION:PT2H
-SUMMARY:Durham Select board / council
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10272026-428
-DESCRIPTION:Agenda: Trustees of the Trust Fund Meeting\nhttps://www.durhamn
- h.gov/AgendaCenter/ViewFile/Agenda/_10272026-428\n\nMinutes: Oct 27\, 2026
-  Trustees of the Trust Fund Meeting\nhttps://www.durhamnh.gov/AgendaCenter
- /ViewFile/Minutes/_10272026-428\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f23bc4fa4573c6d36aaf@granite-docket
-DTSTAMP:20261116T075713Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Durham Conservation commission
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20734/1-Riverview-Court-Le
- tter-Dated-October-27-2026-to-Conservation-Commission-from-Attorney-Manzel
- li
-DESCRIPTION:Other: 1 Riverview Court Letter Dated October 27\, 2026\, to Co
- nservation Commission from Attorney Manzelli\nhttps://www.durhamnh.gov/Doc
- umentCenter/View/20734/1-Riverview-Court-Letter-Dated-October-27-2026-to-C
- onservation-Commission-from-Attorney-Manzelli\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:62e24a08e0b090289f63@granite-docket
 DTSTAMP:20261214T094903Z
 DTSTART;TZID=America/New_York:20261028T190000

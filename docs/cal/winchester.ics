@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b34b44869a151c5149c2@granite-docket
-DTSTAMP:20261103T105839Z
-DTSTART;TZID=America/New_York:20261027T180000
-DURATION:PT2H
-SUMMARY:Winchester Cemetery Agenda Oct 27\, 2026 CEM 102726 AGENDA
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-25
- 1
-DESCRIPTION:Agenda: Cemetery Agenda Oct 27\, 2026 CEM 102726 AGENDA\nhttps:
- //www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10272026-251\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:b55ef78ee013ca152724@granite-docket
 DTSTAMP:20261109T092342Z
 DTSTART;VALUE=DATE:20261028

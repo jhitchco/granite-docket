@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9d0151ddd8cd0a644889@granite-docket
-DTSTAMP:20261103T092938Z
-DTSTART;TZID=America/New_York:20261027T170000
-DURATION:PT2H
-SUMMARY:Concord Zoning / ZBA
-LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/Archive.aspx?AMID=216&Type=Recent
-DESCRIPTION:Agenda: Most Recent Agenda\nhttps://www.concordnh.gov/Archive.a
- spx?AMID=216&Type=Recent\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:29a2fd71c2646451c32c@granite-docket
 DTSTAMP:20261221T194626Z
 DTSTART;VALUE=DATE:20261103

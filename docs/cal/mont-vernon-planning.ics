@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b399394ed840bed853b5@granite-docket
-DTSTAMP:20261116T101913Z
-DTSTART;TZID=America/New_York:20261027T170000
-DURATION:PT2H
-SUMMARY:Mont Vernon Planning board
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_10272026-432
-DESCRIPTION:Agenda: Planning Board Meeting (Poisson Conditional Use Permit 
- Brook and Herlihy Rd.)\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/
- Agenda/_10272026-432\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b1c545772053e8c70f20@granite-docket
 DTSTAMP:20261116T101903Z
 DTSTART;TZID=America/New_York:20261110T170000

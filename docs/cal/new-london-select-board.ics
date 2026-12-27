@@ -26,23 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b9ca584ce070e6b889d2@granite-docket
-DTSTAMP:20261116T092734Z
-DTSTART;VALUE=DATE:20261027
-DTEND;VALUE=DATE:20261028
-TRANSP:TRANSPARENT
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/New_London_Compensation_History_Grade__Step_20162023.p
- df
-DESCRIPTION:Other: New London Compensation History Grade and Step 2016- 202
- 3\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/New_London_Compensation_History_Grade__Step_20162023.p
- df\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2d4f597cc4c4f216e436@granite-docket
 DTSTAMP:20261130T091935Z
 DTSTART;TZID=America/New_York:20261029T173000

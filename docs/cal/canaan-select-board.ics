@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:85550a6be1d612154a4b@granite-docket
+DTSTAMP:20261228T090638Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:Canaan Select board / council
+LOCATION:Canaan\, NH
+URL:https://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_1116202
+ 6-536
+DESCRIPTION:Minutes: Nov 16\, 2026 Cemetery Trustee Committee Regular Meeti
+ ng Agenda\nhttps://www.canaannh.gov/AgendaCenter/ViewFile/ArchivedMinutes/
+ _11162026-536\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b3bc8c3097a69082d0f4@granite-docket
 DTSTAMP:20261207T084206Z
 DTSTART;TZID=America/New_York:20261117T163000

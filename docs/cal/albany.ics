@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d35b8cdf57acf2c109a@granite-docket
-DTSTAMP:20261123T100131Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Albany Select board / council
-LOCATION:Albany\, NH
-URL:https://albanynh.org/wp-content/2026/11/SKM_C3320i26111209350.pdf
-DESCRIPTION:Minutes: October 28\, 2026 · SELECTMAN’S MINUTES 2026 Januar
- y 5\, 2026 Budget Work Session January 14\, 2026 Jan\nhttps://albanynh.org
- /wp-content/2026/11/SKM_C3320i26111209350.pdf\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:05a22d036138a3769505@granite-docket
 DTSTAMP:20261103T124017Z
 DTSTART;TZID=America/New_York:20261109T180000

@@ -27,30 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:af2ba78e046b60125630@granite-docket
-DTSTAMP:20261207T111527Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Moultonborough Planning board
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-110
- 2
-DESCRIPTION:Agenda: Planning Board Agenda October 28\, 2026\nhttps://moulto
- nboroughnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-1102\n\nAgenda: Plan
- ning Board Agenda October 28\, 2026\nhttps://moultonboroughnh.gov/AgendaCe
- nter/ViewFile/ArchivedAgenda/_10282026-874\n\nNotice: Planning Board Decis
- ions 10-28-2026 (PDF)\nhttps://moultonboroughnh.gov/Archive.aspx?ADID=1349
- \n\nMinutes: Oct 28\, 2026 Planning Board Agenda October 28\, 2026\nhttps:
- //moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_10282026-1102\n\nMin
- utes: Oct 28\, 2026 Planning Board Agenda October 28\, 2026\nhttps://moult
- onboroughnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10282026-915\n\nMin
- utes: Oct 28\, 2026 Planning Board Agenda October 28\, 2026\nhttps://moult
- onboroughnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10282026-903\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3a8098e7e2d99913197c@granite-docket
 DTSTAMP:20261207T100154Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -482,7 +458,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3093957e29989fec7b4a@granite-docket
-DTSTAMP:20261223T115911Z
+DTSTAMP:20261228T084606Z
 DTSTART;TZID=America/New_York:20261215T090000
 DURATION:PT2H
 SUMMARY:Moultonborough Budget / CIP
@@ -493,13 +469,13 @@ DESCRIPTION:Agenda: Advisory Budget Committee Meeting 12.15.26\nhttps://mou
  ltonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-1127\n\nAgenda: A
  dvisory Budget Committee Agenda 12.15.26\nhttps://moultonboroughnh.gov/Age
  ndaCenter/ViewFile/Agenda/_12152026-1142\n\nMinutes: Dec 15\, 2026 Advisor
- y Budget Committee Agenda 12.15.26\nhttps://www.moultonboroughnh.gov/Agend
- aCenter/ViewFile/Minutes/_12152026-1142\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
+ y Budget Committee Agenda 12.15.26\nhttps://moultonboroughnh.gov/AgendaCen
+ ter/ViewFile/Minutes/_12152026-1142\n\nFrom the town's posted records via 
+ Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:fb1ec699497173be23ad@granite-docket
-DTSTAMP:20261214T092251Z
+DTSTAMP:20261228T084616Z
 DTSTART;TZID=America/New_York:20261215T170000
 DURATION:PT2H
 SUMMARY:Moultonborough Select board / council
@@ -509,8 +485,10 @@ URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-114
 DESCRIPTION:Agenda: Board of Selectmen Agenda Packet 12.15.26\nhttps://moul
  tonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-1144\n\nAgenda: Ad
  visory Budget Committee Meeting 12.15.26\nhttps://www.moultonboroughnh.gov
- /AgendaCenter/ViewFile/Agenda/_12152026-1127\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ /AgendaCenter/ViewFile/Agenda/_12152026-1127\n\nMinutes: Dec 15\, 2026 Boa
+ rd of Selectmen Agenda Packet 12.15.26\nhttps://moultonboroughnh.gov/Agend
+ aCenter/ViewFile/Minutes/_12152026-1144\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:83a6e4fcdc550217ece8@granite-docket
@@ -528,7 +506,7 @@ DESCRIPTION:Agenda: CANCELED: Zoning Board of Adjustment Agenda 12/16/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:2674cfafbce31f3bb36a@granite-docket
-DTSTAMP:20261223T115901Z
+DTSTAMP:20261228T084556Z
 DTSTART;TZID=America/New_York:20261217T080000
 DURATION:PT2H
 SUMMARY:Moultonborough Budget / CIP
@@ -540,8 +518,8 @@ DESCRIPTION:Agenda: Advisory Budget Committee Meeting Notice 12.17.26\nhttp
  enda: Advisory Budget Committee Meeting Notice 12.17.26\nhttps://moultonbo
  roughnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12172026-934\n\nMinutes:
   Dec 17\, 2026 Advisory Budget Committee Meeting Notice 12.17.26\nhttps://
- www.moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12172026-1145\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+ moultonboroughnh.gov/AgendaCenter/ViewFile/Minutes/_12172026-1145\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 END:VCALENDAR

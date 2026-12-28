@@ -279,6 +279,19 @@ DESCRIPTION:Agenda: Select Board Regular Meeting - CANCELLED\nhttps://www.r
  ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:fc20dd509337cba88003@granite-docket
+DTSTAMP:20261228T082607Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Rye Historic district
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/AgendaCenter/ViewFile/Minutes/_11182026-880
+DESCRIPTION:Minutes: Nov 18\, 2026 Historic District Commission\nhttps://ww
+ w.ryenh.gov/AgendaCenter/ViewFile/Minutes/_11182026-880\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6af3b0df04b28db0808a@granite-docket
 DTSTAMP:20261123T084240Z
 DTSTART;TZID=America/New_York:20261119T170000
@@ -625,6 +638,19 @@ DESCRIPTION:Agenda: Budget Committee Work Session\nhttps://www.ryenh.gov/Ag
   via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:9c704c3131a9d3bebe9e@granite-docket
+DTSTAMP:20261228T094256Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:Rye Town meeting / warrant
+LOCATION:Rye\, NH
+URL:https://www.ryenh.gov/DocumentCenter/View/7762
+DESCRIPTION:Warrant: 2027 Draft Warrant Articles\nhttps://www.ryenh.gov/Doc
+ umentCenter/View/7762\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d09f5502d9b39b0d73eb@granite-docket
 DTSTAMP:20261218T115102Z
 DTSTART;TZID=America/New_York:20261217T130000
@@ -728,18 +754,20 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:bbfef242c900c90d86f5@granite-docket
-DTSTAMP:20261221T093144Z
+DTSTAMP:20261228T091434Z
 DTSTART;TZID=America/New_York:20270111T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Rye Select board / council
 LOCATION:Rye\, NH
-URL:https://www.ryenh.gov/DocumentCenter/View/7759/All-Hazard-Mitigation-Pl
- an-Draft-Notice-of-Public-Hearing-January-11-2027pdf
-DESCRIPTION:Notice: All Hazard Mitigation Plan Draft Notice of Public Heari
- ng January 11 2027.pdf\nhttps://www.ryenh.gov/DocumentCenter/View/7759/All
- -Hazard-Mitigation-Plan-Draft-Notice-of-Public-Hearing-January-11-2027pdf\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
+URL:https://www.ryenh.gov/DocumentCenter/View/7766/Legal-Notice-Public-Hear
+ ing-January-11-2027-Fee-Schedule
+DESCRIPTION:Notice: Legal Notice-Public Hearing January 11\, 2027 Fee Sched
+ ule\nhttps://www.ryenh.gov/DocumentCenter/View/7766/Legal-Notice-Public-He
+ aring-January-11-2027-Fee-Schedule\n\nNotice: All Hazard Mitigation Plan D
+ raft Notice of Public Hearing January 11 2027.pdf\nhttps://www.ryenh.gov/D
+ ocumentCenter/View/7759/All-Hazard-Mitigation-Plan-Draft-Notice-of-Public-
+ Hearing-January-11-2027pdf\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

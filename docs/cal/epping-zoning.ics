@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ebdaed9e025c994a2283@granite-docket
-DTSTAMP:20261103T100406Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Epping Zoning / ZBA
-LOCATION:Epping\, NH
-URL:https://www.eppingnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-97
-DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://www.eppingnh
- .gov/AgendaCenter/ViewFile/Agenda/_10282026-97\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ac3600f18ba4ec15846f@granite-docket
 DTSTAMP:20261109T091115Z
 DTSTART;VALUE=DATE:20261103

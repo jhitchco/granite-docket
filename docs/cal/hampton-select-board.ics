@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:372e50d90d2ea89928cf@granite-docket
-DTSTAMP:20261116T073732Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Hampton Select board / council
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-2104
-DESCRIPTION:Agenda: 2026 October Rec Advisory Council Meeting Agenda\nhttps
- ://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-2104\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:9ba4facf1c0d2987ca2a@granite-docket
 DTSTAMP:20261109T073624Z
 DTSTART;TZID=America/New_York:20261102T190000
@@ -136,17 +123,17 @@ DESCRIPTION:Agenda: HCC December 22\, 2026 Meeting Agenda\nhttps://hamptonn
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fe11e3352b474a9ec7@granite-docket
-DTSTAMP:20261123T075838Z
+DTSTAMP:20261228T085821Z
 DTSTART;TZID=America/New_York:20261228T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Select board / council
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/DocumentCenter/View/13430/Public-Hearing-Noti
- ce-Service-Road-Reclassification-to-Class-V-Highway
-DESCRIPTION:Notice: View Document...\nhttps://www.hamptonnh.gov/DocumentCen
- ter/View/13430/Public-Hearing-Notice-Service-Road-Reclassification-to-Clas
- s-V-Highway\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12282026-2123
+DESCRIPTION:Agenda: Select Board Agenda 12/28/26\nhttps://hamptonnh.gov/Age
+ ndaCenter/ViewFile/Agenda/_12282026-2123\n\nNotice: View Document...\nhttp
+ s://www.hamptonnh.gov/DocumentCenter/View/13430/Public-Hearing-Notice-Serv
+ ice-Road-Reclassification-to-Class-V-Highway\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

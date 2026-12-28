@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3067c5cb75b3425d079c@granite-docket
-DTSTAMP:20261221T194516Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Concord Select board / council
-LOCATION:Concord\, NH
-URL:https://www.concordnh.gov/Archive.aspx?ADID=9777
-DESCRIPTION:Minutes: Ad-Hoc Committee on Impact Fees Minutes October 28\, 2
- 026\nhttps://www.concordnh.gov/Archive.aspx?ADID=9777\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1d4d00c3d0a733cc7a7d@granite-docket
 DTSTAMP:20261221T194416Z
 DTSTART;TZID=America/New_York:20261029T180000

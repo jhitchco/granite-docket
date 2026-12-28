@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d099852e125a2694fb0@granite-docket
-DTSTAMP:20261207T081058Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Alstead 6-3-2026 7-2-2026 8-5-2026 9-2-2026 10-28-2026 Nov - No mee
- ting 12-2-2
-LOCATION:Alstead\, NH
-URL:https://www.alsteadnh.org/_files/ugd/5c506e_705960397e0143a8922ab4b673e
- a4c48.pdf
-DESCRIPTION:Minutes: 6-3-2026 7-2-2026 8-5-2026 9-2-2026 10-28-2026 Nov - N
- o meeting 12-2-2026\nhttps://www.alsteadnh.org/_files/ugd/5c506e_705960397
- e0143a8922ab4b673ea4c48.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:197fbe70a01bab0b8bb3@granite-docket
 DTSTAMP:20261221T070534Z
 DTSTART;VALUE=DATE:20261102
@@ -212,7 +196,7 @@ DESCRIPTION:Minutes: ​ Tue Dec 1\nhttps://www.alsteadnh.org/_files/ugd/5b
 END:VEVENT
 BEGIN:VEVENT
 UID:07bc9bf93c35e67a5d7e@granite-docket
-DTSTAMP:20261214T070046Z
+DTSTAMP:20261228T072134Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 TRANSP:TRANSPARENT
@@ -221,8 +205,10 @@ LOCATION:Alstead\, NH
 URL:https://www.alsteadnh.org/_files/ugd/5b6ebe_f5008a5c707345d8a6c19523b7a
  5b5de.pdf
 DESCRIPTION:Minutes: Tue Dec 8\nhttps://www.alsteadnh.org/_files/ugd/5b6ebe
- _f5008a5c707345d8a6c19523b7a5b5de.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
+ _f5008a5c707345d8a6c19523b7a5b5de.pdf\n\nMinutes: Tue Dec 8\nhttps://www.a
+ lsteadnh.org/_files/ugd/5b6ebe_fa8b350957584225a70f2d04952d436c.pdf\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:2eb59d4cb7f80b9d4814@granite-docket
@@ -240,5 +226,33 @@ DESCRIPTION:Other: 2026 Town Expense Budget as of 12-10-26 2026 Town Revenu
  2-10-26 2026 Town Revenue Budget as of 12-10-26\nhttps://www.alsteadnh.org
  /_files/ugd/5c506e_4f3efaedb9bb4783848059a4212f1ef2.pdf\n\nFrom the town's
   posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:240c8147547653b9589f@granite-docket
+DTSTAMP:20261228T072135Z
+DTSTART;TZID=America/New_York:20261219T100000
+DURATION:PT2H
+SUMMARY:Public hearing: Alstead Select board / council
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5b6ebe_b08b62b85b984b9f8d8d83e3c0c
+ c46ba.pdf
+DESCRIPTION:Notice: Sat Dec 19 (Public Hearing-PD)\nhttps://www.alsteadnh.o
+ rg/_files/ugd/5b6ebe_b08b62b85b984b9f8d8d83e3c0cc46ba.pdf\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:65f9f19911430138be0c@granite-docket
+DTSTAMP:20261228T072135Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Alstead Select board / council
+LOCATION:Alstead\, NH
+URL:https://www.alsteadnh.org/_files/ugd/5b6ebe_89912f34c0144920b6ad05d0076
+ 42298.pdf
+DESCRIPTION:Minutes: Tue Dec 22\nhttps://www.alsteadnh.org/_files/ugd/5b6eb
+ e_89912f34c0144920b6ad05d007642298.pdf\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

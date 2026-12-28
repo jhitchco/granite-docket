@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5dd2defd4da3fc7f56c5@granite-docket
-DTSTAMP:20261103T092218Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Portsmouth Select board / council
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/City Council/City Council A
- genda 10.26.2026.pdf
-DESCRIPTION:Agenda: 10-28-2026 - AGENDA - City Council\nhttps://files.ports
- mouthnh.gov/agendas/2026/City Council/City Council Agenda 10.26.2026.pdf\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9a3e62b15ce621c26b93@granite-docket
-DTSTAMP:20261103T141040Z
-DTSTART;TZID=America/New_York:20261028T171500
-DURATION:PT2H
-SUMMARY:Portsmouth Budget / CIP
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Public Art Review Committee
- /PARC Agenda 10.28.26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Pub
- lic Art Review Committee/PARC Agenda 10.28.26.pdf\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b506ea07e2399212c4c4@granite-docket
 DTSTAMP:20261103T141039Z
 DTSTART;TZID=America/New_York:20261029T150000
@@ -674,7 +647,7 @@ DESCRIPTION:Minutes: Draft Minutes 11.18.2026\nhttps://files.portsmouthnh.g
 END:VEVENT
 BEGIN:VEVENT
 UID:0ed102fb060b2a80aa4c@granite-docket
-DTSTAMP:20261123T070516Z
+DTSTAMP:20261228T095731Z
 DTSTART;TZID=America/New_York:20261119T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Portsmouth Planning board
@@ -684,19 +657,19 @@ URL:https://files.portsmouthnh.gov/agendas/2026/Planning+Board/11-19-2026+M
 DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
  26/Planning+Board/11-19-2026+Meeting+/11-19-2026+PB+LN.pdf\n\nAgenda: Agen
  da\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Board/11-19-2026+
- Meeting+/11-19-2026_pb_ag.pdf\n\nAgenda: Staff Memo REVISED\nhttps://files
- .portsmouthnh.gov/agendas/2026/Planning+Board/11-19-2026+Meeting+/11-19-20
- 26_PB_Memo_REV.pdf\n\nAgenda: Staff Memo\nhttps://files.portsmouthnh.gov/a
- gendas/2026/Planning+Board/11-19-2026+Meeting+/11-19-2026_PB_Memo1_rev.pdf
- \n\nOther: 140 West Rd\nhttps://files.portsmouthnh.gov/files/planning/apps
- /WestRd_140/WestRd_140_pb_11192026_SPR.pdf\n\nOther: 221 Woodbury Ave\nhtt
- ps://files.portsmouthnh.gov/files/planning/apps/WoodburyAve_221/WoodburyAv
- e_221_pb_11192026_SPR.pdf\n\nOther: 175 Fleet St\nhttps://files.portsmouth
- nh.gov/files/planning/apps/FleetSt_175/FleetSt_175_pb_11192026_Amended-SPR
- .pdf\n\nOther: 84 Pleasant St - Extension\nhttps://files.portsmouthnh.gov/
- files/planning/apps/PleasantSt_84/PleasantSt_84_pb_11192026_Extension_SPR.
- pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
-  site for changes.
+ Meeting+/11-19-2026_pb_ag.pdf\n\nAgenda: Action Sheet\nhttps://files.ports
+ mouthnh.gov/agendas/2026/Planning+Board/11-19-2026+Meeting+/11-19-2026_pb_
+ as.pdf\n\nAgenda: Staff Memo REVISED\nhttps://files.portsmouthnh.gov/agend
+ as/2026/Planning+Board/11-19-2026+Meeting+/11-19-2026_PB_Memo_REV.pdf\n\nA
+ genda: Staff Memo\nhttps://files.portsmouthnh.gov/agendas/2026/Planning+Bo
+ ard/11-19-2026+Meeting+/11-19-2026_PB_Memo1_rev.pdf\n\nAgenda: Letters of 
+ Decision with Findings of Fact\nhttps://files.portsmouthnh.gov/agendas/202
+ 6/Planning+Board/11-19-2026+Meeting+/11-19-2026_FOF_LOD_PB_final_combined.
+ pdf\n\nMinutes: Minutes\nhttps://files.portsmouthnh.gov/agendas/2026/Plann
+ ing+Board/11-19-2026+Meeting+/11-19-2026_pb_min.pdf\n\nOther: 140 West Rd\
+ nhttps://files.portsmouthnh.gov/files/planning/apps/WestRd_140/WestRd_140_
+ pb_11192026_SPR.pdf\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

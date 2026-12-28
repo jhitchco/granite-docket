@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b698329b55aa5da3791@granite-docket
-DTSTAMP:20261103T121755Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Salisbury Conservation commission
-LOCATION:Salisbury\, NH
-URL:https://www.salisburynh.org/AgendaCenter/ViewFile/Agenda/_10282026-185
-DESCRIPTION:Agenda: Conservation Commission Meeting Agendas Agenda Oct 28\,
-  2026 Conservation Commission Agenda\nhttps://www.salisburynh.org/AgendaCe
- nter/ViewFile/Agenda/_10282026-185\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2e38b1353fcbfc7d1955@granite-docket
 DTSTAMP:20261109T105949Z
 DTSTART;TZID=America/New_York:20261102T183000
@@ -243,7 +230,7 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 9\, 2026 BOS Meeting Agen
 END:VEVENT
 BEGIN:VEVENT
 UID:8ff83e192ea5c1391d8a@granite-docket
-DTSTAMP:20261212T103907Z
+DTSTAMP:20261228T084728Z
 DTSTART;TZID=America/New_York:20261210T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Salisbury Zoning / ZBA
@@ -253,8 +240,10 @@ DESCRIPTION:Agenda: Zoning Board of Adjustments Agendas Agenda Dec 10\, 202
  6 ZBA Meeting Agenda\nhttps://www.salisburynh.org/AgendaCenter/ViewFile/Ag
  enda/_12102026-197\n\nMinutes: Zoning Board of Adjustments Agendas Minutes
   Dec 10\, 2026 ZBA Meeting Agenda and Draft Minutes\nhttps://www.salisbury
- nh.org/AgendaCenter/ViewFile/Minutes/_12102026-197\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ nh.org/AgendaCenter/ViewFile/Minutes/_12102026-197\n\nMinutes: Dec 10\, 20
+ 26 ZBA Meeting Agenda and Draft Minutes\nhttps://www.salisburynh.org/Agend
+ aCenter/ViewFile/ArchivedMinutes/_12102026-283\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -301,6 +290,20 @@ DESCRIPTION:Agenda: Planning Board Agendas Agenda Dec 21\, 2026 SPB Meeting
   Agenda and Draft Minutes\nhttps://www.salisburynh.org/AgendaCenter/ViewFi
  le/Minutes/_12212026-201\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff4fd3d7106b0ec32b7@granite-docket
+DTSTAMP:20261228T084318Z
+DTSTART;TZID=America/New_York:20261221T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Salisbury Zoning / ZBA
+LOCATION:Salisbury\, NH
+URL:https://www.salisburynh.org/AgendaCenter/ViewFile/ArchivedAgenda/_12212
+ 026-282
+DESCRIPTION:Agenda: SPB Meeting Agenda\nhttps://www.salisburynh.org/AgendaC
+ enter/ViewFile/ArchivedAgenda/_12212026-282\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

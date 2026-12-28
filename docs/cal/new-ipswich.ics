@@ -27,60 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4bcf2ed507f5af9d9c40@granite-docket
-DTSTAMP:20261103T104426Z
-DTSTART;TZID=America/New_York:20261028T140000
-DURATION:PT2H
-SUMMARY:New Ipswich Packet PDF
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/430/pdf_packet/get_agend
- a_document_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/430/pdf_packet/get_agenda_document_link\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:99c734dcda7977d564db@granite-docket
-DTSTAMP:20261103T104427Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:New Ipswich Zoning / ZBA
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/429/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/429/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/429/pdf_packet/get_agenda_document_link\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e28d8c336f1b95bf25fa@granite-docket
-DTSTAMP:20261109T084742Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:New Ipswich Select board / council
-LOCATION:New Ipswich\, NH
-URL:https://www.newipswichnh.gov/uploads/health-officer-draft-10.28.26.pdf
-DESCRIPTION:Other: Download\nhttps://www.newipswichnh.gov/uploads/health-of
- ficer-draft-10.28.26.pdf\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:eb2ef1329d08d8d97c18@granite-docket
-DTSTAMP:20261103T104018Z
-DTSTART;TZID=America/New_York:20261028T140000
-DURATION:PT2H
-SUMMARY:New Ipswich Agenda PDF
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/430/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/430/PDF/get_agenda_document_link\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5b3cb36aebe6dff73c69@granite-docket
 DTSTAMP:20261103T104426Z
 DTSTART;TZID=America/New_York:20261029T173000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a451860d84ae5868c6c0@granite-docket
-DTSTAMP:20261103T112348Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Sanbornton Select board / council
-LOCATION:Sanbornton\, NH
-URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Minutes/_10282026-46
- 1
-DESCRIPTION:Minutes: Buildings\, Grounds & Maintenance Committee Minutes Oc
- t 28\, 2026 Buildings\, Grounds & Maintenance Com\nhttps://www.sanborntonn
- h.org/AgendaCenter/ViewFile/Minutes/_10282026-461\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fba47265c4501a47ae77@granite-docket
 DTSTAMP:20261204T115759Z
 DTSTART;TZID=America/New_York:20261104T153000
@@ -169,5 +154,18 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 22\, 2026 12.22.2026 Sanb
  ornton Selectboard Meeting\nhttps://www.sanborntonnh.org/AgendaCenter/View
  File/Agenda/_12222026-490\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:54e22d0f67a10ceca65d@granite-docket
+DTSTAMP:20261228T070026Z
+DTSTART;TZID=America/New_York:20261229T180000
+DURATION:PT2H
+SUMMARY:Sanbornton Select board / council
+LOCATION:Sanbornton\, NH
+URL:https://www.sanborntonnh.org/AgendaCenter/ViewFile/Agenda/_12292026-491
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 29\, 2026 12.29.2026 Sanb
+ ornton Selectboard Notice of Meeting and Agend\nhttps://www.sanborntonnh.o
+ rg/AgendaCenter/ViewFile/Agenda/_12292026-491\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

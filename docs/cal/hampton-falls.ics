@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:477ac517f1e6e3a74dde@granite-docket
-DTSTAMP:20261103T114042Z
-DTSTART;TZID=America/New_York:20261028T080000
-DURATION:PT2H
-SUMMARY:Hampton Falls Select board / council
-LOCATION:Hampton Falls\, NH
-URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_10282026-189
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 28\, 2026 Board of Select
- men Meeting\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_10
- 282026-189\n\nAgenda: Board of Selectmen Meeting\nhttps://www.hamptonfalls
- .org/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-135\n\nMinutes: Board 
- of Selectmen Minutes Oct 28\, 2026 Board of Selectmen Meeting\nhttps://www
- .hamptonfalls.org/AgendaCenter/ViewFile/Minutes/_10282026-189\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:95066f517078f535a1c0@granite-docket
-DTSTAMP:20261103T113903Z
-DTSTART;TZID=America/New_York:20261028T150000
-DURATION:PT2H
-SUMMARY:Hampton Falls Town meeting / warrant
-LOCATION:Hampton Falls\, NH
-URL:https://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_10282026-190
-DESCRIPTION:Agenda: Farmers Market Agenda Oct 28\, 2026 Farmers Market Meet
- ing\nhttps://www.hamptonfalls.org/AgendaCenter/ViewFile/Agenda/_10282026-1
- 90\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:95a632a95710413b51f5@granite-docket
 DTSTAMP:20261221T092109Z
 DTSTART;VALUE=DATE:20261102

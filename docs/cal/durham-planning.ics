@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:62e24a08e0b090289f63@granite-docket
-DTSTAMP:20261214T094903Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Durham Planning board
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-426
-DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
- nda/_10282026-426\n\nAgenda: Planning Board Meeting\nhttps://www.durhamnh.
- gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-220\n\nAgenda: Packet\n
- https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-426?packet
- =true\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Ar
- chivedAgenda/_10282026-220?packet=true\n\nMinutes: Oct 28\, 2026 Planning 
- Board Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_102
- 82026-426\n\nFrom the town's posted records via Granite Docket. Check the 
- town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:23791921912bbff39955@granite-docket
 DTSTAMP:20261103T092353Z
 DTSTART;TZID=America/New_York:20261104T080000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b2a3606d590e72e63de6@granite-docket
-DTSTAMP:20261103T092314Z
-DTSTART;TZID=America/New_York:20261028T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Claremont Select board / council
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/CP 2026-10-28_1793021768.pdf
-DESCRIPTION:Agenda: 2026-10-28 Council Packet\nhttps://www.claremontnh.com/
- corecode/uploads/document6/uploaded_pdfs/corecode/CP 2026-10-28_1793021768
- .pdf\n\nFrom the town's posted records via Granite Docket. Check the town'
- s site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:124728fa6aa20bfc92af@granite-docket
 DTSTAMP:20261116T070944Z
 DTSTART;TZID=America/New_York:20261110T183000

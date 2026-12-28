@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03d020485d67a4498cbd@granite-docket
-DTSTAMP:20261103T115938Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Kensington Select board / council
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-325
-DESCRIPTION:Agenda: Heritage Commission Meeting\nhttps://kensingtonnh.gov/A
- gendaCenter/ViewFile/Agenda/_10282026-325\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f45d998c2eb906d5e7b0@granite-docket
 DTSTAMP:20261103T120904Z
 DTSTART;TZID=America/New_York:20261029T180000
@@ -54,7 +42,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:236bf1662a0ebc1cb6e0@granite-docket
-DTSTAMP:20261103T120035Z
+DTSTAMP:20261228T070056Z
 DTSTART;TZID=America/New_York:20261102T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Kensington Select board / council
@@ -63,8 +51,10 @@ URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-328
 DESCRIPTION:Agenda: BOARD OF SELECTMEN MEETING\nhttps://kensingtonnh.gov/Ag
  endaCenter/ViewFile/Agenda/_11022026-328\n\nAgenda: BOARD OF SELECTMEN MEE
  TING\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11022
- 026-361\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+ 026-361\n\nMinutes: Nov 2\, 2026 — Amended Nov 1\, 2026 6:40 PM BOARD OF
+  SELECTMEN MEETING\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Minutes
+ /_11022026-328\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

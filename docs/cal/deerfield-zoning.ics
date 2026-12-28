@@ -26,6 +26,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:a807d001e3a90d71d560@granite-docket
+DTSTAMP:20261228T082130Z
+DTSTART;TZID=America/New_York:20261124T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Deerfield Zoning / ZBA
+LOCATION:Deerfield\, NH
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-470
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://deerfieldnh.
+ gov/AgendaCenter/ViewFile/Agenda/_11242026-470\n\nMinutes: Nov 24\, 2026 Z
+ oning Board of Adjustment Agenda\nhttps://deerfieldnh.gov/AgendaCenter/Vie
+ wFile/Minutes/_11242026-470\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:6d019d7469f2613985fb@granite-docket
 DTSTAMP:20261221T070517Z
 DTSTART;VALUE=DATE:20261222

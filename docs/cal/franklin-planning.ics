@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a490fbdd3a2213650be3@granite-docket
-DTSTAMP:20261103T104909Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Franklin Planning board
-LOCATION:Franklin\, NH
-URL:https://www.franklinnh.gov/DocumentCenter/View/3833
-DESCRIPTION:Notice: 10/28/2026 Planning Board Meeting Canceled Notice Click
-  to Open\nhttps://www.franklinnh.gov/DocumentCenter/View/3833\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b4b4f42627f8266aff47@granite-docket
 DTSTAMP:20261123T084619Z
 DTSTART;VALUE=DATE:20261118

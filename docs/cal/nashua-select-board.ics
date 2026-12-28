@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:013102d990002d8f28fa@granite-docket
+DTSTAMP:20261228T114248Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://www.nashuanh.gov/Archive.aspx?ADID=8491
+DESCRIPTION:Other: Financial Services - Record of Expenditures FY2027 Novem
+ ber 4\, 2026 Record of Expenditures (PDF)\nhttps://www.nashuanh.gov/Archiv
+ e.aspx?ADID=8491\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b32945da0ee7f48e6c0c@granite-docket
 DTSTAMP:20261130T084456Z
 DTSTART;TZID=America/New_York:20261109T180000
@@ -131,6 +145,20 @@ DESCRIPTION:Notice: Mayor's Opioid Taskforce Notice 2026-11-17 Mayor's Opio
  ileId=15143\,plainText=false)\n\nFrom the town's posted records via Granit
  e Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c293dfc656e675f12941@granite-docket
+DTSTAMP:20261228T114238Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://www.nashuanh.gov/Archive.aspx?ADID=8498
+DESCRIPTION:Other: Financial Services - Record of Expenditures FY2027 Novem
+ ber 18\, 2026 Record of Expenditures (PDF)\nhttps://www.nashuanh.gov/Archi
+ ve.aspx?ADID=8498\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e5f91ef47f782a029124@granite-docket

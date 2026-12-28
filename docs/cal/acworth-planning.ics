@@ -3,8 +3,8 @@ VERSION:2.0
 PRODID:-//Granite Docket//NH meetings//EN
 CALSCALE:GREGORIAN
 METHOD:PUBLISH
-X-WR-CALNAME:Landaff Select board / council
-X-WR-CALDESC:Select board / council meetings in Landaff\, NH.
+X-WR-CALNAME:Acworth Planning board
+X-WR-CALDESC:Planning board meetings in Acworth\, NH.
 X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
@@ -26,16 +26,18 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:daa9e79bfc479f86b73c@granite-docket
-DTSTAMP:20261123T100528Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
+UID:f8dfb5e37a1fa1bcf388@granite-docket
+DTSTAMP:20261228T071113Z
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20261229
 TRANSP:TRANSPARENT
-SUMMARY:Landaff Select board / council
-LOCATION:Landaff\, NH
-URL:https://landaffnh.org/pdf/SBMinutes/10282026Select.pdf
-DESCRIPTION:Minutes: October 28\, 2026 meeting\nhttps://landaffnh.org/pdf/S
- BMinutes/10282026Select.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+SUMMARY:Acworth Planning board
+LOCATION:Acworth\, NH
+URL:https://www.acworthnh.net/_files/ugd/a327e9_9b4936e3c0594f2eac054017c19
+ 18198.pdf
+DESCRIPTION:Agenda: Planning Board meeting 12/28 at 6:30 agenda\nhttps://ww
+ w.acworthnh.net/_files/ugd/a327e9_9b4936e3c0594f2eac054017c1918198.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 END:VCALENDAR

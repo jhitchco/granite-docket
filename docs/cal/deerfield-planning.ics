@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b795c27253dc4a0abc73@granite-docket
-DTSTAMP:20261130T214318Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Deerfield Planning board
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-425
-DESCRIPTION:Agenda: Planning Board Agenda\nhttps://deerfieldnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10282026-425\n\nMinutes: Planning-Board__2026-10-28_
- _minutes__25\nhttps://deerfieldnh.gov/\n\nMinutes: Oct 28\, 2026 Planning 
- Board Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Minutes/_10282
- 026-425\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d70ab5b78d8af32bb389@granite-docket
 DTSTAMP:20261116T091034Z
 DTSTART;TZID=America/New_York:20261110T190000
@@ -116,7 +100,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:c3d932d6d1421090203c@granite-docket
-DTSTAMP:20261221T071831Z
+DTSTAMP:20261228T082110Z
 DTSTART;TZID=America/New_York:20261230T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Deerfield Planning board
@@ -124,9 +108,10 @@ LOCATION:Deerfield\, NH
 URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12302026-460
 DESCRIPTION:Agenda: Planning Board Public Hearing Notice\nhttps://deerfield
  nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-460\n\nAgenda: Planning Boar
- d Public Hearing Notice\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Arc
- hivedAgenda/_12302026-219\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ d Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12302026-4
+ 69\n\nAgenda: Planning Board Public Hearing Notice\nhttps://deerfieldnh.go
+ v/AgendaCenter/ViewFile/ArchivedAgenda/_12302026-219\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:adaf153435de6870b5d9@granite-docket
+DTSTAMP:20261228T070312Z
+DTSTART;TZID=America/New_York:20261117T100000
+DURATION:PT2H
+SUMMARY:New London Conservation commission
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/Trustees_Agenda_11.17.26.pdf
+DESCRIPTION:Agenda: Trustees Meeting Agenda: November 17\, 2026\nhttps://ne
+ wlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/u
+ ploads/Trustees_Agenda_11.17.26.pdf\n\nMinutes: Trustees Meeting Minutes: 
+ November 17\, 2026 - DRAFT\nhttps://newlondon.nh.gov/vertical/sites/%7B26F
+ 9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Draft_Minutes_11172026_draft.
+ pdf\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:7181fc23a0a6f67da5df@granite-docket
 DTSTAMP:20261123T084338Z
 DTSTART;TZID=America/New_York:20261118T083000
@@ -58,7 +75,7 @@ DESCRIPTION:Agenda: Conservation Commission Meeting Agenda: December 7\, 20
 END:VEVENT
 BEGIN:VEVENT
 UID:cd69579dd969ed8f72d8@granite-docket
-DTSTAMP:20261213T114903Z
+DTSTAMP:20261228T070112Z
 DTSTART;TZID=America/New_York:20261216T083000
 DURATION:PT2H
 SUMMARY:New London Conservation commission
@@ -67,7 +84,10 @@ URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
  CBB7F549%7D/uploads/12-16-2026_CC_Agenda.pdf
 DESCRIPTION:Agenda: Conservation Commission Meeting Agenda: December 16\, 2
  026\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1
- EECBB7F549%7D/uploads/12-16-2026_CC_Agenda.pdf\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
+ EECBB7F549%7D/uploads/12-16-2026_CC_Agenda.pdf\n\nMinutes: Conservation Co
+ mmission Meeting Minutes: December 16\, 2026 - DRAFT\nhttps://newlondon.nh
+ .gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Con
+ servation_Commission_Minutes_12-16-26_(1)Draft-.pdf\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

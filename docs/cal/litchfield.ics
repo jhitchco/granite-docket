@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e2185181a1982d63df41@granite-docket
-DTSTAMP:20261103T095534Z
-DTSTART;TZID=America/New_York:20261028T183000
-DURATION:PT2H
-SUMMARY:Litchfield Select board / council
-LOCATION:Litchfield\, NH
-URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-977
-DESCRIPTION:Agenda: Capital Improvement Committee Regular Meeting\nhttps://
- litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-977\n\nMinutes: Oc
- t 28\, 2026 Capital Improvement Committee Regular Meeting\nhttps://litchfi
- eldnh.gov/AgendaCenter/ViewFile/Minutes/_10282026-977\n\nFrom the town's p
- osted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:c3b770fb1191adacf62a@granite-docket
 DTSTAMP:20261116T072404Z
 DTSTART;TZID=America/New_York:20261105T183000
@@ -195,6 +181,23 @@ DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
  026-982\n\nFrom the town's posted records via Granite Docket. Check the to
  wn's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:6121439841a843cf1e8b@granite-docket
+DTSTAMP:20261228T102906Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Litchfield Historic district
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192026
+ -753
+DESCRIPTION:Agenda: Heritage Commission Regular Meeting (PDF)\nhttps://litc
+ hfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192026-753\n\nMinutes
+ : Nov 19\, 2026 Heritage Commission Regular Meeting (PDF)\nhttps://litchfi
+ eldnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11192026-753\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:e31ef61377186ce888e8@granite-docket

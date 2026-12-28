@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b29217b0426b182c339f@granite-docket
+DTSTAMP:20261228T083830Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Holderness Planning board
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/DocumentCenter/View/1898
+DESCRIPTION:Notice: NOD Case # 2026-11-01 Sharpe Construction Site Plan\nht
+ tps://www.holderness-nh.gov/DocumentCenter/View/1898\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:25b4230a7b8020d67076@granite-docket
 DTSTAMP:20261221T071725Z
 DTSTART;TZID=America/New_York:20261117T173000

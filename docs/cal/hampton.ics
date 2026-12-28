@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:372e50d90d2ea89928cf@granite-docket
-DTSTAMP:20261116T073732Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Hampton Select board / council
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-2104
-DESCRIPTION:Agenda: 2026 October Rec Advisory Council Meeting Agenda\nhttps
- ://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-2104\n\nFrom the t
- own's posted records via Granite Docket. Check the town's site for changes
- .
-END:VEVENT
-BEGIN:VEVENT
 UID:80a251842fd7498997a2@granite-docket
 DTSTAMP:20261109T073714Z
 DTSTART;VALUE=DATE:20261102
@@ -509,6 +496,21 @@ DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
  nges.
 END:VEVENT
 BEGIN:VEVENT
+UID:99b87c277d6ce90034be@granite-docket
+DTSTAMP:20261228T092851Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13588/35-26-237-MILL-RD-SUPPL
+ EMENT-12-7-2026
+DESCRIPTION:Other: 35-26 237 MILL RD SUPPLEMENT 12-7-2026\nhttps://hamptonn
+ h.gov/DocumentCenter/View/13588/35-26-237-MILL-RD-SUPPLEMENT-12-7-2026\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dcd6cb0d48d0e49d9ed6@granite-docket
 DTSTAMP:20261221T075121Z
 DTSTART;TZID=America/New_York:20261208T180000
@@ -563,17 +565,17 @@ DESCRIPTION:Agenda: Select Board\nhttps://hamptonnh.gov/AgendaCenter/ViewFi
 END:VEVENT
 BEGIN:VEVENT
 UID:d20043ef2688418a449c@granite-docket
-DTSTAMP:20261224T115614Z
+DTSTAMP:20261228T085811Z
 DTSTART;TZID=America/New_York:20261215T180000
 DURATION:PT2H
 SUMMARY:Hampton Budget / CIP
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12152026-2121
 DESCRIPTION:Agenda: Budget Committee\nhttps://hamptonnh.gov/AgendaCenter/Vi
- ewFile/Agenda/_12152026-2121\n\nMinutes: Budget Committee Minutes Dec 15\,
-  2026 Budget Committee\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Mi
- nutes/_12152026-2121\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
+ ewFile/Agenda/_12152026-2121\n\nMinutes: Dec 15\, 2026 Budget Committee\nh
+ ttps://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_12152026-2121\n\nFrom 
+ the town's posted records via Granite Docket. Check the town's site for ch
+ anges.
 END:VEVENT
 BEGIN:VEVENT
 UID:7b08679f73be7bc90ae2@granite-docket
@@ -594,17 +596,16 @@ DESCRIPTION:Agenda: Planning Board - December 16\, 2026 Agenda\nhttps://ham
 END:VEVENT
 BEGIN:VEVENT
 UID:44f20dc4fb08a042eded@granite-docket
-DTSTAMP:20261224T115623Z
+DTSTAMP:20261228T085831Z
 DTSTART;TZID=America/New_York:20261217T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Zoning / ZBA
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-2111
 DESCRIPTION:Agenda: ZBA\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Agenda
- /_12172026-2111\n\nMinutes: Zoning Board of Adjustments Minutes Dec 17\, 2
- 026 ZBA\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_12172026
- -2111\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ /_12172026-2111\n\nMinutes: Dec 17\, 2026 ZBA\nhttps://hamptonnh.gov/Agend
+ aCenter/ViewFile/Minutes/_12172026-2111\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -636,18 +637,33 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 22\, 2026 HCC Decemb
 END:VEVENT
 BEGIN:VEVENT
 UID:b2fe11e3352b474a9ec7@granite-docket
-DTSTAMP:20261123T075838Z
+DTSTAMP:20261228T085821Z
 DTSTART;TZID=America/New_York:20261228T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Select board / council
 LOCATION:Hampton\, NH
-URL:https://www.hamptonnh.gov/DocumentCenter/View/13430/Public-Hearing-Noti
- ce-Service-Road-Reclassification-to-Class-V-Highway
-DESCRIPTION:Notice: View Document...\nhttps://www.hamptonnh.gov/DocumentCen
- ter/View/13430/Public-Hearing-Notice-Service-Road-Reclassification-to-Clas
- s-V-Highway\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
+URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12282026-2123
+DESCRIPTION:Agenda: Select Board Agenda 12/28/26\nhttps://hamptonnh.gov/Age
+ ndaCenter/ViewFile/Agenda/_12282026-2123\n\nNotice: View Document...\nhttp
+ s://www.hamptonnh.gov/DocumentCenter/View/13430/Public-Hearing-Notice-Serv
+ ice-Road-Reclassification-to-Class-V-Highway\n\nFrom the town's posted rec
+ ords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:c8de2a12b504d9305ace@granite-docket
+DTSTAMP:20261228T085000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Town meeting / warrant
+LOCATION:Hampton\, NH
+URL:https://www.hamptonnh.gov/DocumentCenter/View/13549/2027-Budget-Proposa
+ l-working-document
+DESCRIPTION:Other: 2027 Town Proposed Budget\nhttps://www.hamptonnh.gov/Doc
+ umentCenter/View/13549/2027-Budget-Proposal-working-document\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 END:VEVENT
 BEGIN:VEVENT
 UID:fc034dc28f8edffeeb92@granite-docket

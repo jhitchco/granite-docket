@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:369d28244e342c80afb3@granite-docket
-DTSTAMP:20261103T122339Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Planning board
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Community-Meeting
- -Invite-notice_10.28.26_Second-notice.pdf
-DESCRIPTION:Notice: Planning Board Subcommittee Community Meeting\nhttps://
- www.jackson-nh.gov/wp-content/uploads/2026/10/Community-Meeting-Invite-not
- ice_10.28.26_Second-notice.pdf\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:54bed369ccfaae0c6277@granite-docket
 DTSTAMP:20261103T122630Z
 DTSTART;TZID=America/New_York:20261030T193000
@@ -68,6 +53,22 @@ URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Nov.-2-2026-CC-Ag
 DESCRIPTION:Agenda: CC Agenda\nhttps://www.jackson-nh.gov/wp-content/upload
  s/2026/10/Nov.-2-2026-CC-Agenda.pdf\n\nFrom the town's posted records via 
  Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a742ecf86987cf7710ae@granite-docket
+DTSTAMP:20261228T081054Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Jackson Town meeting / warrant
+LOCATION:Jackson\, NH
+URL:https://www.jackson-nh.gov/wp-content/uploads/2026/12/2027_march_tradit
+ ional_town_meeting.pdf
+DESCRIPTION:Other: 2027 March Traditional Town Meeting Calendar\nhttps://ww
+ w.jackson-nh.gov/wp-content/uploads/2026/12/2027_march_traditional_town_me
+ eting.pdf\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

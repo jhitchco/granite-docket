@@ -97,7 +97,7 @@ DESCRIPTION:Agenda: PDF\nhttps://www.newbury.nh.gov/AgendaCenter/ViewFile/A
 END:VEVENT
 BEGIN:VEVENT
 UID:ed0c4c929c2be84adf0a@granite-docket
-DTSTAMP:20261221T082713Z
+DTSTAMP:20261228T090941Z
 DTSTART;TZID=America/New_York:20261207T173000
 DURATION:PT2H
 SUMMARY:Newbury Select board / council
@@ -106,8 +106,10 @@ URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
  ileId=2258,plainText=false)
 DESCRIPTION:Agenda: Selectboard Agenda 2026-12-07 December 7\, 2026\nhttps:
  //newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=225
- 8\,plainText=false)\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
+ 8\,plainText=false)\n\nMinutes: Selectboard Minutes 2026-12-07 December 7\
+ , 2026\nhttps://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
+ eam(fileId=2263\,plainText=false)\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:dd2d89da7107e9cfa5a3@granite-docket
@@ -136,19 +138,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:e64b09cfea5019c33713@granite-docket
-DTSTAMP:20261223T115824Z
+DTSTAMP:20261228T083651Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 TRANSP:TRANSPARENT
 SUMMARY:Newbury Planning board
 LOCATION:Newbury\, NH
-URL:https://www.newbury.nh.gov/DocumentCenter/View/995/Driveway-Access-Regu
- lation-122026
+URL:https://www.newbury.nh.gov/1566/Driveway-Access-Regulations-122026
 DESCRIPTION:Other: Driveway Access Regulations (12/2026)\nhttps://www.newbu
- ry.nh.gov/DocumentCenter/View/995/Driveway-Access-Regulation-122026\n\nOth
- er: Driveway Permit Application (12/2026)\nhttps://www.newbury.nh.gov/Docu
- mentCenter/View/994/Driveway-Permit-Application-122026\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
+ ry.nh.gov/1566/Driveway-Access-Regulations-122026\n\nOther: Driveway Permi
+ t Application (12/2026)\nhttps://www.newbury.nh.gov/1567/Driveway-Permit-A
+ pplication-122026\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:bb6757e447b2b15a4ad5@granite-docket
@@ -163,5 +164,19 @@ DESCRIPTION:Agenda: Selectboard Agenda 2026-12-21 December 21\, 2026\nhttps
  ://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=22
  61\,plainText=false)\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:03786f7d3d6ebb1d25ad@granite-docket
+DTSTAMP:20261228T090932Z
+DTSTART;TZID=America/New_York:20270104T180000
+DURATION:PT2H
+SUMMARY:Newbury Select board / council
+LOCATION:Newbury\, NH
+URL:https://newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(f
+ ileId=2264,plainText=false)
+DESCRIPTION:Agenda: Selectboard Agenda 2027-01-04 January 4\, 2027\nhttps:/
+ /newburynh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2264
+ \,plainText=false)\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 END:VCALENDAR

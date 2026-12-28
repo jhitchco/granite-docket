@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:52c372b98d14be28e8e5@granite-docket
-DTSTAMP:20261130T191808Z
-DTSTART;TZID=America/New_York:20261028T203000
-DURATION:PT2H
-SUMMARY:Sutton Ad Hoc Sutton Connects! Committee Meeting Agenda – Oct 28\
- , 2026 (PDF\, 
-LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/11/sutton_connects_agenda_
- 102826.pdf
-DESCRIPTION:Agenda: Ad Hoc Sutton Connects! Committee Meeting Agenda – Oc
- t 28\, 2026 (PDF\, 36 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/11
- /sutton_connects_agenda_102826.pdf\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ea5a43e5e9327849da44@granite-docket
-DTSTAMP:20261130T191809Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Sutton Ad Hoc Sutton Connects! Committee Meeting Minutes – Oct 28
- \, 2026 (PDF\,
-LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/11/sutton_connects_minutes
- _102826.pdf
-DESCRIPTION:Minutes: Ad Hoc Sutton Connects! Committee Meeting Minutes – 
- Oct 28\, 2026 (PDF\, 43 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/
- 11/sutton_connects_minutes_102826.pdf\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:487845a953285b05c498@granite-docket
 DTSTAMP:20261214T070016Z
 DTSTART;VALUE=DATE:20261110
@@ -134,6 +103,23 @@ DESCRIPTION:Notice: Joint Municipal Budget Committee and Select Board Meeti
  ng Notice – Nov 12\, 2026 (DOCX\, 42 KB)\nhttps://suttonnh.gov/wp-conten
  t/uploads/2026/11/notice_of_public_meetings.docx\n\nFrom the town's posted
   records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a259294d23a65e250752@granite-docket
+DTSTAMP:20261228T071659Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Sutton Trustees of the Sutton Free Library Meeting 
+ Minutes (PDF\, 416 KB)
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/12/2026-11-18-BOT-Meeting-
+ Minutes-Corrected-and-Approved.pdf
+DESCRIPTION:Minutes: Trustees of the Sutton Free Library Meeting Minutes (P
+ DF\, 416 KB)\nhttps://suttonnh.gov/wp-content/uploads/2026/12/2026-11-18-B
+ OT-Meeting-Minutes-Corrected-and-Approved.pdf\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -216,6 +202,23 @@ DESCRIPTION:Minutes: 11/23/2026 Select Board Meeting Minutes (PDF\, 1 MB)\n
  . Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:2e6a7f916ef791499252@granite-docket
+DTSTAMP:20261228T071631Z
+DTSTART;TZID=America/New_York:20261212T140000
+DURATION:PT2H
+SUMMARY:Public hearing: Sutton Select board / council
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/12/12-28-26-Notice-of-SB-P
+ ublic-Meeting.pdf
+DESCRIPTION:Notice: 12/28/2026 Notice of Select Board Meeting (PDF\, 91 KB)
+ \nhttps://suttonnh.gov/wp-content/uploads/2026/12/12-28-26-Notice-of-SB-Pu
+ blic-Meeting.pdf\n\nMinutes: Select Board Meeting Minutes 12/7/2026 (PDF\,
+  1 MB)\nhttps://suttonnh.gov/wp-content/uploads/2026/12/12-7-2026-BOS-Meet
+ ing-Minutes-PDF-A.pdf\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:b4ec9aa8ed5fbde6a920@granite-docket
 DTSTAMP:20261205T115446Z
 DTSTART;TZID=America/New_York:20261212T190000
@@ -247,16 +250,31 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:29550d013d63d45f5fb9@granite-docket
-DTSTAMP:20261221T070147Z
+DTSTAMP:20261228T071617Z
 DTSTART;TZID=America/New_York:20261221T180000
 DURATION:PT2H
 SUMMARY:Sutton Select board / council
 LOCATION:Sutton\, NH
-URL:https://suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026-PDF-A
- .pdf
-DESCRIPTION:Agenda: 12/21/2026 Select Board Meeting Agenda (PDF\, 416 KB)\n
- https://suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026-PDF-A.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+URL:https://suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026.pdf
+DESCRIPTION:Agenda: 12/21/2026 Select Board Agenda (PDF\, 142 KB)\nhttps://
+ suttonnh.gov/wp-content/uploads/2026/12/Agenda-12-21-2026.pdf\n\nAgenda: 1
+ 2/21/2026 Select Board Meeting Agenda (PDF\, 416 KB)\nhttps://suttonnh.gov
+ /wp-content/uploads/2026/12/Agenda-12-21-2026-PDF-A.pdf\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7128e8512749f634683e@granite-docket
+DTSTAMP:20261228T071731Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+TRANSP:TRANSPARENT
+SUMMARY:Sutton Town meeting / warrant
+LOCATION:Sutton\, NH
+URL:https://suttonnh.gov/wp-content/uploads/2026/12/School_District_Meeting
+ _Editable-1.pdf
+DESCRIPTION:Other: School_District_Meeting_Editable (1)\nhttps://suttonnh.g
+ ov/wp-content/uploads/2026/12/School_District_Meeting_Editable-1.pdf\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
 END:VEVENT
 END:VCALENDAR

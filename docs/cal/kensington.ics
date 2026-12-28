@@ -27,33 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:03d020485d67a4498cbd@granite-docket
-DTSTAMP:20261103T115938Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Kensington Select board / council
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-325
-DESCRIPTION:Agenda: Heritage Commission Meeting\nhttps://kensingtonnh.gov/A
- gendaCenter/ViewFile/Agenda/_10282026-325\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2a016f9e88a125412555@granite-docket
-DTSTAMP:20261103T121043Z
-DTSTART;TZID=America/New_York:20261028T090000
-DURATION:PT2H
-SUMMARY:Public hearing: Kensington Ballot Testing and Ballot Counting to be
-  conducted at Kensington Town 
-LOCATION:Kensington\, NH
-URL:https://kensingtonnh.gov/DocumentCenter/View/3362/Ballot-Testing-2026
-DESCRIPTION:Notice: Ballot Testing and Ballot Counting to be conducted at K
- ensington Town Hall on Wednesday 10/28/26 beg\nhttps://kensingtonnh.gov/Do
- cumentCenter/View/3362/Ballot-Testing-2026\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:f45d998c2eb906d5e7b0@granite-docket
 DTSTAMP:20261103T120904Z
 DTSTART;TZID=America/New_York:20261029T180000
@@ -70,7 +43,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:236bf1662a0ebc1cb6e0@granite-docket
-DTSTAMP:20261103T120035Z
+DTSTAMP:20261228T070056Z
 DTSTART;TZID=America/New_York:20261102T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Kensington Select board / council
@@ -79,8 +52,10 @@ URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-328
 DESCRIPTION:Agenda: BOARD OF SELECTMEN MEETING\nhttps://kensingtonnh.gov/Ag
  endaCenter/ViewFile/Agenda/_11022026-328\n\nAgenda: BOARD OF SELECTMEN MEE
  TING\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11022
- 026-361\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
+ 026-361\n\nMinutes: Nov 2\, 2026 — Amended Nov 1\, 2026 6:40 PM BOARD OF
+  SELECTMEN MEETING\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Minutes
+ /_11022026-328\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -663,6 +638,34 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://kensingtonnh.gov/Age
  ndaCenter/ViewFile/Agenda/_12212026-348\n\nFrom the town's posted records 
  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:10711b9ec053ebaf3462@granite-docket
+DTSTAMP:20261228T070106Z
+DTSTART;TZID=America/New_York:20270106T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Kensington Town meeting / warrant
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-350
+DESCRIPTION:Agenda: Public Hearing Notice for 2027 Warrant Articles (Snow D
+ ate - 01/07/2027)\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_
+ 01062027-350\n\nFrom the town's posted records via Granite Docket. Check t
+ he town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f2811b453422e10bc8c1@granite-docket
+DTSTAMP:20261228T070116Z
+DTSTART;TZID=America/New_York:20270119T190000
+DURATION:PT2H
+SUMMARY:Kensington Supervisors of the Checklist Session on January 19\, 202
+ 7
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01192027-349
+DESCRIPTION:Agenda: Supervisors of the Checklist Session on January 19\, 20
+ 27\nhttps://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01192027-349\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:918e2d5a5d4c5781abd7@granite-docket

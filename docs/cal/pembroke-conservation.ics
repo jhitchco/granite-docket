@@ -26,6 +26,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:1b4b1ae45602a49411eb@granite-docket
+DTSTAMP:20261228T111059Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Pembroke Conservation commission
+LOCATION:Pembroke\, NH
+URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11092026-433
+DESCRIPTION:Minutes: Nov 9\, 2026 Conservation Commission Meeting Agenda\nh
+ ttps://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11092026-433\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:00b46e4ed93996184e7b@granite-docket
 DTSTAMP:20261211T103145Z
 DTSTART;TZID=America/New_York:20261214T190000

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:369d28244e342c80afb3@granite-docket
-DTSTAMP:20261103T122339Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Planning board
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Community-Meeting
- -Invite-notice_10.28.26_Second-notice.pdf
-DESCRIPTION:Notice: Planning Board Subcommittee Community Meeting\nhttps://
- www.jackson-nh.gov/wp-content/uploads/2026/10/Community-Meeting-Invite-not
- ice_10.28.26_Second-notice.pdf\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:c46ba650bad93d7f56b1@granite-docket
 DTSTAMP:20261201T115107Z
 DTSTART;VALUE=DATE:20261111

@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a3758d440223e2cf5bb4@granite-docket
-DTSTAMP:20261103T100559Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Atkinson Conservation commission
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_10282026-
- 278
-DESCRIPTION:Agenda: Conservation Commission Agenda Oct 28\, 2026 Conservati
- on Commission Regular Meeting Agenda (PDF)\nhttps://www.town-atkinsonnh.co
- m/AgendaCenter/ViewFile/Agenda/_10282026-278\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9278b128cd5e05cabcc3@granite-docket
 DTSTAMP:20261103T101144Z
 DTSTART;TZID=America/New_York:20261102T180000
@@ -544,6 +530,38 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 22\, 2026 Budget Committee
   the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:13a9e4d2b421f6f5ae96@granite-docket
+DTSTAMP:20261228T083911Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Trustees of the Trust Funds Agenda (PDF)
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 2232026-473
+DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda (PDF)\nhttps://www.t
+ own-atkinsonnh.com/AgendaCenter/ViewFile/ArchivedAgenda/_12232026-473\n\nA
+ genda: Trustees of the Trust Funds Agenda (PDF)\nhttps://www.town-atkinson
+ nh.com/AgendaCenter/ViewFile/ArchivedAgenda/_12232026-472\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6cafd54eff32ac4ec091@granite-docket
+DTSTAMP:20261228T081909Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Trustees of the Trust Funds Minutes Dec 23\, 2026 Trustees
+  of the Trust
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Minutes/_12232026
+ -309
+DESCRIPTION:Minutes: Trustees of the Trust Funds Minutes Dec 23\, 2026 Trus
+ tees of the Trust Funds Agenda (PDF)\nhttps://www.town-atkinsonnh.com/Agen
+ daCenter/ViewFile/Minutes/_12232026-309\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:dde61a38a3dd400bf187@granite-docket
 DTSTAMP:20261223T115654Z
 DTSTART;VALUE=DATE:20261223
@@ -561,7 +579,7 @@ DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda Dec 23\, 2026 Truste
 END:VEVENT
 BEGIN:VEVENT
 UID:8ed805222bfe116d209b@granite-docket
-DTSTAMP:20261221T070623Z
+DTSTAMP:20261228T081859Z
 DTSTART;TZID=America/New_York:20261228T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Atkinson Select board / council
@@ -570,8 +588,10 @@ URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12282026-
  307
 DESCRIPTION:Agenda: Atkinson Public Notices Agenda Dec 28\, 2026 Public Hea
  ring - Board of Selectmen\nhttps://www.town-atkinsonnh.com/AgendaCenter/Vi
- ewFile/Agenda/_12282026-307\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
+ ewFile/Agenda/_12282026-307\n\nAgenda: Board of Selectmen Agenda Dec 28\, 
+ 2026 Board of Selectmen Regular Meeting Agenda\nhttps://www.town-atkinsonn
+ h.com/AgendaCenter/ViewFile/Agenda/_12282026-310\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -588,6 +608,19 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 29\, 2026 Budget Committee
  Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda
  /_12292026-308\n\nFrom the town's posted records via Granite Docket. Check
   the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:584a97e700b5cac0946c@granite-docket
+DTSTAMP:20261228T093853Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Cemetery Fees (PDF)
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/506/Cemetery-Fees-PDF
+DESCRIPTION:Other: Cemetery Fees (PDF)\nhttps://www.town-atkinsonnh.com/506
+ /Cemetery-Fees-PDF\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e7dbe67a557cc7258a4b@granite-docket

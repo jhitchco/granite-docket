@@ -26,25 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b55ef78ee013ca152724@granite-docket
-DTSTAMP:20261109T092342Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Winchester Select board / council
-LOCATION:Winchester\, NH
-URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_10282026-37
- 1
-DESCRIPTION:Agenda: Board of Selectmen Agenda Oct 28\, 2026 — Amended Oct
-  26\, 2026 12:50 PM BOS 102826 AGENDA.\nhttps://www.winchester-nh.gov/Agen
- daCenter/ViewFile/Agenda/_10282026-371\n\nAgenda: BOS 102826 AGENDA\nhttps
- ://www.winchester-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-99
- \n\nMinutes: Board of Selectmen Minutes Oct 28\, 2026 — Amended Oct 26\,
-  2026 12:50 PM BOS 102826 AGENDA.\nhttps://www.winchester-nh.gov/AgendaCen
- ter/ViewFile/Minutes/_10282026-371\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:fd297fafbd4e799f38a0@granite-docket
 DTSTAMP:20261116T092623Z
 DTSTART;TZID=America/New_York:20261104T173000
@@ -233,5 +214,63 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 30\, 2026 BOS 123026 AGEN
  DA\nhttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-3
  96\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:8c776bb6bc947a201de9@granite-docket
+DTSTAMP:20261228T074526Z
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+TRANSP:TRANSPARENT
+SUMMARY:Winchester Select board / council
+LOCATION:Winchester\, NH
+URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_01062027-40
+ 7
+DESCRIPTION:Agenda: BOS 010627 AGENDA\nhttps://www.winchester-nh.gov/Agenda
+ Center/ViewFile/Agenda/_01062027-407\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9648f0a046c352d03ff5@granite-docket
+DTSTAMP:20261228T074556Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+TRANSP:TRANSPARENT
+SUMMARY:Winchester Select board / council
+LOCATION:Winchester\, NH
+URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_01132027-40
+ 8
+DESCRIPTION:Agenda: BOS 011327 AGENDA\nhttps://www.winchester-nh.gov/Agenda
+ Center/ViewFile/Agenda/_01132027-408\n\nAgenda: BUD 011327 AGENDA W/BOS\nh
+ ttps://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_01132027-402\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:512512bcc394ad7f9467@granite-docket
+DTSTAMP:20261228T074506Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+TRANSP:TRANSPARENT
+SUMMARY:Winchester Select board / council
+LOCATION:Winchester\, NH
+URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_01202027-40
+ 9
+DESCRIPTION:Agenda: BOS 012027 AGENDA\nhttps://www.winchester-nh.gov/Agenda
+ Center/ViewFile/Agenda/_01202027-409\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:cfb214e64bcfa9be200e@granite-docket
+DTSTAMP:20261228T074456Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270128
+TRANSP:TRANSPARENT
+SUMMARY:Winchester Select board / council
+LOCATION:Winchester\, NH
+URL:https://www.winchester-nh.gov/AgendaCenter/ViewFile/Agenda/_01272027-41
+ 0
+DESCRIPTION:Agenda: BOS 012727 AGENDA\nhttps://www.winchester-nh.gov/Agenda
+ Center/ViewFile/Agenda/_01272027-410\n\nFrom the town's posted records via
+  Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

@@ -27,6 +27,20 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:b29217b0426b182c339f@granite-docket
+DTSTAMP:20261228T083830Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Holderness Planning board
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/DocumentCenter/View/1898
+DESCRIPTION:Notice: NOD Case # 2026-11-01 Sharpe Construction Site Plan\nht
+ tps://www.holderness-nh.gov/DocumentCenter/View/1898\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:e3dee60335243e263b11@granite-docket
 DTSTAMP:20261130T104130Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -241,5 +255,20 @@ DESCRIPTION:Agenda: Planning Board Agenda Dec 15\, 2026 Planning Board Meet
  ing Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_12
  152026-163\n\nFrom the town's posted records via Granite Docket. Check the
   town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fc2dd9d860319f318822@granite-docket
+DTSTAMP:20261228T091043Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+TRANSP:TRANSPARENT
+SUMMARY:Holderness January 1\, 2027 Transfer Station Fee Schedule
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/1688/January-1-2027-Transfer-Station-Fee-
+ Sche
+DESCRIPTION:Other: January 1\, 2027 Transfer Station Fee Schedule\nhttps://
+ www.holderness-nh.gov/1688/January-1-2027-Transfer-Station-Fee-Sche\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
 END:VEVENT
 END:VCALENDAR

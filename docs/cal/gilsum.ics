@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7b5cfae506778f60b164@granite-docket
-DTSTAMP:20261103T124144Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Gilsum Planning board
-LOCATION:Gilsum\, NH
-URL:https://gilsum-nh.gov/wp-content/uploads/2026/11/Draft_GilsumPBMinutes_
- 10-28-26.pdf
-DESCRIPTION:Minutes: 10.28.2026\nhttps://gilsum-nh.gov/wp-content/uploads/2
- 026/11/Draft_GilsumPBMinutes_10-28-26.pdf\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e38bf70836a168c6e68d@granite-docket
 DTSTAMP:20261123T100152Z
 DTSTART;VALUE=DATE:20261102
@@ -203,5 +188,28 @@ DESCRIPTION:Minutes: 12.02.2026\nhttps://gilsum-nh.gov/wp-content/uploads/2
  026/12/Unofficial-Minutes-of-the-Gilsum-Conservation-Commission-December-2
  026-002.pdf\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ab69afd0039e819bf8c2@granite-docket
+DTSTAMP:20261228T071653Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Gilsum Planning board
+LOCATION:Gilsum\, NH
+URL:https://gilsum-nh.gov/wp-content/uploads/2026/12/Planning-Board-Minutes
+ -of-November-18-2026.pdf
+DESCRIPTION:Minutes: 12.16.2026 12.03.2026 11.18.2026 11.16.2026 10.28.2026
+  9.30.2026 8.26.2026 07.29.2026 06.29.2026 Age\nhttps://gilsum-nh.gov/wp-c
+ ontent/uploads/2026/12/Planning-Board-Minutes-of-November-18-2026.pdf\n\nM
+ inutes: 12.16.2026 12.03.2026 11.18.2026 11.16.2026 10.28.2026 9.30.2026 8
+ .26.2026 07.29.2026 06.29.2026 Age\nhttps://gilsum-nh.gov/wp-content/uploa
+ ds/2026/12/DRAFT-Planning-Board-Meeting-Minutes-12_16_26.pdf\n\nMinutes: 1
+ 2.16.2026 12.03.2026 11.18.2026 11.16.2026 10.28.2026 9.30.2026 8.26.2026 
+ 07.29.2026 06.29.2026 Age\nhttps://gilsum-nh.gov/wp-content/uploads/2026/1
+ 2/Planning-Board-Public-Hearing-Minutes-of-December-3-2026.pdf\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

@@ -26,6 +26,23 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:6121439841a843cf1e8b@granite-docket
+DTSTAMP:20261228T102906Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Litchfield Historic district
+LOCATION:Litchfield\, NH
+URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192026
+ -753
+DESCRIPTION:Agenda: Heritage Commission Regular Meeting (PDF)\nhttps://litc
+ hfieldnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_11192026-753\n\nMinutes
+ : Nov 19\, 2026 Heritage Commission Regular Meeting (PDF)\nhttps://litchfi
+ eldnh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_11192026-753\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
+END:VEVENT
+BEGIN:VEVENT
 UID:d3c11b4ca9adae38a256@granite-docket
 DTSTAMP:20261222T103046Z
 DTSTART;VALUE=DATE:20261217

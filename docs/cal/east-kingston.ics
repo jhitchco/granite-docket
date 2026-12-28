@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b6a012ec8ef66b442b9@granite-docket
-DTSTAMP:20261103T113833Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:East Kingston Supervisors of the Checklist Regular Meeting
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-86
-DESCRIPTION:Agenda: Supervisors of the Checklist Regular Meeting\nhttps://w
- ww.eknh.org/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-86\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-END:VEVENT
-BEGIN:VEVENT
-UID:9a4583e23c14cd1ada81@granite-docket
-DTSTAMP:20261103T113555Z
-DTSTART;TZID=America/New_York:20261028T170000
-DURATION:PT2H
-SUMMARY:East Kingston Select board / council
-LOCATION:East Kingston\, NH
-URL:https://www.eknh.org/AgendaCenter/ViewFile/Agenda/_10282026-135
-DESCRIPTION:Agenda: Supervisors of the Checklist Regular Meeting\nhttps://w
- ww.eknh.org/AgendaCenter/ViewFile/Agenda/_10282026-135\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1c3556558da794554f7a@granite-docket
 DTSTAMP:20261109T101705Z
 DTSTART;TZID=America/New_York:20261104T180000

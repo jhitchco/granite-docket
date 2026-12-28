@@ -27,42 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:81c5c14ec384942fa21f@granite-docket
-DTSTAMP:20261103T093543Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Select board / council
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-380
-DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
- nda/_10282026-380\n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter
- /ViewFile/Agenda/_10282026-380?packet=true\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:862f07aa5d4a182f2675@granite-docket
-DTSTAMP:20261103T094554Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Hudson Planning board
-LOCATION:Hudson\, NH
-URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026
- -467
-DESCRIPTION:Agenda: Planning Board Agenda and Packet\nhttps://www.hudsonnh.
- gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-467\n\nAgenda: Planning
-  Board Agenda and Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/A
- rchivedAgenda/_10282026-466\n\nAgenda: Planning Board Agenda and Packet\nh
- ttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-460
- \n\nAgenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Archive
- dAgenda/_10282026-467?packet=true\n\nAgenda: Packet\nhttps://www.hudsonnh.
- gov/AgendaCenter/ViewFile/ArchivedAgenda/_10282026-466?packet=true\n\nAgen
- da: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/
- _10282026-460?packet=true\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:27f3872d9dc9af9963a1@granite-docket
 DTSTAMP:20261204T110251Z
 DTSTART;TZID=America/New_York:20261104T190000

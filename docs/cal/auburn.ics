@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dd51f93e52822ed5254c@granite-docket
-DTSTAMP:20261130T024422Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Auburn Town meeting / warrant
-LOCATION:Auburn\, NH
-URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-194
-DESCRIPTION:Agenda: Agenda Special Meeting\nhttps://auburnnh.gov/AgendaCent
- er/ViewFile/Agenda/_10282026-194\n\nMinutes: Oct 28\, 2026 Agenda Special 
- Meeting\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_10282026-194\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6ff6d878dec2ef5d2b36@granite-docket
 DTSTAMP:20261103T104446Z
 DTSTART;VALUE=DATE:20261029
@@ -120,6 +106,46 @@ DESCRIPTION:Agenda: Budget Committee Meeting 11-5-26\nhttps://auburnnh.gov/
   Committee Meeting 11-5-26\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Min
  utes/_11052026-198\n\nFrom the town's posted records via Granite Docket. C
  heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:881a13dde56761d26a57@granite-docket
+DTSTAMP:20261228T074344Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Auburn PDF
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-217
+DESCRIPTION:Agenda: PDF\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11092026-217\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:af30223b0de30d4a11bd@granite-docket
+DTSTAMP:20261228T074334Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Nov 9\, 2026 Library Trustees Meeting
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11092026-217
+DESCRIPTION:Minutes: Nov 9\, 2026 Library Trustees Meeting\nhttps://auburnn
+ h.gov/AgendaCenter/ViewFile/Minutes/_11092026-217\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b78523bb28375925252d@granite-docket
+DTSTAMP:20261228T074354Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Packet
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11092026-217?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11092026-217?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c46528562b06dee05a2c@granite-docket
@@ -214,6 +240,46 @@ DESCRIPTION:Agenda: Budget Committee Meeting 11-19-26\nhttps://auburnnh.gov
  rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:597dd64b5346795cca3d@granite-docket
+DTSTAMP:20261228T074254Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Nov 19\, 2026 Library Trustees Meeting
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-218
+DESCRIPTION:Minutes: Nov 19\, 2026 Library Trustees Meeting\nhttps://auburn
+ nh.gov/AgendaCenter/ViewFile/Minutes/_11192026-218\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5fd08d8595c2dbd47ac7@granite-docket
+DTSTAMP:20261228T074314Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Packet
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-218?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11192026-218?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:67508c876e4a8436b420@granite-docket
+DTSTAMP:20261228T074304Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Auburn PDF
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11192026-218
+DESCRIPTION:Agenda: PDF\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11192026-218\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6ac4f6639c09d4aca84b@granite-docket
 DTSTAMP:20261208T113853Z
 DTSTART;VALUE=DATE:20261119
@@ -225,6 +291,59 @@ URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-207
 DESCRIPTION:Minutes: Nov 19\, 2026 Budget Committee Meeting 11-19-26\nhttps
  ://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11192026-207\n\nFrom the to
  wn's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:00aacae7edcc64109da9@granite-docket
+DTSTAMP:20261228T074214Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Town meeting / warrant
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11232026-219
+DESCRIPTION:Minutes: Nov 23\, 2026 Library Trustees Meeting\nhttps://auburn
+ nh.gov/AgendaCenter/ViewFile/Minutes/_11232026-219\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:08b9b09f7da0011c076e@granite-docket
+DTSTAMP:20261228T074224Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Auburn PDF
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-219
+DESCRIPTION:Agenda: PDF\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11232026-219\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fa8a509e84af3488ab15@granite-docket
+DTSTAMP:20261228T074234Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Packet
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11232026-219?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11232026-219?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:95b4afe4cfeba9127c26@granite-docket
+DTSTAMP:20261228T074144Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Auburn PDF
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-220
+DESCRIPTION:Agenda: PDF\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agenda/
+ _11302026-220\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a1f6934868d0ebadeaf9@granite-docket
@@ -239,6 +358,33 @@ DESCRIPTION:Agenda: Board of Selectmen Meeting 11/30/26\nhttps://auburnnh.g
  ard of Selectmen Meeting 11/30/26\nhttps://auburnnh.gov/AgendaCenter/ViewF
  ile/Minutes/_11302026-209\n\nFrom the town's posted records via Granite Do
  cket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b9a236bfddcd23e82aca@granite-docket
+DTSTAMP:20261228T074134Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Town meeting / warrant
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Minutes/_11302026-220
+DESCRIPTION:Minutes: Nov 30\, 2026 Library Trustees Meeting\nhttps://auburn
+ nh.gov/AgendaCenter/ViewFile/Minutes/_11302026-220\n\nFrom the town's post
+ ed records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ce788692710ad86dabcc@granite-docket
+DTSTAMP:20261228T074154Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Auburn Packet
+LOCATION:Auburn\, NH
+URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_11302026-220?packet=
+ true
+DESCRIPTION:Agenda: Packet\nhttps://auburnnh.gov/AgendaCenter/ViewFile/Agen
+ da/_11302026-220?packet=true\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:765be438526efb6e6fb4@granite-docket

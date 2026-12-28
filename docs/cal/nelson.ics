@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:4252a3d1fa95e74a5816@granite-docket
-DTSTAMP:20261103T124238Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Nelson Town meeting / warrant
-LOCATION:Nelson\, NH
-URL:http://minutes.townofnelson.org/documents/10-28-2026-Selectmens-Minutes
- .pdf
-DESCRIPTION:Minutes: 10-28-2026 Selectmen’s Minutes\nhttp://minutes.towno
- fnelson.org/documents/10-28-2026-Selectmens-Minutes.pdf\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2158471576ed102299ee@granite-docket
 DTSTAMP:20261123T100404Z
 DTSTART;VALUE=DATE:20261103

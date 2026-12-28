@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:58b550f963907baa4888@granite-docket
+DTSTAMP:20261228T094459Z
+DTSTART;TZID=America/New_York:20261110T180200
+DURATION:PT2H
+SUMMARY:Grafton Budget / CIP
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/ArchivedAgenda/_1
+ 1102026-28
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.townofgraftonnh.c
+ om/AgendaCenter/ViewFile/ArchivedAgenda/_11102026-28\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:523322c0774d68fe65ff@granite-docket
 DTSTAMP:20261201T120006Z
 DTSTART;TZID=America/New_York:20261116T130500
@@ -95,6 +108,19 @@ URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_12172026-
  240
 DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.townofgraftonnh.c
  om/AgendaCenter/ViewFile/Agenda/_12172026-240\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:19bfb78cfbfe616f8586@granite-docket
+DTSTAMP:20261228T094119Z
+DTSTART;TZID=America/New_York:20261218T120700
+DURATION:PT2H
+SUMMARY:Grafton Budget / CIP
+LOCATION:Grafton\, NH
+URL:https://www.townofgraftonnh.com/AgendaCenter/ViewFile/Agenda/_12182026-
+ 241
+DESCRIPTION:Agenda: Budget Committee Meeting\nhttps://www.townofgraftonnh.c
+ om/AgendaCenter/ViewFile/Agenda/_12182026-241\n\nFrom the town's posted re
  cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

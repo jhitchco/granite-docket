@@ -27,6 +27,21 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:0c33a44da3693501b015@granite-docket
+DTSTAMP:20261228T082231Z
+DTSTART;TZID=America/New_York:20261102T173000
+DURATION:PT2H
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11022026-236
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 2\, 2026 Board of Selectm
+ en Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_11022026-236\n\nMinutes: Board of Selectmen Minutes Nov 2\, 2026 Board o
+ f Selectmen Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
+ le/Minutes/_11022026-236\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:50e7f14a97eb83d3414f@granite-docket
 DTSTAMP:20261130T024322Z
 DTSTART;VALUE=DATE:20261102
@@ -55,8 +70,38 @@ DESCRIPTION:Agenda: Maxfield Public Library Agenda Nov 4\, 2026 Library Tru
  own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:5a0e06baa0140e954f85@granite-docket
+DTSTAMP:20261228T082211Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11102026-237
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 10\, 2026 Board of Select
+ men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_11102026-237\n\nMinutes: Board of Selectmen Minutes Nov 10\, 2026 Board 
+ of Selectmen Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
+ le/Minutes/_11102026-237\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:625bf354b14ec34d2dbc@granite-docket
+DTSTAMP:20261228T082531Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11102026-237?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_11102026-237?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:bb2f28c74c00a29c3902@granite-docket
-DTSTAMP:20261130T024232Z
+DTSTAMP:20261228T082151Z
 DTSTART;TZID=America/New_York:20261117T180000
 DURATION:PT2H
 SUMMARY:Loudon Select board / council
@@ -64,8 +109,10 @@ LOCATION:Loudon\, NH
 URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11172026-222
 DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 17\, 2026 Board of Select
  men Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agend
- a/_11172026-222\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+ a/_11172026-222\n\nMinutes: Board of Selectmen Minutes Nov 17\, 2026 Board
+  of Selectmen Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/View
+ File/Minutes/_11172026-222\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d03a823ff9a531f5ca8@granite-docket
@@ -94,6 +141,37 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Nov 24\, 2026 Zoning
  k the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4a5a779e6b09e84f973f@granite-docket
+DTSTAMP:20261228T082511Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11302026-238?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_11302026-238?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c4da6e5c02a9b9078ba2@granite-docket
+DTSTAMP:20261228T082141Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11302026-238
+DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 30\, 2026 Board of Select
+ men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_11302026-238\n\nMinutes: Board of Selectmen Minutes Nov 30\, 2026 Board 
+ of Selectmen Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
+ le/Minutes/_11302026-238\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:9708caa6b009e12426b4@granite-docket
 DTSTAMP:20261202T115523Z
 DTSTART;TZID=America/New_York:20261201T180000
@@ -119,6 +197,90 @@ DESCRIPTION:Agenda: Maxfield Public Library Agenda Dec 2\, 2026 Library Tru
  stees Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_1202
  2026-229\n\nFrom the town's posted records via Granite Docket. Check the t
  own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:063ad396dc49ebb2d7f9@granite-docket
+DTSTAMP:20261228T082451Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12052026-239?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_12052026-239?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6045d0be7107ed7262e6@granite-docket
+DTSTAMP:20261228T082121Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12052026-239
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 5\, 2026 Board of Selectm
+ en Work Session\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12
+ 052026-239\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:28f2afbfbac898211550@granite-docket
+DTSTAMP:20261228T082111Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12082026-240
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 8\, 2026 Board of Selectm
+ en Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/
+ _12082026-240\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d48daa61158d180cd8d6@granite-docket
+DTSTAMP:20261228T082431Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12082026-240?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_12082026-240?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:25a33b2bdf685dfae8c5@granite-docket
+DTSTAMP:20261228T082411Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12102026-241?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_12102026-241?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:77ac7ef08c75730b3a4a@granite-docket
+DTSTAMP:20261228T082101Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12102026-241
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 10\, 2026 Board of Select
+ men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_12102026-241\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:7c6e392641aa5ba47e67@granite-docket
@@ -175,5 +337,33 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 22\, 2026 Board of Select
  men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
  /_12222026-233\n\nFrom the town's posted records via Granite Docket. Check
   the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:1f8fc4ce714076c7d2fd@granite-docket
+DTSTAMP:20261228T082051Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Select board / council
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12292026-234
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 29\, 2026 Board of Select
+ men Budget Workshop\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
+ /_12292026-234\n\nFrom the town's posted records via Granite Docket. Check
+  the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:473f7917ab820c4297ef@granite-docket
+DTSTAMP:20261228T082341Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Loudon Packet
+LOCATION:Loudon\, NH
+URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_12292026-234?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/
+ Agenda/_12292026-234?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

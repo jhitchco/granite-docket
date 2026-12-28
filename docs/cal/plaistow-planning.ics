@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ca6da149bf7567b29172@granite-docket
-DTSTAMP:20261123T085925Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Plaistow Planning board
-LOCATION:Plaistow\, NH
-URL:https://www.plaistow.com/DocumentCenter/View/4723/51-Kingston-Rd-App--P
- lan
-DESCRIPTION:Other: 51 Kingston Rd App & Plan\nhttps://www.plaistow.com/Docu
- mentCenter/View/4723/51-Kingston-Rd-App--Plan\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:90b972c7c4baf583973b@granite-docket
 DTSTAMP:20261214T102503Z
 DTSTART;TZID=America/New_York:20261104T183000

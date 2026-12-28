@@ -26,30 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d4ba840fa3d1f43d68e6@granite-docket
-DTSTAMP:20261103T092230Z
-DTSTART;TZID=America/New_York:20261028T173000
-DURATION:PT2H
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/facilities
- _committee/meeting/64016/facilities_advisory_committee_agenda_10-28-26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/facilities_committee/meeting/64016/facilities_advisory_commi
- ttee_agenda_10-28-26.pdf\n\nAgenda: Agenda\nhttps://www.exeternh.gov/sites
- /default/files/fileattachments/budget_recommendations_committee/meeting/64
- 326/brc_police_fire_departments_agenda_10-28-26.pdf\n\nAgenda: 10/28/2026 
- - 6:30pm Budget Recommendations Committee - Police & Fire Agenda Packet \,
-  Packet Video Vi\nhttps://www.exeternh.gov/sites/default/files/fileattachm
- ents/budget_recommendations_committee/meeting/packets/64326/brc_fire_depar
- tment_packet_10-28-26.pdf\n\nAgenda: 10/28/2026 - 6:30pm Budget Recommenda
- tions Committee - Police & Fire Agenda Packet \, Packet Video Vi\nhttps://
- www.exeternh.gov/sites/default/files/fileattachments/budget_recommendation
- s_committee/meeting/packets/64326/brc_police_department_packet_10-28-26.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:56cafa7fb197dae3cc9a@granite-docket
 DTSTAMP:20261103T092225Z
 DTSTART;TZID=America/New_York:20261104T183000
@@ -145,5 +121,20 @@ DESCRIPTION:Minutes: BUDMN120126.pdf\nhttps://www.exeternh.gov/sites/defaul
  t/files/archives/Meeting Minutes/Budget/2012/minutes/BUDMN120126.pdf\n\nFr
  om the town's posted records via Granite Docket. Check the town's site for
   changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3c3b5abe939a24e32920@granite-docket
+DTSTAMP:20261228T120642Z
+DTSTART;TZID=America/New_York:20270119T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Exeter Budget / CIP
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/DocumentCenter/View/11350
+DESCRIPTION:Notice: Public Hearing Notice - 2027 Operating Budget\nhttps://
+ www.exeternh.gov/DocumentCenter/View/11350\n\nNotice: Public Hearing Notic
+ e - 2027 Bonds\nhttps://www.exeternh.gov/DocumentCenter/View/11349\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

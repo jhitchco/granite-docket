@@ -75,6 +75,24 @@ DESCRIPTION:Agenda: Budget Committee Agenda 2026-12-01 Budget Committee 11/
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:c992d6cb08f42bd2e68e@granite-docket
+DTSTAMP:20261228T105730Z
+DTSTART;TZID=America/New_York:20261207T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Newmarket Budget / CIP
+LOCATION:Newmarket\, NH
+URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=7926,plainText=false)
+DESCRIPTION:Agenda: Budget Committee Agenda 2026-12-07 Budget Commitee 12/0
+ 7/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileS
+ tream(fileId=7926\,plainText=false)\n\nMinutes: Budget Committee Minutes 2
+ 026-12-07 Budget Committee 12/07/2026\nhttps://newmarketnh.api.civicclerk.
+ com/v1/Meetings/GetMeetingFileStream(fileId=7927\,plainText=false)\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:e94830aa4d9b9269578a@granite-docket
 DTSTAMP:20261214T083014Z
 DTSTART;TZID=America/New_York:20261210T183000

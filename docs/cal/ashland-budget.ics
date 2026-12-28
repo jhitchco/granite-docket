@@ -48,4 +48,19 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
  document_link\n\nFrom the town's posted records via Granite Docket. Check 
  the town's site for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:6ff9ffa94a3a0034103a@granite-docket
+DTSTAMP:20261228T070014Z
+DTSTART;TZID=America/New_York:20261221T153000
+DURATION:PT2H
+SUMMARY:Ashland Budget / CIP
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/376/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 376/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
+ io/go/ashland-nh/agendas/376/pdf_packet/get_agenda_document_link\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
 END:VCALENDAR

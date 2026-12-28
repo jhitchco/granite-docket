@@ -27,157 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3acf9ed1a41b7c4a6988@granite-docket
-DTSTAMP:20261130T085016Z
-DTSTART;TZID=America/New_York:20261028T183000
-DURATION:PT2H
-SUMMARY:Nashua Nashua Public Library Board of Trustees Agenda 2026-10-28 Na
- shua Libra
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14831,plainText=false)
-DESCRIPTION:Agenda: Nashua Public Library Board of Trustees Agenda 2026-10-
- 28 Nashua Library Board of Trustees Special 1\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14831\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:3c9fc6d7654536cc1fde@granite-docket
-DTSTAMP:20261130T085009Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Committee on Infrastructure Notice 2026-10-2
- 8 Committee on Infrastruct
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14872,plainText=false)
-DESCRIPTION:Notice: Committee on Infrastructure Notice 2026-10-28 Committee
-  on Infrastructure - 10/28/26 Notice\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=14872\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:4117d86bd744a7a6882c@granite-docket
-DTSTAMP:20261221T115233Z
-DTSTART;TZID=America/New_York:20261028T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Joint Meeting – Committee on Infrastructur
- e and Library Board of Trust
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14854,plainText=false)
-DESCRIPTION:Agenda: Joint Meeting – Committee on Infrastructure and Libra
- ry Board of Trustees Agenda 2026-10-28 Joint Me\nhttps://nashuanh.api.civi
- cclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14854\,plainText=false)
- \n\nNotice: Joint Meeting – Committee on Infrastructure and Library Boar
- d of Trustees Notice 2026-10-28 Joint Me\nhttps://nashuanh.api.civicclerk.
- com/v1/Meetings/GetMeetingFileStream(fileId=14873\,plainText=false)\n\nMin
- utes: Joint Meeting – Committee on Infrastructure and Library Board of T
- rustees Minutes 2026-10-28 Joint M\nhttps://nashuanh.api.civicclerk.com/v1
- /Meetings/GetMeetingFileStream(fileId=14918\,plainText=false)\n\nMinutes: 
- Joint Meeting – Committee on Infrastructure and Library Board of Trustee
- s Minutes 2026-10-28 Joint M\nhttps://nashuanh.api.civicclerk.com/v1/Meeti
- ngs/GetMeetingFileStream(fileId=15294\,plainText=false)\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:62884bbf4d09a9fd7a4e@granite-docket
-DTSTAMP:20261130T084956Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Nashua Committee on Infrastructure Agenda 2026-10-28 Committee on I
- nfrastruct
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14856,plainText=false)
-DESCRIPTION:Agenda: Committee on Infrastructure Agenda 2026-10-28 Committee
-  on Infrastructure - 10/28/26 agenda\nhttps://nashuanh.api.civicclerk.com/
- v1/Meetings/GetMeetingFileStream(fileId=14856\,plainText=false)\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
-UID:7d3766c82e63a849913a@granite-docket
-DTSTAMP:20261130T085136Z
-DTSTART;TZID=America/New_York:20261028T153000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Boards & Committees Notice 2026-10-28 Notice
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14881,plainText=false)
-DESCRIPTION:Notice: Boards & Committees Notice 2026-10-28 Notice\nhttps://n
- ashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14881\,
- plainText=false)\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:7e1fa9b32ced11a6fd02@granite-docket
-DTSTAMP:20261130T085026Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Nashua Public Library Board of Trustees Minutes 2026-10-28 N
- ashua Libr
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14914,plainText=false)
-DESCRIPTION:Minutes: Nashua Public Library Board of Trustees Minutes 2026-1
- 0-28 Nashua Library Board of Trustees Special \nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=14914\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:918d182fbe741ba23725@granite-docket
-DTSTAMP:20261130T085036Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Nashua Public Library Board of Trustees Noti
- ce 2026-10-28 Notice of Me
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14830,plainText=false)
-DESCRIPTION:Notice: Nashua Public Library Board of Trustees Notice 2026-10-
- 28 Notice of Meeting 10/28/2026\nhttps://nashuanh.api.civicclerk.com/v1/Me
- etings/GetMeetingFileStream(fileId=14830\,plainText=false)\n\nFrom the tow
- n's posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:b98efdaf95053391d961@granite-docket
-DTSTAMP:20261130T085116Z
-DTSTART;TZID=America/New_York:20261028T153000
-DURATION:PT2H
-SUMMARY:Nashua Boards & Committees Agenda 2026-10-28 Agenda
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14879,plainText=false)
-DESCRIPTION:Agenda: Boards & Committees Agenda 2026-10-28 Agenda\nhttps://n
- ashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=14879\,
- plainText=false)\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f10a4587eac793b050dd@granite-docket
-DTSTAMP:20261130T085126Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Boards & Committees Minutes 2026-10-28 Minutes
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14937,plainText=false)
-DESCRIPTION:Minutes: Boards & Committees Minutes 2026-10-28 Minutes\nhttps:
- //nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1493
- 7\,plainText=false)\n\nFrom the town's posted records via Granite Docket. 
- Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6e14425bba8cbe52dfea@granite-docket
 DTSTAMP:20261130T084946Z
 DTSTART;TZID=America/New_York:20261029T130000
@@ -359,6 +208,20 @@ DESCRIPTION:Agenda: Mine Falls Park Advisory Committee Agenda 2026-11-02 20
  261102 MFPAC Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
  etingFileStream(fileId=14927\,plainText=false)\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:013102d990002d8f28fa@granite-docket
+DTSTAMP:20261228T114248Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://www.nashuanh.gov/Archive.aspx?ADID=8491
+DESCRIPTION:Other: Financial Services - Record of Expenditures FY2027 Novem
+ ber 4\, 2026 Record of Expenditures (PDF)\nhttps://www.nashuanh.gov/Archiv
+ e.aspx?ADID=8491\n\nFrom the town's posted records via Granite Docket. Che
+ ck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:07d5db5fcb33f7560101@granite-docket
@@ -1148,6 +1011,20 @@ DESCRIPTION:Agenda: Nashua Public Library Board of Trustees Agenda 2026-11-
  /v1/Meetings/GetMeetingFileStream(fileId=15147\,plainText=false)\n\nFrom t
  he town's posted records via Granite Docket. Check the town's site for cha
  nges.
+END:VEVENT
+BEGIN:VEVENT
+UID:c293dfc656e675f12941@granite-docket
+DTSTAMP:20261228T114238Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://www.nashuanh.gov/Archive.aspx?ADID=8498
+DESCRIPTION:Other: Financial Services - Record of Expenditures FY2027 Novem
+ ber 18\, 2026 Record of Expenditures (PDF)\nhttps://www.nashuanh.gov/Archi
+ ve.aspx?ADID=8498\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c33704c0a45196d52a06@granite-docket

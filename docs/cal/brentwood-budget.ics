@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3e7670d9f0612482cebc@granite-docket
-DTSTAMP:20261109T092201Z
-DTSTART;TZID=America/New_York:20261028T183000
-DURATION:PT2H
-SUMMARY:Brentwood Budget / CIP
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14896
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14896\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1d491bcf58a0ef9def24@granite-docket
 DTSTAMP:20261207T070444Z
 DTSTART;VALUE=DATE:20261105
@@ -112,6 +100,19 @@ LOCATION:Brentwood\, NH
 URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14948
 DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
  e=agendaDoc&docid=14948\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e0979da91d7f23f54f90@granite-docket
+DTSTAMP:20261228T102944Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:Brentwood Budget / CIP
+LOCATION:Brentwood\, NH
+URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14947
+DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
+ e=agendaDoc&docid=14947\n\nFrom the town's posted records via Granite Dock
  et. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

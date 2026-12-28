@@ -26,6 +26,39 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:5c2b216e9729532fd3a5@granite-docket
+DTSTAMP:20261228T111808Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead Historic district
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_110420
+ 26-253
+DESCRIPTION:Agenda: Historic/Heritage Commission Meeting (No Agenda)\nhttps
+ ://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_11042026-253\n
+ \nMinutes: Nov 4\, 2026 Historic/Heritage Commission Meeting (No Agenda)\n
+ https://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_11042026-541\n\n
+ Minutes: Nov 4\, 2026 Historic/Heritage Commission Meeting (No Agenda)\nht
+ tps://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedMinutes/_11042026-2
+ 53\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:d0162635b2fa693b60b9@granite-docket
+DTSTAMP:20261228T111037Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead Historic district
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_11112026-535
+DESCRIPTION:Minutes: Nov 11\, 2026 Recycling and Waste Disposal Meeting\nht
+ tps://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_11112026-535\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:4ecc84a630af3f7d3800@granite-docket
 DTSTAMP:20261223T110602Z
 DTSTART;VALUE=DATE:20261202

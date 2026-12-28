@@ -124,18 +124,32 @@ DESCRIPTION:Notice: December 2\, 2026 Public Hearing Notice\nhttps://hampto
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:99b87c277d6ce90034be@granite-docket
+DTSTAMP:20261228T092851Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Hampton Zoning / ZBA
+LOCATION:Hampton\, NH
+URL:https://hamptonnh.gov/DocumentCenter/View/13588/35-26-237-MILL-RD-SUPPL
+ EMENT-12-7-2026
+DESCRIPTION:Other: 35-26 237 MILL RD SUPPLEMENT 12-7-2026\nhttps://hamptonn
+ h.gov/DocumentCenter/View/13588/35-26-237-MILL-RD-SUPPLEMENT-12-7-2026\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:44f20dc4fb08a042eded@granite-docket
-DTSTAMP:20261224T115623Z
+DTSTAMP:20261228T085831Z
 DTSTART;TZID=America/New_York:20261217T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Hampton Zoning / ZBA
 LOCATION:Hampton\, NH
 URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_12172026-2111
 DESCRIPTION:Agenda: ZBA\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Agenda
- /_12172026-2111\n\nMinutes: Zoning Board of Adjustments Minutes Dec 17\, 2
- 026 ZBA\nhttps://www.hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_12172026
- -2111\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ /_12172026-2111\n\nMinutes: Dec 17\, 2026 ZBA\nhttps://hamptonnh.gov/Agend
+ aCenter/ViewFile/Minutes/_12172026-2111\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

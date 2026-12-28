@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0ec9aca8e09bf9da4db9@granite-docket
-DTSTAMP:20261103T115819Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:New London Planning board
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/Letter_of_Support_-_Kellett-10-28-2026.pdf
-DESCRIPTION:Other: Letter of Support - Kellett\nhttps://newlondon.nh.gov/ve
- rtical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Letter_of_
- Support_-_Kellett-10-28-2026.pdf\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bff699290175afe5acd9@granite-docket
 DTSTAMP:20261130T103537Z
 DTSTART;VALUE=DATE:20261029
@@ -181,5 +166,20 @@ DESCRIPTION:Agenda: Rec._Commission_Agenda_12-14-26.pdf\nhttps://newlondon.
  nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/R
  ec._Commission_Agenda_12-14-26.pdf\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:13649b41e98ca1d85606@granite-docket
+DTSTAMP:20261228T082215Z
+DTSTART;TZID=America/New_York:20270112T183000
+DURATION:PT2H
+SUMMARY:Public hearing: New London Planning board
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/1-12-27_PB_Public_Hearing_Notice_-_final.pdf
+DESCRIPTION:Notice: 1-12-27 PB Public Hearing Notice\nhttps://newlondon.nh.
+ gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/1-12
+ -27_PB_Public_Hearing_Notice_-_final.pdf\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

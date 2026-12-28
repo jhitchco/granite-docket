@@ -27,23 +27,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a5410bd2225fd6c1e50a@granite-docket
-DTSTAMP:20261130T191758Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Lancaster Select board / council
-LOCATION:Lancaster\, NH
-URL:https://lancasternh.org/wp-content/uploads/2026/10/Budget-Review-Select
- men.doc
-DESCRIPTION:Other: 2027 Select Board Budget Review 10/28/2026\nhttps://lanc
- asternh.org/wp-content/uploads/2026/10/Budget-Review-Selectmen.doc\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
 UID:8b9fe6cadbaf3b8c251b@granite-docket
-DTSTAMP:20261130T191750Z
+DTSTAMP:20261228T071617Z
 DTSTART;VALUE=DATE:20261102
 DTEND;VALUE=DATE:20261103
 TRANSP:TRANSPARENT
@@ -52,10 +37,14 @@ LOCATION:Lancaster\, NH
 URL:https://lancasternh.org/wp-content/uploads/2026/10/Selectmen-agenda-202
  6-11-02.pdf
 DESCRIPTION:Minutes: Agenda Minutes\nhttps://lancasternh.org/wp-content/upl
- oads/2026/10/Selectmen-agenda-2026-11-02.pdf\n\nMinutes: Work Session Agen
- da Work Session Minutes\nhttps://lancasternh.org/wp-content/uploads/2026/1
- 0/Select-Board-work-session-2026-11-02.pdf\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
+ oads/2026/10/Selectmen-agenda-2026-11-02.pdf\n\nMinutes: Agenda Minutes\nh
+ ttps://lancasternh.org/wp-content/uploads/2026/12/Select-board-minutes-202
+ 6-11-02.pdf\n\nMinutes: Work Session Agenda Work Session Minutes\nhttps://
+ lancasternh.org/wp-content/uploads/2026/12/Select-board-worksession-2026-1
+ 1-02.pdf\n\nMinutes: Work Session Agenda Work Session Minutes\nhttps://lan
+ casternh.org/wp-content/uploads/2026/10/Select-Board-work-session-2026-11-
+ 02.pdf\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f02fb09ae1e3c635821e@granite-docket
@@ -73,7 +62,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:75991becb0fdd15dae3c@granite-docket
-DTSTAMP:20261130T191750Z
+DTSTAMP:20261228T071616Z
 DTSTART;VALUE=DATE:20261116
 DTEND;VALUE=DATE:20261117
 TRANSP:TRANSPARENT
@@ -82,8 +71,10 @@ LOCATION:Lancaster\, NH
 URL:https://lancasternh.org/wp-content/uploads/2026/11/Selectmen-agenda-202
  6-11-16.pdf
 DESCRIPTION:Minutes: Agenda Minutes\nhttps://lancasternh.org/wp-content/upl
- oads/2026/11/Selectmen-agenda-2026-11-16.pdf\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
+ oads/2026/11/Selectmen-agenda-2026-11-16.pdf\n\nMinutes: Agenda Minutes\nh
+ ttps://lancasternh.org/wp-content/uploads/2026/12/Select-board-minutes-202
+ 6-11-16.pdf\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:00727e6df991f27fc221@granite-docket
@@ -111,6 +102,20 @@ URL:https://lancasternh.org/wp-content/uploads/2026/11/Selectmen-agenda-202
 DESCRIPTION:Minutes: Agenda Minutes\nhttps://lancasternh.org/wp-content/upl
  oads/2026/11/Selectmen-agenda-2026-11-18.pdf\n\nFrom the town's posted rec
  ords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7b6feb08ad6f1533854@granite-docket
+DTSTAMP:20261228T071615Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:Lancaster Select board / council
+LOCATION:Lancaster\, NH
+URL:https://lancasternh.org/wp-content/uploads/2026/12/Select-board-minutes
+ -2026-11-19.docx
+DESCRIPTION:Minutes: Agenda Minutes\nhttps://lancasternh.org/wp-content/upl
+ oads/2026/12/Select-board-minutes-2026-11-19.docx\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:fd20dfe9c9386e620db1@granite-docket
@@ -199,6 +204,22 @@ DESCRIPTION:Notice: Copies of the rates are available at: https://lancaster
  content/uploads/2026/12/Lancaster.ProposedWSRate.Dec2026.pdf\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:cd8bbd4e7d0d767c30d1@granite-docket
+DTSTAMP:20261228T071644Z
+DTSTART;TZID=America/New_York:20270119T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Lancaster Supervisor session before filing period 2
+ 027 2
+LOCATION:Lancaster\, NH
+URL:https://lancasternh.org/wp-content/uploads/2026/12/Supervisor-session-b
+ efore-filing-period-2027-2.pdf
+DESCRIPTION:Notice: Supervisor session before filing period 2027 2\nhttps:/
+ /lancasternh.org/wp-content/uploads/2026/12/Supervisor-session-before-fili
+ ng-period-2027-2.pdf\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

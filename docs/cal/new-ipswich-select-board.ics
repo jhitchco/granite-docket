@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e28d8c336f1b95bf25fa@granite-docket
-DTSTAMP:20261109T084742Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:New Ipswich Select board / council
-LOCATION:New Ipswich\, NH
-URL:https://www.newipswichnh.gov/uploads/health-officer-draft-10.28.26.pdf
-DESCRIPTION:Other: Download\nhttps://www.newipswichnh.gov/uploads/health-of
- ficer-draft-10.28.26.pdf\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9a9128b40f77d5c52c7e@granite-docket
 DTSTAMP:20261109T084739Z
 DTSTART;TZID=America/New_York:20261105T170000

@@ -26,17 +26,4 @@ DTSTART:19701101T020000
 RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:daa9e79bfc479f86b73c@granite-docket
-DTSTAMP:20261123T100528Z
-DTSTART;VALUE=DATE:20261028
-DTEND;VALUE=DATE:20261029
-TRANSP:TRANSPARENT
-SUMMARY:Landaff Select board / council
-LOCATION:Landaff\, NH
-URL:https://landaffnh.org/pdf/SBMinutes/10282026Select.pdf
-DESCRIPTION:Minutes: October 28\, 2026 meeting\nhttps://landaffnh.org/pdf/S
- BMinutes/10282026Select.pdf\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
 END:VCALENDAR

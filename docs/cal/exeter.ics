@@ -27,72 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2a49c025b145b5ec6fb6@granite-docket
-DTSTAMP:20261207T071253Z
-DTSTART;TZID=America/New_York:20261028T083000
-DURATION:PT2H
-SUMMARY:Exeter PDF
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10282026-671
-DESCRIPTION:Agenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/Age
- nda/_10282026-671\n\nAgenda: PDF\nhttps://www.exeternh.gov/AgendaCenter/Vi
- ewFile/Agenda/_10282026-662\n\nFrom the town's posted records via Granite 
- Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:6b381fa50655657c3726@granite-docket
-DTSTAMP:20261207T071304Z
-DTSTART;TZID=America/New_York:20261028T083000
-DURATION:PT2H
-SUMMARY:Exeter Packet
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/AgendaCenter/ViewFile/Agenda/_10282026-671?pac
- ket=true
-DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
- Agenda/_10282026-671?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.g
- ov/AgendaCenter/ViewFile/Agenda/_10282026-662?packet=true\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:cc7da8b995430807f0d0@granite-docket
-DTSTAMP:20261103T092230Z
-DTSTART;TZID=America/New_York:20261028T093000
-DURATION:PT2H
-SUMMARY:Exeter Agenda
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/communicat
- ions_advisory_committee/meeting/64469/communications_advisory_committee_ag
- enda_10-28-26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/communications_advisory_committee/meeting/64469/communicatio
- ns_advisory_committee_agenda_10-28-26.pdf\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:d4ba840fa3d1f43d68e6@granite-docket
-DTSTAMP:20261103T092230Z
-DTSTART;TZID=America/New_York:20261028T173000
-DURATION:PT2H
-SUMMARY:Exeter Budget / CIP
-LOCATION:Exeter\, NH
-URL:https://www.exeternh.gov/sites/default/files/fileattachments/facilities
- _committee/meeting/64016/facilities_advisory_committee_agenda_10-28-26.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://www.exeternh.gov/sites/default/files/fi
- leattachments/facilities_committee/meeting/64016/facilities_advisory_commi
- ttee_agenda_10-28-26.pdf\n\nAgenda: Agenda\nhttps://www.exeternh.gov/sites
- /default/files/fileattachments/budget_recommendations_committee/meeting/64
- 326/brc_police_fire_departments_agenda_10-28-26.pdf\n\nAgenda: 10/28/2026 
- - 6:30pm Budget Recommendations Committee - Police & Fire Agenda Packet \,
-  Packet Video Vi\nhttps://www.exeternh.gov/sites/default/files/fileattachm
- ents/budget_recommendations_committee/meeting/packets/64326/brc_fire_depar
- tment_packet_10-28-26.pdf\n\nAgenda: 10/28/2026 - 6:30pm Budget Recommenda
- tions Committee - Police & Fire Agenda Packet \, Packet Video Vi\nhttps://
- www.exeternh.gov/sites/default/files/fileattachments/budget_recommendation
- s_committee/meeting/packets/64326/brc_police_department_packet_10-28-26.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4af65326fb7d1cebe7ff@granite-docket
 DTSTAMP:20261116T072542Z
 DTSTART;TZID=America/New_York:20261029T081500
@@ -1672,6 +1606,20 @@ DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:7dc0672fb7ef531c1cfe@granite-docket
+DTSTAMP:20261228T114801Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Exeter Arts & Culture Advisory Commission
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12222026
+ -476
+DESCRIPTION:Agenda: Arts & Culture Advisory Commission\nhttps://www.exetern
+ h.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12222026-476\n\nFrom the town'
+ s posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:d9e7f21260cb047b4ae1@granite-docket
 DTSTAMP:20261130T070156Z
 DTSTART;VALUE=DATE:20261222
@@ -1853,6 +1801,21 @@ DESCRIPTION:Agenda: Packet\nhttps://www.exeternh.gov/AgendaCenter/ViewFile/
  Agenda/_01192027-681?packet=true\n\nAgenda: Packet\nhttps://www.exeternh.g
  ov/AgendaCenter/ViewFile/Agenda/_01192027-695?packet=true\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3c3b5abe939a24e32920@granite-docket
+DTSTAMP:20261228T120642Z
+DTSTART;TZID=America/New_York:20270119T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Exeter Budget / CIP
+LOCATION:Exeter\, NH
+URL:https://www.exeternh.gov/DocumentCenter/View/11350
+DESCRIPTION:Notice: Public Hearing Notice - 2027 Operating Budget\nhttps://
+ www.exeternh.gov/DocumentCenter/View/11350\n\nNotice: Public Hearing Notic
+ e - 2027 Bonds\nhttps://www.exeternh.gov/DocumentCenter/View/11349\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:609271483e6bda327ca0@granite-docket

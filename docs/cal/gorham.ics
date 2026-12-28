@@ -67,7 +67,7 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
 END:VEVENT
 BEGIN:VEVENT
 UID:3a99908c6aae50833011@granite-docket
-DTSTAMP:20261109T100919Z
+DTSTAMP:20261228T085729Z
 DTSTART;TZID=America/New_York:20261109T183000
 DURATION:PT2H
 SUMMARY:Gorham Select board / council
@@ -79,8 +79,10 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  o/go/gorham-nh/agendas/256/PDF/get_agenda_document_link\n\nAgenda: Packet 
  PDF\nhttps://towncloud.io/go/gorham-nh/agendas/257/pdf_packet/get_agenda_d
  ocument_link\n\nAgenda: Packet PDF\nhttps://towncloud.io/go/gorham-nh/agen
- das/256/pdf_packet/get_agenda_document_link\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ das/256/pdf_packet/get_agenda_document_link\n\nMinutes: Minutes PDF\nhttps
+ ://towncloud.io/go/gorham-nh/agendas/257/minutes/get_agenda_document_link\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:662e60f518473d8e88d2@granite-docket
@@ -140,7 +142,7 @@ DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas
 END:VEVENT
 BEGIN:VEVENT
 UID:d166962faa75c7f067fa@granite-docket
-DTSTAMP:20261116T101640Z
+DTSTAMP:20261228T085729Z
 DTSTART;TZID=America/New_York:20261116T173000
 DURATION:PT2H
 SUMMARY:Gorham Select board / council
@@ -152,8 +154,9 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  Read the full agenda Agenda PDF Packet Board of Select - Public Monda\nhtt
  ps://towncloud.io/go/gorham-nh/agendas/261/PDF/get_agenda_document_link\n\
  nAgenda: Packet PDF\nhttps://towncloud.io/go/gorham-nh/agendas/295/pdf_pac
- ket/get_agenda_document_link\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
+ ket/get_agenda_document_link\n\nMinutes: Minutes PDF\nhttps://towncloud.io
+ /go/gorham-nh/agendas/295/minutes/get_agenda_document_link\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:48486b0e0aae5393f1fd@granite-docket
@@ -212,7 +215,7 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9a406adeb3ddb4723f@granite-docket
-DTSTAMP:20261123T090111Z
+DTSTAMP:20261228T085729Z
 DTSTART;TZID=America/New_York:20261123T173000
 DURATION:PT2H
 SUMMARY:Gorham Select board / council
@@ -221,9 +224,10 @@ URL:https://towncloud.io/go/gorham-nh/agendas/298/PDF/get_agenda_document_l
  ink
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/2
  98/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.i
- o/go/gorham-nh/agendas/298/pdf_packet/get_agenda_document_link\n\nFrom the
-  town's posted records via Granite Docket. Check the town's site for chang
- es.
+ o/go/gorham-nh/agendas/298/pdf_packet/get_agenda_document_link\n\nMinutes:
+  Minutes PDF\nhttps://towncloud.io/go/gorham-nh/agendas/297/minutes/get_ag
+ enda_document_link\n\nFrom the town's posted records via Granite Docket. C
+ heck the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:1139ecdd3bcf53641855@granite-docket
@@ -441,6 +445,22 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/gorham-nh/agendas/3
  o/go/gorham-nh/agendas/308/pdf_packet/get_agenda_document_link\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
+END:VEVENT
+BEGIN:VEVENT
+UID:0e368eee4a3474a851b1@granite-docket
+DTSTAMP:20261228T085802Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Gorham 'WASCM' Agenda Show Home Agenda Read the full agenda Agenda 
+ Minutes PD
+LOCATION:Gorham\, NH
+URL:https://towncloud.io/go/gorham-nh/agendas/305/minutes/get_agenda_docume
+ nt_link
+DESCRIPTION:Minutes: 'WASCM' Agenda Show Home Agenda Read the full agenda A
+ genda Minutes PDF Packet Town of Gorham\, NH Wa\nhttps://towncloud.io/go/g
+ orham-nh/agendas/305/minutes/get_agenda_document_link\n\nFrom the town's p
+ osted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:225fd2a34b8a61f877eb@granite-docket

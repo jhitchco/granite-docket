@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6e074c4883b5c667ce02@granite-docket
-DTSTAMP:20261103T110027Z
-DTSTART;TZID=America/New_York:20261028T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Newport Planning board
-LOCATION:Newport\, NH
-URL:https://newportnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-235
-DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://newportn
- h.gov/AgendaCenter/ViewFile/Agenda/_10282026-235\n\nAgenda: Planning Board
-  Regular Meeting Agenda\nhttps://newportnh.gov/AgendaCenter/ViewFile/Archi
- vedAgenda/_10282026-48\n\nNotice: Planning Board & Master Plan: October 28
- \, 2026 Additional Info... Home Posted on October 14\, 2026\nhttps://newpo
- rtnh.gov/DocumentCenter/View/2936/20261028-Planning-Board-NoticeMaster-Pla
- n\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:d66ce6fca6c71c0c36a0@granite-docket
 DTSTAMP:20261109T085446Z
 DTSTART;VALUE=DATE:20261103

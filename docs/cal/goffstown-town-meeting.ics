@@ -41,8 +41,21 @@ DESCRIPTION:Agenda: Select Board Agenda Nov 2\, 2026 Select Board Special M
  nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:bd2570005479c1e3bf3a@granite-docket
+DTSTAMP:20261228T082638Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+TRANSP:TRANSPARENT
+SUMMARY:Goffstown Town meeting / warrant
+LOCATION:Goffstown\, NH
+URL:https://goffstownnh.gov/Archive.aspx?ADID=343
+DESCRIPTION:Warrant: Weekly Check Registers Check Register Detail W110426\n
+ https://goffstownnh.gov/Archive.aspx?ADID=343\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:a2b75cffe4759c7fe320@granite-docket
-DTSTAMP:20261116T071245Z
+DTSTAMP:20261228T082628Z
 DTSTART;TZID=America/New_York:20261110T173000
 DURATION:PT2H
 SUMMARY:Goffstown Town meeting / warrant
@@ -50,8 +63,23 @@ LOCATION:Goffstown\, NH
 URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_11102026-1610
 DESCRIPTION:Agenda: Sewer Commission Agenda Nov 10\, 2026 Sewer Commission 
  Regular Monthly Meeting (pdf)\nhttps://goffstownnh.gov/AgendaCenter/ViewFi
- le/Agenda/_11102026-1610\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
+ le/Agenda/_11102026-1610\n\nWarrant: Weekly Check Registers Check Register
+  Detail W111026\nhttps://goffstownnh.gov/Archive.aspx?ADID=344\n\nFrom the
+  town's posted records via Granite Docket. Check the town's site for chang
+ es.
+END:VEVENT
+BEGIN:VEVENT
+UID:fcde8be7aca4693b7824@granite-docket
+DTSTAMP:20261228T082618Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Goffstown Town meeting / warrant
+LOCATION:Goffstown\, NH
+URL:https://goffstownnh.gov/Archive.aspx?ADID=339
+DESCRIPTION:Warrant: Weekly Check Registers Check Register Detail W111826\n
+ https://goffstownnh.gov/Archive.aspx?ADID=339\n\nFrom the town's posted re
+ cords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a818c98e1d1843294a16@granite-docket

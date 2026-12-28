@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b795c27253dc4a0abc73@granite-docket
-DTSTAMP:20261130T214318Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Deerfield Planning board
-LOCATION:Deerfield\, NH
-URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_10282026-425
-DESCRIPTION:Agenda: Planning Board Agenda\nhttps://deerfieldnh.gov/AgendaCe
- nter/ViewFile/Agenda/_10282026-425\n\nMinutes: Planning-Board__2026-10-28_
- _minutes__25\nhttps://deerfieldnh.gov/\n\nMinutes: Oct 28\, 2026 Planning 
- Board Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Minutes/_10282
- 026-425\n\nFrom the town's posted records via Granite Docket. Check the to
- wn's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:539625c7bba74d6ef7da@granite-docket
 DTSTAMP:20261103T110033Z
 DTSTART;TZID=America/New_York:20261029T180000
@@ -382,6 +366,21 @@ DESCRIPTION:Agenda: Municipal Budget Committee Meeting Cancelled\nhttps://d
  's posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:a807d001e3a90d71d560@granite-docket
+DTSTAMP:20261228T082130Z
+DTSTART;TZID=America/New_York:20261124T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Deerfield Zoning / ZBA
+LOCATION:Deerfield\, NH
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_11242026-470
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda\nhttps://deerfieldnh.
+ gov/AgendaCenter/ViewFile/Agenda/_11242026-470\n\nMinutes: Nov 24\, 2026 Z
+ oning Board of Adjustment Agenda\nhttps://deerfieldnh.gov/AgendaCenter/Vie
+ wFile/Minutes/_11242026-470\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:986d919bda465f9de916@granite-docket
 DTSTAMP:20261207T070301Z
 DTSTART;TZID=America/New_York:20261125T190000
@@ -664,7 +663,7 @@ DESCRIPTION:Agenda: Forestry Commission Agenda\nhttps://deerfieldnh.gov/Age
 END:VEVENT
 BEGIN:VEVENT
 UID:c3d932d6d1421090203c@granite-docket
-DTSTAMP:20261221T071831Z
+DTSTAMP:20261228T082110Z
 DTSTART;TZID=America/New_York:20261230T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Deerfield Planning board
@@ -672,10 +671,23 @@ LOCATION:Deerfield\, NH
 URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12302026-460
 DESCRIPTION:Agenda: Planning Board Public Hearing Notice\nhttps://deerfield
  nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-460\n\nAgenda: Planning Boar
- d Public Hearing Notice\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Arc
- hivedAgenda/_12302026-219\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
+ d Agenda\nhttps://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12302026-4
+ 69\n\nAgenda: Planning Board Public Hearing Notice\nhttps://deerfieldnh.go
+ v/AgendaCenter/ViewFile/ArchivedAgenda/_12302026-219\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:174d9be8ec0eaaaae069@granite-docket
+DTSTAMP:20261228T082100Z
+DTSTART;TZID=America/New_York:20270104T173000
+DURATION:PT2H
+SUMMARY:Deerfield Select board / council
+LOCATION:Deerfield\, NH
+URL:https://deerfieldnh.gov/AgendaCenter/ViewFile/Agenda/_01042027-468
+DESCRIPTION:Agenda: Board of Selectmen Agenda\nhttps://deerfieldnh.gov/Agen
+ daCenter/ViewFile/Agenda/_01042027-468\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:c0c1ff846eb384c23545@granite-docket

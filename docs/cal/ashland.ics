@@ -298,6 +298,21 @@ DESCRIPTION:Minutes: Minutes 'PB' Agenda Show Home Agenda Read the full age
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:6ff9ffa94a3a0034103a@granite-docket
+DTSTAMP:20261228T070014Z
+DTSTART;TZID=America/New_York:20261221T153000
+DURATION:PT2H
+SUMMARY:Ashland Budget / CIP
+LOCATION:Ashland\, NH
+URL:https://towncloud.io/go/ashland-nh/agendas/376/PDF/get_agenda_document_
+ link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
+ 376/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
+ io/go/ashland-nh/agendas/376/pdf_packet/get_agenda_document_link\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
+END:VEVENT
+BEGIN:VEVENT
 UID:ef77529d349dc78026f5@granite-docket
 DTSTAMP:20261213T115549Z
 DTSTART;TZID=America/New_York:20261222T180000
@@ -311,5 +326,18 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/ashland-nh/agendas/
  io/go/ashland-nh/agendas/367/pdf_packet/get_agenda_document_link\n\nFrom t
  he town's posted records via Granite Docket. Check the town's site for cha
  nges.
+END:VEVENT
+BEGIN:VEVENT
+UID:075d3151ef8f9674d113@granite-docket
+DTSTAMP:20261228T070045Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+TRANSP:TRANSPARENT
+SUMMARY:Ashland Select board / council
+LOCATION:Ashland\, NH
+URL:https://ashland.nh.gov/uploads/absentee-ballot-town-election-3.9.27.pdf
+DESCRIPTION:Other: Download\nhttps://ashland.nh.gov/uploads/absentee-ballot
+ -town-election-3.9.27.pdf\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

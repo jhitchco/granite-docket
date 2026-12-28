@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:118dc23ae724eba591bc@granite-docket
-DTSTAMP:20261103T104452Z
-DTSTART;TZID=America/New_York:20261028T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Chester Planning board
-LOCATION:Chester\, NH
-URL:https://www.chesternh.org/AgendaCenter/ViewFile/Agenda/_10282026-366
-DESCRIPTION:Agenda: Planning Board Agenda Oct 28\, 2026 Planning Board Meet
- ing Agenda (Public Hearing)\nhttps://www.chesternh.org/AgendaCenter/ViewFi
- le/Agenda/_10282026-366\n\nMinutes: Planning Board Minutes Oct 28\, 2026 P
- lanning Board Meeting Agenda (Public Hearing)\nhttps://www.chesternh.org/A
- gendaCenter/ViewFile/Minutes/_10282026-366\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:804499a2ec009cc97898@granite-docket
 DTSTAMP:20261109T084656Z
 DTSTART;TZID=America/New_York:20261029T180000
@@ -134,7 +118,7 @@ DESCRIPTION:Agenda: Selectboard Agenda Nov 5\, 2026 Selectboard Meeting Age
 END:VEVENT
 BEGIN:VEVENT
 UID:9c37f4f170d1f0f9ff00@granite-docket
-DTSTAMP:20261207T072539Z
+DTSTAMP:20261228T083239Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 TRANSP:TRANSPARENT
@@ -148,8 +132,12 @@ DESCRIPTION:Agenda: Heritage Commission Agenda Nov 9\, 2026 Heritage Commis
  itage Commission Minutes Nov 9\, 2026 Heritage Commission Meeting\nhttps:/
  /www.chesternh.org/AgendaCenter/ViewFile/Minutes/_11092026-389\n\nMinutes:
   Heritage Commission Meeting Minutes\nhttps://www.chesternh.org/AgendaCent
- er/ViewFile/ArchivedAgenda/_11092026-417\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
+ er/ViewFile/ArchivedAgenda/_11092026-417\n\nMinutes: Nov 9\, 2026 Heritage
+  Commission Meeting\nhttps://www.chesternh.org/AgendaCenter/ViewFile/Archi
+ vedMinutes/_11092026-435\n\nMinutes: Nov 9\, 2026 Heritage Commission Meet
+ ing\nhttps://www.chesternh.org/AgendaCenter/ViewFile/ArchivedMinutes/_1109
+ 2026-433\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:cfda9cc60b24f00c4573@granite-docket

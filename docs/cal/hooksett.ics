@@ -27,24 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ac845c89bfb9f18fd8af@granite-docket
-DTSTAMP:20261103T132956Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:Hooksett Budget / CIP
-LOCATION:Hooksett\, NH
-URL:https://www.hooksett.gov/Documents/Government/Board & Committees/Budget
-  Committee/BC 10.29.2026 Minutes.pdf?t=202611031004590
-DESCRIPTION:Minutes: October 29\, 2026 Minutes document seq 10.29\nhttps://
- www.hooksett.gov/Documents/Government/Board & Committees/Budget Committee/
- BC 10.29.2026 Minutes.pdf?t=202611031004590\n\nMinutes: Budget Committee A
- genda October 29\, 2026 document seq 10.29\nhttps://www.hooksett.gov/Docum
- ents/Government/Board & Committees/Budget Committee/Agendas & Minutes/10.2
- 9.2026agenda.pdf?t=202610281210160\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:81405befd9abbb711fc4@granite-docket
 DTSTAMP:20261116T070938Z
 DTSTART;TZID=America/New_York:20261102T180000
@@ -871,6 +853,19 @@ DESCRIPTION:Agenda: ZBA Agenda document date 12-15-2026 12/22/2026\nhttps:/
   posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:df216cb9d9f14f105962@granite-docket
+DTSTAMP:20261229T103139Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Hooksett 12/22/2026 document date 12-28-2026 Meeting Minutes
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/122226ccm.pdf?t=202612280850270
+DESCRIPTION:Minutes: 12/22/2026 document date 12-28-2026 Meeting Minutes\nh
+ ttps://www.hooksett.gov/122226ccm.pdf?t=202612280850270\n\nFrom the town's
+  posted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:01a8bda560ec50995fe0@granite-docket
 DTSTAMP:20261223T103330Z
 DTSTART;TZID=America/New_York:20270104T180000
@@ -915,5 +910,18 @@ DESCRIPTION:Agenda: EDAC Agenda document _recordid 5792 01/06/2027\nhttps:/
  /www.hooksett.gov/EDAC January 06 2027.pdf?t=202612231212540\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+END:VEVENT
+BEGIN:VEVENT
+UID:5e2c55772fd228e707d6@granite-docket
+DTSTAMP:20261229T103340Z
+DTSTART;TZID=America/New_York:20270108T090000
+DURATION:PT2H
+SUMMARY:Hooksett Select board / council
+LOCATION:Hooksett\, NH
+URL:https://www.hooksett.gov/HSAB 01.08.27 Packet.pdf?t=202612280845210
+DESCRIPTION:Agenda: Highway Safety Advisory Board document seq 0.00 01/08/2
+ 027\nhttps://www.hooksett.gov/HSAB 01.08.27 Packet.pdf?t=202612280845210\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 END:VEVENT
 END:VCALENDAR

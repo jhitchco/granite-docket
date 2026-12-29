@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2acd2c735ddb631aedfd@granite-docket
-DTSTAMP:20261103T113909Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Grantham Planning board
-LOCATION:Grantham\, NH
-URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
- F96E35%7D/uploads/Grantham_Overlay_Briefing_2026-10-29.docx
-DESCRIPTION:Other: Grantham_Overlay_Briefing_2026-10-29.docx\nhttps://grant
- hamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/upload
- s/Grantham_Overlay_Briefing_2026-10-29.docx\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:154a19a4ad6ff618ba4e@granite-docket
 DTSTAMP:20261103T113908Z
 DTSTART;TZID=America/New_York:20261104T170000

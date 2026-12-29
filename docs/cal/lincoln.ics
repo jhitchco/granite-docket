@@ -27,18 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:10d53304c0551ca40ae0@granite-docket
-DTSTAMP:20261103T120832Z
-DTSTART;TZID=America/New_York:20261029T090000
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-241
-DESCRIPTION:Agenda: Joint Loss Management Committee Meeting\nhttps://lincol
- nnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-241\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7eb17ec503a0a764b1e1@granite-docket
 DTSTAMP:20261103T120912Z
 DTSTART;TZID=America/New_York:20261102T173000

@@ -27,53 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:34c8b7c78944578de65b@granite-docket
-DTSTAMP:20261103T110115Z
-DTSTART;TZID=America/New_York:20261029T153000
-DURATION:PT2H
-SUMMARY:North Hampton Zoning / ZBA
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_1
- 0292026-407
-DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
- ork Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Archive
- dAgenda/_10292026-407\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:a10bcda18c6a0ec80127@granite-docket
-DTSTAMP:20261116T090737Z
-DTSTART;TZID=America/New_York:20261029T111500
-DURATION:PT2H
-SUMMARY:Public hearing: North Hampton Planning board
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10292026-
- 544
-DESCRIPTION:Agenda: Planning Board Long Range Planning Committee\nhttps://w
- ww.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10292026-544\n\nMinut
- es: Oct 29\, 2026 Planning Board Long Range Planning Committee\nhttps://ww
- w.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_10292026-544\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:c8acc97af0f1df61dac9@granite-docket
-DTSTAMP:20261109T091809Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:North Hampton Select board / council
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10292026-
- 550
-DESCRIPTION:Agenda: Select Board Workshop Agenda\nhttps://www.northhampton-
- nh.gov/AgendaCenter/ViewFile/Agenda/_10292026-550\n\nMinutes: Oct 29\, 202
- 6 Select Board Workshop Agenda\nhttps://www.northhampton-nh.gov/AgendaCent
- er/ViewFile/Minutes/_10292026-550\n\nFrom the town's posted records via Gr
- anite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7e966ebe32d45dceecef@granite-docket
 DTSTAMP:20261109T091919Z
 DTSTART;TZID=America/New_York:20261030T103000
@@ -904,6 +857,25 @@ DESCRIPTION:Agenda: Little Boar's Head Commissioners Meeting Joint meeting
  with Rye Beach and Rye\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewF
  ile/Agenda/_12182026-621\n\nFrom the town's posted records via Granite Doc
  ket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:ec8bc93d185bb00dbde3@granite-docket
+DTSTAMP:20261229T111544Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton Dec 18\, 2026 Little Boar's Head Commissioners Meetin
+ g Joint meeting wi
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_12182026
+ -621
+DESCRIPTION:Minutes: Dec 18\, 2026 Little Boar's Head Commissioners Meeting
+  Joint meeting with Rye Beach and Rye\nhttps://www.northhampton-nh.gov/Age
+ ndaCenter/ViewFile/Minutes/_12182026-621\n\nMinutes: Dec 18\, 2026 Little 
+ Boar's Head Commissioners Meeting Joint meeting with Rye Beach and Rye\nht
+ tps://www.northhampton-nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_12182
+ 026-484\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:994ca2b0c1a20b2d3c55@granite-docket

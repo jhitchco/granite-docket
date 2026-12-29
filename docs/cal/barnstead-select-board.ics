@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ac3faeb33c1e4af047c7@granite-docket
-DTSTAMP:20261109T084845Z
-DTSTART;TZID=America/New_York:20261029T140000
-DURATION:PT2H
-SUMMARY:Barnstead Select board / council
-LOCATION:Barnstead\, NH
-URL:https://www.barnstead.org/AgendaCenter/ViewFile/Agenda/_10292026-262
-DESCRIPTION:Agenda: Capital Improvement Program (CIP) Agenda\nhttps://www.b
- arnstead.org/AgendaCenter/ViewFile/Agenda/_10292026-262\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1ab3681a255433a2db1d@granite-docket
 DTSTAMP:20261203T115257Z
 DTSTART;TZID=America/New_York:20261109T190000

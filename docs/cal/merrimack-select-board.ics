@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:60136d2640a0bedc643e@granite-docket
-DTSTAMP:20261103T092244Z
-DTSTART;TZID=America/New_York:20261029T183000
-DURATION:PT2H
-SUMMARY:Merrimack Select board / council
-LOCATION:Merrimack\, NH
-URL:https://www.merrimacknh.gov/AgendaCenter/ViewFile/Agenda/_10292026-388
-DESCRIPTION:Agenda: Town Council Non-meeting Agenda\nhttps://www.merrimackn
- h.gov/AgendaCenter/ViewFile/Agenda/_10292026-388\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7a9fc9d4d382dc7fb160@granite-docket
 DTSTAMP:20261103T092353Z
 DTSTART;TZID=America/New_York:20261102T180000

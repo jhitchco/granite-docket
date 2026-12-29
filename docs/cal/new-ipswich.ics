@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5b3cb36aebe6dff73c69@granite-docket
-DTSTAMP:20261103T104426Z
-DTSTART;TZID=America/New_York:20261029T173000
-DURATION:PT2H
-SUMMARY:New Ipswich Packet PDF
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/432/pdf_packet/get_agend
- a_document_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/432/pdf_packet/get_agenda_document_link\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:c712e17f9ed41629923e@granite-docket
-DTSTAMP:20261103T104428Z
-DTSTART;TZID=America/New_York:20261029T180000
-DURATION:PT2H
-SUMMARY:New Ipswich Budget / CIP
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/431/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/431/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncl
- oud.io/go/new-ipswich-nh/agendas/431/pdf_packet/get_agenda_document_link\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e698bb150ab98eb16f3c@granite-docket
-DTSTAMP:20261103T104017Z
-DTSTART;TZID=America/New_York:20261029T173000
-DURATION:PT2H
-SUMMARY:New Ipswich Agenda PDF
-LOCATION:New Ipswich\, NH
-URL:https://towncloud.io/go/new-ipswich-nh/agendas/432/PDF/get_agenda_docum
- ent_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-ipswich-nh/agen
- das/432/PDF/get_agenda_document_link\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:63a6f566ba1d0b1e8579@granite-docket
 DTSTAMP:20261103T105115Z
 DTSTART;VALUE=DATE:20261103

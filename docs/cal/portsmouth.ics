@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b506ea07e2399212c4c4@granite-docket
-DTSTAMP:20261103T141039Z
-DTSTART;TZID=America/New_York:20261029T150000
-DURATION:PT2H
-SUMMARY:Portsmouth Agenda
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Recreation Committee/10.29.
- 26 Disc Golf Agenda.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Rec
- reation Committee/10.29.26 Disc Golf Agenda.pdf\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3e837f3a6a550efa2405@granite-docket
 DTSTAMP:20261103T141039Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -999,6 +986,21 @@ DESCRIPTION:Agenda: Agenda Packet\nhttps://files.portsmouthnh.gov/agendas/2
  te Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:c0d0a8f90e07df66a394@granite-docket
+DTSTAMP:20261229T103531Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:Portsmouth Packet
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/minutes/2026/Cemetery/Cemetery%20Committ
+ ee%20Draft%20Minutes%20December%203,%202026.pdf
+DESCRIPTION:Minutes: Packet\nhttps://files.portsmouthnh.gov/minutes/2026/Ce
+ metery/Cemetery%20Committee%20Draft%20Minutes%20December%203\,%202026.pdf\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:c183cabe316590f955b8@granite-docket
 DTSTAMP:20261209T103737Z
 DTSTART;VALUE=DATE:20261203
@@ -1520,7 +1522,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:4996d65ba437c7b06e7f@granite-docket
-DTSTAMP:20261224T103241Z
+DTSTAMP:20261229T103150Z
 DTSTART;TZID=America/New_York:20261222T190000
 DURATION:PT2H
 SUMMARY:Portsmouth Zoning / ZBA
@@ -1529,21 +1531,36 @@ URL:https://files.portsmouthnh.gov/agendas/2026/Zoning Board of Adjustment/
  12-22-2026 Meeting/12-22-2026 BOA AS.pdf
 DESCRIPTION:Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/20
  26/Zoning Board of Adjustment/12-22-2026 Meeting/12-22-2026 BOA AS.pdf\n\n
- Agenda: Public Comment\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning
-  Board of Adjustment/12-22-2026 Meeting/12-22-2026_boa_public-comment.pdf\
- n\nAgenda: Legal Notice - Updated\nhttps://files.portsmouthnh.gov/agendas/
- 2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-15_12-22-2026 BOA LN
- _combined.pdf\n\nAgenda: Public Comment - Revised\nhttps://files.portsmout
- hnh.gov/agendas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-22-2
- 026_boa_public-comment_rev.pdf\n\nOther: 83 Mendum Avenue\nhttps://files.p
- ortsmouthnh.gov/files/planning/apps/MendumAve_83/MendumAve_83_BOA_12222026
- .pdf\n\nOther: 161 Elwyn Avenue\nhttps://files.portsmouthnh.gov/files/plan
- ning/apps/ElwynAve_161/ElwynAve_161_BOA_12222026.pdf\n\nOther: 0 Melbourne
-  Street\nhttps://files.portsmouthnh.gov/files/planning/apps/MelbourneSt_0/
- MelbourneSt_0_BOA_12222026.pdf\n\nOther: 635 Lincoln Avenue\nhttps://files
- .portsmouthnh.gov/files/planning/apps/LincolnAve_635/LincolnAve_635_BOA_12
- 222026.pdf\n\nFrom the town's posted records via Granite Docket. Check the
-  town's site for changes.
+ Agenda: Action Sheet\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning B
+ oard of Adjustment/12-22-2026 Meeting/12-22--2026 BOA AS.pdf\n\nAgenda: Pu
+ blic Comment\nhttps://files.portsmouthnh.gov/agendas/2026/Zoning Board of 
+ Adjustment/12-22-2026 Meeting/12-22-2026_boa_public-comment.pdf\n\nAgenda:
+  Legal Notice - Updated\nhttps://files.portsmouthnh.gov/agendas/2026/Zonin
+ g Board of Adjustment/12-22-2026 Meeting/12-15_12-22-2026 BOA LN_combined.
+ pdf\n\nAgenda: Public Comment - Revised\nhttps://files.portsmouthnh.gov/ag
+ endas/2026/Zoning Board of Adjustment/12-22-2026 Meeting/12-22-2026_boa_pu
+ blic-comment_rev.pdf\n\nOther: 83 Mendum Avenue\nhttps://files.portsmouthn
+ h.gov/files/planning/apps/MendumAve_83/MendumAve_83_BOA_12222026.pdf\n\nOt
+ her: 161 Elwyn Avenue\nhttps://files.portsmouthnh.gov/files/planning/apps/
+ ElwynAve_161/ElwynAve_161_BOA_12222026.pdf\n\nOther: 0 Melbourne Street\nh
+ ttps://files.portsmouthnh.gov/files/planning/apps/MelbourneSt_0/MelbourneS
+ t_0_BOA_12222026.pdf\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c2d5f082fc6ea1697766@granite-docket
+DTSTAMP:20261229T103532Z
+DTSTART;TZID=America/New_York:20270107T160000
+DURATION:PT2H
+SUMMARY:Portsmouth Agenda
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2027/Cemetery Committee Agenda 2
+ 027.01.07.pdf
+DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2027/Cem
+ etery Committee Agenda 2027.01.07.pdf\n\nAgenda: Agenda\nhttps://files.por
+ tsmouthnh.gov/agendas/2027/Bike Pedestrian Network/Bike Ped Agenda January
+  7\, 2027 FINAL.pdf\n\nFrom the town's posted records via Granite Docket. 
+ Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d504b2be1d17c1097a54@granite-docket

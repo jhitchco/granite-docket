@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b8741d48051030fe503@granite-docket
-DTSTAMP:20261116T101730Z
-DTSTART;TZID=America/New_York:20261029T183000
-DURATION:PT2H
-SUMMARY:Public hearing: Chichester Zoning / ZBA
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_10292026-281
-DESCRIPTION:Agenda: Board of Adjustment Agenda Oct 29\, 2026 Board of Adjus
- tment Regular Meeting Agenda\nhttps://www.chichesternh.org/AgendaCenter/Vi
- ewFile/Agenda/_10292026-281\n\nMinutes: Board of Adjustment Minutes Oct 29
- \, 2026 Board of Adjustment Regular Meeting Agenda\nhttps://www.chichester
- nh.org/AgendaCenter/ViewFile/Minutes/_10292026-281\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:7f80fa34731d87b6a27b@granite-docket
 DTSTAMP:20261116T101940Z
 DTSTART;VALUE=DATE:20261102

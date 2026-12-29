@@ -111,4 +111,19 @@ DESCRIPTION:Minutes: Greeley Park Advisory Committee Minutes 2026-12-09 Gre
  nFrom the town's posted records via Granite Docket. Check the town's site 
  for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:ed3b7096acf4e54170f2@granite-docket
+DTSTAMP:20261229T115423Z
+DTSTART;TZID=America/New_York:20270105T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Conservation commission
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15371,plainText=false)
+DESCRIPTION:Notice: Conservation Commission Notice 2027-01-05 Affidavit\nht
+ tps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=
+ 15371\,plainText=false)\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
 END:VCALENDAR

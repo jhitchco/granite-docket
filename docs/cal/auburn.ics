@@ -27,34 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6ff6d878dec2ef5d2b36@granite-docket
-DTSTAMP:20261103T104446Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Auburn Budget / CIP
-LOCATION:Auburn\, NH
-URL:https://auburnnh.gov/322/Meeting-Schedule-2026-27
-DESCRIPTION:Notice: Meeting Schedule 2026-27\nhttps://auburnnh.gov/322/Meet
- ing-Schedule-2026-27\n\nFrom the town's posted records via Granite Docket.
-  Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e636c0f3a07fcd90e208@granite-docket
-DTSTAMP:20261116T084436Z
-DTSTART;TZID=America/New_York:20261029T190000
-DURATION:PT2H
-SUMMARY:Auburn Select board / council
-LOCATION:Auburn\, NH
-URL:https://auburnnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-201
-DESCRIPTION:Agenda: Budget Committee Meeting 10-29-26\nhttps://auburnnh.gov
- /AgendaCenter/ViewFile/Agenda/_10292026-201\n\nMinutes: Oct 29\, 2026 Budg
- et Committee Meeting 10-29-26\nhttps://auburnnh.gov/AgendaCenter/ViewFile/
- Minutes/_10292026-201\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9618a7e4a34cae3651d0@granite-docket
 DTSTAMP:20261103T103229Z
 DTSTART;TZID=America/New_York:20261103T190000

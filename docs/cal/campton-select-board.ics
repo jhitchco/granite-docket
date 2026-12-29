@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8900a0a024d1de707c0e@granite-docket
-DTSTAMP:20261103T112615Z
-DTSTART;TZID=America/New_York:20261029T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Campton Select board / council
-LOCATION:Campton\, NH
-URL:https://www.camptonnh.gov/Documents/Government/Public Notices/CDBG Hear
- ing Notice.pdf?t=202610291533570
-DESCRIPTION:Notice: Town of Campton 12 Gearty Way Campton\, New Hampshire 0
- 3223 (603.726.3223) CDBG Public Hearing\nhttps://www.camptonnh.gov/Documen
- ts/Government/Public Notices/CDBG Hearing Notice.pdf?t=202610291533570\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b58634bdbaa6788aacdc@granite-docket
 DTSTAMP:20261123T085217Z
 DTSTART;VALUE=DATE:20261109

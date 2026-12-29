@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8900a0a024d1de707c0e@granite-docket
-DTSTAMP:20261103T112615Z
-DTSTART;TZID=America/New_York:20261029T163000
-DURATION:PT2H
-SUMMARY:Public hearing: Campton Select board / council
-LOCATION:Campton\, NH
-URL:https://www.camptonnh.gov/Documents/Government/Public Notices/CDBG Hear
- ing Notice.pdf?t=202610291533570
-DESCRIPTION:Notice: Town of Campton 12 Gearty Way Campton\, New Hampshire 0
- 3223 (603.726.3223) CDBG Public Hearing\nhttps://www.camptonnh.gov/Documen
- ts/Government/Public Notices/CDBG Hearing Notice.pdf?t=202610291533570\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:cb49f5f5c0c44a036ce9@granite-docket
 DTSTAMP:20261103T112227Z
 DTSTART;VALUE=DATE:20261104
@@ -292,6 +276,23 @@ DESCRIPTION:Other: 2027 Planning Board Application Deadlines document seq 0
  .00\nhttps://www.camptonnh.gov/Planning Board Application Deadlines 2027.p
  df?t=202611231034460\n\nFrom the town's posted records via Granite Docket.
   Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:6dae2225f85a93dfdbce@granite-docket
+DTSTAMP:20261225T115334Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Campton Zoning / ZBA
+LOCATION:Campton\, NH
+URL:https://www.camptonnh.gov/Documents/Department/Planning and Zoning/Agen
+ das & Minutes/Planning Board Application Deadlines 2027.pdf?t=202612221419
+ 350
+DESCRIPTION:Minutes: 2027 Planning Board Application Deadlines document seq
+  0.00\nhttps://www.camptonnh.gov/Documents/Department/Planning and Zoning/
+ Agendas & Minutes/Planning Board Application Deadlines 2027.pdf?t=20261222
+ 1419350\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:b67ba6c48f0c0698f0a3@granite-docket

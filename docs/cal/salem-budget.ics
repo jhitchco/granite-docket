@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c8fc34a749a1e3b6e25@granite-docket
-DTSTAMP:20261123T075358Z
-DTSTART;TZID=America/New_York:20261029T180000
-DURATION:PT2H
-SUMMARY:Salem Budget / CIP
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-1830
-DESCRIPTION:Agenda: Budget Committee Meeting Agenda\nhttps://salemnh.gov/Ag
- endaCenter/ViewFile/Agenda/_10292026-1830\n\nAgenda: Budget Committee Meet
- ing Notice (October 29\, 2026)\nhttps://salemnh.gov/AgendaCenter/ViewFile/
- Agenda/_10292026-1807\n\nMinutes: Oct 29\, 2026 Budget Committee Meeting A
- genda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_10292026-1830\n\
- nFrom the town's posted records via Granite Docket. Check the town's site 
- for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b617bc5ea1eff54cc10c@granite-docket
 DTSTAMP:20261103T143727Z
 DTSTART;TZID=America/New_York:20261104T170000

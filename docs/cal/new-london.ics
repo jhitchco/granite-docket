@@ -27,40 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2d4f597cc4c4f216e436@granite-docket
-DTSTAMP:20261130T091935Z
-DTSTART;TZID=America/New_York:20261029T173000
-DURATION:PT2H
-SUMMARY:New London Select board / council
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/BOS_Agenda_10-29-2026.pdf
-DESCRIPTION:Agenda: BOS Agenda-10-29-2026\nhttps://newlondon.nh.gov/vertica
- l/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BOS_Agenda_10-2
- 9-2026.pdf\n\nMinutes: BOS Minutes 10-29-26 - DRAFT\nhttps://newlondon.nh.
- gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/BOS_
- minutes_10-29-26_DRAFT.pdf\n\nMinutes: BOS Meeting Minutes: October 29\, 2
- 026 - APPROVED\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4
- 423-95D7-E1EECBB7F549%7D/uploads/BOS_minutes_10-29-26_Approved.pdf\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
-END:VEVENT
-BEGIN:VEVENT
-UID:bff699290175afe5acd9@granite-docket
-DTSTAMP:20261130T103537Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:New London Planning board
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/95550-12_Presentation_Plan_2026-10-29_color.pdf
-DESCRIPTION:Other: Presentation Plan - Bar Harbor\nhttps://newlondon.nh.gov
- /vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/95550-1
- 2_Presentation_Plan_2026-10-29_color.pdf\n\nFrom the town's posted records
-  via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:dfc82878814bee15acd5@granite-docket
 DTSTAMP:20261130T103527Z
 DTSTART;VALUE=DATE:20261030
@@ -636,6 +602,23 @@ DESCRIPTION:Agenda: BOS Agenda 12-17-2026\nhttps://newlondon.nh.gov/vertica
  gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Bos_
  minutes_12-17-26_DRAFT.pdf\n\nFrom the town's posted records via Granite D
  ocket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d561cd0d765a058c3cfd@granite-docket
+DTSTAMP:20261229T110549Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: New London Budget / CIP
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/Budget_Committee_Meeting_Minutes_12.21.26_-_DRAFT.pdf
+DESCRIPTION:Minutes: Budget Committee Minutes: December 21\, 2026 - DRAFT\n
+ https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB
+ 7F549%7D/uploads/Budget_Committee_Meeting_Minutes_12.21.26_-_DRAFT.pdf\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

@@ -258,7 +258,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:41e40eb5df5f1ec7a1f7@granite-docket
-DTSTAMP:20261217T104444Z
+DTSTAMP:20261229T104533Z
 DTSTART;TZID=America/New_York:20261208T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Canterbury Planning board
@@ -267,10 +267,12 @@ URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-08-Plan
  ning-Board-Agenda-2.pdf
 DESCRIPTION:Agenda: 2026-12-08-Planning-Board-Agenda-2.pdf\nhttps://www.can
  terburynh.gov/wp-content/uploads/2026/12/2026-12-08-Planning-Board-Agenda-
- 2.pdf\n\nMinutes: 2026-12-08-PB-Meeting-Minutes-DRAFT-PDF.pdf\nhttps://www
- .canterburynh.gov/wp-content/uploads/2026/12/2026-12-08-PB-Meeting-Minutes
- -DRAFT-PDF.pdf\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
+ 2.pdf\n\nMinutes: 2026-13-PB-Tricentennial-Waiver.pdf\nhttps://www.canterb
+ urynh.gov/wp-content/uploads/2026/12/2026-13-PB-Tricentennial-Waiver.pdf\n
+ \nMinutes: 2026-12-08-PB-Meeting-Minutes-DRAFT-PDF.pdf\nhttps://www.canter
+ burynh.gov/wp-content/uploads/2026/12/2026-12-08-PB-Meeting-Minutes-DRAFT-
+ PDF.pdf\n\nFrom the town's posted records via Granite Docket. Check the to
+ wn's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -290,6 +292,21 @@ DESCRIPTION:Agenda: 2026-12-10_Conservation_Commission_Agenda.pdf\nhttps://
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:08b99afc89f5924f772b@granite-docket
+DTSTAMP:20261229T112407Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+TRANSP:TRANSPARENT
+SUMMARY:Canterbury Energy committee
+LOCATION:Canterbury\, NH
+URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-14-Ener
+ gy-Committee-minutes.docx
+DESCRIPTION:Minutes: 2026-12-14-Energy-Committee-minutes.docx\nhttps://www.
+ canterburynh.gov/wp-content/uploads/2026/12/2026-12-14-Energy-Committee-mi
+ nutes.docx\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:2ac5a5935a94a6933750@granite-docket
 DTSTAMP:20261218T103048Z
 DTSTART;TZID=America/New_York:20261221T170000
@@ -305,17 +322,20 @@ DESCRIPTION:Agenda: 2026-12-21-Board-of-Selectmen-Agenda.pdf\nhttps://www.c
 END:VEVENT
 BEGIN:VEVENT
 UID:bd48524f22efb6a5c9ab@granite-docket
-DTSTAMP:20261218T104521Z
+DTSTAMP:20261229T104614Z
 DTSTART;TZID=America/New_York:20261222T190000
 DURATION:PT2H
-SUMMARY:Canterbury Planning board
+SUMMARY:Public hearing: Canterbury Planning board
 LOCATION:Canterbury\, NH
 URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-22-Plan
  ning-Board-Agenda.pdf
 DESCRIPTION:Agenda: 2026-12-22-Planning-Board-Agenda.pdf\nhttps://www.cante
  rburynh.gov/wp-content/uploads/2026/12/2026-12-22-Planning-Board-Agenda.pd
- f\n\nFrom the town's posted records via Granite Docket. Check the town's s
- ite for changes.
+ f\n\nMinutes: 2026-12-22-Planning-Board-Minutes-DRAFT.pdf\nhttps://www.can
+ terburynh.gov/wp-content/uploads/2026/12/2026-12-22-Planning-Board-Minutes
+ -DRAFT.pdf\n\nFrom the town's posted records via Granite Docket. Check the
+  town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:3035a5a9804ffa2dcecc@granite-docket
@@ -333,6 +353,21 @@ DESCRIPTION:Agenda: 2026-12-23-Zoning-Board-of-Adjustment-Agenda.pdf\nhttps
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:4d4c4e8ad1ef032edcb5@granite-docket
+DTSTAMP:20261229T104453Z
+DTSTART;TZID=America/New_York:20261223T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Canterbury Planning board
+LOCATION:Canterbury\, NH
+URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2026-12-23-Publ
+ ic-Hearing-Notice-Letter.docx
+DESCRIPTION:Notice: 2026-12-23-Public-Hearing-Notice-Letter.docx\nhttps://w
+ ww.canterburynh.gov/wp-content/uploads/2026/12/2026-12-23-Public-Hearing-N
+ otice-Letter.docx\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:8474df62e0f67657be81@granite-docket
 DTSTAMP:20261210T113429Z
 DTSTART;VALUE=DATE:20270104
@@ -347,5 +382,22 @@ DESCRIPTION:Other: Click here for the 2027 Meeting Schedule.\nhttps://www.c
  rom the town's posted records via Granite Docket. Check the town's site fo
  r changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:028b47d1c1b00eba9a5d@granite-docket
+DTSTAMP:20261229T104503Z
+DTSTART;TZID=America/New_York:20270112T180000
+DURATION:PT2H
+SUMMARY:Canterbury Planning board
+LOCATION:Canterbury\, NH
+URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2027-01-12-Plan
+ ning-Board-and-Historic-District-Commission-Agenda.pdf
+DESCRIPTION:Agenda: 2027-01-12-Planning-Board-and-Historic-District-Commiss
+ ion-Agenda.pdf\nhttps://www.canterburynh.gov/wp-content/uploads/2026/12/20
+ 27-01-12-Planning-Board-and-Historic-District-Commission-Agenda.pdf\n\nWar
+ rant: 2027-Session-1-Warrant-Articles-Proposed-1-12-27.pdf\nhttps://www.ca
+ nterburynh.gov/wp-content/uploads/2026/12/2027-Session-1-Warrant-Articles-
+ Proposed-1-12-27.pdf\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

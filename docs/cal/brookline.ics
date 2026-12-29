@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6b419992d3e98d6f4f6b@granite-docket
-DTSTAMP:20261103T135015Z
-DTSTART;TZID=America/New_York:20261029T170000
-DURATION:PT2H
-SUMMARY:Brookline SRLD Meeting Agenda document date 10-29-2026 November 5\,
-  2026
-LOCATION:Brookline\, NH
-URL:https://www.brooklinenh.gov/Documents/Government/Departments/Public Wor
- ks Department/SRLD/Agendas/2026/110526 Agenda.pdf?t=202610291516380
-DESCRIPTION:Agenda: SRLD Meeting Agenda document date 10-29-2026 November 5
- \, 2026\nhttps://www.brooklinenh.gov/Documents/Government/Departments/Publ
- ic Works Department/SRLD/Agendas/2026/110526 Agenda.pdf?t=202610291516380\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:70e552a8453bf6e5fdfb@granite-docket
 DTSTAMP:20261116T084448Z
 DTSTART;VALUE=DATE:20261103
@@ -729,6 +713,23 @@ DESCRIPTION:Minutes: 12/21/26 Trust Funds Meeting Agenda\nhttps://www.brook
  t Funds/Agenda and Minutes/2026/December 21 2026 ToTF Agenda.pdf?t=2026121
  61003420\n\nFrom the town's posted records via Granite Docket. Check the t
  own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:9e62292b0d3e9f565839@granite-docket
+DTSTAMP:20261229T115555Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+TRANSP:TRANSPARENT
+SUMMARY:Brookline Planning board
+LOCATION:Brookline\, NH
+URL:https://www.brooklinenh.gov/Documents/Government/Boards and Committees/
+ Planning Board/Other Docs/2027 ZO/Child Care Ordinance.2026.12.22.pdf?t=20
+ 2612281600490
+DESCRIPTION:Other: Current draft of all Child Care as a business proposed O
+ rdinance changes\nhttps://www.brooklinenh.gov/Documents/Government/Boards 
+ and Committees/Planning Board/Other Docs/2027 ZO/Child Care Ordinance.2026
+ .12.22.pdf?t=202612281600490\n\nFrom the town's posted records via Granite
+  Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:81961d12bdb00e40d7cf@granite-docket

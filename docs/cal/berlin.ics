@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:8a38a8bec69f0de749be@granite-docket
-DTSTAMP:20261214T070133Z
-DTSTART;TZID=America/New_York:20261029T170000
-DURATION:PT2H
-SUMMARY:Berlin Town meeting / warrant
-LOCATION:Berlin\, NH
-URL:https://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-202
-DESCRIPTION:Agenda: Berlin Economic Development Authority Meeting Agenda - 
- special meeting\nhttps://www.berlinnh.gov/AgendaCenter/ViewFile/Agenda/_10
- 292026-202\n\nMinutes: Oct 29\, 2026 Berlin Economic Development Authority
-  Meeting Agenda - special meeting\nhttps://www.berlinnh.gov/AgendaCenter/V
- iewFile/Minutes/_10292026-202\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:5032c1dfb266dd5a0b30@granite-docket
 DTSTAMP:20261103T095445Z
 DTSTART;TZID=America/New_York:20261102T134500

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:faf344dbbe2abd099dc5@granite-docket
-DTSTAMP:20261214T102959Z
-DTSTART;TZID=America/New_York:20261029T183000
-DURATION:PT2H
-SUMMARY:Bedford Town meeting / warrant
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-3025
-DESCRIPTION:Agenda: BCTV-WBNH Board of Overseers Meeting Agenda October 29\
- , 2026\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_10292026-3025\
- n\nWarrant: Oct 29\, 2026 AP Check Warrant\nhttps://bedfordnh.gov/Archive.
- aspx?ADID=1503\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:7a1a482464a7b59eabaf@granite-docket
 DTSTAMP:20261214T102949Z
 DTSTART;VALUE=DATE:20261105

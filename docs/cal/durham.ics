@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:67291ed54bf710c753a8@granite-docket
-DTSTAMP:20261103T094053Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-TRANSP:TRANSPARENT
-SUMMARY:Durham Zoning / ZBA
-LOCATION:Durham\, NH
-URL:https://www.durhamnh.gov/DocumentCenter/View/20812/Madbury-Road-Rezonin
- g---Email-from-Jianhong-Chen---October-29-2026
-DESCRIPTION:Other: Madbury Road Rezoning - Email from Jianhong Chen - Octob
- er 29\, 2026\nhttps://www.durhamnh.gov/DocumentCenter/View/20812/Madbury-R
- oad-Rezoning---Email-from-Jianhong-Chen---October-29-2026\n\nFrom the town
- 's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:141193a40dc66dd7d4c7@granite-docket
 DTSTAMP:20261109T074245Z
 DTSTART;TZID=America/New_York:20261102T190000
@@ -381,7 +366,7 @@ DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
 END:VEVENT
 BEGIN:VEVENT
 UID:8d5948dad597785ab945@granite-docket
-DTSTAMP:20261130T012916Z
+DTSTAMP:20261229T110455Z
 DTSTART;TZID=America/New_York:20261116T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Durham Select board / council
@@ -393,8 +378,10 @@ DESCRIPTION:Agenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/
  ring\, November 16\nhttps://www.durhamnh.gov/DocumentCenter/View/20841/Tow
  n-Council-Budget-Public-Hearing-November-16\n\nMinutes: Nov 16\, 2026 Town
   Council Meeting\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Minutes/_
- 11162026-437\n\nFrom the town's posted records via Granite Docket. Check t
- he town's site for changes.
+ 11162026-437\n\nOther: 2026-21 - Approval of 2027 Budget\nhttps://www.durh
+ amnh.gov/DocumentCenter/View/21193/2026-21---Approval-of-2027-Budget\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

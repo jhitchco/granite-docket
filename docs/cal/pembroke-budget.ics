@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9429d2e0b98ff2858117@granite-docket
-DTSTAMP:20261103T130729Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Pembroke Budget / CIP
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/1437/Trust-and-Capital-Reserve-Funds
-DESCRIPTION:Other: Trust and Capital Reserve Funds\nhttps://www.pembroke-nh
- .com/1437/Trust-and-Capital-Reserve-Funds\n\nFrom the town's posted record
- s via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b64a75739b23e28bdd94@granite-docket
 DTSTAMP:20261209T103402Z
 DTSTART;TZID=America/New_York:20261112T183000

@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:790ed15be0d3f3f1dba0@granite-docket
-DTSTAMP:20261103T112747Z
-DTSTART;TZID=America/New_York:20261030T090000
-DURATION:PT2H
-SUMMARY:New Durham Packet PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/730/pdf_packet/get_agenda
- _document_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/730/pdf_packet/get_agenda_document_link\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e6b2bdea2e2455277da0@granite-docket
-DTSTAMP:20261103T112648Z
-DTSTART;TZID=America/New_York:20261030T090000
-DURATION:PT2H
-SUMMARY:New Durham Agenda PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/730/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/730/PDF/get_agenda_document_link\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:142b77b8b53b9efca07b@granite-docket
 DTSTAMP:20261103T112642Z
 DTSTART;TZID=America/New_York:20261102T180000

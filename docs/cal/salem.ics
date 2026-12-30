@@ -27,39 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3b734e36c41804755eb5@granite-docket
-DTSTAMP:20261109T083453Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Salem Conservation commission
-LOCATION:Salem\, NH
-URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Item/1185?fileID=5184
-DESCRIPTION:Agenda: 20261030_SalemPlantList.pdf\nhttps://www.salemnh.gov/Ag
- endaCenter/ViewFile/Item/1185?fileID=5184\n\nAgenda: 20261030_SalemPlantLi
- st.xlsx\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/Item/1185?fileID=51
- 85\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:64a60a9d0d3b4788e6a8@granite-docket
-DTSTAMP:20261116T083538Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Salem Planning board
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/1835?html=true
-DESCRIPTION:Agenda: AGENDA 23 South Broadway - Change of Use 141A Pelham Ro
- ad - MacDonald Subdivision\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agen
- da/1835?html=true\n\nAgenda: 23 S Broadway Unit 5 - Submission Letter and 
- Photos.pdf\nhttps://salemnh.gov/AgendaCenter/ViewFile/Item/1188?fileID=518
- 9\n\nAgenda: Butterworth - Salem NH - Change of Use Plan - 10-30-2026.pdf\
- nhttps://salemnh.gov/AgendaCenter/ViewFile/Item/1188?fileID=5190\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
 UID:6d47ddd9c8e4b1898839@granite-docket
 DTSTAMP:20261116T075251Z
 DTSTART;TZID=America/New_York:20261102T181500

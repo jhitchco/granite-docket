@@ -27,55 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2856e84a784eebc02549@granite-docket
-DTSTAMP:20261130T084906Z
-DTSTART;TZID=America/New_York:20261030T103000
-DURATION:PT2H
-SUMMARY:Nashua Board of Public Works Retirement System Trustees Agenda 2026
- -10-30 Boa
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14883,plainText=false)
-DESCRIPTION:Agenda: Board of Public Works Retirement System Trustees Agenda
-  2026-10-30 Board of Public Works Trustees Re\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14883\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:59aa130b11336126b88f@granite-docket
-DTSTAMP:20261130T084916Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Budget / CIP
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15118,plainText=false)
-DESCRIPTION:Minutes: Board of Public Works Retirement System Trustees Minut
- es 2026-10-30 Board of Public Works Trustees R\nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15118\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8effd1ea3930350dc0a7@granite-docket
-DTSTAMP:20261130T084926Z
-DTSTART;TZID=America/New_York:20261030T103000
-DURATION:PT2H
-SUMMARY:Public hearing: Nashua Board of Public Works Retirement System Trus
- tees Notice 2026-10-30 Boa
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=14675,plainText=false)
-DESCRIPTION:Notice: Board of Public Works Retirement System Trustees Notice
-  2026-10-30 Board of Public Works Trustees Re\nhttps://nashuanh.api.civicc
- lerk.com/v1/Meetings/GetMeetingFileStream(fileId=14675\,plainText=false)\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:01947db0fda6da59a351@granite-docket
 DTSTAMP:20261130T084856Z
 DTSTART;TZID=America/New_York:20261102T190000
@@ -2913,7 +2864,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:6743f6c1727785f1b541@granite-docket
-DTSTAMP:20261223T115452Z
+DTSTAMP:20261230T115634Z
 DTSTART;TZID=America/New_York:20261228T160000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Town meeting / warrant
@@ -2924,9 +2875,11 @@ DESCRIPTION:Agenda: Board of Public Works Agenda 2026-12-28 BPW SPECIAL MEE
  TING AGENDA\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
  eStream(fileId=15353\,plainText=false)\n\nNotice: Board of Public Works No
  tice 2026-12-28 BPW SPECIAL MEETING NOTICE\nhttps://nashuanh.api.civiccler
- k.com/v1/Meetings/GetMeetingFileStream(fileId=15359\,plainText=false)\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+ k.com/v1/Meetings/GetMeetingFileStream(fileId=15359\,plainText=false)\n\nM
+ inutes: Board of Public Works Minutes 2026-12-28 20261228 BPW SPECIAL MEET
+ ING MINUTES\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=15372\,plainText=false)\n\nFrom the town's posted records v
+ ia Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3012,7 +2965,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:0815d7f50191d509ff96@granite-docket
-DTSTAMP:20261223T115422Z
+DTSTAMP:20261230T115614Z
 DTSTART;TZID=America/New_York:20270107T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Nashua Planning board
@@ -3021,10 +2974,12 @@ URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
  leId=15357,plainText=false)
 DESCRIPTION:Agenda: Planning Board Agenda 2027-01-07 20270107 NCPB Agenda\n
  https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileI
- d=15357\,plainText=false)\n\nNotice: Planning Board Notice 2027-01-07 Affi
- davit\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
- m(fileId=15356\,plainText=false)\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
+ d=15357\,plainText=false)\n\nAgenda: Planning Board Agenda 2027-01-07 2027
+ 0107 NCPB Agenda Amended\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=15373\,plainText=false)\n\nNotice: Planning Bo
+ ard Notice 2027-01-07 Affidavit\nhttps://nashuanh.api.civicclerk.com/v1/Me
+ etings/GetMeetingFileStream(fileId=15356\,plainText=false)\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3075,6 +3030,23 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda 2027-01-12 agenda\nht
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:b355adbf9e6ffb10026f@granite-docket
+DTSTAMP:20261230T115604Z
+DTSTART;TZID=America/New_York:20270113T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Greeley Park Advisory Committee Notice 2027-
+ 01-13 Greeley Park Advisor
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15375,plainText=false)
+DESCRIPTION:Notice: Greeley Park Advisory Committee Notice 2027-01-13 Greel
+ ey Park Advisory Committee Meeting Notice\nhttps://nashuanh.api.civicclerk
+ .com/v1/Meetings/GetMeetingFileStream(fileId=15375\,plainText=false)\n\nFr
+ om the town's posted records via Granite Docket. Check the town's site for
+  changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:9ddb5b2d8348464b5e7d@granite-docket
 DTSTAMP:20261223T115352Z
 DTSTART;TZID=America/New_York:20270119T173000
@@ -3087,6 +3059,22 @@ DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-19 BoFC 0119202
  7 Notice of Special Meeting\nhttps://nashuanh.api.civicclerk.com/v1/Meetin
  gs/GetMeetingFileStream(fileId=15360\,plainText=false)\n\nFrom the town's 
  posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:8c83c612693728dc3cab@granite-docket
+DTSTAMP:20261230T115544Z
+DTSTART;TZID=America/New_York:20270121T160000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Board of Public Works Notice 2027-01-21 2027
+ 0121 BPW Notice
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15374,plainText=false)
+DESCRIPTION:Notice: Board of Public Works Notice 2027-01-21 20270121 BPW No
+ tice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
+ (fileId=15374\,plainText=false)\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -3104,6 +3092,22 @@ DESCRIPTION:Notice: Board of Public Works Retirement System Trustees Notice
  lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15338\,plainText=false)\n
  \nFrom the town's posted records via Granite Docket. Check the town's site
   for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:749b62f3f95a8b9474c4@granite-docket
+DTSTAMP:20261230T115535Z
+DTSTART;TZID=America/New_York:20270201T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Nashua Mine Falls Park Advisory Committee Notice 20
+ 27-02-01 20270201 MFPAC No
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15376,plainText=false)
+DESCRIPTION:Notice: Mine Falls Park Advisory Committee Notice 2027-02-01 20
+ 270201 MFPAC Notice\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/GetMe
+ etingFileStream(fileId=15376\,plainText=false)\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

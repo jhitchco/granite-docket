@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:59aa130b11336126b88f@granite-docket
-DTSTAMP:20261130T084916Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Nashua Budget / CIP
-LOCATION:Nashua\, NH
-URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
- leId=15118,plainText=false)
-DESCRIPTION:Minutes: Board of Public Works Retirement System Trustees Minut
- es 2026-10-30 Board of Public Works Trustees R\nhttps://nashuanh.api.civic
- clerk.com/v1/Meetings/GetMeetingFileStream(fileId=15118\,plainText=false)\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:f0124346f55dc3f8b951@granite-docket
 DTSTAMP:20261130T084746Z
 DTSTART;TZID=America/New_York:20261104T190000

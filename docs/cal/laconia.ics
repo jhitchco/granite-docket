@@ -27,38 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:049ac47b6be25139ca48@granite-docket
-DTSTAMP:20261228T103044Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Laconia Newsletters Laconia Links Newsletter October 30\, 2026
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/Archive.aspx?ADID=1585
-DESCRIPTION:Other: Newsletters Laconia Links Newsletter October 30\, 2026\n
- https://www.laconianh.gov/Archive.aspx?ADID=1585\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:058b035ddb3e80e2f78f@granite-docket
-DTSTAMP:20261221T075626Z
-DTSTART;TZID=America/New_York:20261030T140000
-DURATION:PT2H
-SUMMARY:Laconia Select board / council
-LOCATION:Laconia\, NH
-URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_10302026-3258
-DESCRIPTION:Agenda: Police Commission Agenda Oct 30\, 2026 LACONIA POLICE C
- OMMISSION MEETING\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/
- _10302026-3258\n\nMinutes: Police Commission Minutes Oct 30\, 2026 LACONIA
-  POLICE COMMISSION MEETING\nhttps://www.laconianh.gov/AgendaCenter/ViewFil
- e/Minutes/_10302026-3258\n\nMinutes: Oct 30\, 2026 LACONIA POLICE COMMISSI
- ON MEETING\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedMinute
- s/_10302026-8540\n\nMinutes: Oct 30\, 2026 LACONIA POLICE COMMISSION MEETI
- NG\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_10302
- 026-8538\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:50f88da856bb3895bf34@granite-docket
 DTSTAMP:20261207T115256Z
 DTSTART;TZID=America/New_York:20261102T183000
@@ -1173,10 +1141,10 @@ DESCRIPTION:Other: Newsletters Laconia Links Newsletter December 18\, 2026\
 END:VEVENT
 BEGIN:VEVENT
 UID:02730f70ee3c68062f73@granite-docket
-DTSTAMP:20261221T080816Z
+DTSTAMP:20261230T103059Z
 DTSTART;TZID=America/New_York:20261221T183000
 DURATION:PT2H
-SUMMARY:Laconia Zoning / ZBA
+SUMMARY:Public hearing: Laconia Zoning / ZBA
 LOCATION:Laconia\, NH
 URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_12212026-3298
 DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 21\, 2026 Zoning 
@@ -1186,8 +1154,25 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Dec 21\, 2026 Zoning
  chivedAgenda/_12212026-8550\n\nAgenda: Packet\nhttps://www.laconianh.gov/A
  gendaCenter/ViewFile/Agenda/_12212026-3298?packet=true\n\nAgenda: Packet\n
  https://www.laconianh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12212026-8
- 550?packet=true\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+ 550?packet=true\n\nMinutes: Zoning Board of Adjustment Minutes Dec 21\, 20
+ 26 Zoning Board of Adjustment Regular Agenda (PDF)\nhttps://www.laconianh.
+ gov/AgendaCenter/ViewFile/Minutes/_12212026-3298\n\nFrom the town's posted
+  records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:d718bf1f8b38bccee4d7@granite-docket
+DTSTAMP:20261230T103049Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+TRANSP:TRANSPARENT
+SUMMARY:Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Minutes/_12212026-3299
+DESCRIPTION:Minutes: Water Commission Minutes Dec 21\, 2026 Board of Water 
+ Commissioners Regular Meeting of December 21\, 2\nhttps://www.laconianh.go
+ v/AgendaCenter/ViewFile/Minutes/_12212026-3299\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:df8301c20350f3f3b872@granite-docket
@@ -1229,6 +1214,45 @@ URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_01052027-3307
 DESCRIPTION:Agenda: PDF\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ag
  enda/_01052027-3307\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCen
  ter/ViewFile/Agenda/_01052027-3307?packet=true\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:b38b5decf4b13eb7bc0e@granite-docket
+DTSTAMP:20261230T103318Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Laconia Planning board
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_01052027-3308
+DESCRIPTION:Agenda: PDF\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ag
+ enda/_01052027-3308\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCen
+ ter/ViewFile/Agenda/_01052027-3308?packet=true\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5a629f5440d4d3dcaa5b@granite-docket
+DTSTAMP:20261230T103348Z
+DTSTART;TZID=America/New_York:20270106T120000
+DURATION:PT2H
+SUMMARY:Laconia Select board / council
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_01062027-3310
+DESCRIPTION:Agenda: PDF\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ag
+ enda/_01062027-3310\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCen
+ ter/ViewFile/Agenda/_01062027-3310?packet=true\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e066773d345fa81de26e@granite-docket
+DTSTAMP:20261230T103228Z
+DTSTART;TZID=America/New_York:20270107T170000
+DURATION:PT2H
+SUMMARY:Laconia Conservation commission
+LOCATION:Laconia\, NH
+URL:https://www.laconianh.gov/AgendaCenter/ViewFile/Agenda/_01072027-3309
+DESCRIPTION:Agenda: PDF\nhttps://www.laconianh.gov/AgendaCenter/ViewFile/Ag
+ enda/_01072027-3309\n\nAgenda: Packet\nhttps://www.laconianh.gov/AgendaCen
+ ter/ViewFile/Agenda/_01072027-3309?packet=true\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT

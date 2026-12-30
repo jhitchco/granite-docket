@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7e966ebe32d45dceecef@granite-docket
-DTSTAMP:20261109T091919Z
-DTSTART;TZID=America/New_York:20261030T103000
-DURATION:PT2H
-SUMMARY:North Hampton Zoning / ZBA
-LOCATION:North Hampton\, NH
-URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_10302026-
- 557
-DESCRIPTION:Agenda: LBH Planning Board Zoning Ordinance Working Group — W
- ork Session\nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Agenda/
- _10302026-557\n\nMinutes: Oct 30\, 2026 LBH Planning Board Zoning Ordinanc
- e Working Group — Work Session\nhttps://www.northhampton-nh.gov/AgendaCe
- nter/ViewFile/Minutes/_10302026-557\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0f5fc3566389bd092d29@granite-docket
 DTSTAMP:20261207T073313Z
 DTSTART;TZID=America/New_York:20261102T170000
@@ -842,6 +826,22 @@ DESCRIPTION:Agenda: Little Boar's Head Commissioners Meeting\nhttps://www.n
  orthhampton-nh.gov/AgendaCenter/ViewFile/Agenda/_12172026-616\n\nFrom the 
  town's posted records via Granite Docket. Check the town's site for change
  s.
+END:VEVENT
+BEGIN:VEVENT
+UID:c7d9338c84534f7d6ca8@granite-docket
+DTSTAMP:20261230T110604Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+TRANSP:TRANSPARENT
+SUMMARY:North Hampton Dec 17\, 2026 Little Boar's Head Commissioners Meetin
+ g
+LOCATION:North Hampton\, NH
+URL:https://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_12172026
+ -616
+DESCRIPTION:Minutes: Dec 17\, 2026 Little Boar's Head Commissioners Meeting
+ \nhttps://www.northhampton-nh.gov/AgendaCenter/ViewFile/Minutes/_12172026-
+ 616\n\nFrom the town's posted records via Granite Docket. Check the town's
+  site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:212f2255267a1921b7d8@granite-docket

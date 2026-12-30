@@ -317,6 +317,20 @@ DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/bradford-nh/agendas
   via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:21c675da6405069dfe7b@granite-docket
+DTSTAMP:20261230T103014Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:Bradford Minutes PDF
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/469/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/469/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:94c30c91162656724a55@granite-docket
 DTSTAMP:20261211T103015Z
 DTSTART;TZID=America/New_York:20261210T180000
@@ -378,8 +392,22 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:1f289904fc6d298b267b@granite-docket
+DTSTAMP:20261230T103013Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Bradford Planning board
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/506/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/506/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6f411790a31855431f56@granite-docket
-DTSTAMP:20261215T103020Z
+DTSTAMP:20261230T103014Z
 DTSTART;TZID=America/New_York:20261215T170000
 DURATION:PT2H
 SUMMARY:Bradford Energy committee
@@ -388,9 +416,10 @@ URL:https://towncloud.io/go/bradford-nh/agendas/504/PDF/get_agenda_document
  _link
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  /504/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
- .io/go/bradford-nh/agendas/504/pdf_packet/get_agenda_document_link\n\nFrom
-  the town's posted records via Granite Docket. Check the town's site for c
- hanges.
+ .io/go/bradford-nh/agendas/504/pdf_packet/get_agenda_document_link\n\nMinu
+ tes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agendas/504/minutes/
+ get_agenda_document_link\n\nFrom the town's posted records via Granite Doc
+ ket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:53a5ed3c2ae2c580f004@granite-docket
@@ -434,6 +463,35 @@ URL:https://towncloud.io/go/bradford-nh/agendas/510/PDF/get_agenda_document
 DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  /510/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
  .io/go/bradford-nh/agendas/510/pdf_packet/get_agenda_document_link\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:1b28d4334621fe2ce1f6@granite-docket
+DTSTAMP:20261230T103015Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Bradford Zoning / ZBA
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/468/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/468/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:39b322e2e819801a5633@granite-docket
+DTSTAMP:20261230T103013Z
+DTSTART;TZID=America/New_York:20261229T180000
+DURATION:PT2H
+SUMMARY:Bradford Town meeting / warrant
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/544/PDF/get_agenda_document
+ _link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
+ /544/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud
+ .io/go/bradford-nh/agendas/544/pdf_packet/get_agenda_document_link\n\nFrom
   the town's posted records via Granite Docket. Check the town's site for c
  hanges.
 END:VEVENT

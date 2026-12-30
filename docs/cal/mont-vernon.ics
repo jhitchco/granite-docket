@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:40ec75fa313392c890aa@granite-docket
-DTSTAMP:20261103T113633Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_10302
- 026-114
-DESCRIPTION:Agenda: Selectmen's Advisory Committee\nhttps://www.montvernonn
- h.us/AgendaCenter/ViewFile/ArchivedAgenda/_10302026-114\n\nAgenda: Packet\
- nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_1030202
- 6-114?packet=true\n\nFrom the town's posted records via Granite Docket. Ch
- eck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a52c2e27e93569d73575@granite-docket
 DTSTAMP:20261123T090534Z
 DTSTART;TZID=America/New_York:20261102T190000

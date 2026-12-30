@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5aa4ab84cf31ba4baacc@granite-docket
-DTSTAMP:20261109T102639Z
-DTSTART;TZID=America/New_York:20261030T140000
-DURATION:PT2H
-SUMMARY:Deering School
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_10302026-458
-DESCRIPTION:Agenda: Trustees of the Trust Funds Agenda Oct 30\, 2026 Truste
- es of the Trust Fund Agenda\nhttps://www.deering.nh.us/AgendaCenter/ViewFi
- le/Agenda/_10302026-458\n\nMinutes: Trustees of the Trust Funds Minutes Oc
- t 30\, 2026 Trustees of the Trust Fund Agenda\nhttps://www.deering.nh.us/A
- gendaCenter/ViewFile/Minutes/_10302026-458\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0b791c20810f42898811@granite-docket
 DTSTAMP:20261130T104914Z
 DTSTART;VALUE=DATE:20261102

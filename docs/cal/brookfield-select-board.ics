@@ -157,6 +157,20 @@ DESCRIPTION:Agenda: Select Board Agenda for 12/01/2026\nhttps://www.brookfi
  ia Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:b33c188109d11fd96803@granite-docket
+DTSTAMP:20261230T115647Z
+DTSTART;TZID=America/New_York:20261203T180000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-189
+DESCRIPTION:Agenda: Joint Loss Management Meeting\, 12/3/2026\nhttps://www.
+ brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12032026-189\n\nMinutes: De
+ c 3\, 2026 Joint Loss Management Meeting\, 12/3/2026\nhttps://www.brookfie
+ ldnh.gov/AgendaCenter/ViewFile/Minutes/_12032026-189\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:b0007d145e3c67b2f56c@granite-docket
 DTSTAMP:20261212T115526Z
 DTSTART;TZID=America/New_York:20261208T180000
@@ -242,5 +256,17 @@ DESCRIPTION:Other: Temporary Event Permit\nhttps://www.brookfieldnh.gov/Doc
  d on De\nhttps://www.brookfieldnh.gov/DocumentCenter/View/3314/2027-Observ
  ed-Holidays-for-the-Town-of-Brookfield\n\nFrom the town's posted records v
  ia Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:0e85da1d9d99e59ed1c8@granite-docket
+DTSTAMP:20261230T115627Z
+DTSTART;TZID=America/New_York:20261229T180000
+DURATION:PT2H
+SUMMARY:Brookfield Select board / council
+LOCATION:Brookfield\, NH
+URL:https://www.brookfieldnh.gov/AgendaCenter/ViewFile/Agenda/_12292026-188
+DESCRIPTION:Agenda: Select Board Agenda for 12/29/2026\nhttps://www.brookfi
+ eldnh.gov/AgendaCenter/ViewFile/Agenda/_12292026-188\n\nFrom the town's po
+ sted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 END:VCALENDAR

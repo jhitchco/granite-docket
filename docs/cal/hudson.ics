@@ -457,6 +457,33 @@ DESCRIPTION:Agenda: BOS Agenda & Packet\nhttps://www.hudsonnh.gov/AgendaCen
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:b167a4302bd4a13b2132@granite-docket
+DTSTAMP:20261230T112118Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Hudson PDF
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-418
+DESCRIPTION:Agenda: PDF\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/Age
+ nda/_12082026-418\n\nFrom the town's posted records via Granite Docket. Ch
+ eck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c0421c527b82726f18ae@granite-docket
+DTSTAMP:20261230T112128Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Packet
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_12082026-418?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
+ Agenda/_12082026-418?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:46747976bbd49da642fe@granite-docket
 DTSTAMP:20261130T072630Z
 DTSTART;VALUE=DATE:20261209

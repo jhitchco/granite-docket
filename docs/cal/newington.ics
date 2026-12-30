@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ea910ecd492f38ca57b6@granite-docket
-DTSTAMP:20261103T131454Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Newington Budget / CIP
-LOCATION:Newington\, NH
-URL:https://www.newingtonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10302
- 026-71
-DESCRIPTION:Minutes: Newington Sewer Commission work session minutes\nhttps
- ://www.newingtonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_10302026-71\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a1e4975ff9bf7ebaa52c@granite-docket
 DTSTAMP:20261103T131211Z
 DTSTART;TZID=America/New_York:20261104T163000

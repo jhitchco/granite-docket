@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7d015a936cfc73dfd1fb@granite-docket
-DTSTAMP:20261103T093548Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Bedford Planning board
-LOCATION:Bedford\, NH
-URL:https://bedfordnh.gov/DocumentCenter/View/9620/2027-Planning-Board-Meet
- ing-Dates-and-Deadlines-FINAL
-DESCRIPTION:Other: Please click HERE to display 2027 Planning Board Meeting
-  Dates & Deadlines\nhttps://bedfordnh.gov/DocumentCenter/View/9620/2027-Pl
- anning-Board-Meeting-Dates-and-Deadlines-FINAL\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b64cb93f5200c97fbe12@granite-docket
 DTSTAMP:20261109T070514Z
 DTSTART;TZID=America/New_York:20261102T183000
@@ -607,6 +592,31 @@ DESCRIPTION:Other: Click HERE for 2026 Poles & Wires Committee Meeting Date
  s & Deadlines\nhttps://bedfordnh.gov/DocumentCenter/View/7996/2026--Poles-
  -Wires-Meeting-Dates-and-Deadlines-\n\nFrom the town's posted records via 
  Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:325681b83e3a73d9d890@granite-docket
+DTSTAMP:20261230T103103Z
+DTSTART;TZID=America/New_York:20270111T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Bedford Planning board
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_01112027-3051
+DESCRIPTION:Agenda: January 11\, 2027 Planning Board Agenda\nhttps://bedfor
+ dnh.gov/AgendaCenter/ViewFile/Agenda/_01112027-3051\n\nFrom the town's pos
+ ted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:bdb28e7eb3eacc17a35e@granite-docket
+DTSTAMP:20261230T103113Z
+DTSTART;TZID=America/New_York:20270119T183000
+DURATION:PT2H
+SUMMARY:Bedford Zoning / ZBA
+LOCATION:Bedford\, NH
+URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_01192027-3052
+DESCRIPTION:Agenda: January 19\, 2027 Zoning Board Agenda\nhttps://bedfordn
+ h.gov/AgendaCenter/ViewFile/Agenda/_01192027-3052\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:8bef08324b1eca2c6a66@granite-docket

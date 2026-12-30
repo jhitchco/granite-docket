@@ -88,4 +88,18 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/bradford-nh/agendas
  hanges.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:1b28d4334621fe2ce1f6@granite-docket
+DTSTAMP:20261230T103015Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Bradford Zoning / ZBA
+LOCATION:Bradford\, NH
+URL:https://towncloud.io/go/bradford-nh/agendas/468/minutes/get_agenda_docu
+ ment_link
+DESCRIPTION:Minutes: Minutes PDF\nhttps://towncloud.io/go/bradford-nh/agend
+ as/468/minutes/get_agenda_document_link\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
 END:VCALENDAR

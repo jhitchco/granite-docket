@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dfc82878814bee15acd5@granite-docket
-DTSTAMP:20261130T103527Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:New London Planning board
-LOCATION:New London\, NH
-URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
- CBB7F549%7D/uploads/Sogaard_Site_Plan_10-30-26.pdf
-DESCRIPTION:Other: Sogaard_Site_Plan_10-30-26.pdf\nhttps://newlondon.nh.gov
- /vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F549%7D/uploads/Sogaard
- _Site_Plan_10-30-26.pdf\n\nOther: Stormwater Report- Bar Harbor Bank\nhttp
- s://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EECBB7F54
- 9%7D/uploads/95550-12_Stormwater_Report_R0.pdf\n\nFrom the town's posted r
- ecords via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e0d89753c88fa133b3a3@granite-docket
 DTSTAMP:20261116T101414Z
 DTSTART;VALUE=DATE:20261102
@@ -469,6 +452,21 @@ DESCRIPTION:Agenda: Housing Commission Meeting Agenda: December 8\, 2026\nh
  F549%7D/uploads/NL_Housing_Commission_Agenda_12-8-2026_(1).pdf\n\nFrom the
   town's posted records via Granite Docket. Check the town's site for chang
  es.
+END:VEVENT
+BEGIN:VEVENT
+UID:258ddc2df1fcef459de8@granite-docket
+DTSTAMP:20261230T112438Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:New London Zoning / ZBA
+LOCATION:New London\, NH
+URL:https://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-E1EE
+ CBB7F549%7D/uploads/Draft_Minutes_-_12-08-2026.pdf
+DESCRIPTION:Minutes: Housing Commission Draft Meeting Minutes: December 8\,
+  2026\nhttps://newlondon.nh.gov/vertical/sites/%7B26F9F697-D5BE-4423-95D7-
+ E1EECBB7F549%7D/uploads/Draft_Minutes_-_12-08-2026.pdf\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:fa21f277c9dd39ff3ef9@granite-docket

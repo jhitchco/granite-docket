@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d849e6e7b90674691933@granite-docket
-DTSTAMP:20261228T101009Z
-DTSTART;VALUE=DATE:20261030
-DTEND;VALUE=DATE:20261031
-TRANSP:TRANSPARENT
-SUMMARY:Stratham Conservation commission
-LOCATION:Stratham\, NH
-URL:https://www.strathamnh.gov/Documents/Boards and Committees/Conservation
-  Commission/Attachment A Revised Wetland Impact Plan Set 2026-10-30.pdf?t=
- 202612241053010
-DESCRIPTION:Other: Revised Wetland Impact Plan\nhttps://www.strathamnh.gov/
- Documents/Boards and Committees/Conservation Commission/Attachment A Revis
- ed Wetland Impact Plan Set 2026-10-30.pdf?t=202612241053010\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1c257382e08fe154be9c@granite-docket
 DTSTAMP:20261116T083438Z
 DTSTART;VALUE=DATE:20261102
@@ -660,7 +644,7 @@ DESCRIPTION:Minutes: 12/07/2026 Agenda Minutes\nhttps://www.strathamnh.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:34b580622e1112bb6d86@granite-docket
-DTSTAMP:20261205T105530Z
+DTSTAMP:20261230T103619Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
 TRANSP:TRANSPARENT
@@ -672,10 +656,13 @@ URL:https://www.strathamnh.gov/Documents/Boards and Committees/Select Board
 DESCRIPTION:Minutes: 12/07/2026 Agenda Packet\nhttps://www.strathamnh.gov/D
  ocuments/Boards and Committees/Select Board/Agendas and Minutes/2026/Agend
  as/SB Agenda 12 7 2026.pdf?t=202612041455470\n\nMinutes: 12/07/2026 Agenda
-  Packet\nhttps://www.strathamnh.gov/Documents/Boards and Committees/Select
-  Board/Agendas and Minutes/2026/Packets/sb packet 12 7 2026-reduced.pdf?t=
- 202612041519540\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
+  Packet Minutes\nhttps://www.strathamnh.gov/Documents/Boards and Committee
+ s/Select Board/Agendas and Minutes/2026/minutes/12 7 2026 sb minutes.pdf?t
+ =202612291505590\n\nMinutes: 12/07/2026 Agenda Packet\nhttps://www.stratha
+ mnh.gov/Documents/Boards and Committees/Select Board/Agendas and Minutes/2
+ 026/Packets/sb packet 12 7 2026-reduced.pdf?t=202612041519540\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 END:VEVENT
 BEGIN:VEVENT
 UID:646b30d1327f76f21388@granite-docket
@@ -950,6 +937,20 @@ DESCRIPTION:Agenda: 12/30/2026 Technical Review Committee Meeting Agenda\nh
  RC/Agenda/2026.12.30 TRC Agenda.pdf?t=202612231301470\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:eb6e6ed9b38061dd15d1@granite-docket
+DTSTAMP:20261230T103925Z
+DTSTART;TZID=America/New_York:20270104T164500
+DURATION:PT2H
+SUMMARY:Stratham 01/04/2027 Agenda
+LOCATION:Stratham\, NH
+URL:https://www.strathamnh.gov/Documents/Boards and Committees/Trustees of 
+ the Trust Funds/Meeting Notice - Jan 4 2027.pdf?t=202612291539540
+DESCRIPTION:Agenda: 01/04/2027 Agenda\nhttps://www.strathamnh.gov/Documents
+ /Boards and Committees/Trustees of the Trust Funds/Meeting Notice - Jan 4 
+ 2027.pdf?t=202612291539540\n\nFrom the town's posted records via Granite D
+ ocket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:be5a05d39f697dcb5cc4@granite-docket

@@ -287,6 +287,21 @@ DESCRIPTION:Minutes: Select Board Agenda Dec 10\, 2026 Select Board Meeting
  e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:06bcbf995390394242b6@granite-docket
+DTSTAMP:20261230T114921Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:Washington Dec 15\, 2026 Camp Morgan Protection Committee Meeting
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_12
+ 152026-130
+DESCRIPTION:Minutes: Dec 15\, 2026 Camp Morgan Protection Committee Meeting
+ \nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/ArchivedMinutes/_121
+ 52026-130\n\nFrom the town's posted records via Granite Docket. Check the 
+ town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:1cd91a4d47625bf544fd@granite-docket
 DTSTAMP:20261223T110836Z
 DTSTART;TZID=America/New_York:20261215T190000
@@ -333,6 +348,20 @@ DESCRIPTION:Minutes: Camp Morgan Protection Committee Minutes Dec 15\, 2026
  ds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:a39d92404402e70f21c9@granite-docket
+DTSTAMP:20261230T114911Z
+DTSTART;TZID=America/New_York:20261215T190000
+DURATION:PT2H
+SUMMARY:Washington Camp Morgan Protection Committee Meeting
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_121
+ 52026-130
+DESCRIPTION:Agenda: Camp Morgan Protection Committee Meeting\nhttps://www.w
+ ashington.nh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12152026-130\n\nFro
+ m the town's posted records via Granite Docket. Check the town's site for 
+ changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:af1c00654926e413e9f9@granite-docket
 DTSTAMP:20261222T110927Z
 DTSTART;VALUE=DATE:20261217
@@ -348,5 +377,36 @@ DESCRIPTION:Minutes: Select Board Agenda Dec 17\, 2026 Select Board Meeting
  ng Minutes\nhttps://www.washington.nh.gov/AgendaCenter/ViewFile/Minutes/_1
  2172026-254\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:78cdec7569196993c247@granite-docket
+DTSTAMP:20261230T115723Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Washington Planning board
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/DocumentCenter/View/1870/Notice-of-Public
+ -Hearing-LUO-Changes-27
+DESCRIPTION:Notice: Notice of Public Hearing LUO Changes 27\nhttps://www.wa
+ shington.nh.gov/DocumentCenter/View/1870/Notice-of-Public-Hearing-LUO-Chan
+ ges-27\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:97a1ff6e8754bb5b6dcd@granite-docket
+DTSTAMP:20261230T115713Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Public hearing: Washington Town meeting / warrant
+LOCATION:Washington\, NH
+URL:https://www.washington.nh.gov/DocumentCenter/View/1869/Washington-2027-
+ LUO-Warrant-Articles-for-Public-Hearing-
+DESCRIPTION:Warrant: Washington 2027 LUO Warrant Articles for Public Hearin
+ g\nhttps://www.washington.nh.gov/DocumentCenter/View/1869/Washington-2027-
+ LUO-Warrant-Articles-for-Public-Hearing-\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

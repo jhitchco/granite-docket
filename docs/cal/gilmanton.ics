@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b9da1b9d936181cb11a9@granite-docket
-DTSTAMP:20261103T130706Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton State Funds Received
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/DocumentCenter/View/3810/State-Money-Worksh
- eet-103126
-DESCRIPTION:Minutes: State Funds Received\nhttps://www.gilmantonnh.gov/Docu
- mentCenter/View/3810/State-Money-Worksheet-103126\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:46ba0a8d3e42aa8f926a@granite-docket
 DTSTAMP:20261130T035614Z
 DTSTART;TZID=America/New_York:20261102T180000

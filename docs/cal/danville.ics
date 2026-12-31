@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2c139dd6e8ac61addf73@granite-docket
-DTSTAMP:20261123T084436Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-TRANSP:TRANSPARENT
-SUMMARY:Danville Select board / council
-LOCATION:Danville\, NH
-URL:https://www.townofdanville.org/AgendaCenter/ViewFile/Agenda/_10312026-2
- 20
-DESCRIPTION:Agenda: PDF\nhttps://www.townofdanville.org/AgendaCenter/ViewFi
- le/Agenda/_10312026-220\n\nAgenda: Packet\nhttps://www.townofdanville.org/
- AgendaCenter/ViewFile/Agenda/_10312026-220?packet=true\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:eff3948b5bace19b67db@granite-docket
 DTSTAMP:20261123T084306Z
 DTSTART;TZID=America/New_York:20261109T190000

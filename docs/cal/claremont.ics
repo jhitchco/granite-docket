@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:603a1257aa141b5076ad@granite-docket
-DTSTAMP:20261123T070637Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-TRANSP:TRANSPARENT
-SUMMARY:Claremont Frances Tolles Home Financials October 2026
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/document6/uploaded_pdfs/co
- recode/Oct 26 Financials_1795035633.pdf
-DESCRIPTION:Other: Frances Tolles Home Financials October 2026\nhttps://www
- .claremontnh.com/corecode/uploads/document6/uploaded_pdfs/corecode/Oct 26 
- Financials_1795035633.pdf\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:791c91f7ede325439489@granite-docket
 DTSTAMP:20261130T071357Z
 DTSTART;VALUE=DATE:20261101
@@ -2365,6 +2350,101 @@ DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
  Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=6d09aa7f1d8
  f77882c8a35d1ad8e9f279c5b43263bcd98d62a3ff091b3eeb03b\n\nFrom the town's p
  osted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2b3752a98f2f45943bac@granite-docket
+DTSTAMP:20261231T103336Z
+DTSTART;TZID=America/New_York:20261231T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDoaDGV1LWNlbnRyYWwtMSJHMEUCIQD
+ A01yVcXFny6KM6M7WFuxBjc3YATfZfBv7%2FQZoNsBcGwIgPhSCbn%2BDzV4izw%2F347qS99z
+ 5%2FGOBbnhYZzdBCoSj8Mcq8gMIBBADGgwzNTY0MTkyMDc4ODUiDCiXShgzWAI5yRbFbyrPA2o
+ ImOzZnS0Znrd3UdsiirXuP%2BnrqaafNPbIX0Nr%2BuYsKCJty2229jnV3IGeNc3oT0E%2BlIw
+ PgGgAhlhidImWMhWhDD%2FFODEt5KgrXwGstfeQktS71m63ofGYpMdtePlkl9UK97W9AbaF%2B
+ zovIvZ7eM9UHdAxI1%2F04%2Bg7NMH6Nr6Wnk0z5Be8lVl9d%2FMRqyIem1EHe7ca%2FjyOzu%
+ 2B97JPB3js6JcldOva7johdeuNiA6ruUI1gkWSDDJssHjW%2BipUL2Tflr78eGBfpDy7L9AjS4
+ 4kVJAXalHKxZ9M3bZVynyH6IfdFqp3NIAZAAZeox8PslytsAoeiS8W%2BhToNg1XlQYf3kx0mB
+ S0G2%2BpJG73a2zX6an%2FV0ZmEbcpi44d%2Bltr8nyol%2FRA2%2FdDSsZnRj3XkozPM9P3VB
+ Jt5CnWzi6Tm4PLUYxbxPA6FRoUxQl0wSTbwBQWWxXKBOG0lyzZtmmsQv3%2FUVH5CubA7ihF6j
+ A0F1mvLei4DIkEIazFpVqtYeJoWQjDgDrKFNeFmflsJGknkHeOLKHvhWKcvSBvtcZZgBJ9t1%2
+ FzFILE1RHyHAtBXIMkHE3dp6LHuMg9UtQl5jyPZTSaSdjGHRxuLB7KDusuBwT0w0tnY2QY6pQH
+ 7YRRZnSgMIEw4ib4lnjqWpjQ5fQmrITNQLJ4fjmQ8C%2BxFJeAry1NhBK4JqvEhHMlqZjW69sO
+ OkTL8ypIUB9NRWxR3ye8e7Aye6uI%2BpDCDXSwfZMuL8tnnx9lAB3Mjkg1%2BMwCoCoFmo6u5H
+ XZEiW4JmQ%2FI9MXklgVM2zHWc6iMJMFrVE%2FQ8gzY6XzkYQ3PFRGMoZnxfxo9xKuICoEbtMQ
+ hK5GK%2FTc%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVF7B5Q
+ LGVIWFVVHP%2F20261231%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=202612
+ 31T103333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=7f
+ 33404a48ce80bfa012ec5712c0c904d5003e1f0c8c0bb3e29ba5c3063b41ae
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEDoaDGV
+ 1LWNlbnRyYWwtMSJHMEUCIQDA01yVcXFny6KM6M7WFuxBjc3YATfZfBv7%2FQZoNsBcGwIgPhS
+ Cbn%2BDzV4izw%2F347qS99z5%2FGOBbnhYZzdBCoSj8Mcq8gMIBBADGgwzNTY0MTkyMDc4ODU
+ iDCiXShgzWAI5yRbFbyrPA2oImOzZnS0Znrd3UdsiirXuP%2BnrqaafNPbIX0Nr%2BuYsKCJty
+ 2229jnV3IGeNc3oT0E%2BlIwPgGgAhlhidImWMhWhDD%2FFODEt5KgrXwGstfeQktS71m63ofG
+ YpMdtePlkl9UK97W9AbaF%2BzovIvZ7eM9UHdAxI1%2F04%2Bg7NMH6Nr6Wnk0z5Be8lVl9d%2
+ FMRqyIem1EHe7ca%2FjyOzu%2B97JPB3js6JcldOva7johdeuNiA6ruUI1gkWSDDJssHjW%2Bi
+ pUL2Tflr78eGBfpDy7L9AjS44kVJAXalHKxZ9M3bZVynyH6IfdFqp3NIAZAAZeox8PslytsAoe
+ iS8W%2BhToNg1XlQYf3kx0mBS0G2%2BpJG73a2zX6an%2FV0ZmEbcpi44d%2Bltr8nyol%2FRA
+ 2%2FdDSsZnRj3XkozPM9P3VBJt5CnWzi6Tm4PLUYxbxPA6FRoUxQl0wSTbwBQWWxXKBOG0lyzZ
+ tmmsQv3%2FUVH5CubA7ihF6jA0F1mvLei4DIkEIazFpVqtYeJoWQjDgDrKFNeFmflsJGknkHeO
+ LKHvhWKcvSBvtcZZgBJ9t1%2FzFILE1RHyHAtBXIMkHE3dp6LHuMg9UtQl5jyPZTSaSdjGHRxu
+ LB7KDusuBwT0w0tnY2QY6pQH7YRRZnSgMIEw4ib4lnjqWpjQ5fQmrITNQLJ4fjmQ8C%2BxFJeA
+ ry1NhBK4JqvEhHMlqZjW69sOOkTL8ypIUB9NRWxR3ye8e7Aye6uI%2BpDCDXSwfZMuL8tnnx9l
+ AB3Mjkg1%2BMwCoCoFmo6u5HXZEiW4JmQ%2FI9MXklgVM2zHWc6iMJMFrVE%2FQ8gzY6XzkYQ3
+ PFRGMoZnxfxo9xKuICoEbtMQhK5GK%2FTc%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-A
+ mz-Credential=ASIAVF7B5QLGVIWFVVHP%2F20261231%2Feu-central-1%2Fs3%2Faws4_r
+ equest&X-Amz-Date=20261231T103333Z&X-Amz-SignedHeaders=host&X-Amz-Expires=
+ 10800&X-Amz-Signature=7f33404a48ce80bfa012ec5712c0c904d5003e1f0c8c0bb3e29b
+ a5c3063b41ae\n\nNotice: Meeting Documents\nhttps://coing-user-docs.s3.eu-c
+ entral-1.amazonaws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950
+ a25.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3J
+ pZ2luX2VjEDoaDGV1LWNlbnRyYWwtMSJHMEUCIQDA01yVcXFny6KM6M7WFuxBjc3YATfZfBv7%
+ 2FQZoNsBcGwIgPhSCbn%2BDzV4izw%2F347qS99z5%2FGOBbnhYZzdBCoSj8Mcq8gMIBBADGgw
+ zNTY0MTkyMDc4ODUiDCiXShgzWAI5yRbFbyrPA2oImOzZnS0Znrd3UdsiirXuP%2BnrqaafNPb
+ IX0Nr%2BuYsKCJty2229jnV3IGeNc3oT0E%2BlIwPgGgAhlhidImWMhWhDD%2FFODEt5KgrXwG
+ stfeQktS71m63ofGYpMdtePlkl9UK97W9AbaF%2BzovIvZ7eM9UHdAxI1%2F04%2Bg7NMH6Nr6
+ Wnk0z5Be8lVl9d%2FMRqyIem1EHe7ca%2FjyOzu%2B97JPB3js6JcldOva7johdeuNiA6ruUI1
+ gkWSDDJssHjW%2BipUL2Tflr78eGBfpDy7L9AjS44kVJAXalHKxZ9M3bZVynyH6IfdFqp3NIAZ
+ AAZeox8PslytsAoeiS8W%2BhToNg1XlQYf3kx0mBS0G2%2BpJG73a2zX6an%2FV0ZmEbcpi44d
+ %2Bltr8nyol%2FRA2%2FdDSsZnRj3XkozPM9P3VBJt5CnWzi6Tm4PLUYxbxPA6FRoUxQl0wSTb
+ wBQWWxXKBOG0lyzZtmmsQv3%2FUVH5CubA7ihF6jA0F1mvLei4DIkEIazFpVqtYeJoWQjDgDrK
+ FNeFmflsJGknkHeOLKHvhWKcvSBvtcZZgBJ9t1%2FzFILE1RHyHAtBXIMkHE3dp6LHuMg9UtQl
+ 5jyPZTSaSdjGHRxuLB7KDusuBwT0w0tnY2QY6pQH7YRRZnSgMIEw4ib4lnjqWpjQ5fQmrITNQL
+ J4fjmQ8C%2BxFJeAry1NhBK4JqvEhHMlqZjW69sOOkTL8ypIUB9NRWxR3ye8e7Aye6uI%2BpDC
+ DXSwfZMuL8tnnx9lAB3Mjkg1%2BMwCoCoFmo6u5HXZEiW4JmQ%2FI9MXklgVM2zHWc6iMJMFrV
+ E%2FQ8gzY6XzkYQ3PFRGMoZnxfxo9xKuICoEbtMQhK5GK%2FTc%3D&X-Amz-Algorithm=AWS4
+ -HMAC-SHA256&X-Amz-Credential=ASIAVF7B5QLGVIWFVVHP%2F20261231%2Feu-central
+ -1%2Fs3%2Faws4_request&X-Amz-Date=20261231T103333Z&X-Amz-SignedHeaders=hos
+ t&X-Amz-Expires=10800&X-Amz-Signature=f88115d9a6f2e9e040cc4b6b2b3f8debfd8b
+ 5957e21bd7c790f1c31710d1a0ad\n\nOther: Meeting Documents\nhttps://coing-us
+ er-docs.s3.eu-central-1.amazonaws.com/user_documents/745542/b184af71a3b7fb
+ 3dc36464f9cc6cd120.pdf?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Securit
+ y-Token=IQoJb3JpZ2luX2VjEDoaDGV1LWNlbnRyYWwtMSJHMEUCIQDA01yVcXFny6KM6M7WFu
+ xBjc3YATfZfBv7%2FQZoNsBcGwIgPhSCbn%2BDzV4izw%2F347qS99z5%2FGOBbnhYZzdBCoSj
+ 8Mcq8gMIBBADGgwzNTY0MTkyMDc4ODUiDCiXShgzWAI5yRbFbyrPA2oImOzZnS0Znrd3Udsiir
+ XuP%2BnrqaafNPbIX0Nr%2BuYsKCJty2229jnV3IGeNc3oT0E%2BlIwPgGgAhlhidImWMhWhDD
+ %2FFODEt5KgrXwGstfeQktS71m63ofGYpMdtePlkl9UK97W9AbaF%2BzovIvZ7eM9UHdAxI1%2
+ F04%2Bg7NMH6Nr6Wnk0z5Be8lVl9d%2FMRqyIem1EHe7ca%2FjyOzu%2B97JPB3js6JcldOva7
+ johdeuNiA6ruUI1gkWSDDJssHjW%2BipUL2Tflr78eGBfpDy7L9AjS44kVJAXalHKxZ9M3bZVy
+ nyH6IfdFqp3NIAZAAZeox8PslytsAoeiS8W%2BhToNg1XlQYf3kx0mBS0G2%2BpJG73a2zX6an
+ %2FV0ZmEbcpi44d%2Bltr8nyol%2FRA2%2FdDSsZnRj3XkozPM9P3VBJt5CnWzi6Tm4PLUYxbx
+ PA6FRoUxQl0wSTbwBQWWxXKBOG0lyzZtmmsQv3%2FUVH5CubA7ihF6jA0F1mvLei4DIkEIazFp
+ VqtYeJoWQjDgDrKFNeFmflsJGknkHeOLKHvhWKcvSBvtcZZgBJ9t1%2FzFILE1RHyHAtBXIMkH
+ E3dp6LHuMg9UtQl5jyPZTSaSdjGHRxuLB7KDusuBwT0w0tnY2QY6pQH7YRRZnSgMIEw4ib4lnj
+ qWpjQ5fQmrITNQLJ4fjmQ8C%2BxFJeAry1NhBK4JqvEhHMlqZjW69sOOkTL8ypIUB9NRWxR3ye
+ 8e7Aye6uI%2BpDCDXSwfZMuL8tnnx9lAB3Mjkg1%2BMwCoCoFmo6u5HXZEiW4JmQ%2FI9MXklg
+ VM2zHWc6iMJMFrVE%2FQ8gzY6XzkYQ3PFRGMoZnxfxo9xKuICoEbtMQhK5GK%2FTc%3D&X-Amz
+ -Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVF7B5QLGVIWFVVHP%2F202612
+ 31%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20261231T103333Z&X-Amz-Si
+ gnedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=e7945494f83e0ccc90548
+ 14bc5968041a077fa0e5fcb2bd92a2b68941905753d\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

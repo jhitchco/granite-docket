@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7a39275095091874a5f0@granite-docket
-DTSTAMP:20261116T100758Z
-DTSTART;VALUE=DATE:20261031
-DTEND;VALUE=DATE:20261101
-TRANSP:TRANSPARENT
-SUMMARY:Bristol Budget / CIP
-LOCATION:Bristol\, NH
-URL:https://bristolnh.gov/AgendaCenter/ViewFile/Agenda/_10312026-260
-DESCRIPTION:Agenda: PDF\nhttps://bristolnh.gov/AgendaCenter/ViewFile/Agenda
- /_10312026-260\n\nAgenda: Packet\nhttps://bristolnh.gov/AgendaCenter/ViewF
- ile/Agenda/_10312026-260?packet=true\n\nMinutes: Oct 31\, 2026 Catterall E
- asement Monitoring\nhttps://bristolnh.gov/AgendaCenter/ViewFile/Minutes/_1
- 0312026-260\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:2fe074f59b23a094d047@granite-docket
 DTSTAMP:20261116T100708Z
 DTSTART;TZID=America/New_York:20261109T200000

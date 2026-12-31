@@ -431,6 +431,21 @@ DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
  ite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:339bb59a3e2b1b8a7906@granite-docket
+DTSTAMP:20261231T115651Z
+DTSTART;TZID=America/New_York:20261230T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Chesterfield Select board / council
+LOCATION:Chesterfield\, NH
+URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_12302026-
+ 698
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 30\, 2026 Board of Select
+ men Regular Meeting Agenda (PDF)\nhttps://www.chesterfield.nh.gov/AgendaCe
+ nter/ViewFile/Agenda/_12302026-698\n\nFrom the town's posted records via G
+ ranite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:720a91ca7055647cc104@granite-docket
 DTSTAMP:20261228T075308Z
 DTSTART;TZID=America/New_York:20270104T193000
@@ -460,6 +475,20 @@ URL:https://chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_01042027-697
 DESCRIPTION:Agenda: Planning Board Meeting Agenda (PDF)\nhttps://chesterfie
  ld.nh.gov/AgendaCenter/ViewFile/Agenda/_01042027-697\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:481edf9d67ba05602fe4@granite-docket
+DTSTAMP:20261231T115731Z
+DTSTART;TZID=America/New_York:20270105T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Chesterfield Budget / CIP
+LOCATION:Chesterfield\, NH
+URL:https://www.chesterfield.nh.gov/AgendaCenter/ViewFile/Agenda/_01052027-
+ 699
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda (PDF)\nhttps://www.ches
+ terfield.nh.gov/AgendaCenter/ViewFile/Agenda/_01052027-699\n\nFrom the tow
+ n's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

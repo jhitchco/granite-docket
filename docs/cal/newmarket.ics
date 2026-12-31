@@ -27,23 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e78ff0731032a41638b1@granite-docket
-DTSTAMP:20261130T082725Z
-DTSTART;TZID=America/New_York:20261031T090000
-DURATION:PT2H
-SUMMARY:Newmarket Select board / council
-LOCATION:Newmarket\, NH
-URL:https://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream
- (fileId=7865,plainText=false)
-DESCRIPTION:Agenda: Town Council Agenda 2026-10-31 Town Council FY2028 Budg
- et Work Session 10/31/2026\nhttps://newmarketnh.api.civicclerk.com/v1/Meet
- ings/GetMeetingFileStream(fileId=7865\,plainText=false)\n\nMinutes: Town C
- ouncil Minutes 2026-10-31 Town Council FY2028 Budget Work Session 10/31/20
- 26\nhttps://newmarketnh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
- m(fileId=7884\,plainText=false)\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:218fd91de641c8911f8e@granite-docket
 DTSTAMP:20261207T081835Z
 DTSTART;TZID=America/New_York:20261102T183000

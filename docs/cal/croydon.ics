@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0a1cd1a595f23683461d@granite-docket
-DTSTAMP:20261103T131246Z
-DTSTART;TZID=America/New_York:20261031T183000
-DURATION:PT2H
-SUMMARY:Croydon Packet PDF
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/338/pdf_packet/get_agenda_do
- cument_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 338/pdf_packet/get_agenda_document_link\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9d204f7d2f116a653b13@granite-docket
-DTSTAMP:20261103T131246Z
-DTSTART;TZID=America/New_York:20261031T180000
-DURATION:PT2H
-SUMMARY:Croydon Conservation commission
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/270/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 270/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://towncloud.
- io/go/croydon-nh/agendas/270/pdf_packet/get_agenda_document_link\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
-END:VEVENT
-BEGIN:VEVENT
-UID:acda83c5e5cc493e6670@granite-docket
-DTSTAMP:20261103T122902Z
-DTSTART;TZID=America/New_York:20261031T183000
-DURATION:PT2H
-SUMMARY:Croydon Agenda PDF
-LOCATION:Croydon\, NH
-URL:https://towncloud.io/go/croydon-nh/agendas/338/PDF/get_agenda_document_
- link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/croydon-nh/agendas/
- 338/PDF/get_agenda_document_link\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:4ade85167ba1b4ee819a@granite-docket
 DTSTAMP:20261123T100108Z
 DTSTART;TZID=America/New_York:20261102T190000

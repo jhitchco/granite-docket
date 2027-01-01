@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:75fd61c5e9525e545f8f@granite-docket
-DTSTAMP:20261103T102718Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/372/Donation-Request-Form-PDF
-DESCRIPTION:Other: Donation Request Form (PDF)\nhttps://www.hampsteadnh.us/
- 372/Donation-Request-Form-PDF\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:090815a22aec3f325762@granite-docket
 DTSTAMP:20261103T095458Z
 DTSTART;TZID=America/New_York:20261102T190000

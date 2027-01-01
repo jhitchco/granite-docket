@@ -170,4 +170,28 @@ DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2026-12-15 12-15-26
  )\n\nFrom the town's posted records via Granite Docket. Check the town's s
  ite for changes.
 END:VEVENT
+BEGIN:VEVENT
+UID:b14a9c504378d0f98c8b@granite-docket
+DTSTAMP:20270101T111556Z
+DTSTART;TZID=America/New_York:20270105T190000
+DURATION:PT2H
+SUMMARY:Manchester Select board / council
+LOCATION:Manchester\, NH
+URL:https://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStrea
+ m(fileId=5531,plainText=false)
+DESCRIPTION:Agenda: Board of Mayor and Aldermen Agenda 2027-01-05 01-05-27 
+ BMA\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFileStr
+ eam(fileId=5531\,plainText=false)\n\nAgenda: Board of Mayor and Aldermen A
+ genda 2027-01-05 01-05-27 B2R\nhttps://manchesternh.api.civicclerk.com/v1/
+ Meetings/GetMeetingFileStream(fileId=5509\,plainText=false)\n\nAgenda: Boa
+ rd of Mayor and Aldermen Agenda 2027-01-05 01-05-27 HR\nhttps://manchester
+ nh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5506\,plainT
+ ext=false)\n\nAgenda: Board of Mayor and Aldermen Agenda 2027-01-05 01-05-
+ 27 PSHT\nhttps://manchesternh.api.civicclerk.com/v1/Meetings/GetMeetingFil
+ eStream(fileId=5527\,plainText=false)\n\nAgenda: Board of Mayor and Alderm
+ en Agenda 2027-01-05 01-05-27 CIP\nhttps://manchesternh.api.civicclerk.com
+ /v1/Meetings/GetMeetingFileStream(fileId=5512\,plainText=false)\n\nFrom th
+ e town's posted records via Granite Docket. Check the town's site for chan
+ ges.
+END:VEVENT
 END:VCALENDAR

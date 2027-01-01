@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:d85a10a1bbce202e92c7@granite-docket
-DTSTAMP:20261103T124339Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Groton Planning board
-LOCATION:Groton\, NH
-URL:https://grotonnh.gov/planningboard/2011/110126pb.pdf
-DESCRIPTION:Other: January 26\, 2011\nhttps://grotonnh.gov/planningboard/20
- 11/110126pb.pdf\n\nFrom the town's posted records via Granite Docket. Chec
- k the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:28480cb489ad8731fe7d@granite-docket
 DTSTAMP:20261123T100442Z
 DTSTART;VALUE=DATE:20261103

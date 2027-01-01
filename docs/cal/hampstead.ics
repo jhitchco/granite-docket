@@ -27,19 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:75fd61c5e9525e545f8f@granite-docket
-DTSTAMP:20261103T102718Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/372/Donation-Request-Form-PDF
-DESCRIPTION:Other: Donation Request Form (PDF)\nhttps://www.hampsteadnh.us/
- 372/Donation-Request-Form-PDF\n\nFrom the town's posted records via Granit
- e Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:090815a22aec3f325762@granite-docket
 DTSTAMP:20261103T095458Z
 DTSTART;TZID=America/New_York:20261102T190000
@@ -571,6 +558,34 @@ DESCRIPTION:Agenda: Selectboard Meeting Agenda (PDF)\nhttps://www.hampstead
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:bae7fcf8a3abe0348e2e@granite-docket
+DTSTAMP:20270101T112450Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Hampstead Town meeting / warrant
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/DocumentCenter/View/883/2027-Warrant-Article
+ s-Draft-123126
+DESCRIPTION:Warrant: 2027 Warrant Articles-Draft 12.31.26\nhttps://www.hamp
+ steadnh.us/DocumentCenter/View/883/2027-Warrant-Articles-Draft-123126\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:2744e02b4b777aa0c8ca@granite-docket
+DTSTAMP:20270101T104126Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hampstead Planning board
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_01042027-556
+DESCRIPTION:Agenda: 01/04/2027 Planning Board Agenda (PDF)\nhttps://www.ham
+ psteadnh.us/AgendaCenter/ViewFile/Agenda/_01042027-556\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:00286d21c62ee697e853@granite-docket
 DTSTAMP:20261225T110646Z
 DTSTART;TZID=America/New_York:20270105T180000
@@ -582,6 +597,18 @@ DESCRIPTION:Agenda: Budget Committee Meeting (PDF)\nhttps://www.hampsteadnh
  .us/AgendaCenter/ViewFile/Agenda/_01052027-555\n\nFrom the town's posted r
  ecords via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:af12690adcf3ada2f4d8@granite-docket
+DTSTAMP:20270101T104106Z
+DTSTART;TZID=America/New_York:20270107T170000
+DURATION:PT2H
+SUMMARY:Hampstead Budget / CIP
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_01072027-557
+DESCRIPTION:Agenda: CIP Agenda (PDF)\nhttps://www.hampsteadnh.us/AgendaCent
+ er/ViewFile/Agenda/_01072027-557\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:9d9e6b32b1f0a6319d42@granite-docket

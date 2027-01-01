@@ -754,6 +754,20 @@ DESCRIPTION:Agenda: Select Board Meeting\nhttps://windhamnh.gov/AgendaCente
  nite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:58bea7523f31c867b311@granite-docket
+DTSTAMP:20270101T110840Z
+DTSTART;TZID=America/New_York:20270106T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Windham Planning board
+LOCATION:Windham\, NH
+URL:https://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-3103
+DESCRIPTION:Agenda: Planning Board Agenda Jan 6\, 2027 Planning Board Meeti
+ ng\nhttps://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-3103\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:9f61790a1b3057e80c59@granite-docket
 DTSTAMP:20261228T122005Z
 DTSTART;TZID=America/New_York:20270106T190000

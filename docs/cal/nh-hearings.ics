@@ -26,36 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:791c91f7ede325439489@granite-docket
-DTSTAMP:20261130T071357Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Claremont Meeting
-LOCATION:Claremont\, NH
-URL:https://www.claremontnh.com/corecode/uploads/slideshow/uploaded_images/
- corecode/CLAREMONT MUNICIPAL CEMETERIES FALL MAINTENANCE_909.pdf
-DESCRIPTION:Notice: \nhttps://www.claremontnh.com/corecode/uploads/slidesho
- w/uploaded_images/corecode/CLAREMONT MUNICIPAL CEMETERIES FALL MAINTENANCE
- _909.pdf\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:b29217b0426b182c339f@granite-docket
-DTSTAMP:20261228T083830Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Holderness Planning board
-LOCATION:Holderness\, NH
-URL:https://www.holderness-nh.gov/DocumentCenter/View/1898
-DESCRIPTION:Notice: NOD Case # 2026-11-01 Sharpe Construction Site Plan\nht
- tps://www.holderness-nh.gov/DocumentCenter/View/1898\n\nFrom the town's po
- sted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:01947db0fda6da59a351@granite-docket
 DTSTAMP:20261130T084856Z
 DTSTART;TZID=America/New_York:20261102T190000
@@ -13541,17 +13511,18 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:82f5ce8406cb0f12da15@granite-docket
-DTSTAMP:20261218T103106Z
+DTSTAMP:20270101T104124Z
 DTSTART;TZID=America/New_York:20261209T163000
 DURATION:PT2H
 SUMMARY:Public hearing: Bedford Select board / council
 LOCATION:Bedford\, NH
 URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-3043
 DESCRIPTION:Agenda: Town Council Meeting\nhttps://bedfordnh.gov/AgendaCente
- r/ViewFile/Agenda/_12092026-3043\n\nMinutes: Dec 9\, 2026 Town Council Mee
- ting\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_12092026-3043\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
+ r/ViewFile/Agenda/_12092026-3043\n\nAgenda: Town Council Meeting\nhttps://
+ bedfordnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12092026-3270\n\nMinut
+ es: Dec 9\, 2026 Town Council Meeting\nhttps://bedfordnh.gov/AgendaCenter/
+ ViewFile/Minutes/_12092026-3043\n\nFrom the town's posted records via Gran
+ ite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -14551,7 +14522,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:027bae31cac7ee007c15@granite-docket
-DTSTAMP:20261213T103434Z
+DTSTAMP:20270101T103023Z
 DTSTART;TZID=America/New_York:20261214T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Londonderry Select board / council
@@ -14565,8 +14536,11 @@ DESCRIPTION:Agenda: Town Council Agenda Dec 14\, 2026 Town Council & Budget
  rrynh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_12142026-1239\n\nNotice: V
  iew the Official Public Hearing Notice\nhttps://www.londonderrynh.gov/Docu
  mentCenter/View/3475/2026-12-14-Town-Council-Notice-of-First-Public-Hearin
- g---Proposed-FY-2028-Town-Budget-PDF\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ g---Proposed-FY-2028-Town-Budget-PDF\n\nMinutes: Town Council Minutes Dec 
+ 14\, 2026 Town Council & Budget Committee Meeting / Budget Workshop Materi
+ al\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_12142026-
+ 1365\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19428,6 +19402,117 @@ DESCRIPTION:Notice: https://lancasternh.org/wp-content/uploads/2026/10/Curb
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:59500c0f4ba94987b7a6@granite-docket
+DTSTAMP:20270101T103445Z
+DTSTART;TZID=America/New_York:20270101T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Claremont Conservation commission
+LOCATION:Claremont\, NH
+URL:https://coing-user-docs.s3.eu-central-1.amazonaws.com/user_documents/74
+ 5542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Content-Sha256=UNSIGNED-PA
+ YLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFIaDGV1LWNlbnRyYWwtMSJGMEQCIE8
+ XYWyEreCCQeQTD6Vk5xKCH1YmCuYkryEo8eYjFsLXAiBqd45fvuuGGQrxqvD2os6JdwVBdr%2F
+ 6cZnh9H%2FiRRGuHCrDBQgaEAMaDDM1NjQxOTIwNzg4NSIMcP0%2FfKOgY95bBkw1KqAFumYAk
+ igDmWhrbZ0LjqN%2FYLxVrGDZsZ9RKd%2BTSDY3eYWdFrwyJ4rAJRkzab23uVtdden1mgWkVT4
+ LLdoJG3Y%2Ftkp6ce%2BzOCKUrIamaPwt5H2cglqkEzk0T%2Bvz6oqJ2CYUD9wvuB9MjKFojaZ
+ 5RoIJ62QIKHGGr1kWAgB%2BoCminEw9XBMwbvC9KSRYnJ0oSS9Xb2qdlx9lruAz8kfsvhR%2Fv
+ f8b0ES3ZSjBLxsIYnWCllYj3bPykuOgm4x8kGIyCNmNKE0bXxL6qsbFA4UX7G3Vfan8IJ5dpTe
+ KIVTk31nnEs%2FrhIeYrV04IasNEhdE%2BWwVCd7wEWnoQV8sh50%2F4h6pFSvYGXmCV9W8xQK
+ 5NDsYumTA3LsiOgC1a0o%2FEIKLDJPzcHAHFFg%2B%2B0RRvY2vWuyBakOoxHk0%2BoQHpC8DN
+ hy0B8Ogk5b%2BRAC46MFZ3hMst2fN5VnARYZDG66lEKQZSQYSvdLyWQujDvWU68%2Fsl%2Bkl%
+ 2BoAD%2BvO%2B7j2n2WnrzHeFO8nypD8s64pR9GqTIp2vPcUKId9awbBqBZ2PnXAzwcJZ7q8x9
+ Dd5PFvouMhA0LAWW71BDewHUhCugEHO9w%2ByHTL8TzmU9RfdfC1rkFzfiZ%2FJcmfErlBfVsY
+ QgKfiHsZaRkVoF5hYwrEijUoFpQvIASPZnGj8XL38DAWTujdvGO56guJqr0ciPh3YVx7%2Fy2p
+ %2B4b4yrCdPcfAivEwvwQDdd09f1xsnIE%2FDaDEV9uR%2FOj9wHt479Boqj3Vmzxv0uBxKC2u
+ BsUepBA8zt%2BtrIo9r0Q3owL1ERxd1ib%2F7uk6IDiDBZ2occhHgL04mrONKQuLp458twLELq
+ 6d9N8WnyUwaS6abB2qdn2Vaq%2BRHFlv2upWmHXm5ph%2BjSn4ssKMPFSsfT5ZZMMfi3dkGOpE
+ BV3sqCofkwYZbiYn%2BGcZyTL%2FOwcfjj8ACA1yUvb%2BfjlZUf6P%2FWbqS68ssspxvP9V3J
+ h5CzCQCkbFlK7imv%2Fk1uBfBidpN1fviFa1iFlfORGQozLO%2Ff%2FkLGRn0pQm51MN5uXE8R
+ TsL%2Fd4NIOQhCDCSgj6xLH3K6Je9iGQ7MmABG9bz1DY8MVhrmIJcd%2B8YfDEejw%3D%3D&X-
+ Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAVF7B5QLG4G2CQHDT%2F202
+ 70101%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date=20270101T103433Z&X-Amz
+ -SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signature=baae74e223deb536d8
+ 9101522281592d6713677bf52f67cb0d67001c6636a29f
+DESCRIPTION:Agenda: Agenda\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/dec2032c166e9b9132b2db27b2f692a4.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFIaDGV
+ 1LWNlbnRyYWwtMSJGMEQCIE8XYWyEreCCQeQTD6Vk5xKCH1YmCuYkryEo8eYjFsLXAiBqd45fv
+ uuGGQrxqvD2os6JdwVBdr%2F6cZnh9H%2FiRRGuHCrDBQgaEAMaDDM1NjQxOTIwNzg4NSIMcP0
+ %2FfKOgY95bBkw1KqAFumYAkigDmWhrbZ0LjqN%2FYLxVrGDZsZ9RKd%2BTSDY3eYWdFrwyJ4r
+ AJRkzab23uVtdden1mgWkVT4LLdoJG3Y%2Ftkp6ce%2BzOCKUrIamaPwt5H2cglqkEzk0T%2Bv
+ z6oqJ2CYUD9wvuB9MjKFojaZ5RoIJ62QIKHGGr1kWAgB%2BoCminEw9XBMwbvC9KSRYnJ0oSS9
+ Xb2qdlx9lruAz8kfsvhR%2Fvf8b0ES3ZSjBLxsIYnWCllYj3bPykuOgm4x8kGIyCNmNKE0bXxL
+ 6qsbFA4UX7G3Vfan8IJ5dpTeKIVTk31nnEs%2FrhIeYrV04IasNEhdE%2BWwVCd7wEWnoQV8sh
+ 50%2F4h6pFSvYGXmCV9W8xQK5NDsYumTA3LsiOgC1a0o%2FEIKLDJPzcHAHFFg%2B%2B0RRvY2
+ vWuyBakOoxHk0%2BoQHpC8DNhy0B8Ogk5b%2BRAC46MFZ3hMst2fN5VnARYZDG66lEKQZSQYSv
+ dLyWQujDvWU68%2Fsl%2Bkl%2BoAD%2BvO%2B7j2n2WnrzHeFO8nypD8s64pR9GqTIp2vPcUKI
+ d9awbBqBZ2PnXAzwcJZ7q8x9Dd5PFvouMhA0LAWW71BDewHUhCugEHO9w%2ByHTL8TzmU9Rfdf
+ C1rkFzfiZ%2FJcmfErlBfVsYQgKfiHsZaRkVoF5hYwrEijUoFpQvIASPZnGj8XL38DAWTujdvG
+ O56guJqr0ciPh3YVx7%2Fy2p%2B4b4yrCdPcfAivEwvwQDdd09f1xsnIE%2FDaDEV9uR%2FOj9
+ wHt479Boqj3Vmzxv0uBxKC2uBsUepBA8zt%2BtrIo9r0Q3owL1ERxd1ib%2F7uk6IDiDBZ2occ
+ hHgL04mrONKQuLp458twLELq6d9N8WnyUwaS6abB2qdn2Vaq%2BRHFlv2upWmHXm5ph%2BjSn4
+ ssKMPFSsfT5ZZMMfi3dkGOpEBV3sqCofkwYZbiYn%2BGcZyTL%2FOwcfjj8ACA1yUvb%2BfjlZ
+ Uf6P%2FWbqS68ssspxvP9V3Jh5CzCQCkbFlK7imv%2Fk1uBfBidpN1fviFa1iFlfORGQozLO%2
+ Ff%2FkLGRn0pQm51MN5uXE8RTsL%2Fd4NIOQhCDCSgj6xLH3K6Je9iGQ7MmABG9bz1DY8MVhrm
+ IJcd%2B8YfDEejw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AS
+ IAVF7B5QLG4G2CQHDT%2F20270101%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Dat
+ e=20270101T103433Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Sign
+ ature=baae74e223deb536d89101522281592d6713677bf52f67cb0d67001c6636a29f\n\n
+ Notice: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1.amazona
+ ws.com/user_documents/745542/7c2a98f4fe7c33d74b11aafe83950a25.pdf?X-Amz-Co
+ ntent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFIaDGV
+ 1LWNlbnRyYWwtMSJGMEQCIE8XYWyEreCCQeQTD6Vk5xKCH1YmCuYkryEo8eYjFsLXAiBqd45fv
+ uuGGQrxqvD2os6JdwVBdr%2F6cZnh9H%2FiRRGuHCrDBQgaEAMaDDM1NjQxOTIwNzg4NSIMcP0
+ %2FfKOgY95bBkw1KqAFumYAkigDmWhrbZ0LjqN%2FYLxVrGDZsZ9RKd%2BTSDY3eYWdFrwyJ4r
+ AJRkzab23uVtdden1mgWkVT4LLdoJG3Y%2Ftkp6ce%2BzOCKUrIamaPwt5H2cglqkEzk0T%2Bv
+ z6oqJ2CYUD9wvuB9MjKFojaZ5RoIJ62QIKHGGr1kWAgB%2BoCminEw9XBMwbvC9KSRYnJ0oSS9
+ Xb2qdlx9lruAz8kfsvhR%2Fvf8b0ES3ZSjBLxsIYnWCllYj3bPykuOgm4x8kGIyCNmNKE0bXxL
+ 6qsbFA4UX7G3Vfan8IJ5dpTeKIVTk31nnEs%2FrhIeYrV04IasNEhdE%2BWwVCd7wEWnoQV8sh
+ 50%2F4h6pFSvYGXmCV9W8xQK5NDsYumTA3LsiOgC1a0o%2FEIKLDJPzcHAHFFg%2B%2B0RRvY2
+ vWuyBakOoxHk0%2BoQHpC8DNhy0B8Ogk5b%2BRAC46MFZ3hMst2fN5VnARYZDG66lEKQZSQYSv
+ dLyWQujDvWU68%2Fsl%2Bkl%2BoAD%2BvO%2B7j2n2WnrzHeFO8nypD8s64pR9GqTIp2vPcUKI
+ d9awbBqBZ2PnXAzwcJZ7q8x9Dd5PFvouMhA0LAWW71BDewHUhCugEHO9w%2ByHTL8TzmU9Rfdf
+ C1rkFzfiZ%2FJcmfErlBfVsYQgKfiHsZaRkVoF5hYwrEijUoFpQvIASPZnGj8XL38DAWTujdvG
+ O56guJqr0ciPh3YVx7%2Fy2p%2B4b4yrCdPcfAivEwvwQDdd09f1xsnIE%2FDaDEV9uR%2FOj9
+ wHt479Boqj3Vmzxv0uBxKC2uBsUepBA8zt%2BtrIo9r0Q3owL1ERxd1ib%2F7uk6IDiDBZ2occ
+ hHgL04mrONKQuLp458twLELq6d9N8WnyUwaS6abB2qdn2Vaq%2BRHFlv2upWmHXm5ph%2BjSn4
+ ssKMPFSsfT5ZZMMfi3dkGOpEBV3sqCofkwYZbiYn%2BGcZyTL%2FOwcfjj8ACA1yUvb%2BfjlZ
+ Uf6P%2FWbqS68ssspxvP9V3Jh5CzCQCkbFlK7imv%2Fk1uBfBidpN1fviFa1iFlfORGQozLO%2
+ Ff%2FkLGRn0pQm51MN5uXE8RTsL%2Fd4NIOQhCDCSgj6xLH3K6Je9iGQ7MmABG9bz1DY8MVhrm
+ IJcd%2B8YfDEejw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AS
+ IAVF7B5QLG4G2CQHDT%2F20270101%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Dat
+ e=20270101T103433Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Sign
+ ature=68f982705c0a253145d86cc01c72abb0e953140fee4a9daf94aef297a11413e6\n\n
+ Other: Meeting Documents\nhttps://coing-user-docs.s3.eu-central-1.amazonaw
+ s.com/user_documents/745542/b184af71a3b7fb3dc36464f9cc6cd120.pdf?X-Amz-Con
+ tent-Sha256=UNSIGNED-PAYLOAD&X-Amz-Security-Token=IQoJb3JpZ2luX2VjEFIaDGV1
+ LWNlbnRyYWwtMSJGMEQCIE8XYWyEreCCQeQTD6Vk5xKCH1YmCuYkryEo8eYjFsLXAiBqd45fvu
+ uGGQrxqvD2os6JdwVBdr%2F6cZnh9H%2FiRRGuHCrDBQgaEAMaDDM1NjQxOTIwNzg4NSIMcP0%
+ 2FfKOgY95bBkw1KqAFumYAkigDmWhrbZ0LjqN%2FYLxVrGDZsZ9RKd%2BTSDY3eYWdFrwyJ4rA
+ JRkzab23uVtdden1mgWkVT4LLdoJG3Y%2Ftkp6ce%2BzOCKUrIamaPwt5H2cglqkEzk0T%2Bvz
+ 6oqJ2CYUD9wvuB9MjKFojaZ5RoIJ62QIKHGGr1kWAgB%2BoCminEw9XBMwbvC9KSRYnJ0oSS9X
+ b2qdlx9lruAz8kfsvhR%2Fvf8b0ES3ZSjBLxsIYnWCllYj3bPykuOgm4x8kGIyCNmNKE0bXxL6
+ qsbFA4UX7G3Vfan8IJ5dpTeKIVTk31nnEs%2FrhIeYrV04IasNEhdE%2BWwVCd7wEWnoQV8sh5
+ 0%2F4h6pFSvYGXmCV9W8xQK5NDsYumTA3LsiOgC1a0o%2FEIKLDJPzcHAHFFg%2B%2B0RRvY2v
+ WuyBakOoxHk0%2BoQHpC8DNhy0B8Ogk5b%2BRAC46MFZ3hMst2fN5VnARYZDG66lEKQZSQYSvd
+ LyWQujDvWU68%2Fsl%2Bkl%2BoAD%2BvO%2B7j2n2WnrzHeFO8nypD8s64pR9GqTIp2vPcUKId
+ 9awbBqBZ2PnXAzwcJZ7q8x9Dd5PFvouMhA0LAWW71BDewHUhCugEHO9w%2ByHTL8TzmU9RfdfC
+ 1rkFzfiZ%2FJcmfErlBfVsYQgKfiHsZaRkVoF5hYwrEijUoFpQvIASPZnGj8XL38DAWTujdvGO
+ 56guJqr0ciPh3YVx7%2Fy2p%2B4b4yrCdPcfAivEwvwQDdd09f1xsnIE%2FDaDEV9uR%2FOj9w
+ Ht479Boqj3Vmzxv0uBxKC2uBsUepBA8zt%2BtrIo9r0Q3owL1ERxd1ib%2F7uk6IDiDBZ2occh
+ HgL04mrONKQuLp458twLELq6d9N8WnyUwaS6abB2qdn2Vaq%2BRHFlv2upWmHXm5ph%2BjSn4s
+ sKMPFSsfT5ZZMMfi3dkGOpEBV3sqCofkwYZbiYn%2BGcZyTL%2FOwcfjj8ACA1yUvb%2BfjlZU
+ f6P%2FWbqS68ssspxvP9V3Jh5CzCQCkbFlK7imv%2Fk1uBfBidpN1fviFa1iFlfORGQozLO%2F
+ f%2FkLGRn0pQm51MN5uXE8RTsL%2Fd4NIOQhCDCSgj6xLH3K6Je9iGQ7MmABG9bz1DY8MVhrmI
+ Jcd%2B8YfDEejw%3D%3D&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASI
+ AVF7B5QLG4G2CQHDT%2F20270101%2Feu-central-1%2Fs3%2Faws4_request&X-Amz-Date
+ =20270101T103433Z&X-Amz-SignedHeaders=host&X-Amz-Expires=10800&X-Amz-Signa
+ ture=30c22e9619355cba773415da852b74d18abdb04815807899b22fc409b45dcff9\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:a97067036fefd4c6a345@granite-docket
 DTSTAMP:20261103T122653Z
 DTSTART;VALUE=DATE:20270101
@@ -19478,16 +19563,31 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:16e6886603e3af767643@granite-docket
-DTSTAMP:20261218T103102Z
+DTSTAMP:20270101T103026Z
 DTSTART;TZID=America/New_York:20270104T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Farmington Select board / council
 LOCATION:Farmington\, NH
 URL:https://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_01042027-301
 DESCRIPTION:Agenda: Board of Selectmen Public Hearing Agenda (PDF)\nhttps:/
- /www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_01042027-301\n\nFrom t
- he town's posted records via Granite Docket. Check the town's site for cha
- nges.
+ /www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_01042027-301\n\nAgenda
+ : Board of Selectmen Agenda Jan 4\, 2027 Board of Selectmen Meeting Agenda
+  (PDF)\nhttps://www.farmington.nh.us/AgendaCenter/ViewFile/Agenda/_0104202
+ 7-309\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:17548ef4aa88e4ff0b39@granite-docket
+DTSTAMP:20270101T115635Z
+DTSTART;TZID=America/New_York:20270104T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Kensington Select board / council
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01042027-354
+DESCRIPTION:Agenda: BOARD OF SELECTMEN MEETING\nhttps://kensingtonnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_01042027-354\n\nFrom the town's posted records
+  via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19503,6 +19603,19 @@ DESCRIPTION:Notice: pdf version\nhttps://www.claremontnh.com/corecode/uploa
  ds/pressroom/uploaded_pdfs/corecode/Public Notice - Joy Site Cleanup_924.p
  df\n\nFrom the town's posted records via Granite Docket. Check the town's 
  site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:2744e02b4b777aa0c8ca@granite-docket
+DTSTAMP:20270101T104126Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hampstead Planning board
+LOCATION:Hampstead\, NH
+URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_01042027-556
+DESCRIPTION:Agenda: 01/04/2027 Planning Board Agenda (PDF)\nhttps://www.ham
+ psteadnh.us/AgendaCenter/ViewFile/Agenda/_01042027-556\n\nFrom the town's 
+ posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19535,6 +19648,22 @@ DESCRIPTION:Agenda: Town of Newport Public Hearing Ambulance Rates: 01/04/2
  027\nhttps://newportnh.gov/AgendaCenter/ViewFile/Agenda/_01042027-279\n\nF
  rom the town's posted records via Granite Docket. Check the town's site fo
  r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:45d73b989cba3b17ae1d@granite-docket
+DTSTAMP:20270101T103036Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Select board / council
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2027/City%20Council/City%20Counc
+ il%20Regular%20Meeting%20-%20January%204%2C%202027%20-%20Agenda%20Packet.p
+ df
+DESCRIPTION:Agenda: Agenda and Packet\nhttps://files.portsmouthnh.gov/agend
+ as/2027/City%20Council/City%20Council%20Regular%20Meeting%20-%20January%20
+ 4%2C%202027%20-%20Agenda%20Packet.pdf\n\nFrom the town's posted records vi
+ a Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19613,18 +19742,19 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:8474df62e0f67657be81@granite-docket
-DTSTAMP:20261210T113429Z
-DTSTART;VALUE=DATE:20270104
-DTEND;VALUE=DATE:20270105
-TRANSP:TRANSPARENT
+DTSTAMP:20270101T103048Z
+DTSTART;TZID=America/New_York:20270104T170000
+DURATION:PT2H
 SUMMARY:Public hearing: Canterbury Select board / council
 LOCATION:Canterbury\, NH
-URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2027-Meeting-Sc
- hedules.pdf
-DESCRIPTION:Other: Click here for the 2027 Meeting Schedule.\nhttps://www.c
- anterburynh.gov/wp-content/uploads/2026/12/2027-Meeting-Schedules.pdf\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
+URL:https://www.canterburynh.gov/wp-content/uploads/2026/12/2027-01-04-Boar
+ d-of-Selectmen-Agenda.pdf
+DESCRIPTION:Agenda: 2027-01-04-Board-of-Selectmen-Agenda.pdf\nhttps://www.c
+ anterburynh.gov/wp-content/uploads/2026/12/2027-01-04-Board-of-Selectmen-A
+ genda.pdf\n\nOther: Click here for the 2027 Meeting Schedule.\nhttps://www
+ .canterburynh.gov/wp-content/uploads/2026/12/2027-Meeting-Schedules.pdf\n\
+ nFrom the town's posted records via Granite Docket. Check the town's site 
+ for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19676,15 +19806,34 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:efbc10ff4eca6bfcdd14@granite-docket
-DTSTAMP:20261224T103114Z
+DTSTAMP:20270101T104003Z
 DTSTART;TZID=America/New_York:20270104T183000
 DURATION:PT2H
 SUMMARY:Public hearing: Bedford Planning board
 LOCATION:Bedford\, NH
 URL:https://bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_01042027-3050
 DESCRIPTION:Agenda: January 4\, 2027 Planning Board Agenda\nhttps://bedford
- nh.gov/AgendaCenter/ViewFile/Agenda/_01042027-3050\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
+ nh.gov/AgendaCenter/ViewFile/Agenda/_01042027-3050\n\nAgenda: January 4\, 
+ 2027 Planning Board Agenda\nhttps://bedfordnh.gov/AgendaCenter/ViewFile/Ar
+ chivedAgenda/_01042027-3269\n\nFrom the town's posted records via Granite 
+ Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f2886eb81d673ca01288@granite-docket
+DTSTAMP:20270101T103243Z
+DTSTART;TZID=America/New_York:20270104T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Londonderry Select board / council
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_01042027-13
+ 68
+DESCRIPTION:Agenda: Town Council Agenda Jan 4\, 2027 Town Council Meeting a
+ nd Budget Workshop Materials\nhttps://www.londonderrynh.gov/AgendaCenter/V
+ iewFile/Agenda/_01042027-1368\n\nAgenda: Packet\nhttps://www.londonderrynh
+ .gov/AgendaCenter/ViewFile/Agenda/_01042027-1368?packet=true\n\nFrom the t
+ own's posted records via Granite Docket. Check the town's site for changes
+ .
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19744,6 +19893,19 @@ DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.merr
  ning Board Meeting Schedule/Deadlines\nhttps://www.merrimacknh.gov/914/202
  7-Planning-Board-Meeting-ScheduleDead\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:1eea1188570f8a15c51c@granite-docket
+DTSTAMP:20270101T115705Z
+DTSTART;TZID=America/New_York:20270105T193000
+DURATION:PT2H
+SUMMARY:Public hearing: Kensington Zoning / ZBA
+LOCATION:Kensington\, NH
+URL:https://kensingtonnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-351
+DESCRIPTION:Agenda: ZBA Mtg - Application Review\nhttps://kensingtonnh.gov/
+ AgendaCenter/ViewFile/Agenda/_01052027-351\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19868,15 +20030,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:a9ae1ee574065383bced@granite-docket
-DTSTAMP:20261223T103044Z
+DTSTAMP:20270101T103053Z
 DTSTART;TZID=America/New_York:20270105T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Litchfield Planning board
 LOCATION:Litchfield\, NH
 URL:https://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-998
 DESCRIPTION:Agenda: Planning Board Meeting\nhttps://litchfieldnh.gov/Agenda
- Center/ViewFile/Agenda/_01052027-998\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
+ Center/ViewFile/Agenda/_01052027-998\n\nAgenda: Planning Board Meeting\nht
+ tps://litchfieldnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-1001\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -19892,6 +20056,19 @@ DESCRIPTION:Agenda: Zoning Board of Adjustment Public Hearing\nhttps://www.
  townofdanville.org/AgendaCenter/ViewFile/Agenda/_01052027-218\n\nFrom the 
  town's posted records via Granite Docket. Check the town's site for change
  s.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:b651e47e620a98a0d34f@granite-docket
+DTSTAMP:20270101T110625Z
+DTSTART;TZID=America/New_York:20270105T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Derry Select board / council
+LOCATION:Derry\, NH
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01052027-409
+DESCRIPTION:Agenda: Town Council Meeting Agenda & Packet\nhttps://www.derry
+ nh.gov/AgendaCenter/ViewFile/Agenda/_01052027-409\n\nFrom the town's poste
+ d records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -20065,6 +20242,20 @@ DESCRIPTION:Notice: Board of Fire Commission Notice 2027-01-06 BoFC 0106202
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:58bea7523f31c867b311@granite-docket
+DTSTAMP:20270101T110840Z
+DTSTART;TZID=America/New_York:20270106T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Windham Planning board
+LOCATION:Windham\, NH
+URL:https://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-3103
+DESCRIPTION:Agenda: Planning Board Agenda Jan 6\, 2027 Planning Board Meeti
+ ng\nhttps://www.windhamnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-3103\
+ n\nFrom the town's posted records via Granite Docket. Check the town's sit
+ e for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:86836b151af6e234c5dc@granite-docket
 DTSTAMP:20261219T103125Z
 DTSTART;TZID=America/New_York:20270106T190000
@@ -20094,15 +20285,46 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:89a7675261249dc2824d@granite-docket
-DTSTAMP:20261223T114702Z
+DTSTAMP:20270101T110615Z
 DTSTART;TZID=America/New_York:20270106T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Derry Planning board
 LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/DocumentCenter/View/7439/January-6-2027
-DESCRIPTION:Notice: January 6\, 2027\nhttps://www.derrynh.gov/DocumentCente
- r/View/7439/January-6-2027\n\nFrom the town's posted records via Granite D
- ocket. Check the town's site for changes.
+URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_01062027-408
+DESCRIPTION:Agenda: Planning Board Regular Meeting Agenda\nhttps://www.derr
+ ynh.gov/AgendaCenter/ViewFile/Agenda/_01062027-408\n\nNotice: January 6\, 
+ 2027\nhttps://www.derrynh.gov/DocumentCenter/View/7439/January-6-2027\n\nF
+ rom the town's posted records via Granite Docket. Check the town's site fo
+ r changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:9b6e9221b9d7395cc96a@granite-docket
+DTSTAMP:20270101T103234Z
+DTSTART;TZID=America/New_York:20270106T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Portsmouth Historic district
+LOCATION:Portsmouth\, NH
+URL:https://files.portsmouthnh.gov/agendas/2027/Historic+District+Commissio
+ n/January+06%2C+2027/01-06-27_HDC_ln.pdf
+DESCRIPTION:Agenda: Legal Notice\nhttps://files.portsmouthnh.gov/agendas/20
+ 27/Historic+District+Commission/January+06%2C+2027/01-06-27_HDC_ln.pdf\n\n
+ Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2027/Historic+Distr
+ ict+Commission/January+06%2C+2027/01-06-27_HDC_ag.pdf\n\nAgenda: Meeting P
+ acket\nhttps://files.portsmouthnh.gov/agendas/2027/Historic+District+Commi
+ ssion/January+06%2C+2027/Packet_HDC_010627.pdf\n\nAgenda: Agenda- Revised\
+ nhttps://files.portsmouthnh.gov/agendas/2027/Historic+District+Commission/
+ January+06%2C+2027/01-06-27_HDC_ag_REV.pdf\n\nAgenda: Staff Report\nhttps:
+ //files.portsmouthnh.gov/agendas/2027/Historic+District+Commission/January
+ +06%2C+2027/StaffReport_HDC_010627.pdf\n\nAgenda: 117 Bow Street\, Unit #2
+ 03- Public Hearing\nhttps://files.portsmouthnh.gov/agendas/2027/Historic+D
+ istrict+Commission/January+06%2C+2027/BowSt_117_HDC_PH_010627.pdf\n\nAgend
+ a: 163 Deer Street- Work Session\nhttps://files.portsmouthnh.gov/agendas/2
+ 027/Historic+District+Commission/January+06%2C+2027/DeerSt_163_HDC_WS_0106
+ 27.pdf\n\nAgenda: 152 Court Street- Public Hearing\nhttps://files.portsmou
+ thnh.gov/agendas/2027/Historic+District+Commission/January+06%2C+2027/Cour
+ tSt_152_HDC_PH_010627.pdf\n\nFrom the town's posted records via Granite Do
+ cket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -20138,7 +20360,7 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:be5a05d39f697dcb5cc4@granite-docket
-DTSTAMP:20261225T110114Z
+DTSTAMP:20270101T103352Z
 DTSTART;TZID=America/New_York:20270106T190000
 DURATION:PT2H
 SUMMARY:Public hearing: Stratham Zoning / ZBA
@@ -20161,8 +20383,12 @@ DESCRIPTION:Agenda: 2027 Proposed Zoning Amendments REV · The purpose of t
  Proposed Zoning Amendments REV · The purpose of the hearings is to review
   and solicit public co\nhttps://www.strathamnh.gov/Documents/Boards and Co
  mmittees/Planning Board/Public Hearing Notices/2027.01.06 Zoning Amendment
- s Lot of Record_DRAFT.pdf?t=202612230846400\n\nFrom the town's posted reco
- rds via Granite Docket. Check the town's site for changes.
+ s Lot of Record_DRAFT.pdf?t=202612230846400\n\nNotice: Zoning Amendment Sh
+ oreland Protection District · Amend Section XII\, Shoreland Protection Di
+ strict\, s\nhttps://www.strathamnh.gov/Documents/Boards and Committees/Pla
+ nning Board/Public Hearing Notices/2027.01.06 Shoreland CUP Proposed Zonin
+ g Amendment.pdf?t=202612311240000\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -20246,16 +20472,17 @@ CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:59080c7189a43228a1c8@granite-docket
-DTSTAMP:20261223T105624Z
+DTSTAMP:20270101T111629Z
 DTSTART;TZID=America/New_York:20270107T180000
 DURATION:PT2H
 SUMMARY:Public hearing: Greenland Planning board
 LOCATION:Greenland\, NH
-URL:https://www.greenland.nh.gov/DocumentCenter/View/2880/010727-PB
-DESCRIPTION:Notice: Planning Board Public Hearing - Thursday 01.07.2027\nht
- tps://www.greenland.nh.gov/DocumentCenter/View/2880/010727-PB\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
+URL:https://greenland.nh.gov/AgendaCenter/ViewFile/Agenda/_01072027-156
+DESCRIPTION:Agenda: Planning Board\nhttps://greenland.nh.gov/AgendaCenter/V
+ iewFile/Agenda/_01072027-156\n\nNotice: Planning Board Public Hearing - Th
+ ursday 01.07.2027\nhttps://www.greenland.nh.gov/DocumentCenter/View/2880/0
+ 10727-PB\n\nFrom the town's posted records via Granite Docket. Check the t
+ own's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
@@ -20701,6 +20928,20 @@ DESCRIPTION:Notice: ALEXANDRIA TODAY JANUARY 2027\nhttp://alexandrianh.com/
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:4fd65f206a0c6437a592@granite-docket
+DTSTAMP:20270101T103157Z
+DTSTART;TZID=America/New_York:20270112T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Durham Zoning / ZBA
+LOCATION:Durham\, NH
+URL:https://www.durhamnh.gov/AgendaCenter/ViewFile/Agenda/_01122027-461
+DESCRIPTION:Agenda: PDF\nhttps://www.durhamnh.gov/AgendaCenter/ViewFile/Age
+ nda/_01122027-461\n\nAgenda: Packet\nhttps://www.durhamnh.gov/AgendaCenter
+ /ViewFile/Agenda/_01122027-461?packet=true\n\nFrom the town's posted recor
+ ds via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:8140586f3f378c00e7bf@granite-docket
 DTSTAMP:20261210T103149Z
 DTSTART;TZID=America/New_York:20270112T170000
@@ -20847,6 +21088,21 @@ DESCRIPTION:Warrant: here · Article 5\, Section 5.6.C of the Charter requi
  mentCenter/View/7613/Submitttal-Guidelines-for-Citizen-Petition-Warrant-Ar
  ticles---2027-revised\n\nFrom the town's posted records via Granite Docket
  . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:ae7090b5accda80eee47@granite-docket
+DTSTAMP:20270101T110826Z
+DTSTART;TZID=America/New_York:20270113T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Gilmanton Budget / CIP
+LOCATION:Gilmanton\, NH
+URL:https://www.gilmantonnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_01132
+ 027-461
+DESCRIPTION:Agenda: Budget Committee Meeting Agenda - Public Hearing - Oper
+ ating Budget Town & School\nhttps://www.gilmantonnh.gov/AgendaCenter/ViewF
+ ile/ArchivedAgenda/_01132027-461\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

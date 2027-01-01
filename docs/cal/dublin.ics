@@ -337,7 +337,7 @@ DESCRIPTION:Agenda: Select Board Agenda Dec 14\, 2026 Select Board Agenda\n
 END:VEVENT
 BEGIN:VEVENT
 UID:c939a09f6354562adca0@granite-docket
-DTSTAMP:20261215T104107Z
+DTSTAMP:20270101T110807Z
 DTSTART;TZID=America/New_York:20261215T183000
 DURATION:PT2H
 SUMMARY:Dublin Budget / CIP
@@ -345,8 +345,10 @@ LOCATION:Dublin\, NH
 URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_12152026-276
 DESCRIPTION:Agenda: Budget Committee Agenda Dec 15\, 2026 Budget Committee 
  Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_1215202
- 6-276\n\nFrom the town's posted records via Granite Docket. Check the town
- 's site for changes.
+ 6-276\n\nMinutes: Budget Committee Minutes Dec 15\, 2026 Budget Committee 
+ Agenda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Minutes/_121520
+ 26-276\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:ee7a7dd03a82cee899b5@granite-docket
@@ -446,5 +448,18 @@ URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_01042027-284
 DESCRIPTION:Agenda: Select Board Agenda\nhttps://www.townofdublin.org/Agend
  aCenter/ViewFile/Agenda/_01042027-284\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:02fafa96ec2adf2fdbe7@granite-docket
+DTSTAMP:20270101T110817Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Dublin Budget / CIP
+LOCATION:Dublin\, NH
+URL:https://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_01052027-285
+DESCRIPTION:Agenda: Budget Committee Agenda Jan 5\, 2027 Budget Committee A
+ genda\nhttps://www.townofdublin.org/AgendaCenter/ViewFile/Agenda/_01052027
+ -285\n\nFrom the town's posted records via Granite Docket. Check the town'
+ s site for changes.
 END:VEVENT
 END:VCALENDAR

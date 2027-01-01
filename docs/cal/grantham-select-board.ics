@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3aa28af312bfc48981bf@granite-docket
-DTSTAMP:20261123T100052Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-TRANSP:TRANSPARENT
-SUMMARY:Grantham Select board / council
-LOCATION:Grantham\, NH
-URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
- F96E35%7D/uploads/TOG-Report-2026.11.18-FY.27-October.pdf
-DESCRIPTION:Minutes: 2026-11-01 TOG-Monthly-Report\nhttps://granthamnh.gov/
- vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/uploads/TOG-Repo
- rt-2026.11.18-FY.27-October.pdf\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:d7b656c164c1407504ba@granite-docket
 DTSTAMP:20261109T095729Z
 DTSTART;TZID=America/New_York:20261109T170000

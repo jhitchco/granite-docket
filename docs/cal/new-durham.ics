@@ -27,47 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:142b77b8b53b9efca07b@granite-docket
-DTSTAMP:20261103T112642Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:New Durham Agenda PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/733/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/733/PDF/get_agenda_document_link\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8cec5633ee4893af7439@granite-docket
-DTSTAMP:20261103T112740Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:New Durham Budget / CIP
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/734/PDF/get_agenda_docume
- nt_link
-DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/734/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
- ud.io/go/new-durham-nh/agendas/734/pdf_packet/get_agenda_document_link\n\n
- From the town's posted records via Granite Docket. Check the town's site f
- or changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8edc8e6c67efa1f7f324@granite-docket
-DTSTAMP:20261103T112740Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:New Durham Packet PDF
-LOCATION:New Durham\, NH
-URL:https://towncloud.io/go/new-durham-nh/agendas/733/pdf_packet/get_agenda
- _document_link
-DESCRIPTION:Agenda: Packet PDF\nhttps://towncloud.io/go/new-durham-nh/agend
- as/733/pdf_packet/get_agenda_document_link\n\nFrom the town's posted recor
- ds via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:394a2debd4975f526e74@granite-docket
 DTSTAMP:20261109T101033Z
 DTSTART;TZID=America/New_York:20261103T170000
@@ -690,6 +649,21 @@ DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
  or changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:e2d4c3ad55265f85a244@granite-docket
+DTSTAMP:20270102T115512Z
+DTSTART;TZID=America/New_York:20261228T160000
+DURATION:PT2H
+SUMMARY:New Durham Budget / CIP
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/870/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/870/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/870/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:96b326aa40f1d693f526@granite-docket
 DTSTAMP:20261226T115211Z
 DTSTART;TZID=America/New_York:20261229T190000
@@ -702,6 +676,21 @@ DESCRIPTION:Agenda: 'CC' Agenda Show Home Agenda Read the full agenda Agend
  a PDF Packet Town of New Durham\, NH CONSERVAT\nhttps://towncloud.io/go/ne
  w-durham-nh/agendas/836/PDF/get_agenda_document_link\n\nFrom the town's po
  sted records via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:e654a25fa8ae058ad56f@granite-docket
+DTSTAMP:20270102T115512Z
+DTSTART;TZID=America/New_York:20261230T170000
+DURATION:PT2H
+SUMMARY:New Durham Select board / council
+LOCATION:New Durham\, NH
+URL:https://towncloud.io/go/new-durham-nh/agendas/872/PDF/get_agenda_docume
+ nt_link
+DESCRIPTION:Agenda: Agenda PDF\nhttps://towncloud.io/go/new-durham-nh/agend
+ as/872/PDF/get_agenda_document_link\n\nAgenda: Packet PDF\nhttps://townclo
+ ud.io/go/new-durham-nh/agendas/872/pdf_packet/get_agenda_document_link\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:d87527afefb33637849b@granite-docket

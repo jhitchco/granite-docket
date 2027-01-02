@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0c33a44da3693501b015@granite-docket
-DTSTAMP:20261228T082231Z
-DTSTART;TZID=America/New_York:20261102T173000
-DURATION:PT2H
-SUMMARY:Loudon Select board / council
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11022026-236
-DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 2\, 2026 Board of Selectm
- en Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFile/Agenda
- /_11022026-236\n\nMinutes: Board of Selectmen Minutes Nov 2\, 2026 Board o
- f Selectmen Business Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
- le/Minutes/_11022026-236\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:50e7f14a97eb83d3414f@granite-docket
-DTSTAMP:20261130T024322Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Loudon Conservation commission
-LOCATION:Loudon\, NH
-URL:https://www.loudonnh.org/AgendaCenter/ViewFile/Agenda/_11022026-228
-DESCRIPTION:Agenda: Conservation Commission Agenda Nov 2\, 2026 Conservatio
- n Commission Regular Meeting\nhttps://www.loudonnh.org/AgendaCenter/ViewFi
- le/Agenda/_11022026-228\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b46fce6d2995031ec015@granite-docket
 DTSTAMP:20261103T125722Z
 DTSTART;TZID=America/New_York:20261104T174500

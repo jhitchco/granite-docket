@@ -26,24 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3a8098e7e2d99913197c@granite-docket
-DTSTAMP:20261207T100154Z
-DTSTART;TZID=America/New_York:20261102T170000
-DURATION:PT2H
-SUMMARY:Public hearing: Moultonborough Select board / council
-LOCATION:Moultonborough\, NH
-URL:https://moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-110
- 4
-DESCRIPTION:Agenda: Public Hearing Notice: CIPC 11.02.26\nhttps://moultonbo
- roughnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1104\n\nAgenda: Conserv
- ation Commission Agenda 11.02.26 (PDF)\nhttps://www.moultonboroughnh.gov/A
- gendaCenter/ViewFile/Agenda/_11022026-1118\n\nMinutes: Nov 2\, 2026 Conser
- vation Commission Agenda 11.02.26 (PDF)\nhttps://www.moultonboroughnh.gov/
- AgendaCenter/ViewFile/Minutes/_11022026-1118\n\nFrom the town's posted rec
- ords via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:b524b814ee75a991e822@granite-docket
 DTSTAMP:20261207T102004Z
 DTSTART;TZID=America/New_York:20261105T180000
@@ -224,5 +206,19 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Packet 12.15.26\nhttps://moul
  rd of Selectmen Agenda Packet 12.15.26\nhttps://moultonboroughnh.gov/Agend
  aCenter/ViewFile/Minutes/_12152026-1144\n\nFrom the town's posted records 
  via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:7c7af5fbad6438f98a6b@granite-docket
+DTSTAMP:20270102T115652Z
+DTSTART;TZID=America/New_York:20270105T170000
+DURATION:PT2H
+SUMMARY:Moultonborough Select board / council
+LOCATION:Moultonborough\, NH
+URL:https://www.moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_01052027
+ -1148
+DESCRIPTION:Agenda: Board of Selectmen Agenda Packet 01.05.27\nhttps://www.
+ moultonboroughnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-1148\n\nFrom t
+ he town's posted records via Granite Docket. Check the town's site for cha
+ nges.
 END:VEVENT
 END:VCALENDAR

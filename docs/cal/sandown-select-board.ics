@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ec5aabb70bcfc5a968fd@granite-docket
-DTSTAMP:20261116T084108Z
-DTSTART;TZID=America/New_York:20261102T183000
-DURATION:PT2H
-SUMMARY:Sandown Select board / council
-LOCATION:Sandown\, NH
-URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_11022026-320
-DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 2\, 2026 Board of Selectm
- en Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_11
- 022026-320\n\nMinutes: Board of Selectmen Minutes Nov 2\, 2026 Board of Se
- lectmen Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Minut
- es/_11022026-320\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e18bb051e93c5b4e983b@granite-docket
 DTSTAMP:20261130T024242Z
 DTSTART;TZID=America/New_York:20261116T183000
@@ -110,6 +95,19 @@ URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12282026-341
 DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 28\, 2026 Board of Select
  men Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1
  2282026-341\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c2086faeb41f73545f64@granite-docket
+DTSTAMP:20270102T115654Z
+DTSTART;TZID=America/New_York:20261229T183000
+DURATION:PT2H
+SUMMARY:Sandown Select board / council
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12292026-342
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 29\, 2026 Board of Select
+ men Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1
+ 2292026-342\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
 END:VEVENT
 END:VCALENDAR

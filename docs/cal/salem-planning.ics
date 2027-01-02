@@ -204,6 +204,19 @@ DESCRIPTION:Agenda: PDF\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_
  ranite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:3fdebb48c34aa6856e85@granite-docket
+DTSTAMP:20270102T115829Z
+DTSTART;TZID=America/New_York:20270105T190000
+DURATION:PT2H
+SUMMARY:Salem Planning board
+LOCATION:Salem\, NH
+URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-1861?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/A
+ genda/_01052027-1861?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:6cf94ff46d98bd09b691@granite-docket
 DTSTAMP:20261228T084657Z
 DTSTART;VALUE=DATE:20270112

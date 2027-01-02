@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ba97ed8f6c3ca56f694b@granite-docket
-DTSTAMP:20261103T125744Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Peterborough Zoning / ZBA
-LOCATION:Peterborough\, NH
-URL:https://www.peterboroughnh.gov/ZBA Packet - 11.2.26 - Redacted.pdf?t=20
- 2610271238200
-DESCRIPTION:Agenda: 11/02/26 Meeting Packet Packet\nhttps://www.peterboroug
- hnh.gov/ZBA Packet - 11.2.26 - Redacted.pdf?t=202610271238200\n\nFrom the 
- town's posted records via Granite Docket. Check the town's site for change
- s.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:3a08ba0797887b3dbfd2@granite-docket
 DTSTAMP:20261203T104118Z
 DTSTART;TZID=America/New_York:20261207T180000

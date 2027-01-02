@@ -27,37 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:80a251842fd7498997a2@granite-docket
-DTSTAMP:20261109T073714Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Hampton Planning board
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/DocumentCenter/View/13370/5-Great-Boars-Head-Ave-
- plans
-DESCRIPTION:Other: 26-033 5 Great Boars Head Avenue Plans Map: 266 Lot: 55 
- Applicant: Manganiello Family Trust / Alexan\nhttps://hamptonnh.gov/Docume
- ntCenter/View/13370/5-Great-Boars-Head-Ave-plans\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:9ba4facf1c0d2987ca2a@granite-docket
-DTSTAMP:20261109T073624Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Hampton Select board / council
-LOCATION:Hampton\, NH
-URL:https://hamptonnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-2099
-DESCRIPTION:Agenda: Select Board agenda\nhttps://hamptonnh.gov/AgendaCenter
- /ViewFile/Agenda/_11022026-2099\n\nAgenda: Select Board agenda Nov 2\, 202
- 6 - posted Oct 30\, 2026 11:05 am\nhttps://hamptonnh.gov/AgendaCenter/View
- File/ArchivedAgenda/_11022026-2799\n\nMinutes: Nov 2\, 2026 Select Board a
- genda\nhttps://hamptonnh.gov/AgendaCenter/ViewFile/Minutes/_11022026-2099\
- n\nFrom the town's posted records via Granite Docket. Check the town's sit
- e for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0eff792e2a71889c6822@granite-docket
 DTSTAMP:20261207T073145Z
 DTSTART;VALUE=DATE:20261103

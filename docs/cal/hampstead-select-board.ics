@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:090815a22aec3f325762@granite-docket
-DTSTAMP:20261103T095458Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11022026-513
-DESCRIPTION:Agenda: 11/2/2026 Agenda\nhttps://www.hampsteadnh.us/AgendaCent
- er/ViewFile/Agenda/_11022026-513\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:e265de8ed03888531311@granite-docket
 DTSTAMP:20261103T095532Z
 DTSTART;TZID=America/New_York:20261104T190000

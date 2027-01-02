@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:090815a22aec3f325762@granite-docket
-DTSTAMP:20261103T095458Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampstead Select board / council
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/Agenda/_11022026-513
-DESCRIPTION:Agenda: 11/2/2026 Agenda\nhttps://www.hampsteadnh.us/AgendaCent
- er/ViewFile/Agenda/_11022026-513\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:e7e7ce786b38fdd9551e@granite-docket
-DTSTAMP:20261123T072019Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Hampstead Planning board
-LOCATION:Hampstead\, NH
-URL:https://www.hampsteadnh.us/AgendaCenter/ViewFile/ArchivedAgenda/_110220
- 26-240
-DESCRIPTION:Agenda: Planning Board Agenda (PDF)\nhttps://www.hampsteadnh.us
- /AgendaCenter/ViewFile/ArchivedAgenda/_11022026-240\n\nMinutes: Nov 2\, 20
- 26 — Amended Nov 15\, 2026 8:34 PM 11/2/2026 Planning Board Agenda (PDF)
- \nhttps://www.hampsteadnh.us/AgendaCenter/ViewFile/Minutes/_11022026-513\n
- \nFrom the town's posted records via Granite Docket. Check the town's site
-  for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:5c2b216e9729532fd3a5@granite-docket
 DTSTAMP:20261228T111808Z
 DTSTART;VALUE=DATE:20261104

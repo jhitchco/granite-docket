@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7eb17ec503a0a764b1e1@granite-docket
-DTSTAMP:20261103T120912Z
-DTSTART;TZID=America/New_York:20261102T173000
-DURATION:PT2H
-SUMMARY:Lincoln Planning board
-LOCATION:Lincoln\, NH
-URL:https://lincolnnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-246
-DESCRIPTION:Agenda: Select Board Meeting\nhttps://lincolnnh.gov/AgendaCente
- r/ViewFile/Agenda/_11022026-246\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b13834e51f0ac9a4fc58@granite-docket
 DTSTAMP:20261205T115449Z
 DTSTART;TZID=America/New_York:20261116T173000

@@ -26,22 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:531a3477e1eb8c5bbe4d@granite-docket
-DTSTAMP:20261109T094945Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Gilmanton Budget / CIP
-LOCATION:Gilmanton\, NH
-URL:https://www.gilmantonnh.gov/DocumentCenter/View/3826/QR-Codes---Full-Bu
- dget-Packets-11-02-2026
-DESCRIPTION:Agenda: 2027 Budget Packets The full 2027 Budget Packets are av
- ailable for public review. Please use the QR \nhttps://www.gilmantonnh.gov
- /DocumentCenter/View/3826/QR-Codes---Full-Budget-Packets-11-02-2026\n\nFro
- m the town's posted records via Granite Docket. Check the town's site for 
- changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1d06aa19e5b1ca8051b8@granite-docket
 DTSTAMP:20261214T094629Z
 DTSTART;TZID=America/New_York:20261104T180000

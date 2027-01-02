@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:e3dee60335243e263b11@granite-docket
-DTSTAMP:20261130T104130Z
-DTSTART;TZID=America/New_York:20261102T170000
-DURATION:PT2H
-SUMMARY:Holderness Select board / council
-LOCATION:Holderness\, NH
-URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_11022026-15
- 5
-DESCRIPTION:Agenda: Select Board Agenda Nov 2\, 2026 Select Board Meeting A
- genda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_1102202
- 6-155\n\nMinutes: Select Board Minutes Nov 2\, 2026 Select Board Meeting A
- genda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Minutes/_110220
- 26-155\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8357c2193f05ad3a0a25@granite-docket
 DTSTAMP:20261109T103532Z
 DTSTART;VALUE=DATE:20261103
@@ -256,5 +240,19 @@ DESCRIPTION:Other: January 1\, 2027 Transfer Station Fee Schedule\nhttps://
  www.holderness-nh.gov/1688/January-1-2027-Transfer-Station-Fee-Sche\n\nFro
  m the town's posted records via Granite Docket. Check the town's site for 
  changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:00027047fbc0dcffc351@granite-docket
+DTSTAMP:20270102T114812Z
+DTSTART;TZID=America/New_York:20270111T170000
+DURATION:PT2H
+SUMMARY:Holderness Select board / council
+LOCATION:Holderness\, NH
+URL:https://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_01112027-16
+ 6
+DESCRIPTION:Agenda: Select Board Agenda Jan 11\, 2027 Select Board Meeting 
+ Agenda\nhttps://www.holderness-nh.gov/AgendaCenter/ViewFile/Agenda/_011120
+ 27-166\n\nFrom the town's posted records via Granite Docket. Check the tow
+ n's site for changes.
 END:VEVENT
 END:VCALENDAR

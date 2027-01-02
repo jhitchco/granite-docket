@@ -27,31 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b7bc0066cd2b4d4dc056@granite-docket
-DTSTAMP:20261221T100855Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Brentwood Minutes
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=minuteDoc&docid=14898
-DESCRIPTION:Minutes: Minutes\nhttps://www.brentwoodnh.gov/docview.aspx?doct
- ype=minuteDoc&docid=14898\n\nFrom the town's posted records via Granite Do
- cket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b946f714c95e715f3e72@granite-docket
-DTSTAMP:20261103T105158Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Brentwood Select board / council
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14898
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14898\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1d491bcf58a0ef9def24@granite-docket
 DTSTAMP:20261207T070444Z
 DTSTART;VALUE=DATE:20261105

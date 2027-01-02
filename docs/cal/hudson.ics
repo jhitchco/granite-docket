@@ -295,6 +295,19 @@ DESCRIPTION:Agenda: Packet\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
   via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:74f634305090224ba07d@granite-docket
+DTSTAMP:20270102T111736Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Zoning / ZBA
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/DocumentCenter/View/12323
+DESCRIPTION:Warrant: Petition Warrant Articles\nhttps://www.hudsonnh.gov/Do
+ cumentCenter/View/12323\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:901d3a6f2b7371430f9e@granite-docket
 DTSTAMP:20261116T075001Z
 DTSTART;VALUE=DATE:20261118
@@ -727,5 +740,18 @@ DESCRIPTION:Warrant: Guidelines for Submitting a Citizen\nhttps://www.hudso
  nnh.gov/DocumentCenter/View/12161/Guidelines-for-Submitting-a-Citizen-\n\n
  From the town's posted records via Granite Docket. Check the town's site f
  or changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:bb4ffb675818ae494c03@granite-docket
+DTSTAMP:20270102T114306Z
+DTSTART;TZID=America/New_York:20270113T190000
+DURATION:PT2H
+SUMMARY:Public hearing: Hudson Planning board
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/AgendaCenter/ViewFile/Agenda/_01132027-420
+DESCRIPTION:Agenda: Agenda\nhttps://www.hudsonnh.gov/AgendaCenter/ViewFile/
+ Agenda/_01132027-420\n\nFrom the town's posted records via Granite Docket.
+  Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

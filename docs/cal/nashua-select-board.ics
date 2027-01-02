@@ -319,4 +319,20 @@ DESCRIPTION:Agenda: Board of Aldermen Agenda 2026-12-22 Board of Aldermen -
   Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
+BEGIN:VEVENT
+UID:0b1119cb1a4223e7fc87@granite-docket
+DTSTAMP:20270102T115735Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+TRANSP:TRANSPARENT
+SUMMARY:Nashua Select board / council
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15386,plainText=false)
+DESCRIPTION:Agenda: Homeless Services Gap Analysis Committee Agenda 2026-12
+ -29 Homeless Services Gap Analysis Committee \nhttps://nashuanh.api.civicc
+ lerk.com/v1/Meetings/GetMeetingFileStream(fileId=15386\,plainText=false)\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
+END:VEVENT
 END:VCALENDAR

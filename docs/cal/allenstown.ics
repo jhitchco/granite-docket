@@ -27,35 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3a5c0e529caefb3dff2a@granite-docket
-DTSTAMP:20261103T112150Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Allenstown Economic development
-LOCATION:Allenstown\, NH
-URL:https://www.allenstownnh.gov/DocumentCenter/View/19847/Expenditure-Repo
- rt-11226
-DESCRIPTION:Minutes: Expenditure Report - 11.2.26\nhttps://www.allenstownnh
- .gov/DocumentCenter/View/19847/Expenditure-Report-11226\n\nFrom the town's
-  posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e81738991dface0f4103@granite-docket
-DTSTAMP:20261116T085817Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Allenstown Select board / council
-LOCATION:Allenstown\, NH
-URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-376
-DESCRIPTION:Agenda: Board Of Selectmen Agenda Nov 2\, 2026 Board of Selectm
- en Agenda 11.2.26\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Agen
- da/_11022026-376\n\nMinutes: Board Of Selectmen Minutes Nov 2\, 2026 Board
-  of Selectmen Agenda 11.2.26\nhttps://www.allenstownnh.gov/AgendaCenter/Vi
- ewFile/Minutes/_11022026-376\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3b5b7e2ca704348993e8@granite-docket
 DTSTAMP:20261109T093406Z
 DTSTART;VALUE=DATE:20261103
@@ -453,7 +424,7 @@ DESCRIPTION:Agenda: Economic Development Agenda Dec 9\, 2026 — Amended De
 END:VEVENT
 BEGIN:VEVENT
 UID:d1414a4a8e6590af4457@granite-docket
-DTSTAMP:20261215T115119Z
+DTSTAMP:20270102T115451Z
 DTSTART;TZID=America/New_York:20261209T180000
 DURATION:PT2H
 SUMMARY:Allenstown School
@@ -461,8 +432,11 @@ LOCATION:Allenstown\, NH
 URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_12092026-392
 DESCRIPTION:Agenda: Community Events and Recreation Committee Agenda Dec 9\
  , 2026 Community Events and Recreation Committ\nhttps://www.allenstownnh.g
- ov/AgendaCenter/ViewFile/Agenda/_12092026-392\n\nFrom the town's posted re
- cords via Granite Docket. Check the town's site for changes.
+ ov/AgendaCenter/ViewFile/Agenda/_12092026-392\n\nMinutes: Community Events
+  and Recreation Committee Minutes Dec 9\, 2026 Community Events and Recrea
+ tion Commit\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile/Minutes/_1
+ 2092026-392\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:a8102248d015a7ed825a@granite-docket
@@ -565,6 +539,20 @@ DESCRIPTION:Other: 2027 Holiday Schedule\nhttps://www.allenstownnh.gov/Docu
  rds via Granite Docket. Check the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:4aea3f64ce3ca212e1d8@granite-docket
+DTSTAMP:20270102T115441Z
+DTSTART;TZID=America/New_York:20270105T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Allenstown Budget / CIP
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-397
+DESCRIPTION:Agenda: Budget Committee Agenda Jan 5\, 2027 Municipal Budget C
+ ommittee Agenda 1.5.27\nhttps://www.allenstownnh.gov/AgendaCenter/ViewFile
+ /Agenda/_01052027-397\n\nFrom the town's posted records via Granite Docket
+ . Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
 UID:d18c9802776d5d057ee9@granite-docket
 DTSTAMP:20261228T090122Z
 DTSTART;VALUE=DATE:20270111
@@ -578,5 +566,19 @@ DESCRIPTION:Other: 2027 Board of Selectmen Meeting Schedule\nhttps://www.al
  lenstownnh.gov/1697/2027-Board-of-Selectmen-Meeting-Schedule\n\nFrom the t
  own's posted records via Granite Docket. Check the town's site for changes
  .
+END:VEVENT
+BEGIN:VEVENT
+UID:5b01a67d3b6ee4557e03@granite-docket
+DTSTAMP:20270102T115431Z
+DTSTART;TZID=America/New_York:20270116T090000
+DURATION:PT2H
+SUMMARY:Public hearing: Allenstown Budget / CIP
+LOCATION:Allenstown\, NH
+URL:https://www.allenstownnh.gov/AgendaCenter/ViewFile/Agenda/_01162027-398
+DESCRIPTION:Agenda: Budget Committee Agenda Jan 16\, 2027 Municipal Budget 
+ Committee - Public Hearing 1.16.27\nhttps://www.allenstownnh.gov/AgendaCen
+ ter/ViewFile/Agenda/_01162027-398\n\nFrom the town's posted records via Gr
+ anite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

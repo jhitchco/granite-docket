@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:b946f714c95e715f3e72@granite-docket
-DTSTAMP:20261103T105158Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Brentwood Select board / council
-LOCATION:Brentwood\, NH
-URL:https://www.brentwoodnh.gov/docview.aspx?doctype=agendaDoc&docid=14898
-DESCRIPTION:Agenda: Agenda\nhttps://www.brentwoodnh.gov/docview.aspx?doctyp
- e=agendaDoc&docid=14898\n\nFrom the town's posted records via Granite Dock
- et. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:831f201367ab1535b4ca@granite-docket
 DTSTAMP:20261221T101008Z
 DTSTART;VALUE=DATE:20261109

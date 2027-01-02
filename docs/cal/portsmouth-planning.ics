@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3e837f3a6a550efa2405@granite-docket
-DTSTAMP:20261103T141039Z
-DTSTART;TZID=America/New_York:20261102T170000
-DURATION:PT2H
-SUMMARY:Portsmouth Planning board
-LOCATION:Portsmouth\, NH
-URL:https://files.portsmouthnh.gov/agendas/2026/Seacoast Shuttle Group/11-0
- 2-26 Agenda.pdf
-DESCRIPTION:Agenda: Agenda\nhttps://files.portsmouthnh.gov/agendas/2026/Sea
- coast Shuttle Group/11-02-26 Agenda.pdf\n\nFrom the town's posted records 
- via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1d57cf0b873a5931dfcb@granite-docket
 DTSTAMP:20261203T103541Z
 DTSTART;TZID=America/New_York:20261103T140000

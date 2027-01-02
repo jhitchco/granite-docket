@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2130e6186bfeabdc34a6@granite-docket
-DTSTAMP:20261201T114757Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Sandwich Select board / council
-LOCATION:Sandwich\, NH
-URL:https://sandwichnh.org/11.2.26 mins.docx?t=202611052116140
-DESCRIPTION:Minutes: 11/02/26 Work Session & Regular Meeting Agenda Minutes
-  More...\nhttps://sandwichnh.org/11.2.26 mins.docx?t=202611052116140\n\nMi
- nutes: 11/02/26 Work Session & Regular Meeting Agenda Minutes More...\nhtt
- ps://sandwichnh.org/Agenda 11.2.26.doc?t=202610291653490\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0158d401e1d9b1100ff1@granite-docket
 DTSTAMP:20261201T114919Z
 DTSTART;VALUE=DATE:20261103
@@ -668,6 +653,20 @@ DESCRIPTION:Agenda: 12/17/26 Work session Agenda\nhttps://sandwichnh.org/20
  Meeting and Public Hearing Packet\nhttps://sandwichnh.org/Sandwich PB Publ
  ic Hearings Notice.docx?t=202612221522400\n\nFrom the town's posted record
  s via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:af25aefb002c836483e2@granite-docket
+DTSTAMP:20270102T105431Z
+DTSTART;TZID=America/New_York:20270114T180000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandwich Zoning / ZBA
+LOCATION:Sandwich\, NH
+URL:https://sandwichnh.org/2027-01 ZBA PH Post.pdf?t=202701011127320
+DESCRIPTION:Agenda: 01/14/27 Regular Meeting and Public Hearing Packet\nhtt
+ ps://sandwichnh.org/2027-01 ZBA PH Post.pdf?t=202701011127320\n\nFrom the 
+ town's posted records via Granite Docket. Check the town's site for change
+ s.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

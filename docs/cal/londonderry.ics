@@ -27,60 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0c57ae27d5e7feb74203@granite-docket
-DTSTAMP:20261214T102329Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Londonderry Housing & Redevelopment Authority Minutes Nov 2\, 2026 
- Housing & Redeve
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11022026-1
- 328
-DESCRIPTION:Minutes: Housing & Redevelopment Authority Minutes Nov 2\, 2026
-  Housing & Redevelopment Authority Regular Meet\nhttps://www.londonderrynh
- .gov/AgendaCenter/ViewFile/Minutes/_11022026-1328\n\nFrom the town's poste
- d records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:80740a6d2ef0e9f5eaeb@granite-docket
-DTSTAMP:20261103T092942Z
-DTSTART;TZID=America/New_York:20261102T183000
-DURATION:PT2H
-SUMMARY:Londonderry Housing & Redevelopment Authority Agenda Nov 2\, 2026 H
- ousing & Redevel
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11022026-13
- 28
-DESCRIPTION:Agenda: Housing & Redevelopment Authority Agenda Nov 2\, 2026 H
- ousing & Redevelopment Authority Regular Meeti\nhttps://www.londonderrynh.
- gov/AgendaCenter/ViewFile/Agenda/_11022026-1328\n\nFrom the town's posted 
- records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:ea80efce9ee596abc4ae@granite-docket
-DTSTAMP:20261123T070439Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Public hearing: Londonderry Select board / council
-LOCATION:Londonderry\, NH
-URL:https://www.londonderrynh.gov/AgendaCenter/ViewFile/Agenda/_11022026-13
- 27
-DESCRIPTION:Agenda: Town Council Agenda Nov 2\, 2026 — Amended Nov 2\, 20
- 26 10:41 AM Town Council Regular Meeting Material\nhttps://www.londonderry
- nh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1327\n\nAgenda: Town Council
-  Regular Meeting Materials\nhttps://www.londonderrynh.gov/AgendaCenter/Vie
- wFile/ArchivedAgenda/_11022026-1197\n\nAgenda: Packet\nhttps://www.londond
- errynh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1327?packet=true\n\nAgen
- da: Packet\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/ArchivedAg
- enda/_11022026-1197?packet=true\n\nMinutes: Town Council Minutes Nov 2\, 2
- 026 — Amended Nov 2\, 2026 10:41 AM Town Council Regular Meeting Materia
- \nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_11022026-13
- 27\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:50cce68b30a60dd9732e@granite-docket
 DTSTAMP:20261116T071035Z
 DTSTART;VALUE=DATE:20261104
@@ -1209,6 +1155,36 @@ DESCRIPTION:Agenda: Conservation Commission Agenda Dec 22\, 2026 Conservati
   (PDF)\nhttps://www.londonderrynh.gov/AgendaCenter/ViewFile/Minutes/_12222
  026-1366\n\nFrom the town's posted records via Granite Docket. Check the t
  own's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:5662ea9c26acbeecf3d4@granite-docket
+DTSTAMP:20270102T115730Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Burial Inventory by Plot ID (PDF)
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/DocumentCenter/View/843/Burial-Inventory-
+ by-Plot-ID-PDF
+DESCRIPTION:Minutes: Burial Inventory by Plot ID (PDF)\nhttps://www.londond
+ errynh.gov/DocumentCenter/View/843/Burial-Inventory-by-Plot-ID-PDF\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+END:VEVENT
+BEGIN:VEVENT
+UID:9c61039fddd080fe1c4c@granite-docket
+DTSTAMP:20270102T115720Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+TRANSP:TRANSPARENT
+SUMMARY:Londonderry Burial Inventory by Last Name (PDF)
+LOCATION:Londonderry\, NH
+URL:https://www.londonderrynh.gov/DocumentCenter/View/842/Burial-Inventory-
+ by-Last-Name-PDF
+DESCRIPTION:Minutes: Burial Inventory by Last Name (PDF)\nhttps://www.londo
+ nderrynh.gov/DocumentCenter/View/842/Burial-Inventory-by-Last-Name-PDF\n\n
+ From the town's posted records via Granite Docket. Check the town's site f
+ or changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:f2886eb81d673ca01288@granite-docket

@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:a52c2e27e93569d73575@granite-docket
-DTSTAMP:20261123T090534Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Mont Vernon Select board / council
-LOCATION:Mont Vernon\, NH
-URL:https://www.montvernonnh.us/AgendaCenter/ViewFile/Agenda/_11022026-426
-DESCRIPTION:Agenda: Selectmen's Meeting\nhttps://www.montvernonnh.us/Agenda
- Center/ViewFile/Agenda/_11022026-426\n\nMinutes: Nov 2\, 2026 Selectmen's 
- Meeting\nhttps://www.montvernonnh.us/AgendaCenter/ViewFile/Minutes/_110220
- 26-426\n\nFrom the town's posted records via Granite Docket. Check the tow
- n's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ee8976490fd4eb0b742c@granite-docket
 DTSTAMP:20261109T101458Z
 DTSTART;TZID=America/New_York:20261105T170000

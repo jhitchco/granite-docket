@@ -27,22 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:9278b128cd5e05cabcc3@granite-docket
-DTSTAMP:20261103T101144Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Atkinson Select board / council
-LOCATION:Atkinson\, NH
-URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_11022026-
- 281
-DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 2\, 2026 Board of Selectm
- en Regular Meeting Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCen
- ter/ViewFile/Agenda/_11022026-281\n\nAgenda: Board of Selectmen Regular Me
- eting Agenda\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Archiv
- edAgenda/_11022026-429\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b1600dff24d3244313a7@granite-docket
 DTSTAMP:20261103T100257Z
 DTSTART;TZID=America/New_York:20261103T090000
@@ -610,6 +594,22 @@ DESCRIPTION:Agenda: Budget Committee Agenda Dec 29\, 2026 Budget Committee
   the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
+UID:f9ccde0fd486732c0030@granite-docket
+DTSTAMP:20270102T115913Z
+DTSTART;TZID=America/New_York:20261230T150000
+DURATION:PT2H
+SUMMARY:Atkinson Select board / council
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_12302026-
+ 310
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 30\, 2026 Board of Select
+ men Regular Meeting Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCe
+ nter/ViewFile/Agenda/_12302026-310\n\nAgenda: Board of Selectmen Regular M
+ eeting Agenda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile
+ /ArchivedAgenda/_12302026-478\n\nFrom the town's posted records via Granit
+ e Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:584a97e700b5cac0946c@granite-docket
 DTSTAMP:20261228T093853Z
 DTSTART;VALUE=DATE:20270101
@@ -621,6 +621,21 @@ URL:https://www.town-atkinsonnh.com/506/Cemetery-Fees-PDF
 DESCRIPTION:Other: Cemetery Fees (PDF)\nhttps://www.town-atkinsonnh.com/506
  /Cemetery-Fees-PDF\n\nFrom the town's posted records via Granite Docket. C
  heck the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:a4ade456e3fcf39211bc@granite-docket
+DTSTAMP:20270102T115653Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Atkinson Budget / CIP
+LOCATION:Atkinson\, NH
+URL:https://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/_01052027-
+ 311
+DESCRIPTION:Agenda: Budget Committee Agenda Jan 5\, 2027 Budget Committee A
+ genda (PDF)\nhttps://www.town-atkinsonnh.com/AgendaCenter/ViewFile/Agenda/
+ _01052027-311\n\nFrom the town's posted records via Granite Docket. Check 
+ the town's site for changes.
 END:VEVENT
 BEGIN:VEVENT
 UID:e7dbe67a557cc7258a4b@granite-docket

@@ -101,6 +101,23 @@ DESCRIPTION:Agenda: Board of Public Works Agenda 2026-12-28 BPW SPECIAL MEE
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
+UID:dcdd0aecdc9643a11dd8@granite-docket
+DTSTAMP:20270102T115705Z
+DTSTART;TZID=America/New_York:20270106T173000
+DURATION:PT2H
+SUMMARY:Nashua Town meeting / warrant
+LOCATION:Nashua\, NH
+URL:https://nashuanh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fi
+ leId=15388,plainText=false)
+DESCRIPTION:Agenda: Board of Fire Commission Agenda 2027-01-06 20270106 BoF
+ C Regular Meeting Agenda\nhttps://nashuanh.api.civicclerk.com/v1/Meetings/
+ GetMeetingFileStream(fileId=15388\,plainText=false)\n\nAgenda: Board of Fi
+ re Commission Agenda 2027-01-06 BoFC 20270106 Agenda\nhttps://nashuanh.api
+ .civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=15390\,plainText=f
+ alse)\n\nFrom the town's posted records via Granite Docket. Check the town
+ 's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:9ddb5b2d8348464b5e7d@granite-docket
 DTSTAMP:20261223T115352Z
 DTSTART;TZID=America/New_York:20270119T173000

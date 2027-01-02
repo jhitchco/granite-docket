@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7bca78fca7a725281a58@granite-docket
-DTSTAMP:20261201T114815Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Orford Budget / CIP
-LOCATION:Orford\, NH
-URL:https://orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20A
- dvisory%20Committee%20Minutes.pdf
-DESCRIPTION:Minutes: 11-02-2026 Budget Advisory Committee Minutes\nhttps://
- orfordnh.us/wp-content/docs/budget/2026/11-02-2026%20Budget%20Advisory%20C
- ommittee%20Minutes.pdf\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9c2650def9cdb05ac756@granite-docket
 DTSTAMP:20261229T115538Z
 DTSTART;TZID=America/New_York:20261201T160000

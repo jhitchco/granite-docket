@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:68abb6e9f63ca549a4ff@granite-docket
-DTSTAMP:20261130T043815Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Andover Cemetery Trustees Meeting Agenda Nov 2\, 2026 Cemetery Meet
- ing Agenda
-LOCATION:Andover\, NH
-URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_11022026-437
-DESCRIPTION:Agenda: Cemetery Trustees Meeting Agenda Nov 2\, 2026 Cemetery 
- Meeting Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Agenda/_1
- 1022026-437\n\nFrom the town's posted records via Granite Docket. Check th
- e town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:aa927108894ee4704e26@granite-docket
-DTSTAMP:20261130T043825Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Andover Cemetery Trustees Meeting Minutes Nov 2\, 2026 Cemetery Mee
- ting Agenda
-LOCATION:Andover\, NH
-URL:https://www.andover-nh.gov/AgendaCenter/ViewFile/Minutes/_11022026-437
-DESCRIPTION:Minutes: Cemetery Trustees Meeting Minutes Nov 2\, 2026 Cemeter
- y Meeting Agenda\nhttps://www.andover-nh.gov/AgendaCenter/ViewFile/Minutes
- /_11022026-437\n\nFrom the town's posted records via Granite Docket. Check
-  the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:ddec7fdfa4d32ba24361@granite-docket
 DTSTAMP:20261130T043935Z
 DTSTART;TZID=America/New_York:20261105T180000

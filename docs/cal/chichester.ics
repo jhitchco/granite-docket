@@ -27,65 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:7f80fa34731d87b6a27b@granite-docket
-DTSTAMP:20261116T101940Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Zoning / ZBA
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_11022026-280
- ?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.chichesternh.org/AgendaCenter/ViewF
- ile/Agenda/_11022026-280?packet=true\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:85ccc4bfbfc78f634a58@granite-docket
-DTSTAMP:20261116T101800Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Select board / council
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Minutes/_11022026-28
- 0
-DESCRIPTION:Minutes: Chichester Cemetery Trustees Minutes Nov 2\, 2026 Chic
- hester Cemetery Trustees\nhttps://www.chichesternh.org/AgendaCenter/ViewFi
- le/Minutes/_11022026-280\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:cb3069e874d317ea59c0@granite-docket
-DTSTAMP:20261214T080931Z
-DTSTART;TZID=America/New_York:20261102T183000
-DURATION:PT2H
-SUMMARY:Chichester Conservation commission
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_11022026-277
-DESCRIPTION:Agenda: Conservation Commission Agenda Nov 2\, 2026 Conservatio
- n Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_1
- 1022026-277\n\nMinutes: Conservation Commission Minutes Nov 2\, 2026 Conse
- rvation Commission\nhttps://www.chichesternh.org/AgendaCenter/ViewFile/Min
- utes/_11022026-277\n\nFrom the town's posted records via Granite Docket. C
- heck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e3b87e4dd09076152190@granite-docket
-DTSTAMP:20261116T101810Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Chichester Cemetery Trustees Agenda Nov 2\, 2026 Chiches
- ter Cemetery Tr
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Agenda/_11022026-280
-DESCRIPTION:Agenda: Chichester Cemetery Trustees Agenda Nov 2\, 2026 Chiche
- ster Cemetery Trustees\nhttps://www.chichesternh.org/AgendaCenter/ViewFile
- /Agenda/_11022026-280\n\nFrom the town's posted records via Granite Docket
- . Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:1f42ae5fca06982c0e6e@granite-docket
 DTSTAMP:20261116T101820Z
 DTSTART;TZID=America/New_York:20261105T183000

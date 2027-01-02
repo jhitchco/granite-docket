@@ -26,18 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3c92295db89007ad649c@granite-docket
-DTSTAMP:20261103T103057Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Wolfeboro Select board / council
-LOCATION:Wolfeboro\, NH
-URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_11022026-429
-DESCRIPTION:Agenda: Budget Meeting\nhttps://www.wolfeboronh.us/AgendaCenter
- /ViewFile/Agenda/_11022026-429\n\nFrom the town's posted records via Grani
- te Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:e9d0b72ce6c0d4e0f5e9@granite-docket
 DTSTAMP:20261130T083435Z
 DTSTART;TZID=America/New_York:20261104T170000
@@ -329,6 +317,20 @@ URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_12302026-480
 DESCRIPTION:Agenda: Special Board Meeting\nhttps://www.wolfeboronh.us/Agend
  aCenter/ViewFile/Agenda/_12302026-480\n\nFrom the town's posted records vi
  a Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:827357ae92f1621e981f@granite-docket
+DTSTAMP:20270102T105110Z
+DTSTART;TZID=America/New_York:20270106T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Wolfeboro Select board / council
+LOCATION:Wolfeboro\, NH
+URL:https://www.wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_01062027-484
+DESCRIPTION:Agenda: Bond Hearing\nhttps://www.wolfeboronh.us/AgendaCenter/V
+ iewFile/Agenda/_01062027-484\n\nAgenda: Select Board meeting\nhttps://www.
+ wolfeboronh.us/AgendaCenter/ViewFile/Agenda/_01062027-485\n\nFrom the town
+ 's posted records via Granite Docket. Check the town's site for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 END:VCALENDAR

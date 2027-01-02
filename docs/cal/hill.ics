@@ -27,36 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:294f831b7e6afd8efddf@granite-docket
-DTSTAMP:20261103T124022Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Hill November 2\, 2026 DRAFT October 5\, 2026 DRAFT August 4\, 2026
-  July 21\, 2
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2026/11/parks-rec-minutes-2
- 0261102-DRAFT.pdf
-DESCRIPTION:Minutes: November 2\, 2026 DRAFT October 5\, 2026 DRAFT August 
- 4\, 2026 July 21\, 2026 June 15\, 2026 June 1\, 2026\nhttps://townofhillnh
- .org/wp-content/uploads/2026/11/parks-rec-minutes-20261102-DRAFT.pdf\n\nFr
- om the town's posted records via Granite Docket. Check the town's site for
-  changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:8ffae7f5cf464efd6784@granite-docket
-DTSTAMP:20261123T095808Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Hill Planning board
-LOCATION:Hill\, NH
-URL:https://townofhillnh.org/wp-content/uploads/2018/06/parks-rec-agenda202
- 61102.pdf
-DESCRIPTION:Agenda: Agenda: parks-rec-agenda20261102\nhttps://townofhillnh.
- org/wp-content/uploads/2018/06/parks-rec-agenda20261102.pdf\n\nFrom the to
- wn's posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:6ef74f06c1b5481fd8d9@granite-docket
 DTSTAMP:20261123T095821Z
 DTSTART;VALUE=DATE:20261103

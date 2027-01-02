@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:63beb83136432e56ac0b@granite-docket
-DTSTAMP:20261116T070935Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Goffstown Town meeting / warrant
-LOCATION:Goffstown\, NH
-URL:https://goffstownnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1604
-DESCRIPTION:Agenda: Select Board Agenda Nov 2\, 2026 Select Board Special M
- eeting 11/02/2026 (PDF)\nhttps://goffstownnh.gov/AgendaCenter/ViewFile/Age
- nda/_11022026-1604\n\nMinutes: Select Board Minutes Nov 2\, 2026 Select Bo
- ard Special Meeting 11/02/2026 (PDF)\nhttps://goffstownnh.gov/AgendaCenter
- /ViewFile/Minutes/_11022026-1604\n\nFrom the town's posted records via Gra
- nite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:bd2570005479c1e3bf3a@granite-docket
 DTSTAMP:20261228T082638Z
 DTSTART;VALUE=DATE:20261104

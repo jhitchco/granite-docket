@@ -26,19 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:5a8bc37d4dd4d3cb4642@granite-docket
-DTSTAMP:20261103T131455Z
-DTSTART;TZID=America/New_York:20261102T180000
-DURATION:PT2H
-SUMMARY:Public hearing: Stoddard Select board / council
-LOCATION:Stoddard\, NH
-URL:https://stoddardnh.org/AgendaCenter/ViewFile/Agenda/_11022026-363
-DESCRIPTION:Agenda: Stoddard School Board Meeting Agenda 11/2/26\nhttps://s
- toddardnh.org/AgendaCenter/ViewFile/Agenda/_11022026-363\n\nFrom the town'
- s posted records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:97017d5f018423d84ce9@granite-docket
 DTSTAMP:20261103T131436Z
 DTSTART;TZID=America/New_York:20261105T180000

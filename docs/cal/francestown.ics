@@ -27,65 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:42465427c62c05e271eb@granite-docket
-DTSTAMP:20261221T105618Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Francestown Conservation commission
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Minutes/_11022026-4
- 12
-DESCRIPTION:Minutes: Nov 2\, 2026 Conservation Commission Meeting 11.02.202
- 6\nhttps://www.francestownnh.org/AgendaCenter/ViewFile/Minutes/_11022026-4
- 12\n\nFrom the town's posted records via Granite Docket. Check the town's 
- site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
-UID:50631a37ffa9981e0da4@granite-docket
-DTSTAMP:20261221T105638Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Francestown Packet
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_11022026-41
- 2?packet=true
-DESCRIPTION:Agenda: Packet\nhttps://www.francestownnh.org/AgendaCenter/View
- File/Agenda/_11022026-412?packet=true\n\nFrom the town's posted records vi
- a Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:73131205762029428b73@granite-docket
-DTSTAMP:20261221T105628Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Francestown PDF
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_11022026-41
- 2
-DESCRIPTION:Agenda: PDF\nhttps://www.francestownnh.org/AgendaCenter/ViewFil
- e/Agenda/_11022026-412\n\nFrom the town's posted records via Granite Docke
- t. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:f4e5082fcc80a78100a4@granite-docket
-DTSTAMP:20261123T095947Z
-DTSTART;TZID=America/New_York:20261102T173000
-DURATION:PT2H
-SUMMARY:Francestown Select board / council
-LOCATION:Francestown\, NH
-URL:https://www.francestownnh.org/AgendaCenter/ViewFile/Agenda/_11022026-37
- 7
-DESCRIPTION:Agenda: Select Board Meeting 11.02.2026\nhttps://www.francestow
- nnh.org/AgendaCenter/ViewFile/Agenda/_11022026-377\n\nMinutes: Nov 2\, 202
- 6 Select Board Meeting 11.02.2026\nhttps://www.francestownnh.org/AgendaCen
- ter/ViewFile/Minutes/_11022026-377\n\nFrom the town's posted records via G
- ranite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:a97386c2d355778bd8c3@granite-docket
 DTSTAMP:20261123T095607Z
 DTSTART;TZID=America/New_York:20261104T160000

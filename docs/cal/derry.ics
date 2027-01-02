@@ -27,20 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:3bf1eef34864dbd30eb4@granite-docket
-DTSTAMP:20261103T092217Z
-DTSTART;TZID=America/New_York:20261102T190000
-DURATION:PT2H
-SUMMARY:Derry Conservation commission
-LOCATION:Derry\, NH
-URL:https://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_11022026-383
-DESCRIPTION:Agenda: Conservation Committee Meeting\nhttps://www.derrynh.gov
- /AgendaCenter/ViewFile/Agenda/_11022026-383\n\nAgenda: Conservation Commis
- sion Site Walk\nhttps://www.derrynh.gov/AgendaCenter/ViewFile/Agenda/_1102
- 2026-376\n\nFrom the town's posted records via Granite Docket. Check the t
- own's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:0ee6876d122185ec3eb1@granite-docket
 DTSTAMP:20261103T095544Z
 DTSTART;VALUE=DATE:20261103

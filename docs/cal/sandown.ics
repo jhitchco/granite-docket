@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ec5aabb70bcfc5a968fd@granite-docket
-DTSTAMP:20261116T084108Z
-DTSTART;TZID=America/New_York:20261102T183000
-DURATION:PT2H
-SUMMARY:Sandown Select board / council
-LOCATION:Sandown\, NH
-URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_11022026-320
-DESCRIPTION:Agenda: Board of Selectmen Agenda Nov 2\, 2026 Board of Selectm
- en Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_11
- 022026-320\n\nMinutes: Board of Selectmen Minutes Nov 2\, 2026 Board of Se
- lectmen Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Minut
- es/_11022026-320\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:db09dfc12a98917d42a3@granite-docket
 DTSTAMP:20261116T084118Z
 DTSTART;TZID=America/New_York:20261104T183500
@@ -471,6 +456,33 @@ DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 28\, 2026 Board of Select
  men Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1
  2282026-341\n\nFrom the town's posted records via Granite Docket. Check th
  e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:c2086faeb41f73545f64@granite-docket
+DTSTAMP:20270102T115654Z
+DTSTART;TZID=America/New_York:20261229T183000
+DURATION:PT2H
+SUMMARY:Sandown Select board / council
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_12292026-342
+DESCRIPTION:Agenda: Board of Selectmen Agenda Dec 29\, 2026 Board of Select
+ men Meeting Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_1
+ 2292026-342\n\nFrom the town's posted records via Granite Docket. Check th
+ e town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:fbff8eb4f8012abd8ae3@granite-docket
+DTSTAMP:20270102T115704Z
+DTSTART;TZID=America/New_York:20270105T183000
+DURATION:PT2H
+SUMMARY:Public hearing: Sandown Planning board
+LOCATION:Sandown\, NH
+URL:https://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01052027-343
+DESCRIPTION:Agenda: Planning Board Agenda Jan 5\, 2027 Planning Board Meeti
+ ng Agenda\nhttps://www.sandown.us/AgendaCenter/ViewFile/Agenda/_01052027-3
+ 43\n\nFrom the town's posted records via Granite Docket. Check the town's 
+ site for changes.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:fdfdee2e3b72bbf6a57c@granite-docket

@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1871d8db1aa87c622124@granite-docket
-DTSTAMP:20261123T084351Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Public hearing: Strafford Town meeting / warrant
-LOCATION:Strafford\, NH
-URL:https://strafford.nh.gov/wp-content/uploads/2026/11/SB20261102WS.pdf
-DESCRIPTION:Warrant: November 3\, 2026 Work Session · January 6\, 2026 Jan
- uary 20\, 2026 February 3\, 2026 February 10\, 2026 \nhttps://strafford.nh
- .gov/wp-content/uploads/2026/11/SB20261102WS.pdf\n\nFrom the town's posted
-  records via Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:37cb85ef754aa1b3a92f@granite-docket
 DTSTAMP:20261116T092511Z
 DTSTART;TZID=America/New_York:20261109T173000

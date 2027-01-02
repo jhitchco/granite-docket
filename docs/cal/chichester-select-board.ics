@@ -26,21 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:85ccc4bfbfc78f634a58@granite-docket
-DTSTAMP:20261116T101800Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Chichester Select board / council
-LOCATION:Chichester\, NH
-URL:https://www.chichesternh.org/AgendaCenter/ViewFile/Minutes/_11022026-28
- 0
-DESCRIPTION:Minutes: Chichester Cemetery Trustees Minutes Nov 2\, 2026 Chic
- hester Cemetery Trustees\nhttps://www.chichesternh.org/AgendaCenter/ViewFi
- le/Minutes/_11022026-280\n\nFrom the town's posted records via Granite Doc
- ket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:9260ef85dbc639d39806@granite-docket
 DTSTAMP:20261116T102810Z
 DTSTART;TZID=America/New_York:20261110T180000

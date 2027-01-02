@@ -27,51 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:0b791c20810f42898811@granite-docket
-DTSTAMP:20261130T104914Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Deering Cemetery Trustees Minutes Nov 2\, 2026 November Cemetery Tr
- ustees Meeti
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Minutes/_11022026-459
-DESCRIPTION:Minutes: Cemetery Trustees Minutes Nov 2\, 2026 November Cemete
- ry Trustees Meeting\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Minut
- es/_11022026-459\n\nFrom the town's posted records via Granite Docket. Che
- ck the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:459f40f0d01112492602@granite-docket
-DTSTAMP:20261221T094234Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Deering Nov 2\, 2026 November Cemetery Trustees Meeting
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/ArchivedMinutes/_110220
- 26-161
-DESCRIPTION:Minutes: Nov 2\, 2026 November Cemetery Trustees Meeting\nhttps
- ://www.deering.nh.us/AgendaCenter/ViewFile/ArchivedMinutes/_11022026-161\n
- \nMinutes: Nov 2\, 2026 November Cemetery Trustees Meeting\nhttps://www.de
- ering.nh.us/AgendaCenter/ViewFile/ArchivedMinutes/_11022026-165\n\nFrom th
- e town's posted records via Granite Docket. Check the town's site for chan
- ges.
-END:VEVENT
-BEGIN:VEVENT
-UID:a2501192abc4d1890bb9@granite-docket
-DTSTAMP:20261103T120043Z
-DTSTART;TZID=America/New_York:20261102T183000
-DURATION:PT2H
-SUMMARY:Deering Town meeting / warrant
-LOCATION:Deering\, NH
-URL:https://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/_11022026-459
-DESCRIPTION:Agenda: Cemetery Trustees Agenda Nov 2\, 2026 November Cemetery
-  Trustees Meeting\nhttps://www.deering.nh.us/AgendaCenter/ViewFile/Agenda/
- _11022026-459\n\nFrom the town's posted records via Granite Docket. Check 
- the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:8dc59153519c2e8a32bb@granite-docket
 DTSTAMP:20261116T105032Z
 DTSTART;TZID=America/New_York:20261105T180000

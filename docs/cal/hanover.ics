@@ -27,61 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:17002e50d9b505435bf7@granite-docket
-DTSTAMP:20261103T094650Z
-DTSTART;TZID=America/New_York:20261102T134500
-DURATION:PT2H
-SUMMARY:Hanover 11-02-2026 Workforce Housing Taskforce
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Agenda/_11022026-1354
-DESCRIPTION:Agenda: 11-02-2026 Workforce Housing Taskforce\nhttps://hanover
- nh.org/AgendaCenter/ViewFile/Agenda/_11022026-1354\n\nFrom the town's post
- ed records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:2a8cb63daa3c05ee0fec@granite-docket
-DTSTAMP:20261116T072639Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Nov 2\, 2026 11-02-2026 Workforce Housing Taskforce
-LOCATION:Hanover\, NH
-URL:https://hanovernh.org/AgendaCenter/ViewFile/Minutes/_11022026-1354
-DESCRIPTION:Minutes: Nov 2\, 2026 11-02-2026 Workforce Housing Taskforce\nh
- ttps://hanovernh.org/AgendaCenter/ViewFile/Minutes/_11022026-1354\n\nFrom 
- the town's posted records via Granite Docket. Check the town's site for ch
- anges.
-END:VEVENT
-BEGIN:VEVENT
-UID:7bb767c9be6f6114e10e@granite-docket
-DTSTAMP:20261116T070945Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Hanover Workforce Housing Taskforce Minutes Nov 2\, 2026 11-02-2026
-  Workforce H
-LOCATION:Hanover\, NH
-URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Minutes/_11022026-1354
-DESCRIPTION:Minutes: Workforce Housing Taskforce Minutes Nov 2\, 2026 11-02
- -2026 Workforce Housing Taskforce\nhttps://www.hanovernh.org/AgendaCenter/
- ViewFile/Minutes/_11022026-1354\n\nFrom the town's posted records via Gran
- ite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:b2f91df12828278145c7@granite-docket
-DTSTAMP:20261103T093058Z
-DTSTART;TZID=America/New_York:20261102T134500
-DURATION:PT2H
-SUMMARY:Hanover Workforce Housing Taskforce Agenda Nov 2\, 2026 11-02-2026 
- Workforce Ho
-LOCATION:Hanover\, NH
-URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_11022026-1354
-DESCRIPTION:Agenda: Workforce Housing Taskforce Agenda Nov 2\, 2026 11-02-2
- 026 Workforce Housing Taskforce\nhttps://www.hanovernh.org/AgendaCenter/Vi
- ewFile/Agenda/_11022026-1354\n\nFrom the town's posted records via Granite
-  Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:b73cc39bb14f75b51aca@granite-docket
 DTSTAMP:20261207T072149Z
 DTSTART;TZID=America/New_York:20261103T190000
@@ -574,6 +519,50 @@ DESCRIPTION:Agenda: ZBA Hearings\nhttps://hanovernh.org/AgendaCenter/ViewFi
  le/Agenda/_12172026-1372\n\nMinutes: Dec 17\, 2026 ZBA Hearings\nhttps://h
  anovernh.org/AgendaCenter/ViewFile/Minutes/_12172026-1372\n\nFrom the town
  's posted records via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:f021bf1d204906ba86a9@granite-docket
+DTSTAMP:20270102T115552Z
+DTSTART;TZID=America/New_York:20270104T100000
+DURATION:PT2H
+SUMMARY:Hanover Budget / CIP
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_01042027-1390
+DESCRIPTION:Agenda: Capital Improvement Program Committee Agenda Jan 4\, 20
+ 27 CIPC Meeting Agenda - 2027-01-04 @ 10:00 AM\nhttps://www.hanovernh.org/
+ AgendaCenter/ViewFile/Agenda/_01042027-1390\n\nFrom the town's posted reco
+ rds via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:77c33e96c979611800bd@granite-docket
+DTSTAMP:20270102T115611Z
+DTSTART;TZID=America/New_York:20270105T103000
+DURATION:PT2H
+SUMMARY:Public hearing: Hanover Cemetery Trustees Board Agenda Jan 5\, 2027
+  — Amended Dec 29\, 2026 8:15
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/Agenda/_01052027-1389
+DESCRIPTION:Agenda: Cemetery Trustees Board Agenda Jan 5\, 2027 — Amended
+  Dec 29\, 2026 8:15 AM Board of Cemetery Trustees\nhttps://www.hanovernh.o
+ rg/AgendaCenter/ViewFile/Agenda/_01052027-1389\n\nFrom the town's posted r
+ ecords via Granite Docket. Check the town's site for changes.
+CATEGORIES:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:a41d1da8010e7111ca0a@granite-docket
+DTSTAMP:20270102T115932Z
+DTSTART;TZID=America/New_York:20270105T103000
+DURATION:PT2H
+SUMMARY:Public hearing: Hanover Board of Cemetery Trustees January Meeting 
+ Agenda
+LOCATION:Hanover\, NH
+URL:https://www.hanovernh.org/AgendaCenter/ViewFile/ArchivedAgenda/_0105202
+ 7-646
+DESCRIPTION:Agenda: Board of Cemetery Trustees January Meeting Agenda\nhttp
+ s://www.hanovernh.org/AgendaCenter/ViewFile/ArchivedAgenda/_01052027-646\n
+ \nFrom the town's posted records via Granite Docket. Check the town's site
+  for changes.
 CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT

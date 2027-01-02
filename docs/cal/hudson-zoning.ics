@@ -26,6 +26,19 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:74f634305090224ba07d@granite-docket
+DTSTAMP:20270102T111736Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:Hudson Zoning / ZBA
+LOCATION:Hudson\, NH
+URL:https://www.hudsonnh.gov/DocumentCenter/View/12323
+DESCRIPTION:Warrant: Petition Warrant Articles\nhttps://www.hudsonnh.gov/Do
+ cumentCenter/View/12323\n\nFrom the town's posted records via Granite Dock
+ et. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
 UID:20894538b6d28c1dce66@granite-docket
 DTSTAMP:20261223T111022Z
 DTSTART;VALUE=DATE:20261210

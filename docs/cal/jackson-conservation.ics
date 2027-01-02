@@ -26,20 +26,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:1a5fe72f553df01f9990@granite-docket
-DTSTAMP:20261103T122331Z
-DTSTART;TZID=America/New_York:20261102T173000
-DURATION:PT2H
-SUMMARY:Public hearing: Jackson Conservation commission
-LOCATION:Jackson\, NH
-URL:https://www.jackson-nh.gov/wp-content/uploads/2026/10/Nov.-2-2026-CC-Ag
- enda.pdf
-DESCRIPTION:Agenda: CC Agenda\nhttps://www.jackson-nh.gov/wp-content/upload
- s/2026/10/Nov.-2-2026-CC-Agenda.pdf\n\nFrom the town's posted records via 
- Granite Docket. Check the town's site for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:4bc7e9de4a308244c6ee@granite-docket
 DTSTAMP:20261201T115048Z
 DTSTART;VALUE=DATE:20261111

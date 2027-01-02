@@ -27,21 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:ef79977f3a7798ed7350@granite-docket
-DTSTAMP:20261214T073444Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Grantham Conservation commission
-LOCATION:Grantham\, NH
-URL:https://granthamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873A
- F96E35%7D/uploads/2026-11-02-GCC-Meeting-Minutes.pdf
-DESCRIPTION:Minutes: 2026-11-02-Conservation-Meeting-Minutes\nhttps://grant
- hamnh.gov/vertical/sites/%7B8E4EE0D6-AAA5-4E63-B5FA-19873AF96E35%7D/upload
- s/2026-11-02-GCC-Meeting-Minutes.pdf\n\nFrom the town's posted records via
-  Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:154a19a4ad6ff618ba4e@granite-docket
 DTSTAMP:20261103T113908Z
 DTSTART;TZID=America/New_York:20261104T170000

@@ -27,32 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:05b3d6f88c4c03caca7e@granite-docket
-DTSTAMP:20261214T105401Z
-DTSTART;VALUE=DATE:20261102
-DTEND;VALUE=DATE:20261103
-TRANSP:TRANSPARENT
-SUMMARY:Pembroke Economic development
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11022026-425
-DESCRIPTION:Minutes: Nov 2\, 2026 Economic Development Committee Agenda\nht
- tps://www.pembroke-nh.com/AgendaCenter/ViewFile/Minutes/_11022026-425\n\nF
- rom the town's posted records via Granite Docket. Check the town's site fo
- r changes.
-END:VEVENT
-BEGIN:VEVENT
-UID:e4a5b246e20919da2bc2@granite-docket
-DTSTAMP:20261103T100408Z
-DTSTART;TZID=America/New_York:20261102T163000
-DURATION:PT2H
-SUMMARY:Pembroke Select board / council
-LOCATION:Pembroke\, NH
-URL:https://www.pembroke-nh.com/AgendaCenter/ViewFile/Agenda/_11022026-425
-DESCRIPTION:Agenda: Economic Development Committee Agenda\nhttps://www.pemb
- roke-nh.com/AgendaCenter/ViewFile/Agenda/_11022026-425\n\nFrom the town's 
- posted records via Granite Docket. Check the town's site for changes.
-END:VEVENT
-BEGIN:VEVENT
 UID:3a6badb33203dd0a5590@granite-docket
 DTSTAMP:20261130T082807Z
 DTSTART;TZID=America/New_York:20261103T140000

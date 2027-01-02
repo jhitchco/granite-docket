@@ -27,27 +27,6 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:6d47ddd9c8e4b1898839@granite-docket
-DTSTAMP:20261116T075251Z
-DTSTART;TZID=America/New_York:20261102T181500
-DURATION:PT2H
-SUMMARY:Public hearing: Salem Select board / council
-LOCATION:Salem\, NH
-URL:https://salemnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1829
-DESCRIPTION:Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/Agenda
- Center/ViewFile/Agenda/_11022026-1829\n\nAgenda: Town Council Meeting Mate
- rials\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_11022026-1831\n\n
- Agenda: Town Council Meeting Agenda\nhttps://salemnh.gov/AgendaCenter/View
- File/ArchivedAgenda/_11022026-2703\n\nNotice: here. · The Salem Town Coun
- cil will hold a public hearing pursuant to NH RSA 31:95(b) on Monday\, Nov
- \nhttps://salemnh.gov/DocumentCenter/View/7505/Police---30000---Victim-Adv
- ocacy-Grant---November-2-2026\n\nMinutes: Nov 2\, 2026 Town Council Meetin
- g Agenda\nhttps://salemnh.gov/AgendaCenter/ViewFile/Minutes/_11022026-1829
- \n\nFrom the town's posted records via Granite Docket. Check the town's si
- te for changes.
-CATEGORIES:Public hearing
-END:VEVENT
-BEGIN:VEVENT
 UID:39b81b8110375f92e7df@granite-docket
 DTSTAMP:20261116T083556Z
 DTSTART;TZID=America/New_York:20261103T161400
@@ -832,6 +811,49 @@ DESCRIPTION:Agenda: PDF\nhttps://salemnh.gov/AgendaCenter/ViewFile/Agenda/_
  12222026-1853\n\nAgenda: Packet\nhttps://salemnh.gov/AgendaCenter/ViewFile
  /Agenda/_12222026-1853?packet=true\n\nFrom the town's posted records via G
  ranite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:3fdebb48c34aa6856e85@granite-docket
+DTSTAMP:20270102T115829Z
+DTSTART;TZID=America/New_York:20270105T190000
+DURATION:PT2H
+SUMMARY:Salem Planning board
+LOCATION:Salem\, NH
+URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-1861?pac
+ ket=true
+DESCRIPTION:Agenda: Packet\nhttps://www.salemnh.gov/AgendaCenter/ViewFile/A
+ genda/_01052027-1861?packet=true\n\nFrom the town's posted records via Gra
+ nite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:424c569046d0d1a3c81e@granite-docket
+DTSTAMP:20270102T115705Z
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+TRANSP:TRANSPARENT
+SUMMARY:Salem Zoning / ZBA
+LOCATION:Salem\, NH
+URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_01052027-1861
+DESCRIPTION:Agenda: Zoning Board of Adjustment Agenda Jan 5\, 2027 Zoning B
+ oard of Adjustment Regular Meeting Materials\nhttps://www.salemnh.gov/Agen
+ daCenter/ViewFile/Agenda/_01052027-1861\n\nFrom the town's posted records 
+ via Granite Docket. Check the town's site for changes.
+END:VEVENT
+BEGIN:VEVENT
+UID:99ffebd2b8e5605e11c4@granite-docket
+DTSTAMP:20270102T115804Z
+DTSTART;TZID=America/New_York:20270106T170000
+DURATION:PT2H
+SUMMARY:Public hearing: Salem Conservation commission
+LOCATION:Salem\, NH
+URL:https://www.salemnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-1862
+DESCRIPTION:Agenda: Conservation Commission Agenda Jan 6\, 2027 1/6/27 Cons
+ ervation Commission Agenda & Meeting Materials\nhttps://www.salemnh.gov/Ag
+ endaCenter/ViewFile/Agenda/_01062027-1862\n\nAgenda: Packet\nhttps://www.s
+ alemnh.gov/AgendaCenter/ViewFile/Agenda/_01062027-1862?packet=true\n\nFrom
+  the town's posted records via Granite Docket. Check the town's site for c
+ hanges.
+CATEGORIES:Public hearing
 END:VEVENT
 BEGIN:VEVENT
 UID:62d637b7acdc1e3041e7@granite-docket
